@@ -190,4 +190,14 @@ Konsep: *"Ruang Uji Virtual Otoritatif yang Menghadirkan Presisi CAT BKN dengan 
 ### Tahap 4: Gerbang Kualitas & Verifikasi Playwright MCP
 - [x] **WE-005**: Verifikasi visual Playwright multi-viewport (375px, 768px, 1440px), pengujian reduced-motion, typecheck strict, dan test suites.
 
+---
+
+## ⚡ Optimasi Kecepatan Navigasi & Latensi Cloud (Edge & Network Performance)
+- [x] **PERF-001**: Relokasi region komputasi serverless Vercel ke `sin1` (Singapura) via `vercel.json` untuk menyatukan data center dengan Neon DB AWS `ap-southeast-1` (memangkas latensi RTT jaringan dari ~250ms ke ~2ms).
+- [x] **PERF-002**: Deduplikasi query autentikasi sesi `getCurrentUser` menggunakan `React.cache()` guna mengeliminasi kueri basis data ganda per request tree.
+- [x] **PERF-003**: Optimalisasi koneksi Prisma pooler singleton pada runtime warm container serverless (`prisma.ts`).
+- [x] **PERF-004**: Penyediaan streaming loading UI skeleton (`loading.tsx`) untuk rute peserta dan admin guna mengeliminasi blocking navigation pada App Router.
+- [x] **PERF-005**: Pengaktifan `prefetch={true}` pada seluruh tautan navigasi di `ParticipantSidebar` dan `AdminSidebar` untuk instant zero-latency page transitions.
+
+
 

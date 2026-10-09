@@ -165,6 +165,7 @@ export function ParticipantSidebar({ user }: ParticipantSidebarProps) {
                       <TooltipTrigger asChild>
                         <Link
                           href={item.href}
+                          prefetch={true}
                           className={cn(
                             "flex h-11 w-11 items-center justify-center rounded-xl transition-all duration-200 mx-auto",
                             active
@@ -187,6 +188,7 @@ export function ParticipantSidebar({ user }: ParticipantSidebarProps) {
                   <Link
                     key={item.href}
                     href={item.href}
+                    prefetch={true}
                     onClick={() => isMobile && setMobileOpen(false)}
                     className={cn(
                       "flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium transition-all duration-200",

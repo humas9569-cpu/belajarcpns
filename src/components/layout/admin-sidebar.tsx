@@ -96,7 +96,7 @@ export function AdminSidebar({ adminName, adminEmail }: AdminSidebarProps) {
           const active = isActive(item.href);
           const Icon = item.icon;
           return (
-            <Link key={item.href} href={item.href}>
+            <Link key={item.href} href={item.href} prefetch={true}>
               <div
                 className={`flex items-center gap-3 px-3 py-2 rounded-lg text-xs font-medium transition-colors ${
                   active
