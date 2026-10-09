@@ -132,6 +132,7 @@ Dokumen ini memuat roadmap implementasi terstruktur per irisan vertikal (*vertic
 - [x] **T-073**: Integrasi `MathRenderer` pada Ruang Ujian CAT (`question-viewer.tsx`) untuk naskah soal dan opsi jawaban matematis TIU.
 - [x] **T-074**: Integrasi `MathRenderer` pada Kartu Pembahasan Evaluasi (`collapsible-question-card.tsx`) dan Kurator Admin (`package-question-curator.tsx` & `question-list.tsx`).
 - [x] **T-075**: Verifikasi kompilasi produksi Next.js, live deployment ke Vercel, dan pengujian rendering formula matematika via Playwright MCP.
+- [x] **T-076**: Dukungan parsing Markdown Emphasis (Bold `**teks**` dan Italic `*teks*`) pada `MathRenderer` untuk mengeliminasi karakter bintang mentah pada stimulus naskah soal dan pembahasan.
 
 ---
 
