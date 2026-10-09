@@ -126,6 +126,13 @@ Dokumen ini memuat roadmap implementasi terstruktur per irisan vertikal (*vertic
 - [x] **T-069**: Eksekusi Seeder Komprehensif ke Neon (Admin, Peserta, Materi Belajar, 110 Soal Paket 01, dan 110 Soal Paket 02).
 - [x] **T-070**: Verifikasi Integritas Data Cloud & Panduan Finalisasi Environment Variables di Vercel.
 
+### Milestone 15: Integrasi KaTeX Math Rendering pada Seluruh Antarmuka Ujian & Pembahasan
+- [x] **T-071**: Instalasi pustaka KaTeX & integrasi stylesheet global di root layout (`katex/dist/katex.min.css`).
+- [x] **T-072**: Pembuatan komponen universal `MathRenderer` (`src/components/common/math-renderer.tsx`) pendukung ekspresi inline math `$ ... $` dan block math `$$ ... $$`.
+- [x] **T-073**: Integrasi `MathRenderer` pada Ruang Ujian CAT (`question-viewer.tsx`) untuk naskah soal dan opsi jawaban matematis TIU.
+- [x] **T-074**: Integrasi `MathRenderer` pada Kartu Pembahasan Evaluasi (`collapsible-question-card.tsx`) dan Kurator Admin (`package-question-curator.tsx` & `question-list.tsx`).
+- [x] **T-075**: Verifikasi kompilasi produksi Next.js, live deployment ke Vercel, dan pengujian rendering formula matematika via Playwright MCP.
+
 ---
 
 ## 🎨 Roadmap Frontend Pro — Arah 2: Ergonomis Modern & Adaptif
