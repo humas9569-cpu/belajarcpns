@@ -1,0 +1,64 @@
+- generic [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - complementary [ref=f1e3]:
+      - generic [ref=f1e9]:
+        - generic [ref=f1e10]: Admin Console
+        - generic [ref=f1e11]: CPNS SKD Simulation
+      - navigation [ref=f1e12]:
+        - generic [ref=f1e13]: Navigasi Utama
+        - link "Ringkasan Admin" [ref=f1e14] [cursor=pointer]:
+          - /url: /admin
+        - link "Bank Soal" [ref=f1e22] [cursor=pointer]:
+          - /url: /admin/soal
+        - link "Paket Ujian" [ref=f1e28] [cursor=pointer]:
+          - /url: /admin/paket-ujian
+        - link "Manajemen Pengguna" [ref=f1e35] [cursor=pointer]:
+          - /url: /admin/pengguna
+        - link "Editor Materi" [ref=f1e43] [cursor=pointer]:
+          - /url: /admin/materi
+        - link "Log Audit Sistem" [ref=f1e48] [cursor=pointer]:
+          - /url: /admin/audit
+      - generic [ref=f1e53]:
+        - generic [ref=f1e54]:
+          - paragraph [ref=f1e55]: Administrator Utama
+          - paragraph [ref=f1e56]: admin@simulasicpns.id
+        - button "Keluar dari Admin" [ref=f1e58] [cursor=pointer]
+    - main [ref=f1e63]:
+      - generic [ref=f1e64]:
+        - generic [ref=f1e65]:
+          - heading "Manajemen Paket Ujian SKD" [level=1] [ref=f1e66]
+          - paragraph [ref=f1e67]: Konfigurasi paket simulasi CAT, passing grade sektoral, durasi waktu, dan status publikasi
+        - generic [ref=f1e68]:
+          - generic [ref=f1e69]:
+            - generic [ref=f1e70]:
+              - heading "Daftar Paket Simulasi Ujian" [level=2] [ref=f1e71]
+              - paragraph [ref=f1e72]: Kelola paket tryout, kurasi komposisi 110 butir soal, dan gandakan paket untuk peserta
+            - generic [ref=f1e73]:
+              - button "Impor Paket (JSON / Spreadsheet)" [ref=f1e74] [cursor=pointer]
+              - button "Buat Paket Ujian Baru" [ref=f1e78] [cursor=pointer]
+          - generic [ref=f1e81]:
+            - generic [ref=f1e82]:
+              - generic [ref=f1e83]:
+                - generic [ref=f1e84]: PUBLISHED
+                - generic [ref=f1e85]: 0 Sesi Dikerjakan
+              - generic [ref=f1e86]:
+                - heading "Simulasi CAT SKD CPNS 2026 — Paket Latihan 01" [level=3] [ref=f1e87]
+                - paragraph [ref=f1e88]: Paket simulasi komprehensif resmi BKN dengan komposisi lengkap 30 TWK, 35 TIU, dan 45 TKP durasi 100 menit berbobot nilai riil.
+              - generic [ref=f1e89]:
+                - generic [ref=f1e90]: 100 Menit
+                - generic [ref=f1e95]: 110/110 Soal
+              - generic [ref=f1e100]:
+                - generic [ref=f1e101]: "Passing Grade:"
+                - generic [ref=f1e102]:
+                  - generic [ref=f1e103]: "TWK: 65"
+                  - generic [ref=f1e104]: "TIU: 80"
+                  - generic [ref=f1e105]: "TKP: 166"
+            - generic [ref=f1e106]:
+              - link [ref=f1e107] [cursor=pointer]:
+                - /url: /admin/paket-ujian/cmv0s0ex00002vuhw68sp9g5x
+                - button "Kelola & Kurasi Soal" [active] [ref=f1e108]
+              - generic [ref=f1e115]:
+                - button "Kloning" [ref=f1e116] [cursor=pointer]
+                - button "Tarik Draf" [ref=f1e120] [cursor=pointer]
+  - button "Open Next.js Dev Tools" [ref=f1e126] [cursor=pointer]
+  - alert [ref=f1e130]

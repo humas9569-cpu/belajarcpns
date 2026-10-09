@@ -1,0 +1,24 @@
+- generic [ref=e4]:
+  - generic [ref=e5]: Portal Administrasi CPNS
+  - generic [ref=e10]:
+    - generic [ref=e11]:
+      - heading "Otorisasi Administrator" [level=3] [ref=e12]
+      - paragraph [ref=e13]: Pintu masuk khusus pengelola bank soal dan paket ujian
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - text: Email Administrator
+          - textbox "Email Administrator" [ref=e17]:
+            - /placeholder: admin@simulasicpns.id
+            - text: peserta@simulasicpns.id
+        - generic [ref=e18]:
+          - text: Kata Sandi
+          - textbox "Kata Sandi" [ref=e19]:
+            - /placeholder: ••••••••
+            - text: PesertaPassword123!
+      - generic [ref=e20]:
+        - button "Masuk sebagai Admin" [ref=e21] [cursor=pointer]
+        - paragraph [ref=e22]:
+          - text: Bukan pengelola platform?
+          - link "Kembali ke portal peserta" [ref=e23] [cursor=pointer]:
+            - /url: /login

@@ -293,3 +293,11 @@ model AdminAuditLog {
    * Menghapus bank soal tidak dapat dilakukan secara sembarangan jika sudah berelasi dengan paket aktif. Jika user dihapus, seluruh riwayat sesi dan attempt ikut terhapus (`onDelete: Cascade`) demi kepatuhan privasi.
 3. **Pemisahan Kunci Jawaban**:
    * Opsi `isCorrect` dan `scoreWeight` berada di tabel `AnswerOption`. Kueri endpoint ujian berjalan hanya melakukan `select: { id: true, label: true, optionText: true }` untuk memproteksi kerahasiaan lembar kunci.
+4. **Isolasi Soal Antar-Paket (Deep-Copy vs Shared Pointers)**:
+   * Setiap paket ujian (`ExamPackage`) menghubungkan 110 butir soal melalui tabel perantara `PackageQuestion(packageId, questionId, orderIndex)`.
+   * Pada operasi kloning paket (`cloneExamPackageAction`), sistem menerapkan strategi **Deep Copy**: seluruh baris `Question` dan `AnswerOption` digandakan menjadi entitas baru dengan ID independen. Hal ini menjamin bahwa revisi narasi atau kunci pada Paket 2 tidak pernah secara tidak sengaja mengubah isi Paket 1 (*zero side-effects*).
+5. **Dukungan Soal & Opsi Figural Berbasis Gambar/SVG**:
+   * Kolom `Question.imageUrl` menyimpan path absolut/relatif aman (misalnya `/assets/soal/figural-soal-061.svg`) untuk stimulus diagram atau rotasi figural.
+   * Pada butir soal figural (nomor 61–70), kolom `AnswerOption.optionText` dapat berisi path file gambar SVG (misalnya `/assets/soal/figural-opsi-061-A.svg`) atau tag teks deskriptif, didukung oleh renderer otomatis komponen antarmuka yang mendeteksi akhiran `.svg`/`.png`/`.webp` dan menampilkan gambar secara responsif.
+6. **Audit Trail Mutasi Admin**:
+   * Setiap operasi mutasi bank soal (`updateQuestionAction`, `cloneExamPackageAction`, `importExamPackageAction`) mencatat entri otomatis pada `AdminAuditLog(adminId, action, targetEntity, entityId, details)` untuk keperluan pelacakan dan kepatuhan operasional.

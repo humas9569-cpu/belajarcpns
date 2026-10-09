@@ -1,0 +1,89 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - complementary [ref=f2e3]:
+      - generic [ref=f2e9]:
+        - generic [ref=f2e10]: Admin Console
+        - generic [ref=f2e11]: CPNS SKD Simulation
+      - navigation [ref=f2e12]:
+        - generic [ref=f2e13]: Navigasi Utama
+        - link "Ringkasan Admin" [ref=f2e14] [cursor=pointer]:
+          - /url: /admin
+        - link "Bank Soal" [ref=f2e22] [cursor=pointer]:
+          - /url: /admin/soal
+        - link "Paket Ujian" [ref=f2e28] [cursor=pointer]:
+          - /url: /admin/paket-ujian
+        - link "Manajemen Pengguna" [ref=f2e35] [cursor=pointer]:
+          - /url: /admin/pengguna
+        - link "Editor Materi" [ref=f2e43] [cursor=pointer]:
+          - /url: /admin/materi
+        - link "Log Audit Sistem" [ref=f2e48] [cursor=pointer]:
+          - /url: /admin/audit
+      - generic [ref=f2e53]:
+        - generic [ref=f2e54]:
+          - paragraph [ref=f2e55]: Administrator Utama
+          - paragraph [ref=f2e56]: admin@simulasicpns.id
+        - button "Keluar dari Admin" [ref=f2e58] [cursor=pointer]
+    - main [ref=f2e63]:
+      - generic [ref=f2e4775]:
+        - generic [ref=f2e4776]:
+          - heading "Manajemen Paket Ujian SKD" [level=1] [ref=f2e4777]
+          - paragraph [ref=f2e4778]: Konfigurasi paket simulasi CAT, passing grade sektoral, durasi waktu, dan status publikasi
+        - generic [ref=f2e4779]:
+          - generic [ref=f2e4780]:
+            - generic [ref=f2e4781]:
+              - heading "Daftar Paket Simulasi Ujian" [level=2] [ref=f2e4782]
+              - paragraph [ref=f2e4783]: Kelola paket tryout, kurasi komposisi 110 butir soal, dan gandakan paket untuk peserta
+            - generic [ref=f2e4784]:
+              - button "Impor Paket (JSON / Spreadsheet)" [ref=f2e4785] [cursor=pointer]
+              - button "Buat Paket Ujian Baru" [ref=f2e4789] [cursor=pointer]
+          - generic [ref=f2e4791]:
+            - generic [ref=f2e4832]:
+              - generic [ref=f2e4833]:
+                - generic [ref=f2e4834]:
+                  - generic [ref=f2e4835]: DRAFT
+                  - generic [ref=f2e4836]: 0 Sesi Dikerjakan
+                - generic [ref=f2e4837]:
+                  - heading "Simulasi CAT SKD CPNS 2026 — Paket Latihan 01 (Salinan)" [level=3] [ref=f2e4838]
+                  - paragraph [ref=f2e4839]: "Salinan dari: Simulasi CAT SKD CPNS 2026 — Paket Latihan 01. Paket simulasi komprehensif resmi BKN dengan komposisi lengkap 30 TWK, 35 TIU, dan 45 TKP durasi 100 menit berbobot nilai riil."
+                - generic [ref=f2e4840]:
+                  - generic [ref=f2e4841]: 100 Menit
+                  - generic [ref=f2e4846]: 110/110 Soal
+                - generic [ref=f2e4851]:
+                  - generic [ref=f2e4852]: "Passing Grade:"
+                  - generic [ref=f2e4853]:
+                    - generic [ref=f2e4854]: "TWK: 65"
+                    - generic [ref=f2e4855]: "TIU: 80"
+                    - generic [ref=f2e4856]: "TKP: 166"
+              - generic [ref=f2e4857]:
+                - link [ref=f2e4858] [cursor=pointer]:
+                  - /url: /admin/paket-ujian/cmv0xfnny0014vujg8ylmkudf
+                  - button "Kelola & Kurasi Soal" [ref=f2e4859]
+                - generic [ref=f2e4866]:
+                  - button "Kloning" [ref=f2e4867] [cursor=pointer]
+                  - button "Publikasikan" [ref=f2e4871] [cursor=pointer]
+            - generic [ref=f2e4792]:
+              - generic [ref=f2e4793]:
+                - generic [ref=f2e4794]:
+                  - generic [ref=f2e4795]: PUBLISHED
+                  - generic [ref=f2e4796]: 0 Sesi Dikerjakan
+                - generic [ref=f2e4797]:
+                  - heading "Simulasi CAT SKD CPNS 2026 — Paket Latihan 01" [level=3] [ref=f2e4798]
+                  - paragraph [ref=f2e4799]: Paket simulasi komprehensif resmi BKN dengan komposisi lengkap 30 TWK, 35 TIU, dan 45 TKP durasi 100 menit berbobot nilai riil.
+                - generic [ref=f2e4800]:
+                  - generic [ref=f2e4801]: 100 Menit
+                  - generic [ref=f2e4806]: 110/110 Soal
+                - generic [ref=f2e4811]:
+                  - generic [ref=f2e4812]: "Passing Grade:"
+                  - generic [ref=f2e4813]:
+                    - generic [ref=f2e4814]: "TWK: 65"
+                    - generic [ref=f2e4815]: "TIU: 80"
+                    - generic [ref=f2e4816]: "TKP: 166"
+              - generic [ref=f2e4817]:
+                - link [ref=f2e4818] [cursor=pointer]:
+                  - /url: /admin/paket-ujian/cmv0s0ex00002vuhw68sp9g5x
+                  - button "Kelola & Kurasi Soal" [ref=f2e4819]
+                - generic [ref=f2e4826]:
+                  - button "Kloning" [ref=f2e4827] [cursor=pointer]
+                  - button "Tarik Draf" [ref=f2e4831] [cursor=pointer]
+  - button "Open Next.js Dev Tools" [ref=f2e4672] [cursor=pointer]
+  - alert [ref=f2e4774]

@@ -183,6 +183,99 @@ export async function deleteQuestionAction(
   }
 }
 
+export interface UpdateQuestionInput {
+  id: string;
+  category: "TWK" | "TIU" | "TKP";
+  topic: string;
+  difficulty: "MUDAH" | "SEDANG" | "SULIT";
+  questionText: string;
+  imageUrl?: string | null;
+  imageAlt?: string | null;
+  explanation: string;
+  reference?: string | null;
+  options: {
+    id?: string;
+    label: string; // A, B, C, D, E
+    optionText: string;
+    isCorrect?: boolean;
+    scoreWeight?: number;
+  }[];
+}
+
+export async function updateQuestionAction(
+  input: UpdateQuestionInput
+): Promise<{ success: boolean; error?: string }> {
+  try {
+    const admin = await requireAdminUser();
+
+    if (!input.id || !input.topic || !input.questionText || !input.explanation) {
+      return { success: false, error: "Seluruh bidang wajib harus diisi." };
+    }
+
+    if (!input.options || input.options.length < 5) {
+      return { success: false, error: "Soal harus memiliki 5 pilihan opsi jawaban (A, B, C, D, E)." };
+    }
+
+    await prisma.$transaction(async (tx) => {
+      await tx.question.update({
+        where: { id: input.id },
+        data: {
+          category: input.category,
+          topic: input.topic.trim(),
+          difficulty: input.difficulty,
+          questionText: input.questionText.trim(),
+          imageUrl: input.imageUrl?.trim() || null,
+          imageAlt: input.imageAlt?.trim() || null,
+          explanation: input.explanation.trim(),
+          reference: input.reference?.trim() || null,
+        },
+      });
+
+      for (const opt of input.options) {
+        await tx.answerOption.upsert({
+          where: {
+            questionId_label: {
+              questionId: input.id,
+              label: opt.label,
+            },
+          },
+          update: {
+            optionText: opt.optionText.trim(),
+            isCorrect: input.category !== "TKP" ? !!opt.isCorrect : false,
+            scoreWeight: input.category === "TKP" ? Math.max(1, Math.min(5, Number(opt.scoreWeight) || 1)) : 0,
+          },
+          create: {
+            questionId: input.id,
+            label: opt.label,
+            optionText: opt.optionText.trim(),
+            isCorrect: input.category !== "TKP" ? !!opt.isCorrect : false,
+            scoreWeight: input.category === "TKP" ? Math.max(1, Math.min(5, Number(opt.scoreWeight) || 1)) : 0,
+          },
+        });
+      }
+
+      await tx.adminAuditLog.create({
+        data: {
+          adminId: admin.id,
+          action: "UPDATE_QUESTION",
+          targetEntity: "Question",
+          entityId: input.id,
+          details: `Memperbarui butir soal ID: ${input.id} topik: ${input.topic}`,
+        },
+      });
+    });
+
+    revalidatePath("/admin/soal");
+    revalidatePath("/admin/paket-ujian");
+    return { success: true };
+  } catch (err) {
+    return {
+      success: false,
+      error: err instanceof Error ? err.message : "Gagal memperbarui butir soal.",
+    };
+  }
+}
+
 // -------------------------------------------------------------
 // 3. MANAJEMEN PAKET UJIAN (T-041)
 // -------------------------------------------------------------
@@ -277,6 +370,209 @@ export async function togglePackageStatusAction(
     return {
       success: false,
       error: err instanceof Error ? err.message : "Gagal memperbarui status paket.",
+    };
+  }
+}
+
+export async function cloneExamPackageAction(
+  packageId: string,
+  newTitle?: string
+): Promise<{ success: boolean; newPackageId?: string; error?: string }> {
+  try {
+    const admin = await requireAdminUser();
+
+    const original = await prisma.examPackage.findUnique({
+      where: { id: packageId },
+      include: {
+        packageQuestions: {
+          orderBy: { orderIndex: "asc" },
+          include: {
+            question: {
+              include: { options: true },
+            },
+          },
+        },
+      },
+    });
+
+    if (!original) {
+      return { success: false, error: "Paket ujian sumber tidak ditemukan." };
+    }
+
+    const title = newTitle?.trim() || `${original.title} (Salinan)`;
+
+    const newPackage = await prisma.$transaction(async (tx) => {
+      const pkg = await tx.examPackage.create({
+        data: {
+          title,
+          description: original.description ? `Salinan dari: ${original.title}. ${original.description}` : null,
+          durationMinutes: original.durationMinutes,
+          twkPassingGrade: original.twkPassingGrade,
+          tiuPassingGrade: original.tiuPassingGrade,
+          tkpPassingGrade: original.tkpPassingGrade,
+          status: "DRAFT",
+        },
+      });
+
+      for (const pq of original.packageQuestions) {
+        const q = pq.question;
+        const clonedQ = await tx.question.create({
+          data: {
+            category: q.category,
+            topic: q.topic,
+            difficulty: q.difficulty,
+            questionText: q.questionText,
+            imageUrl: q.imageUrl,
+            imageAlt: q.imageAlt,
+            explanation: q.explanation,
+            reference: q.reference,
+            options: {
+              create: q.options.map((opt) => ({
+                label: opt.label,
+                optionText: opt.optionText,
+                isCorrect: opt.isCorrect,
+                scoreWeight: opt.scoreWeight,
+              })),
+            },
+          },
+        });
+
+        await tx.packageQuestion.create({
+          data: {
+            packageId: pkg.id,
+            questionId: clonedQ.id,
+            orderIndex: pq.orderIndex,
+          },
+        });
+      }
+
+      await tx.adminAuditLog.create({
+        data: {
+          adminId: admin.id,
+          action: "CLONE_PACKAGE",
+          targetEntity: "ExamPackage",
+          entityId: pkg.id,
+          details: `Mengkloning paket ID: ${packageId} menjadi paket baru ID: ${pkg.id} (${title})`,
+        },
+      });
+
+      return pkg;
+    });
+
+    revalidatePath("/admin/paket-ujian");
+    return { success: true, newPackageId: newPackage.id };
+  } catch (err) {
+    return {
+      success: false,
+      error: err instanceof Error ? err.message : "Gagal mengkloning paket ujian.",
+    };
+  }
+}
+
+export interface ImportPackageQuestionItem {
+  number?: number;
+  category: "TWK" | "TIU" | "TKP";
+  topic: string;
+  difficulty?: "MUDAH" | "SEDANG" | "SULIT";
+  questionText: string;
+  imageUrl?: string | null;
+  explanation: string;
+  reference?: string | null;
+  options: {
+    label: string; // A..E
+    optionText: string;
+    isCorrect?: boolean;
+    scoreWeight?: number;
+  }[];
+}
+
+export interface ImportExamPackageInput {
+  title: string;
+  description?: string;
+  durationMinutes?: number;
+  twkPassingGrade?: number;
+  tiuPassingGrade?: number;
+  tkpPassingGrade?: number;
+  questions: ImportPackageQuestionItem[];
+}
+
+export async function importExamPackageAction(
+  input: ImportExamPackageInput
+): Promise<{ success: boolean; packageId?: string; error?: string }> {
+  try {
+    const admin = await requireAdminUser();
+
+    if (!input.title || input.title.trim().length < 3) {
+      return { success: false, error: "Judul paket minimal 3 karakter." };
+    }
+
+    if (!input.questions || input.questions.length === 0) {
+      return { success: false, error: "Data butir soal impor tidak boleh kosong." };
+    }
+
+    const newPackage = await prisma.$transaction(async (tx) => {
+      const pkg = await tx.examPackage.create({
+        data: {
+          title: input.title.trim(),
+          description: input.description?.trim() || null,
+          durationMinutes: input.durationMinutes || 100,
+          twkPassingGrade: input.twkPassingGrade || 65,
+          tiuPassingGrade: input.tiuPassingGrade || 80,
+          tkpPassingGrade: input.tkpPassingGrade || 166,
+          status: "DRAFT",
+        },
+      });
+
+      for (let i = 0; i < input.questions.length; i++) {
+        const item = input.questions[i];
+        const q = await tx.question.create({
+          data: {
+            category: item.category,
+            topic: item.topic.trim(),
+            difficulty: item.difficulty || "SEDANG",
+            questionText: item.questionText.trim(),
+            imageUrl: item.imageUrl?.trim() || null,
+            explanation: item.explanation.trim(),
+            reference: item.reference?.trim() || null,
+            options: {
+              create: item.options.map((opt) => ({
+                label: opt.label,
+                optionText: opt.optionText.trim(),
+                isCorrect: item.category !== "TKP" ? !!opt.isCorrect : false,
+                scoreWeight: item.category === "TKP" ? Math.max(1, Math.min(5, Number(opt.scoreWeight) || 1)) : 0,
+              })),
+            },
+          },
+        });
+
+        await tx.packageQuestion.create({
+          data: {
+            packageId: pkg.id,
+            questionId: q.id,
+            orderIndex: item.number || i + 1,
+          },
+        });
+      }
+
+      await tx.adminAuditLog.create({
+        data: {
+          adminId: admin.id,
+          action: "IMPORT_PACKAGE",
+          targetEntity: "ExamPackage",
+          entityId: pkg.id,
+          details: `Mengimpor paket baru ID: ${pkg.id} (${input.title}) dengan ${input.questions.length} butir soal`,
+        },
+      });
+
+      return pkg;
+    });
+
+    revalidatePath("/admin/paket-ujian");
+    return { success: true, packageId: newPackage.id };
+  } catch (err) {
+    return {
+      success: false,
+      error: err instanceof Error ? err.message : "Gagal mengimpor paket ujian.",
     };
   }
 }

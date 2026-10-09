@@ -21,6 +21,7 @@ Dokumen ini memuat roadmap implementasi terstruktur per irisan vertikal (*vertic
 * [x] **Milestone 8**: Panel Administrasi Terpisah (`/admin/*`)
 * [x] **Milestone 9**: Pengujian Otomatis (Unit, Integrasi, E2E) & Audit Anti-Slop
 * [x] **Milestone 10**: Build Produksi, Seed Riil, & Deployment Vercel
+* [ ] **Milestone 11**: Manajemen Kurasi Soal Berbasis Paket & Skalabilitas Enterprise
 
 
 ---
@@ -98,6 +99,13 @@ Dokumen ini memuat roadmap implementasi terstruktur per irisan vertikal (*vertic
 - [x] **T-050**: Pembuatan dataset seed realistis berisi 110 butir soal SKD lengkap (30 TWK, 35 TIU, 45 TKP) dengan kunci dan pembahasan bermutu.
 - [x] **T-051**: Konfigurasi deployment Vercel dan sinkronisasi variabel lingkungan produksi (`DATABASE_URL`, `SESSION_SECRET`).
 - [x] **T-052**: Finalisasi dokumentasi serah terima dan panduan penggunaan di `README.md`.
+
+### Milestone 11: Manajemen Kurasi Soal Berbasis Paket & Skalabilitas Enterprise
+- [x] **T-053**: Pembuatan Halaman Detail Kurasi Paket Ujian (`/admin/paket-ujian/[id]`): rekapitulasi kuota 30 TWK, 35 TIU, 45 TKP, tab navigasi rumpun, dan kartu butir soal berurutan.
+- [x] **T-054**: Implementasi Server Action & Drawer Edit Cepat Butir Soal (`updateQuestionAction`): revisi narasi, opsi teks/gambar SVG, kunci benar / bobot 1-5 TKP, pembahasan, dan audit log.
+- [x] **T-055**: Implementasi Fitur Duplikasi / Kloning Paket Ujian (`cloneExamPackageAction`): pembuatan paket baru dari paket rujukan dengan 1 klik.
+- [x] **T-056**: Implementasi Fitur Bulk Import Spreadsheet/CSV/JSON per Paket Ujian (`importExamPackageAction`): validasi kuota otomatis dan upload instan.
+- [x] **T-057**: Sinkronisasi dokumentasi sistem di `docs/` dan verifikasi visual Playwright MCP & automated test suites.
 
 ---
 

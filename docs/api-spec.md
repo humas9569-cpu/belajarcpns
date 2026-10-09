@@ -190,3 +190,96 @@ interface ApiErrorResponse {
     }
   }
   ```
+
+---
+
+### 2.3. Modul Manajemen Admin & Kurasi Paket Ujian (Server Actions)
+
+Semua Server Action di bawah diproteksi oleh fungsi `requireAdmin()` dan mewajibkan sesi aktif dengan role `ADMIN`. Setiap mutasi dicatat secara otomatis ke dalam tabel `AdminAuditLog`.
+
+#### `updateQuestionAction(formData: FormData | object)`
+* **Deskripsi**: Memperbarui konten narasi soal, topik, bobot poin/kunci jawaban opsi A–E, rujukan, dan penjelasan secara langsung dari drawer kurasi paket.
+* **Akses**: `ADMIN`.
+* **Payload Validasi (`updateQuestionSchema`)**:
+  ```typescript
+  {
+    questionId: string; // cuid
+    packageId?: string; // id paket untuk revalidasi cache
+    topic: string; // min 2 karakter
+    difficulty: "MUDAH" | "SEDANG" | "SULIT";
+    questionText: string; // min 5 karakter
+    imageUrl?: string | null;
+    explanation: string; // min 5 karakter
+    reference?: string | null;
+    correctOptionLabel?: "A" | "B" | "C" | "D" | "E"; // wajib untuk TWK & TIU
+    options: Array<{
+      id: string;
+      label: "A" | "B" | "C" | "D" | "E";
+      optionText: string;
+      scoreWeight?: number; // 1-5 poin jika kategori TKP
+    }>;
+  }
+  ```
+* **Respons Berhasil**:
+  ```json
+  {
+    "success": true,
+    "message": "Butir soal berhasil diperbarui."
+  }
+  ```
+
+#### `cloneExamPackageAction(packageId: string)`
+* **Deskripsi**: Melakukan penggandaan (*deep-copy*) paket ujian secara independen. Menghasilkan salinan baru dari entitas `ExamPackage`, seluruh butir `Question`, `AnswerOption`, serta relasi urutan `PackageQuestion` (urutan 1–110). Paket baru berstatus `DRAFT` sehingga aman diedit tanpa memengaruhi paket asal.
+* **Akses**: `ADMIN`.
+* **Payload Request**:
+  ```typescript
+  { packageId: string }
+  ```
+* **Respons Berhasil**:
+  ```json
+  {
+    "success": true,
+    "message": "Paket ujian berhasil diduplikasi menjadi draf baru dengan 110 butir soal independen.",
+    "newPackageId": "cuid_new_package"
+  }
+  ```
+
+#### `importExamPackageAction(jsonData: string)`
+* **Deskripsi**: Mengimpor secara massal satu paket ujian baru berserta butir soal dari data terstruktur JSON (mendukung ekspor/impor spreadsheet). Memvalidasi kuota tepat PermenPAN-RB (30 TWK, 35 TIU, 45 TKP) dan kelengkapan 5 opsi (A–E).
+* **Akses**: `ADMIN`.
+* **Format Struktur Data JSON**:
+  ```json
+  {
+    "title": "Simulasi CAT SKD CPNS 2026 — Paket Latihan 02",
+    "description": "Paket soal resmi latihan SKD berbasis kisi-kisi terbaru.",
+    "durationMinutes": 100,
+    "twkPassingGrade": 65,
+    "tiuPassingGrade": 80,
+    "tkpPassingGrade": 166,
+    "questions": [
+      {
+        "orderIndex": 1,
+        "category": "TWK",
+        "topic": "Nasionalisme",
+        "difficulty": "SEDANG",
+        "questionText": "...",
+        "imageUrl": null,
+        "explanation": "...",
+        "reference": "...",
+        "options": [
+          { "label": "A", "optionText": "...", "isCorrect": true, "scoreWeight": 0 },
+          { "label": "B", "optionText": "...", "isCorrect": false, "scoreWeight": 0 }
+        ]
+      }
+    ]
+  }
+  ```
+* **Respons Berhasil**:
+  ```json
+  {
+    "success": true,
+    "message": "Paket ujian berhasil diimpor dengan 110 butir soal.",
+    "packageId": "cuid_imported_package"
+  }
+  ```
+

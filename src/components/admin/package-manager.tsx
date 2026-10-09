@@ -1,6 +1,8 @@
 "use client";
 
 import * as React from "react";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -15,9 +17,22 @@ import {
 import {
   createExamPackageAction,
   togglePackageStatusAction,
+  cloneExamPackageAction,
+  importExamPackageAction,
   CreatePackageInput,
+  ImportExamPackageInput,
 } from "@/lib/actions/admin";
-import { Plus, Clock, BookCheck, ShieldCheck, Loader2 } from "lucide-react";
+import {
+  Plus,
+  Clock,
+  BookCheck,
+  Loader2,
+  Copy,
+  UploadCloud,
+  FileSpreadsheet,
+  Edit,
+  ArrowRight,
+} from "lucide-react";
 
 export interface ExamPackageRowItem {
   id: string;
@@ -44,11 +59,15 @@ interface PackageManagerProps {
 }
 
 export function PackageManager({ packages, availableQuestions }: PackageManagerProps) {
+  const router = useRouter();
   const [isModalOpen, setIsModalOpen] = React.useState(false);
+  const [isImportModalOpen, setIsImportModalOpen] = React.useState(false);
   const [loading, setLoading] = React.useState(false);
+  const [importLoading, setImportLoading] = React.useState(false);
   const [toggleLoadingId, setToggleLoadingId] = React.useState<string | null>(null);
+  const [cloningId, setCloningId] = React.useState<string | null>(null);
 
-  // Form State
+  // Form State Buat Manual
   const [title, setTitle] = React.useState("");
   const [description, setDescription] = React.useState("");
   const [durationMinutes, setDurationMinutes] = React.useState(100);
@@ -57,6 +76,12 @@ export function PackageManager({ packages, availableQuestions }: PackageManagerP
   const [tkpPassingGrade, setTkpPassingGrade] = React.useState(166);
   const [status, setStatus] = React.useState<"DRAFT" | "PUBLISHED">("PUBLISHED");
   const [autoIncludeAllQuestions, setAutoIncludeAllQuestions] = React.useState(true);
+
+  // Form State Impor Massal
+  const [importTitle, setImportTitle] = React.useState("");
+  const [importDescription, setImportDescription] = React.useState("");
+  const [importJsonText, setImportJsonText] = React.useState("");
+  const [importError, setImportError] = React.useState<string | null>(null);
 
   const handleCreatePackage = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -82,6 +107,7 @@ export function PackageManager({ packages, availableQuestions }: PackageManagerP
       setIsModalOpen(false);
       setTitle("");
       setDescription("");
+      router.refresh();
     } else {
       alert(res.error || "Gagal membuat paket ujian.");
     }
@@ -98,19 +124,127 @@ export function PackageManager({ packages, availableQuestions }: PackageManagerP
       alert(res.error || "Gagal memperbarui status paket.");
     }
     setToggleLoadingId(null);
+    router.refresh();
+  };
+
+  const handleClonePackage = async (pkg: ExamPackageRowItem) => {
+    setCloningId(pkg.id);
+    const res = await cloneExamPackageAction(pkg.id);
+    if (res.success) {
+      router.refresh();
+    } else {
+      alert(res.error || "Gagal mengkloning paket ujian.");
+    }
+    setCloningId(null);
+  };
+
+  const handleImportSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setImportError(null);
+
+    let parsedQuestions: any[] = [];
+    try {
+      parsedQuestions = JSON.parse(importJsonText);
+      if (!Array.isArray(parsedQuestions)) {
+        throw new Error("Data impor harus berupa array JSON daftar butir soal.");
+      }
+    } catch (err) {
+      setImportError(err instanceof Error ? err.message : "Format JSON tidak valid.");
+      return;
+    }
+
+    setImportLoading(true);
+    const payload: ImportExamPackageInput = {
+      title: importTitle,
+      description: importDescription.trim() || undefined,
+      questions: parsedQuestions,
+    };
+
+    const res = await importExamPackageAction(payload);
+    if (res.success) {
+      setIsImportModalOpen(false);
+      setImportTitle("");
+      setImportDescription("");
+      setImportJsonText("");
+      router.refresh();
+      if (res.packageId) {
+        router.push(`/admin/paket-ujian/${res.packageId}`);
+      }
+    } else {
+      setImportError(res.error || "Gagal mengimpor paket ujian.");
+    }
+    setImportLoading(false);
+  };
+
+  const loadSampleTemplate = () => {
+    setImportTitle("Simulasi CAT SKD CPNS 2026 — Paket Latihan 02");
+    setImportDescription("Paket latihan hasil impor terstandar 110 butir soal SKD.");
+    const sample = [
+      {
+        number: 1,
+        category: "TWK",
+        topic: "Pancasila: Sila Keempat",
+        difficulty: "SEDANG",
+        questionText: "Contoh naskah butir soal impor...",
+        explanation: "Penjelasan kunci...",
+        reference: "Ketetapan MPR",
+        options: [
+          { label: "A", optionText: "Opsi A", isCorrect: true, scoreWeight: 0 },
+          { label: "B", optionText: "Opsi B", isCorrect: false, scoreWeight: 0 },
+          { label: "C", optionText: "Opsi C", isCorrect: false, scoreWeight: 0 },
+          { label: "D", optionText: "Opsi D", isCorrect: false, scoreWeight: 0 },
+          { label: "E", optionText: "Opsi E", isCorrect: false, scoreWeight: 0 },
+        ],
+      },
+      {
+        number: 66,
+        category: "TKP",
+        topic: "Pelayanan Publik",
+        difficulty: "SEDANG",
+        questionText: "Contoh kasus dilema pelayanan...",
+        explanation: "Rasionalisasi nilai...",
+        reference: "PermenPAN-RB",
+        options: [
+          { label: "A", optionText: "Tindakan A", isCorrect: false, scoreWeight: 5 },
+          { label: "B", optionText: "Tindakan B", isCorrect: false, scoreWeight: 4 },
+          { label: "C", optionText: "Tindakan C", isCorrect: false, scoreWeight: 3 },
+          { label: "D", optionText: "Tindakan D", isCorrect: false, scoreWeight: 2 },
+          { label: "E", optionText: "Tindakan E", isCorrect: false, scoreWeight: 1 },
+        ],
+      },
+    ];
+    setImportJsonText(JSON.stringify(sample, null, 2));
   };
 
   return (
     <div className="space-y-6">
-      {/* Header Aksi */}
-      <div className="flex justify-end">
-        <Button
-          onClick={() => setIsModalOpen(true)}
-          className="bg-amber-600 hover:bg-amber-500 text-slate-950 font-bold text-xs h-9"
-        >
-          <Plus className="mr-1.5 h-4 w-4" />
-          Buat Paket Ujian Baru
-        </Button>
+      {/* Header Aksi: Buat Baru & Impor Massal */}
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 className="text-lg font-bold text-white">Daftar Paket Simulasi Ujian</h2>
+          <p className="text-xs text-slate-400">
+            Kelola paket tryout, kurasi komposisi 110 butir soal, dan gandakan paket untuk peserta
+          </p>
+        </div>
+
+        <div className="flex items-center gap-2">
+          <Button
+            onClick={() => setIsImportModalOpen(true)}
+            variant="outline"
+            className="border-slate-700 bg-slate-900 text-slate-200 hover:bg-slate-800 text-xs h-9 cursor-pointer"
+          >
+            <UploadCloud className="mr-1.5 h-4 w-4 text-amber-400" />
+            Impor Paket (JSON / Spreadsheet)
+          </Button>
+
+          <Button
+            onClick={() => setIsModalOpen(true)}
+            className="bg-amber-600 hover:bg-amber-500 text-slate-950 font-bold text-xs h-9 cursor-pointer"
+          >
+            <Plus className="mr-1.5 h-4 w-4" />
+            Buat Paket Ujian Baru
+          </Button>
+        </div>
       </div>
 
       {/* Grid Paket Ujian */}
@@ -122,11 +256,12 @@ export function PackageManager({ packages, availableQuestions }: PackageManagerP
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {packages.map((pkg) => {
             const isToggling = toggleLoadingId === pkg.id;
+            const isCloning = cloningId === pkg.id;
 
             return (
               <div
                 key={pkg.id}
-                className="rounded-xl border border-slate-800 bg-slate-950 p-5 flex flex-col justify-between gap-4 shadow-xs"
+                className="rounded-xl border border-slate-800 bg-slate-950 p-5 flex flex-col justify-between gap-4 shadow-xs hover:border-slate-700/80 transition-all"
               >
                 <div className="space-y-3">
                   <div className="flex items-center justify-between gap-2">
@@ -163,7 +298,7 @@ export function PackageManager({ packages, availableQuestions }: PackageManagerP
                     </div>
                     <div className="flex items-center gap-1.5">
                       <BookCheck className="h-3.5 w-3.5 text-slate-500" />
-                      <span>{pkg.questionCount} Butir Soal</span>
+                      <span className="font-semibold text-amber-400">{pkg.questionCount}/110 Soal</span>
                     </div>
                   </div>
 
@@ -177,27 +312,59 @@ export function PackageManager({ packages, availableQuestions }: PackageManagerP
                   </div>
                 </div>
 
-                <div className="pt-3 border-t border-slate-800 flex items-center justify-between gap-2">
-                  {pkg.status === "PUBLISHED" ? (
+                {/* Footer Kartu: Navigasi Kurasi Soal, Kloning, & Status */}
+                <div className="pt-3 border-t border-slate-800 space-y-2">
+                  <Link href={`/admin/paket-ujian/${pkg.id}`} className="block w-full">
+                    <Button
+                      size="sm"
+                      className="w-full bg-slate-900 hover:bg-slate-800 text-amber-400 border border-slate-700/80 text-xs font-semibold h-8.5 justify-between"
+                    >
+                      <span className="flex items-center gap-1.5">
+                        <Edit className="h-3.5 w-3.5" />
+                        Kelola &amp; Kurasi Soal
+                      </span>
+                      <ArrowRight className="h-3.5 w-3.5" />
+                    </Button>
+                  </Link>
+
+                  <div className="grid grid-cols-2 gap-2">
                     <Button
                       size="sm"
                       variant="outline"
-                      disabled={isToggling}
-                      onClick={() => handleToggleStatus(pkg.id, "DRAFT")}
-                      className="w-full text-[11px] border-slate-800 text-slate-300 hover:bg-slate-900"
+                      disabled={isCloning}
+                      onClick={() => handleClonePackage(pkg)}
+                      className="text-[11px] h-8 border-slate-800 text-slate-300 hover:bg-slate-900"
+                      title="Duplikasi seluruh butir soal paket ini menjadi paket draf baru"
                     >
-                      {isToggling ? <Loader2 className="h-3 w-3 animate-spin" /> : "Tarik ke Draf"}
+                      {isCloning ? (
+                        <Loader2 className="h-3 w-3 animate-spin mr-1" />
+                      ) : (
+                        <Copy className="h-3 w-3 mr-1 text-slate-400" />
+                      )}
+                      Kloning
                     </Button>
-                  ) : (
-                    <Button
-                      size="sm"
-                      disabled={isToggling}
-                      onClick={() => handleToggleStatus(pkg.id, "PUBLISHED")}
-                      className="w-full text-[11px] bg-emerald-600 hover:bg-emerald-500 text-white font-semibold"
-                    >
-                      {isToggling ? <Loader2 className="h-3 w-3 animate-spin" /> : "Publikasikan"}
-                    </Button>
-                  )}
+
+                    {pkg.status === "PUBLISHED" ? (
+                      <Button
+                        size="sm"
+                        variant="outline"
+                        disabled={isToggling}
+                        onClick={() => handleToggleStatus(pkg.id, "DRAFT")}
+                        className="text-[11px] h-8 border-slate-800 text-slate-400 hover:text-slate-200 hover:bg-slate-900"
+                      >
+                        {isToggling ? <Loader2 className="h-3 w-3 animate-spin" /> : "Tarik Draf"}
+                      </Button>
+                    ) : (
+                      <Button
+                        size="sm"
+                        disabled={isToggling}
+                        onClick={() => handleToggleStatus(pkg.id, "PUBLISHED")}
+                        className="text-[11px] h-8 bg-emerald-700 hover:bg-emerald-600 text-white font-semibold"
+                      >
+                        {isToggling ? <Loader2 className="h-3 w-3 animate-spin" /> : "Publikasikan"}
+                      </Button>
+                    )}
+                  </div>
                 </div>
               </div>
             );
@@ -205,7 +372,7 @@ export function PackageManager({ packages, availableQuestions }: PackageManagerP
         </div>
       )}
 
-      {/* Modal Dialog Buat Paket Baru */}
+      {/* Modal Dialog Buat Paket Baru Manual */}
       <Dialog open={isModalOpen} onOpenChange={(open) => !loading && setIsModalOpen(open)}>
         <DialogContent className="sm:max-w-md bg-slate-950 border-slate-800 text-slate-100">
           <form onSubmit={handleCreatePackage}>
@@ -231,12 +398,13 @@ export function PackageManager({ packages, availableQuestions }: PackageManagerP
               </div>
 
               <div className="space-y-1">
-                <label className="font-semibold text-slate-300">Deskripsi Singkat</label>
-                <Input
+                <label className="font-semibold text-slate-300">Deskripsi Ringkas</label>
+                <textarea
                   value={description}
                   onChange={(e) => setDescription(e.target.value)}
-                  placeholder="Keterangan singkat paket..."
-                  className="h-9 bg-slate-900 border-slate-800 text-slate-100 placeholder:text-slate-500"
+                  placeholder="Informasi tambahan peruntukan paket simulasi..."
+                  rows={2}
+                  className="w-full rounded-md border border-slate-800 bg-slate-900 p-2.5 text-xs text-slate-100 placeholder:text-slate-500 focus:outline-hidden focus:ring-1 focus:ring-amber-500"
                 />
               </div>
 
@@ -245,11 +413,11 @@ export function PackageManager({ packages, availableQuestions }: PackageManagerP
                   <label className="font-semibold text-slate-300">Durasi (Menit)</label>
                   <Input
                     type="number"
+                    min={30}
+                    max={180}
                     value={durationMinutes}
                     onChange={(e) => setDurationMinutes(Number(e.target.value))}
                     required
-                    min={10}
-                    max={200}
                     className="h-9 bg-slate-900 border-slate-800 text-slate-100"
                   />
                 </div>
@@ -259,77 +427,184 @@ export function PackageManager({ packages, availableQuestions }: PackageManagerP
                   <select
                     value={status}
                     onChange={(e) => setStatus(e.target.value as "DRAFT" | "PUBLISHED")}
-                    className="w-full h-9 rounded-md bg-slate-900 border border-slate-800 px-3 text-xs text-slate-200"
+                    className="w-full h-9 rounded-md border border-slate-800 bg-slate-900 px-3 text-xs text-slate-100"
                   >
-                    <option value="PUBLISHED">Dipublikasikan</option>
-                    <option value="DRAFT">Draf</option>
+                    <option value="PUBLISHED">PUBLISHED (Aktif Langsung)</option>
+                    <option value="DRAFT">DRAFT (Disembunyikan)</option>
                   </select>
                 </div>
               </div>
 
-              <div className="grid grid-cols-3 gap-2">
-                <div className="space-y-1">
-                  <label className="text-[11px] font-semibold text-slate-400">PG TWK</label>
-                  <Input
-                    type="number"
-                    value={twkPassingGrade}
-                    onChange={(e) => setTwkPassingGrade(Number(e.target.value))}
-                    required
-                    className="h-8 bg-slate-900 border-slate-800 text-slate-100"
-                  />
-                </div>
-                <div className="space-y-1">
-                  <label className="text-[11px] font-semibold text-slate-400">PG TIU</label>
-                  <Input
-                    type="number"
-                    value={tiuPassingGrade}
-                    onChange={(e) => setTiuPassingGrade(Number(e.target.value))}
-                    required
-                    className="h-8 bg-slate-900 border-slate-800 text-slate-100"
-                  />
-                </div>
-                <div className="space-y-1">
-                  <label className="text-[11px] font-semibold text-slate-400">PG TKP</label>
-                  <Input
-                    type="number"
-                    value={tkpPassingGrade}
-                    onChange={(e) => setTkpPassingGrade(Number(e.target.value))}
-                    required
-                    className="h-8 bg-slate-900 border-slate-800 text-slate-100"
-                  />
+              <div className="space-y-2 pt-2 border-t border-slate-800">
+                <span className="block font-semibold text-slate-300">Ambang Batas Nilai (Passing Grade):</span>
+                <div className="grid grid-cols-3 gap-2">
+                  <div className="space-y-1">
+                    <label className="text-[11px] text-slate-400">TWK</label>
+                    <Input
+                      type="number"
+                      value={twkPassingGrade}
+                      onChange={(e) => setTwkPassingGrade(Number(e.target.value))}
+                      className="h-8 bg-slate-900 border-slate-800 text-slate-100 font-mono"
+                    />
+                  </div>
+                  <div className="space-y-1">
+                    <label className="text-[11px] text-slate-400">TIU</label>
+                    <Input
+                      type="number"
+                      value={tiuPassingGrade}
+                      onChange={(e) => setTiuPassingGrade(Number(e.target.value))}
+                      className="h-8 bg-slate-900 border-slate-800 text-slate-100 font-mono"
+                    />
+                  </div>
+                  <div className="space-y-1">
+                    <label className="text-[11px] text-slate-400">TKP</label>
+                    <Input
+                      type="number"
+                      value={tkpPassingGrade}
+                      onChange={(e) => setTkpPassingGrade(Number(e.target.value))}
+                      className="h-8 bg-slate-900 border-slate-800 text-slate-100 font-mono"
+                    />
+                  </div>
                 </div>
               </div>
 
-              <div className="p-3 bg-slate-900 rounded-lg border border-slate-800 flex items-center gap-2">
-                <input
-                  type="checkbox"
-                  id="includeQuestions"
-                  checked={autoIncludeAllQuestions}
-                  onChange={(e) => setAutoIncludeAllQuestions(e.target.checked)}
-                  className="rounded border-slate-700 bg-slate-950 text-amber-500"
-                />
-                <label htmlFor="includeQuestions" className="text-xs text-slate-300 cursor-pointer">
-                  Hubungkan seluruh {availableQuestions.length} butir soal aktif saat ini ke paket ini secara otomatis
+              <div className="pt-2">
+                <label className="flex items-center gap-2 cursor-pointer">
+                  <input
+                    type="checkbox"
+                    checked={autoIncludeAllQuestions}
+                    onChange={(e) => setAutoIncludeAllQuestions(e.target.checked)}
+                    className="rounded border-slate-700 bg-slate-900 text-amber-500 focus:ring-amber-500"
+                  />
+                  <span className="text-slate-300">
+                    Otomatis hubungkan {availableQuestions.length} butir bank soal aktif ke paket ini
+                  </span>
                 </label>
               </div>
             </div>
 
-            <DialogFooter>
+            <DialogFooter className="border-t border-slate-800 pt-3">
               <Button
                 type="button"
                 variant="outline"
                 disabled={loading}
                 onClick={() => setIsModalOpen(false)}
-                className="border-slate-800 bg-slate-900 text-slate-300 text-xs"
+                className="border-slate-800 text-slate-300 hover:bg-slate-900 text-xs h-9"
               >
                 Batal
               </Button>
               <Button
                 type="submit"
                 disabled={loading}
-                className="bg-amber-600 hover:bg-amber-500 text-slate-950 font-bold text-xs"
+                className="bg-amber-600 hover:bg-amber-500 text-slate-950 font-bold text-xs h-9"
               >
-                {loading ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : "Buat Paket"}
+                {loading ? (
+                  <>
+                    <Loader2 className="mr-1.5 h-3.5 w-3.5 animate-spin" />
+                    Menyimpan...
+                  </>
+                ) : (
+                  "Simpan Paket"
+                )}
+              </Button>
+            </DialogFooter>
+          </form>
+        </DialogContent>
+      </Dialog>
+
+      {/* Modal Dialog Impor Massal JSON / Spreadsheet */}
+      <Dialog open={isImportModalOpen} onOpenChange={(open) => !importLoading && setIsImportModalOpen(open)}>
+        <DialogContent className="sm:max-w-2xl bg-slate-950 border-slate-800 text-slate-100">
+          <form onSubmit={handleImportSubmit}>
+            <DialogHeader>
+              <DialogTitle className="text-base font-bold text-white flex items-center gap-2">
+                <FileSpreadsheet className="h-5 w-5 text-amber-400" />
+                Impor Naskah Paket Soal Massal
+              </DialogTitle>
+              <DialogDescription className="text-xs text-slate-400">
+                Unggah naskah soal lengkap (format JSON terstandar) untuk langsung membentuk paket ujian baru tanpa input satu per satu.
+              </DialogDescription>
+            </DialogHeader>
+
+            <div className="space-y-4 py-4 text-xs">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div className="space-y-1">
+                  <label className="font-semibold text-slate-300">Judul Paket Ujian Baru</label>
+                  <Input
+                    value={importTitle}
+                    onChange={(e) => setImportTitle(e.target.value)}
+                    placeholder="Contoh: Paket Tryout SKD Akbar Batch 03"
+                    required
+                    className="h-8 bg-slate-900 border-slate-800 text-slate-100"
+                  />
+                </div>
+                <div className="space-y-1">
+                  <label className="font-semibold text-slate-300">Deskripsi Singkat</label>
+                  <Input
+                    value={importDescription}
+                    onChange={(e) => setImportDescription(e.target.value)}
+                    placeholder="Keterangan tryout / sumber naskah..."
+                    className="h-8 bg-slate-900 border-slate-800 text-slate-100"
+                  />
+                </div>
+              </div>
+
+              <div className="space-y-1.5">
+                <div className="flex items-center justify-between">
+                  <label className="font-semibold text-slate-300">
+                    Data Naskah Soal (Array JSON Terstruktur)
+                  </label>
+                  <button
+                    type="button"
+                    onClick={loadSampleTemplate}
+                    className="text-amber-400 hover:text-amber-300 text-[11px] underline cursor-pointer"
+                  >
+                    Muat Contoh Format Template JSON
+                  </button>
+                </div>
+                <textarea
+                  value={importJsonText}
+                  onChange={(e) => setImportJsonText(e.target.value)}
+                  placeholder="Tempelkan array JSON butir soal di sini [ { number, category, topic, questionText, options: [...] }, ... ]"
+                  rows={8}
+                  required
+                  className="w-full rounded-md border border-slate-800 bg-slate-900 p-2.5 font-mono text-[11px] text-slate-200 placeholder:text-slate-500 focus:outline-hidden focus:ring-1 focus:ring-amber-500"
+                />
+              </div>
+
+              {importError && (
+                <div className="p-2.5 rounded bg-rose-950/40 border border-rose-800/60 text-rose-300 text-xs">
+                  {importError}
+                </div>
+              )}
+            </div>
+
+            <DialogFooter className="border-t border-slate-800 pt-3">
+              <Button
+                type="button"
+                variant="outline"
+                disabled={importLoading}
+                onClick={() => setIsImportModalOpen(false)}
+                className="border-slate-800 text-slate-300 hover:bg-slate-900 text-xs h-9"
+              >
+                Batal
+              </Button>
+              <Button
+                type="submit"
+                disabled={importLoading}
+                className="bg-amber-600 hover:bg-amber-500 text-slate-950 font-bold text-xs h-9"
+              >
+                {importLoading ? (
+                  <>
+                    <Loader2 className="mr-1.5 h-3.5 w-3.5 animate-spin" />
+                    Memproses Impor...
+                  </>
+                ) : (
+                  <>
+                    <UploadCloud className="mr-1.5 h-3.5 w-3.5" />
+                    Mulai Impor Paket
+                  </>
+                )}
               </Button>
             </DialogFooter>
           </form>
