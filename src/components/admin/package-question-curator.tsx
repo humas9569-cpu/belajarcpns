@@ -21,6 +21,7 @@ import {
   Sparkles,
   Layers,
 } from "lucide-react";
+import { MathRenderer } from "@/components/common/math-renderer";
 
 export interface PackageDetailQuestion {
   id: string;
@@ -307,9 +308,9 @@ export function PackageQuestionCurator({ packageData }: PackageQuestionCuratorPr
                 )}
 
                 {/* Narasi Teks Soal */}
-                <p className="text-xs text-slate-200 leading-relaxed font-normal">
-                  {q.questionText}
-                </p>
+                <div className="text-xs text-slate-200 leading-relaxed font-normal">
+                  <MathRenderer text={q.questionText} />
+                </div>
 
                 {/* Pratinjau Opsi A-E */}
                 <div className="grid grid-cols-1 sm:grid-cols-5 gap-2 pt-1">
@@ -345,9 +346,9 @@ export function PackageQuestionCurator({ packageData }: PackageQuestionCuratorPr
                             <img src={opt.optionText} alt={`Opsi ${lbl}`} className="h-full object-contain" />
                           </div>
                         ) : (
-                          <p className="line-clamp-2 text-[10px] text-slate-400 leading-normal">
-                            {opt.optionText}
-                          </p>
+                          <div className="line-clamp-2 text-[10px] text-slate-400 leading-normal">
+                            <MathRenderer text={opt.optionText} inline />
+                          </div>
                         )}
                       </div>
                     );
@@ -357,7 +358,9 @@ export function PackageQuestionCurator({ packageData }: PackageQuestionCuratorPr
                 {/* Pembahasan Ringkas */}
                 <div className="pt-2 border-t border-slate-850/80 text-[11px] text-slate-400 flex items-start gap-1.5">
                   <span className="font-semibold text-slate-300 shrink-0">Pembahasan:</span>
-                  <p className="line-clamp-1 italic text-slate-400">{q.explanation}</p>
+                  <div className="line-clamp-1 italic text-slate-400">
+                    <MathRenderer text={q.explanation} inline />
+                  </div>
                 </div>
               </div>
             );

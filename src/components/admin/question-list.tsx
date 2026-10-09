@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { deleteQuestionAction } from "@/lib/actions/admin";
 import { Search, Plus, Trash2, Image as ImageIcon, Loader2 } from "lucide-react";
+import { MathRenderer } from "@/components/common/math-renderer";
 
 export interface QuestionRowItem {
   id: string;
@@ -139,9 +140,9 @@ export function QuestionList({ questions }: QuestionListProps) {
                         </div>
                       </td>
                       <td className="py-3.5 px-4 max-w-md">
-                        <p className="text-slate-300 line-clamp-2 leading-relaxed">
-                          {q.questionText}
-                        </p>
+                        <div className="text-slate-300 line-clamp-2 leading-relaxed">
+                          <MathRenderer text={q.questionText} inline />
+                        </div>
                       </td>
                       <td className="py-3.5 px-4">
                         {q.hasImage ? (

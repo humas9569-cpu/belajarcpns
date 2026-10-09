@@ -5,6 +5,7 @@ import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { ArrowLeft, ArrowRight, Flag, Bookmark } from "lucide-react";
+import { MathRenderer } from "@/components/common/math-renderer";
 
 export interface QuestionData {
   id: string;
@@ -123,7 +124,7 @@ export function QuestionViewer({
 
         {/* Teks Soal (Tipografi Ergonomis 17px, Leading 1.8 untuk kenyamanan membaca 100 menit) */}
         <div className="text-slate-100 text-[16px] sm:text-[17px] leading-[1.8] tracking-normal whitespace-pre-line font-normal select-text">
-          {question.questionText}
+          <MathRenderer text={question.questionText} />
         </div>
 
         {/* Pilihan Jawaban (A, B, C, D, E) — Target Sentuh Luas & Transisi Fluida */}
@@ -170,7 +171,7 @@ export function QuestionViewer({
                         : "text-slate-200 group-hover:text-white"
                     }`}
                   >
-                    {option.optionText}
+                    <MathRenderer text={option.optionText} inline />
                   </span>
                 )}
               </button>

@@ -14,6 +14,7 @@ import {
   HelpCircle,
 } from "lucide-react";
 import { accordionVariants } from "@/lib/motion";
+import { MathRenderer } from "@/components/common/math-renderer";
 
 export interface ReviewOption {
   id: string;
@@ -168,7 +169,7 @@ export function CollapsibleQuestionCard({
 
               {/* Teks Soal */}
               <div className="text-slate-900 text-sm sm:text-base leading-relaxed whitespace-pre-line font-medium bg-white p-4 rounded-xl border border-slate-200/80 shadow-subtle">
-                {item.questionText}
+                <MathRenderer text={item.questionText} />
               </div>
 
               {/* Opsi-opsi Jawaban */}
@@ -226,7 +227,9 @@ export function CollapsibleQuestionCard({
                             />
                           </div>
                         ) : (
-                          <span className="leading-relaxed self-center text-slate-800">{opt.optionText}</span>
+                          <span className="leading-relaxed self-center text-slate-800">
+                            <MathRenderer text={opt.optionText} inline />
+                          </span>
                         )}
                       </div>
 
@@ -269,9 +272,9 @@ export function CollapsibleQuestionCard({
                   <BookOpen className="h-4 w-4 text-teal-700" />
                   <span>Pembahasan Lengkap & Kunci Jawaban:</span>
                 </div>
-                <p className="text-xs sm:text-sm text-slate-800 leading-relaxed whitespace-pre-line font-medium">
-                  {item.explanation}
-                </p>
+                <div className="text-xs sm:text-sm text-slate-800 leading-relaxed whitespace-pre-line font-medium">
+                  <MathRenderer text={item.explanation} />
+                </div>
                 {item.reference && (
                   <div className="pt-2 border-t border-teal-200/60 text-xs text-slate-600">
                     <span className="font-semibold text-slate-700">Rujukan / Dasar Hukum:</span> {item.reference}
