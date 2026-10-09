@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120" width="100%" height="100%">
+  <rect width="400" height="120" fill="#0f172a" rx="8"/>
+  <!-- Kotak 1: Pola A -->
+  <g transform="translate(20, 20)">
+    <rect width="80" height="80" fill="#1e293b" stroke="#38bdf8" stroke-width="2" rx="4"/>
+    <polygon points="40,20 65,65 15,65" fill="#38bdf8"/>
+    <circle cx="65" cy="25" r="7" fill="#fbbf24"/>
+  </g>
+  <!-- Panah Transisi 1 -->
+  <path d="M 115 60 L 135 60 M 130 55 L 135 60 L 130 65" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+  <!-- Kotak 2: Pola B (Rotasi 90 derajat searah jarum jam) -->
+  <g transform="translate(150, 20)">
+    <rect width="80" height="80" fill="#1e293b" stroke="#38bdf8" stroke-width="2" rx="4"/>
+    <polygon points="65,40 20,65 20,15" fill="#38bdf8"/>
+    <circle cx="65" cy="65" r="7" fill="#fbbf24"/>
+  </g>
+  <!-- Tanda Titik Dua (Analogi : :) -->
+  <circle cx="250" cy="52" r="3" fill="#cbd5e1"/>
+  <circle cx="250" cy="68" r="3" fill="#cbd5e1"/>
+  <!-- Kotak 3: Pola Pertanyaan C -->
+  <g transform="translate(270, 20)">
+    <rect width="80" height="80" fill="#1e293b" stroke="#f59e0b" stroke-width="2" rx="4"/>
+    <rect x="25" y="25" width="30" height="30" fill="#f59e0b"/>
+    <circle cx="25" cy="25" r="6" fill="#38bdf8"/>
+  </g>
+  <!-- Panah Menuju Tanda Tanya -->
+  <path d="M 365 60 L 380 60" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+</svg>
