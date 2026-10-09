@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 150" width="450" height="150">
+  <rect width="450" height="150" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" rx="8"/>
+  <!-- Frame 1: Panah atas, 1 titik -->
+  <g transform="translate(10, 10)">
+    <rect width="130" height="130" fill="#ffffff" stroke="#94a3b8" stroke-width="2" rx="6"/>
+    <circle cx="20" cy="20" r="5" fill="#1e293b"/>
+    <line x1="65" y1="95" x2="65" y2="35" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
+    <polygon points="65,25 55,42 75,42" fill="#0f172a"/>
+  </g>
+  <!-- Frame 2: Panah 45 deg kanan atas, 1 titik -->
+  <g transform="translate(160, 10)">
+    <rect width="130" height="130" fill="#ffffff" stroke="#94a3b8" stroke-width="2" rx="6"/>
+    <circle cx="20" cy="20" r="5" fill="#1e293b"/>
+    <line x1="45" y1="85" x2="85" y2="45" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
+    <polygon points="93,37 77,45 85,53" fill="#0f172a"/>
+  </g>
+  <!-- Frame 3: Panah 90 deg kanan, 2 titik -->
+  <g transform="translate(310, 10)">
+    <rect width="130" height="130" fill="#ffffff" stroke="#94a3b8" stroke-width="2" rx="6"/>
+    <circle cx="20" cy="20" r="5" fill="#1e293b"/>
+    <circle cx="110" cy="20" r="5" fill="#1e293b"/>
+    <line x1="35" y1="65" x2="95" y2="65" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
+    <polygon points="105,65 88,55 88,75" fill="#0f172a"/>
+  </g>
+</svg>

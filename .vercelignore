@@ -1,0 +1,48 @@
+# ==========================================
+# Version Control & CI/CD
+# ==========================================
+.git/
+.github/
+
+# ==========================================
+# Environment & Secrets (Vercel uses Web Dashboard)
+# ==========================================
+.env*
+*.pem
+*.key
+credentials.json
+
+# ==========================================
+# Documentation & Project Notes
+# ==========================================
+docs/
+architecture.md
+prd.md
+design-system.md
+tasks.md
+prompt.md
+AGENTS.md
+
+# ==========================================
+# Automated Testing & Reports
+# ==========================================
+tests/
+coverage/
+.playwright-mcp/
+test-results/
+playwright-report/
+
+# ==========================================
+# IDE & Operating System
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# ==========================================
+# Temporary & Local Scratch Scripts
+# ==========================================
+temp-app/
+scratch/

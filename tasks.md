@@ -107,6 +107,13 @@ Dokumen ini memuat roadmap implementasi terstruktur per irisan vertikal (*vertic
 - [x] **T-056**: Implementasi Fitur Bulk Import Spreadsheet/CSV/JSON per Paket Ujian (`importExamPackageAction`): validasi kuota otomatis dan upload instan.
 - [x] **T-057**: Sinkronisasi dokumentasi sistem di `docs/` dan verifikasi visual Playwright MCP & automated test suites.
 
+### Milestone 12: Penyusunan Bank Soal HOTS Paket 02 & Integrasi Skalabilitas
+- [x] **T-058**: Penyusunan Naskah Lengkap 30 Butir Soal TWK HOTS Paket 02 (Nasionalisme, Integritas, Bela Negara, Pilar Negara, Bahasa Indonesia) dengan 5 opsi dan pembahasan komprehensif.
+- [x] **T-059**: Penyusunan Naskah Lengkap 35 Butir Soal TIU HOTS Paket 02 (Verbal, Numerik, Penalaran Analitis, dan 10 Soal Figural dengan stimulus & opsi SVG).
+- [x] **T-060**: Penyusunan Naskah Lengkap 45 Butir Soal TKP HOTS Paket 02 (Skala 1-5 poin skenario pelayanan publik, jejaring kerja, sosbud, TIK, profesionalisme, dan anti-radikalisme).
+- [x] **T-061**: Pembuatan Skrip Seeder / Import Paket Ujian 02 ke PostgreSQL dan validasi kuota 110 butir soal.
+- [x] **T-062**: Verifikasi Kurasi Paket Ujian 02 pada Web Admin & Uji Kelayakan Alur Ujian.
+
 ---
 
 ## 🎨 Roadmap Frontend Pro — Arah 2: Ergonomis Modern & Adaptif

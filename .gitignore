@@ -1,39 +1,66 @@
-# dependencies
+# ==========================================
+# Dependencies
+# ==========================================
 /node_modules
 /.pnp
 .pnp.js
 .yarn/cache
 
-# testing
+# ==========================================
+# Testing & Test Artifacts
+# ==========================================
 /coverage
+/.playwright-mcp/
+/test-results/
+playwright-report/
 
-# next.js
+# ==========================================
+# Next.js Build & Production
+# ==========================================
 /.next/
 /out/
+/build/
+/.turbo/
 
-# production
-/build
-
-# misc
-.DS_Store
+# ==========================================
+# Environment & Secrets
+# ==========================================
+.env*
+!.env.example
 *.pem
+*.key
+credentials.json
 
-# debug logs
+# ==========================================
+# IDE & Operating System
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ==========================================
+# Debug & Process Logs
+# ==========================================
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+pnpm-debug.log*
 
-# local env files
-.env*.local
-.env
-!.env.example
+# ==========================================
+# Vercel Deployment Cache
+# ==========================================
+.vercel/
 
-# vercel
-.vercel
-
-# typescript
+# ==========================================
+# TypeScript
+# ==========================================
 *.tsbuildinfo
 next-env.d.ts
 
-# temp scaffold
+# ==========================================
+# Temporary Scaffolds & Local Scratch
+# ==========================================
 /temp-app
+/scratch/
