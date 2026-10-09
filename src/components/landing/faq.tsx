@@ -46,17 +46,17 @@ export function LandingFaq() {
           </p>
         </div>
 
-        <Accordion type="single" collapsible className="w-full space-y-3">
+        <Accordion type="single" collapsible className="w-full space-y-3.5">
           {faqs.map((faq, idx) => (
             <AccordionItem
               key={idx}
               value={`item-${idx}`}
-              className="rounded-xl border border-slate-200 px-5 shadow-2xs"
+              className="rounded-2xl border border-slate-200/90 bg-white px-5 sm:px-6 shadow-subtle hover:border-slate-300 transition-colors"
             >
-              <AccordionTrigger className="text-base font-semibold text-slate-900 hover:no-underline">
+              <AccordionTrigger className="text-sm sm:text-base font-semibold text-slate-900 hover:no-underline py-4">
                 {faq.question}
               </AccordionTrigger>
-              <AccordionContent className="text-sm text-slate-600 leading-relaxed pt-1">
+              <AccordionContent className="text-xs sm:text-sm text-slate-600 leading-relaxed pb-4 pt-1">
                 {faq.answer}
               </AccordionContent>
             </AccordionItem>

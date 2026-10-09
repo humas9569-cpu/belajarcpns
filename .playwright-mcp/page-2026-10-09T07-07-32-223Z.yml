@@ -1,0 +1,102 @@
+- generic [ref=f3e1]:
+  - generic [ref=f3e302]:
+    - banner [ref=f3e303]:
+      - generic [ref=f3e304]:
+        - generic [ref=f3e305]:
+          - generic [ref=f3e306]: CAT
+          - generic [ref=f3e307]:
+            - heading "Simulasi CAT SKD CPNS 2026 — Paket Latihan 01" [level=1] [ref=f3e308]
+            - paragraph [ref=f3e309]: "Peserta: Budi Santoso"
+        - generic [ref=f3e310]:
+          - generic [ref=f3e311]: Siap
+          - generic [ref=f3e315]: 01:39:09
+          - button "Selesaikan Ujian" [ref=f3e320] [cursor=pointer]
+    - generic [ref=f3e321]:
+      - generic [ref=f3e323]:
+        - generic [ref=f3e324]:
+          - generic [ref=f3e325]:
+            - generic [ref=f3e326]:
+              - generic [ref=f3e327]: Soal No. 2
+              - generic [ref=f3e328]: / 110
+            - generic [ref=f3e329]:
+              - generic [ref=f3e330]: Tes Wawasan Kebangsaan (TWK)
+              - generic [ref=f3e331]: •
+              - generic [ref=f3e332]: "Pancasila: Pengamalan Sila Kedua"
+          - generic [ref=f3e333]: Dalam penanganan warga terdampak bencana alam di wilayah terpencil, seorang petugas logistik menemukan kelompok masyarakat rentan yang belum terdata dalam sistem administrasi kependudukan. Sikap yang selaras dengan Sila Kemanusiaan yang Adil dan Beradab adalah...
+          - generic [ref=f3e334]:
+            - button "A Menolak distribusi bantuan hingga dokumen kartu keluarga disahkan aparat desa" [ref=f3e604] [cursor=pointer]:
+              - generic [ref=f3e605]: A
+              - generic [ref=f3e606]: Menolak distribusi bantuan hingga dokumen kartu keluarga disahkan aparat desa
+            - button "B Hanya menyalurkan sisa bantuan logistik setelah warga terdaftar menerima haknya" [ref=f3e607] [cursor=pointer]:
+              - generic [ref=f3e608]: B
+              - generic [ref=f3e609]: Hanya menyalurkan sisa bantuan logistik setelah warga terdaftar menerima haknya
+            - button "C Mendahulukan penyelamatan dan pemenuhan kebutuhan dasar kemanusiaan sambil melakukan pendataan darurat di lapangan" [ref=f3e610] [cursor=pointer]:
+              - generic [ref=f3e611]: C
+              - generic [ref=f3e612]: Mendahulukan penyelamatan dan pemenuhan kebutuhan dasar kemanusiaan sambil melakukan pendataan darurat di lapangan
+            - button "D Melimpahkan seluruh tanggung jawab penanganan kepada lembaga swadaya masyarakat setempat" [ref=f3e613] [cursor=pointer]:
+              - generic [ref=f3e614]: D
+              - generic [ref=f3e615]: Melimpahkan seluruh tanggung jawab penanganan kepada lembaga swadaya masyarakat setempat
+            - button "E Menunda penyaluran bantuan sambil menunggu arahan tertulis dari posko induk kabupaten" [ref=f3e616] [cursor=pointer]:
+              - generic [ref=f3e617]: E
+              - generic [ref=f3e618]: Menunda penyaluran bantuan sambil menunggu arahan tertulis dari posko induk kabupaten
+        - generic [ref=f3e350]:
+          - button "Sebelumnya" [ref=f3e619] [cursor=pointer]
+          - button "Tandai Ragu-ragu" [ref=f3e351] [cursor=pointer]
+          - button "Selanjutnya" [ref=f3e354] [cursor=pointer]
+      - generic [ref=f3e358]:
+        - generic [ref=f3e359]:
+          - heading "Nomor Soal" [level=2] [ref=f3e360]
+          - generic [ref=f3e363]: 1/110 Selesai
+        - generic [ref=f3e364]:
+          - generic [ref=f3e365]:
+            - generic [ref=f3e366]: "1"
+            - generic [ref=f3e367]: Dijawab
+          - generic [ref=f3e368]:
+            - generic [ref=f3e369]: "0"
+            - generic [ref=f3e370]: Ragu-ragu
+          - generic [ref=f3e371]:
+            - generic [ref=f3e372]: "109"
+            - generic [ref=f3e373]: Kosong
+        - generic [ref=f3e374]:
+          - button "Semua" [ref=f3e375] [cursor=pointer]
+          - button "TWK" [ref=f3e376] [cursor=pointer]
+          - button "TIU" [active] [ref=f3e377] [cursor=pointer]
+          - button "TKP" [ref=f3e378] [cursor=pointer]
+        - generic [ref=f3e380]:
+          - button "31" [ref=f3e441] [cursor=pointer]
+          - button "32" [ref=f3e443] [cursor=pointer]
+          - button "33" [ref=f3e445] [cursor=pointer]
+          - button "34" [ref=f3e447] [cursor=pointer]
+          - button "35" [ref=f3e449] [cursor=pointer]
+          - button "36" [ref=f3e451] [cursor=pointer]
+          - button "37" [ref=f3e453] [cursor=pointer]
+          - button "38" [ref=f3e455] [cursor=pointer]
+          - button "39" [ref=f3e457] [cursor=pointer]
+          - button "40" [ref=f3e459] [cursor=pointer]
+          - button "41" [ref=f3e461] [cursor=pointer]
+          - button "42" [ref=f3e463] [cursor=pointer]
+          - button "43" [ref=f3e465] [cursor=pointer]
+          - button "44" [ref=f3e467] [cursor=pointer]
+          - button "45" [ref=f3e469] [cursor=pointer]
+          - button "46" [ref=f3e471] [cursor=pointer]
+          - button "47" [ref=f3e473] [cursor=pointer]
+          - button "48" [ref=f3e475] [cursor=pointer]
+          - button "49" [ref=f3e477] [cursor=pointer]
+          - button "50" [ref=f3e479] [cursor=pointer]
+          - button "51" [ref=f3e481] [cursor=pointer]
+          - button "52" [ref=f3e483] [cursor=pointer]
+          - button "53" [ref=f3e485] [cursor=pointer]
+          - button "54" [ref=f3e487] [cursor=pointer]
+          - button "55" [ref=f3e489] [cursor=pointer]
+          - button "56" [ref=f3e491] [cursor=pointer]
+          - button "57" [ref=f3e493] [cursor=pointer]
+          - button "58" [ref=f3e495] [cursor=pointer]
+          - button "59" [ref=f3e497] [cursor=pointer]
+          - button "60" [ref=f3e499] [cursor=pointer]
+          - button "61" [ref=f3e501] [cursor=pointer]
+          - button "62" [ref=f3e503] [cursor=pointer]
+          - button "63" [ref=f3e505] [cursor=pointer]
+          - button "64" [ref=f3e507] [cursor=pointer]
+          - button "65" [ref=f3e509] [cursor=pointer]
+  - button "Open Next.js Dev Tools" [ref=f3e160] [cursor=pointer]
+  - alert [ref=f3e164]

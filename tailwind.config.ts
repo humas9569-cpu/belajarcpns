@@ -60,9 +60,21 @@ const config: Config = {
         },
       },
       borderRadius: {
+        xl: "calc(var(--radius) + 4px)",
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
         sm: "calc(var(--radius) - 4px)",
+      },
+      boxShadow: {
+        subtle: "0 1px 3px 0 rgb(15 23 42 / 0.05), 0 1px 2px -1px rgb(15 23 42 / 0.05)",
+        card: "0 2px 8px -2px rgb(15 23 42 / 0.06), 0 1px 4px -1px rgb(15 23 42 / 0.04)",
+        float: "0 12px 28px -6px rgb(15 23 42 / 0.1), 0 8px 10px -6px rgb(15 23 42 / 0.04)",
+      },
+      transitionTimingFunction: {
+        fluid: "cubic-bezier(0.16, 1, 0.3, 1)",
+      },
+      transitionDuration: {
+        "250": "250ms",
       },
       keyframes: {
         "accordion-down": {
@@ -75,8 +87,8 @@ const config: Config = {
         },
       },
       animation: {
-        "accordion-down": "accordion-down 0.2s ease-out",
-        "accordion-up": "accordion-up 0.2s ease-out",
+        "accordion-down": "accordion-down 0.25s cubic-bezier(0.16, 1, 0.3, 1)",
+        "accordion-up": "accordion-up 0.25s cubic-bezier(0.16, 1, 0.3, 1)",
       },
     },
   },

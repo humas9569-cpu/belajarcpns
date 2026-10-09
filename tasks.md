@@ -99,3 +99,60 @@ Dokumen ini memuat roadmap implementasi terstruktur per irisan vertikal (*vertic
 - [x] **T-051**: Konfigurasi deployment Vercel dan sinkronisasi variabel lingkungan produksi (`DATABASE_URL`, `SESSION_SECRET`).
 - [x] **T-052**: Finalisasi dokumentasi serah terima dan panduan penggunaan di `README.md`.
 
+---
+
+## 🎨 Roadmap Frontend Pro — Arah 2: Ergonomis Modern & Adaptif
+
+Panduan eksekusi UI/UX tingkat lanjut untuk antarmuka yang ramah mata (*100-minute reading comfort*), memiliki hierarki jelas, target sentuh luas (≥ 48px), transisi fluida natural 250ms, dan kepatuhan penuh Anti-Slop & WCAG AA.
+
+### Tahap 1: Fondasi Token Desain & Motion System
+- [x] **FP-001**: Konfigurasi token desain Ergonomis Modern pada `globals.css` dan `tailwind.config.ts` (palette warm slate, shadow-xs lembut, border terukur, radius 12-16px).
+- [x] **FP-002**: Pembuatan modul motion terstandar di `src/lib/motion.ts` (durasi 250ms, cubic-bezier fluida `[0.16, 1, 0.3, 1]`, penanganan otomatis `prefers-reduced-motion`).
+
+### Tahap 2: Ruang Ujian CAT Ergonomis (`/dashboard/ujian/[examId]/kerjakan`)
+- [x] **FP-003**: Revamp Exam Header (timer countdown kontras dengan pulsasi peringatan < 10 menit, status simpan progresif, tombol penyerahan ujian terukur).
+- [x] **FP-004**: Revamp Question Viewer & Option Cards (tipografi soal 17px/1.75 line-height, kartu opsi jawaban teks & figural SVG dengan active state empuk dan border tegas, focus-visible ring).
+- [x] **FP-005**: Revamp Navigator Matriks 110 Nomor (segmented tabs TWK/TIU/TKP, grid nomor dengan status warna standar BKN, drawer responsif pada mobile).
+- [x] **FP-006**: Revamp Modal Dialog Konfirmasi Selesaikan Ujian (kartu rekapitulasi status terjawab/ragu/kosong yang bersih dan informatif).
+
+### Tahap 3: Dashboard Utama Peserta (`/dashboard`)
+- [x] **FP-007**: Revamp Kartu Metrik Performa (KPI card operasional nyata tanpa card filler, tipografi angka proporsional).
+- [x] **FP-008**: Revamp Grafik Recharts Tren Capaian SKD (styling token, garis ambang batas passing grade TWK/TIU/TKP, custom tooltip interaktif).
+- [x] **FP-009**: Revamp Tabel Riwayat Ujian & Empty State (badge kelulusan terstruktur, hover effect baris halus, empty state edukatif).
+- [x] **FP-010**: Polishing Sidebar Shell Peserta (transisi lebar 260px ke 80px yang mulus, active link pill dengan spring animation).
+
+### Tahap 4: Halaman Evaluasi & Hasil Ujian (`/dashboard/hasil/[attemptId]`)
+- [x] **FP-011**: Revamp Banner Hasil Skor Kumulatif (kartu status kelulusan passing grade yang jelas, breakdown nilai 3 kategori).
+- [x] **FP-012**: Revamp Kartu Pembahasan Soal Collapsible (Motion accordion expand reveal, opsi terpilih vs kunci benar vs bobot 1-5 TKP, rujukan materi).
+- [x] **FP-013**: Revamp Action Bar Peninjauan (mass toggle "Buka Semua" / "Tutup Semua", filter status Benar/Salah/Kosong, tab kategori terpadu).
+
+### Tahap 5: Landing Page Publik (`/`) & Auth Shell (`/login`, `/register`)
+- [x] **FP-014**: Revamp Landing Page Hero Section & Navigasi Publik (headline berwibawa, mockup visual antarmuka CAT BKN, 1 CTA primer).
+- [x] **FP-015**: Revamp Section Rumpun Materi SKD & FAQ Accordion (grid materi TWK/TIU/TKP bervariasi, accordion transisi halus).
+- [x] **FP-016**: Revamp Auth Cards (Login, Register, Forgot Password dengan visual harmonis dan umpan balik kesalahan yang jelas).
+
+### Tahap 6: Verifikasi Kualitas Frontend Pro (Playwright MCP & Audit Anti-Slop)
+- [x] **FP-017**: Pengujian visual responsif multi-viewport (375px mobile, 768px tablet, 1440px desktop) dengan tangkapan layar Playwright MCP.
+- [x] **FP-018**: Verifikasi Aksesibilitas WCAG 2.1 AA (kontras rasio ≥ 4.5:1, keyboard navigasi, tap-target ≥ 44px).
+- [x] **FP-019**: Verifikasi performa, konsol bersih (0 error), typecheck, dan production build passing.
+
+---
+
+## 💎 Roadmap Web Eksklusif — Presisi Otoritatif CAT CPNS
+
+Konsep: *"Ruang Uji Virtual Otoritatif yang Menghadirkan Presisi CAT BKN dengan Ketenteraman Fokus dan Umpan Balik Analitis yang Mendalam."*
+
+### Tahap 1: Hero Rancangan Khusus (Interactive CAT Cockpit)
+- [x] **WE-001**: Implementasi komponen interactive CAT Cockpit Console pada Hero Section (preview live timer, selector simulasi soal TWK/TIU/TKP, live autosave indicator, feedback bobot 1–5).
+
+### Tahap 2: Motion Graphic Naratif Interaktif SVG (Alur CAT Otoritatif)
+- [x] **WE-002**: Pembuatan visualisasi naratif interaktif SVG 3-fase di landing page (Otoritatif Server Timer & Zero-Leak Shield, Autosave Idempoten < 300ms, Multi-Tier TKP Scoring & Collapsible Review).
+
+### Tahap 3: Signature Details & Halaman 404 Kustom
+- [x] **WE-003**: Implementasi count-up animation angka tabular fluida pada banner hasil evaluasi ujian.
+- [x] **WE-004**: Pembuatan halaman 404 kustom berkarakter ASN yang anggun dengan navigasi pemulihan cepat.
+
+### Tahap 4: Gerbang Kualitas & Verifikasi Playwright MCP
+- [x] **WE-005**: Verifikasi visual Playwright multi-viewport (375px, 768px, 1440px), pengujian reduced-motion, typecheck strict, dan test suites.
+
+

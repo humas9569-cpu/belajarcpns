@@ -1,0 +1,67 @@
+- generic [ref=f3e2]:
+  - complementary [ref=f3e3]:
+    - generic [ref=f3e4]:
+      - generic [ref=f3e5]:
+        - generic [ref=f3e6]:
+          - link "Simulasi CPNS Portal Peserta CAT" [ref=f3e7] [cursor=pointer]:
+            - /url: /dashboard
+            - generic [ref=f3e12]:
+              - generic [ref=f3e13]: Simulasi CPNS
+              - generic [ref=f3e14]: Portal Peserta CAT
+          - button "Ciutkan menu" [ref=f3e15] [cursor=pointer]
+        - navigation [ref=f3e18]:
+          - link "Dashboard" [ref=f3e19] [cursor=pointer]:
+            - /url: /dashboard
+          - link "Ujian SKD" [ref=f3e26] [cursor=pointer]:
+            - /url: /dashboard/ujian
+          - link "Riwayat Ujian" [ref=f3e31] [cursor=pointer]:
+            - /url: /dashboard/riwayat
+          - link "Materi Belajar" [ref=f3e37] [cursor=pointer]:
+            - /url: /dashboard/materi
+          - link "Profil Peserta" [ref=f3e41] [cursor=pointer]:
+            - /url: /dashboard/profil
+      - generic [ref=f3e47]:
+        - generic [ref=f3e48]:
+          - generic [ref=f3e49]: B
+          - generic [ref=f3e50]:
+            - generic [ref=f3e51]: Budi Santoso
+            - generic [ref=f3e52]: peserta@simulasicpns.id
+        - button "Keluar dari Akun" [ref=f3e54] [cursor=pointer]
+  - main [ref=f3e59]:
+    - generic [ref=f3e60]:
+      - generic [ref=f3e61]:
+        - heading "Katalog Simulasi Ujian SKD" [level=1] [ref=f3e62]
+        - paragraph [ref=f3e63]: Pilih paket latihan simulasi Computer Assisted Test (CAT) resmi sesuai standar BKN
+      - generic [ref=f3e65]:
+        - generic [ref=f3e69]:
+          - paragraph [ref=f3e70]: Anda Memiliki Sesi Ujian yang Sedang Berjalan
+          - paragraph [ref=f3e71]: "Paket: Simulasi CAT SKD CPNS 2026 — Paket Latihan 01. Waktu batas: 15.49 WIB."
+        - link [ref=f3e73] [cursor=pointer]:
+          - /url: /dashboard/ujian/cmv0luht60002vumwxwucy5bn/kerjakan
+          - button "Lanjutkan Ujian" [ref=f3e74]
+      - generic [ref=f3e78]:
+        - generic [ref=f3e79]:
+          - generic [ref=f3e80]:
+            - generic [ref=f3e81]: Standar BKN 2026
+            - generic [ref=f3e82]: Sesi Aktif
+          - heading "Simulasi CAT SKD CPNS 2026 — Paket Latihan 01" [level=3] [ref=f3e83]
+          - paragraph [ref=f3e84]: Paket simulasi komprehensif resmi BKN dengan komposisi lengkap 30 TWK, 35 TIU, dan 45 TKP durasi 100 menit berbobot nilai riil.
+        - generic [ref=f3e85]:
+          - generic [ref=f3e86]:
+            - generic [ref=f3e87]: 100 Menit
+            - generic [ref=f3e92]: 110 Butir Soal
+          - generic [ref=f3e97]:
+            - generic [ref=f3e98]: "Ambang Batas (Passing Grade):"
+            - generic [ref=f3e103]:
+              - generic [ref=f3e104]:
+                - text: "TWK:"
+                - strong [ref=f3e105]: "65"
+              - generic [ref=f3e106]:
+                - text: "TIU:"
+                - strong [ref=f3e107]: "80"
+              - generic [ref=f3e108]:
+                - text: "TKP:"
+                - strong [ref=f3e109]: "166"
+        - link [ref=f3e111] [cursor=pointer]:
+          - /url: /dashboard/ujian/cmv0luht60002vumwxwucy5bn/kerjakan
+          - button "Lanjutkan Sesi Aktif" [ref=f3e112]

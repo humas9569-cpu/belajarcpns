@@ -1,5 +1,8 @@
 import { PrismaClient, Role, QuestionCategory, PackageStatus, ContentStatus } from "@prisma/client";
 import bcrypt from "bcryptjs";
+import { twkQuestions } from "./data/twk-questions";
+import { tiuQuestions } from "./data/tiu-questions";
+import { tkpQuestions } from "./data/tkp-questions";
 
 const prisma = new PrismaClient();
 
@@ -61,38 +64,27 @@ async function main() {
   const createdQuestionIds: string[] = [];
 
   // =========================================================================
-  // 4. GENERASI 30 BUTIR SOAL TWK (TES WAWASAN KEBANGSAAN)
+  // 4. GENERASI 30 BUTIR SOAL TWK (TES WAWASAN KEBANGSAAN) - DATASET UNIK
   // =========================================================================
-  console.log("📝 Membuat 30 butir soal TWK...");
-  const twkTopics = [
-    "Pancasila sebagai Dasar Negara",
-    "UUD NRI 1945 & Konstitusi",
-    "Bhinneka Tunggal Ika",
-    "Negara Kesatuan Republik Indonesia",
-    "Nasionalisme & Wawasan Nusantara",
-    "Bela Negara & Pertahanan",
-    "Integritas & Etika Penyelenggara",
-    "Bahasa Indonesia Baku & EYD",
-  ];
-
-  for (let i = 1; i <= 30; i++) {
-    const topic = twkTopics[(i - 1) % twkTopics.length];
+  console.log(`📝 Menyimpan ${twkQuestions.length} butir soal TWK autentik & bervariasi...`);
+  for (const qData of twkQuestions) {
     const q = await prisma.question.create({
       data: {
         category: QuestionCategory.TWK,
-        topic,
-        difficulty: i % 3 === 0 ? "SULIT" : i % 2 === 0 ? "SEDANG" : "MUDAH",
-        questionText: `[TWK Soal No. ${i}] Berdasarkan ketentuan ketatanegaraan Republik Indonesia mengenai ${topic.toLowerCase()}, prinsip dasar yang wajib diimplementasikan oleh setiap aparatur sipil negara dalam menjalankan tugas pengabdian kepada bangsa dan negara adalah...`,
-        explanation: `Pembahasan Soal TWK No. ${i}: Berdasarkan regulasi dan doktrin resmi Pancasila/UUD 1945, opsi yang benar menegaskan kepatuhan teguh terhadap konsensus dasar bangsa serta integritas aparatur sipil negara.`,
-        reference: `Ketetapan MPR & Modul Resmi Materi TWK BKN 2026 (Ref: TWK-${i})`,
+        topic: qData.topic,
+        difficulty: qData.difficulty,
+        questionText: qData.questionText,
+        imageUrl: qData.imageUrl || null,
+        imageAlt: qData.imageAlt || null,
+        explanation: qData.explanation,
+        reference: qData.reference,
         options: {
-          create: [
-            { label: "A", optionText: `Mengutamakan kepentingan sektoral dan kelompok demi percepatan program kerja organisasi`, isCorrect: false },
-            { label: "B", optionText: `Menjunjung tinggi netralitas, loyalitas pada konstitusi, serta kesetiaan mutlak kepada NKRI`, isCorrect: true },
-            { label: "C", optionText: `Mengabaikan aspirasi masyarakat apabila dianggap bertentangan dengan kebijakan internal dinas`, isCorrect: false },
-            { label: "D", optionText: `Menjalankan kewajiban semata-mata berdasarkan instruksi pimpinan tanpa pertimbangan hukum`, isCorrect: false },
-            { label: "E", optionText: `Membatasi interaksi antarwarga untuk menjaga stabilitas ketertiban formal`, isCorrect: false },
-          ],
+          create: qData.options.map((opt) => ({
+            label: opt.label,
+            optionText: opt.optionText,
+            isCorrect: Boolean(opt.isCorrect),
+            scoreWeight: 0,
+          })),
         },
       },
     });
@@ -100,42 +92,27 @@ async function main() {
   }
 
   // =========================================================================
-  // 5. GENERASI 35 BUTIR SOAL TIU (TES INTELIGENSIA UMUM)
+  // 5. GENERASI 35 BUTIR SOAL TIU (TES INTELIGENSIA UMUM) - TERMASUK FIGURAL SVG
   // =========================================================================
-  console.log("📝 Membuat 35 butir soal TIU...");
-  const tiuTopics = [
-    "Kemampuan Verbal: Silogisme Logis",
-    "Kemampuan Verbal: Analogi Kata",
-    "Kemampuan Numerik: Deret Bilangan",
-    "Kemampuan Numerik: Berhitung Aritmetika",
-    "Kemampuan Numerik: Aljabar & Perbandingan",
-    "Kemampuan Figural: Rotasi & Pola Bentuk",
-    "Kemampuan Analitis: Posisi & Urutan",
-  ];
-
-  for (let i = 1; i <= 35; i++) {
-    const topic = tiuTopics[(i - 1) % tiuTopics.length];
-    const isFigural = topic.includes("Figural");
+  console.log(`📝 Menyimpan ${tiuQuestions.length} butir soal TIU (Verbal, Numerik, Figural SVG)...`);
+  for (const qData of tiuQuestions) {
     const q = await prisma.question.create({
       data: {
         category: QuestionCategory.TIU,
-        topic,
-        difficulty: i % 4 === 0 ? "SULIT" : "SEDANG",
-        questionText: isFigural
-          ? `[TIU Soal No. ${i}] Perhatikan diagram hubungan pola gambar di bawah ini. Pola transformasi bentuk mengalami rotasi 90 derajat secara berurutan dengan perubahan arsiran. Bentuk kelanjutan yang tepat adalah...`
-          : `[TIU Soal No. ${i}] Suatu deret angka memiliki susunan: ${i * 2}, ${i * 4}, ${i * 8}, ${i * 16}, ... Nilai suku berikutnya dan relasi operasional yang menyertainya bernilai...`,
-        imageUrl: isFigural ? "/assets/soal/figural-analogi-01.svg" : null,
-        imageAlt: isFigural ? "Diagram pola rotasi geometris figural TIU" : null,
-        explanation: `Pembahasan Soal TIU No. ${i}: Menggunakan metode deduksi analitis dan rumus barisan deret/rotasi geometris. Langkah pengerjaan matematis membuktikan opsi B adalah nilai yang tepat secara logis.`,
-        reference: `Modul Latihan Penalaran Logis & Numerik CAT BKN 2026 (Ref: TIU-${i})`,
+        topic: qData.topic,
+        difficulty: qData.difficulty,
+        questionText: qData.questionText,
+        imageUrl: qData.imageUrl || null,
+        imageAlt: qData.imageAlt || null,
+        explanation: qData.explanation,
+        reference: qData.reference,
         options: {
-          create: [
-            { label: "A", optionText: isFigural ? "Bentuk trapesium terbalik dengan arsiran diagonal kanan" : `Nilai ${i * 24} dengan pola penjumlahan tetap`, isCorrect: false },
-            { label: "B", optionText: isFigural ? "Bentuk segiempat dengan segitiga mengarah ke kanan bawah dan lingkaran arsiran penuh" : `Nilai ${i * 32} dengan rasio pengali dua (rasio geometris)`, isCorrect: true },
-            { label: "C", optionText: isFigural ? "Bentuk lingkaran berlubang tanpa elemen arsiran sudut" : `Nilai ${i * 28} dengan pola pengurangan berseri`, isCorrect: false },
-            { label: "D", optionText: isFigural ? "Bentuk belah ketupat dengan bayangan simetris kiri" : `Nilai ${i * 20} dengan selisih kuadrat`, isCorrect: false },
-            { label: "E", optionText: isFigural ? "Bentuk jajar genjang horizontal tanpa titik fokus" : `Nilai ${i * 18} dengan pola acak`, isCorrect: false },
-          ],
+          create: qData.options.map((opt) => ({
+            label: opt.label,
+            optionText: opt.optionText,
+            isCorrect: Boolean(opt.isCorrect),
+            scoreWeight: 0,
+          })),
         },
       },
     });
@@ -143,36 +120,27 @@ async function main() {
   }
 
   // =========================================================================
-  // 6. GENERASI 45 BUTIR SOAL TKP (TES KARAKTERISTIK PRIBADI) - BOBOT 1-5
+  // 6. GENERASI 45 BUTIR SOAL TKP (TES KARAKTERISTIK PRIBADI) - BOBOT 1-5 POIN
   // =========================================================================
-  console.log("📝 Membuat 45 butir soal TKP dengan bobot opsi 1-5 poin...");
-  const tkpTopics = [
-    "Pelayanan Publik",
-    "Jejaring Kerja & Kolaborasi",
-    "Sosial Budaya & Adaptasi",
-    "Teknologi Informasi & Komunikasi",
-    "Profesionalisme Kerja",
-    "Anti-Radikalisme & Integritas",
-  ];
-
-  for (let i = 1; i <= 45; i++) {
-    const topic = tkpTopics[(i - 1) % tkpTopics.length];
+  console.log(`📝 Menyimpan ${tkpQuestions.length} butir soal TKP dengan bobot opsi 1-5 poin...`);
+  for (const qData of tkpQuestions) {
     const q = await prisma.question.create({
       data: {
         category: QuestionCategory.TKP,
-        topic,
-        difficulty: "SEDANG",
-        questionText: `[TKP Soal No. ${i}] Anda sedang bertugas di unit ${topic.toLowerCase()} saat terjadi situasi genting di mana target penyelesaian kerja terancam tertunda karena kendala koordinasi lintas instansi. Di sisi lain, masyarakat membutuhkan kepastian layanan seketika. Tindakan prioritas yang Anda ambil adalah...`,
-        explanation: `Pembahasan Soal TKP No. ${i}: Standar kompetensi ASN BerAKHLAK mengutamakan integritas, orientasi pelayanan prima, serta kemampuan mengambil inisiatif solutif tanpa menyalahkan orang lain. Opsi B memiliki bobot tertinggi (5 poin) karena proaktif, cepat, dan akuntabel.`,
-        reference: `PermenPANRB No. 38/2017 & Standar Indikator Perilaku ASN BerAKHLAK (Ref: TKP-${i})`,
+        topic: qData.topic,
+        difficulty: qData.difficulty,
+        questionText: qData.questionText,
+        imageUrl: qData.imageUrl || null,
+        imageAlt: qData.imageAlt || null,
+        explanation: qData.explanation,
+        reference: qData.reference,
         options: {
-          create: [
-            { label: "A", optionText: "Menunda seluruh proses layanan hingga seluruh instansi terkait mengirimkan perwakilan resmi ke kantor", scoreWeight: 1 },
-            { label: "B", optionText: "Segera berinisiatif menghubungi narahubung terkait secara persuasif sambil melayani pencatatan alternatif agar antrean masyarakat tetap berjalan lancar", scoreWeight: 5 },
-            { label: "C", optionText: "Meneruskan keluhan kepada pimpinan dan menunggu arahan tertulis sebelum mengambil langkah apapun", scoreWeight: 3 },
-            { label: "D", optionText: "Memberitahukan kepada masyarakat bahwa kendala berasal dari instansi mitra di luar kendali Anda", scoreWeight: 2 },
-            { label: "E", optionText: "Membuat pengumuman penyesuaian jadwal layanan dan mendata kontak pemohon untuk segera diprioritaskan saat sistem normal", scoreWeight: 4 },
-          ],
+          create: qData.options.map((opt) => ({
+            label: opt.label,
+            optionText: opt.optionText,
+            isCorrect: false,
+            scoreWeight: opt.scoreWeight ?? 1,
+          })),
         },
       },
     });

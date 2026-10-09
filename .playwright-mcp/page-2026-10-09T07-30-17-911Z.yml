@@ -1,0 +1,30 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e3]:
+    - link "Simulasi CPNS SKD" [ref=f1e5] [cursor=pointer]:
+      - /url: /
+    - generic [ref=f1e11]:
+      - generic [ref=f1e12]:
+        - heading "Masuk ke Akun" [level=3] [ref=f1e13]
+        - paragraph [ref=f1e14]: Masukkan email dan kata sandi Anda untuk melanjutkan simulasi
+      - generic [ref=f1e15]:
+        - generic [ref=f1e16]:
+          - generic [ref=f1e17]:
+            - text: Alamat Email
+            - textbox "Alamat Email" [ref=f1e18]:
+              - /placeholder: nama@email.com
+              - text: peserta@simulasicpns.id
+          - generic [ref=f1e19]:
+            - generic [ref=f1e20]:
+              - generic [ref=f1e21]: Kata Sandi
+              - link "Lupa sandi?" [ref=f1e22] [cursor=pointer]:
+                - /url: /forgot-password
+            - textbox "Kata Sandi" [ref=f1e23]:
+              - /placeholder: ••••••••
+              - text: PesertaPassword123!
+        - generic [ref=f1e24]:
+          - button "Masuk ke Sistem" [ref=f1e25] [cursor=pointer]
+          - paragraph [ref=f1e26]:
+            - text: Belum memiliki akun?
+            - link "Daftar sekarang" [ref=f1e27] [cursor=pointer]:
+              - /url: /register
+  - alert [ref=f1e28]

@@ -1,0 +1,451 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e2]:
+    - complementary [ref=f3e805]:
+      - generic [ref=f3e806]:
+        - generic [ref=f3e807]:
+          - generic [ref=f3e808]:
+            - link "Simulasi CPNS Portal Peserta CAT" [ref=f3e809] [cursor=pointer]:
+              - /url: /dashboard
+              - generic [ref=f3e814]:
+                - generic [ref=f3e815]: Simulasi CPNS
+                - generic [ref=f3e816]: Portal Peserta CAT
+            - button "Ciutkan menu" [ref=f3e817] [cursor=pointer]
+          - navigation [ref=f3e820]:
+            - link "Dashboard" [ref=f3e821] [cursor=pointer]:
+              - /url: /dashboard
+            - link "Ujian SKD" [ref=f3e828] [cursor=pointer]:
+              - /url: /dashboard/ujian
+            - link "Riwayat Ujian" [ref=f3e833] [cursor=pointer]:
+              - /url: /dashboard/riwayat
+            - link "Materi Belajar" [ref=f3e839] [cursor=pointer]:
+              - /url: /dashboard/materi
+            - link "Profil Peserta" [ref=f3e843] [cursor=pointer]:
+              - /url: /dashboard/profil
+        - generic [ref=f3e849]:
+          - generic [ref=f3e850]:
+            - generic [ref=f3e851]: B
+            - generic [ref=f3e852]:
+              - generic [ref=f3e853]: Budi Santoso
+              - generic [ref=f3e854]: peserta@simulasicpns.id
+          - button "Keluar dari Akun" [ref=f3e856] [cursor=pointer]
+    - main [ref=f3e861]:
+      - generic [ref=f3e862]:
+        - generic [ref=f3e863]:
+          - generic [ref=f3e864]:
+            - link [ref=f3e865] [cursor=pointer]:
+              - /url: /dashboard
+              - button "Kembali ke Dashboard" [ref=f3e866]
+            - heading "Hasil Evaluasi Ujian SKD" [level=1] [ref=f3e869]
+            - paragraph [ref=f3e870]: Simulasi CAT SKD CPNS 2026 — Paket Latihan 01 • Diselesaikan pada 9 Oktober 2026 pukul 14.09 WIB
+          - link [ref=f3e872] [cursor=pointer]:
+            - /url: /dashboard/ujian/cmv0luht60002vumwxwucy5bn
+            - button "Ujian Ulang" [ref=f3e873]
+        - generic [ref=f3e878]:
+          - generic [ref=f3e884]:
+            - generic [ref=f3e885]:
+              - generic [ref=f3e886]: BELUM MEMENUHI AMBANG BATAS SKD
+              - generic [ref=f3e887]: TIDAK LULUS
+            - paragraph [ref=f3e888]: Salah satu atau lebih komponen nilai belum mencapai ambang batas minimal yang ditentukan.
+          - generic [ref=f3e889]:
+            - generic [ref=f3e890]: Skor Kumulatif
+            - text: "15"
+            - generic [ref=f3e891]: Maksimal 550 Poin
+        - generic [ref=f3e892]:
+          - generic [ref=f3e893]:
+            - 'heading "Tes Wawasan Kebangsaan PG: 65" [level=3] [ref=f3e895]':
+              - generic [ref=f3e896]: Tes Wawasan Kebangsaan
+              - generic [ref=f3e897]: "PG: 65"
+            - generic [ref=f3e899]:
+              - generic [ref=f3e900]: "5"
+              - generic [ref=f3e901]: Di Bawah PG
+          - generic [ref=f3e902]:
+            - 'heading "Tes Inteligensia Umum PG: 80" [level=3] [ref=f3e904]':
+              - generic [ref=f3e905]: Tes Inteligensia Umum
+              - generic [ref=f3e906]: "PG: 80"
+            - generic [ref=f3e908]:
+              - generic [ref=f3e909]: "5"
+              - generic [ref=f3e910]: Di Bawah PG
+          - generic [ref=f3e911]:
+            - 'heading "Tes Karakteristik Pribadi PG: 166" [level=3] [ref=f3e913]':
+              - generic [ref=f3e914]: Tes Karakteristik Pribadi
+              - generic [ref=f3e915]: "PG: 166"
+            - generic [ref=f3e917]:
+              - generic [ref=f3e918]: "5"
+              - generic [ref=f3e919]: Di Bawah PG
+        - generic [ref=f3e920]:
+          - generic [ref=f3e921]:
+            - generic [ref=f3e922]:
+              - heading "Peninjauan & Pembahasan Butir Soal" [level=2] [ref=f3e923]
+              - paragraph [ref=f3e926]: Seluruh kartu berstatus tertutup secara default. Klik kartu untuk melihat pembahasan mendalam.
+            - generic [ref=f3e927]:
+              - button "Buka Semua" [ref=f3e928] [cursor=pointer]
+              - button "Tutup Semua" [ref=f3e931] [cursor=pointer]
+          - generic [ref=f3e934]:
+            - generic [ref=f3e935]:
+              - generic [ref=f3e936]: "Status:"
+              - button "Semua" [ref=f3e939] [cursor=pointer]
+              - button "Benar (3)" [ref=f3e940] [cursor=pointer]
+              - button "Salah (0)" [ref=f3e941] [cursor=pointer]
+              - button "Kosong (107)" [ref=f3e942] [cursor=pointer]
+            - generic [ref=f3e943]:
+              - generic [ref=f3e944]: "Rumpun:"
+              - button "Semua" [ref=f3e945] [cursor=pointer]
+              - button "TWK" [ref=f3e946] [cursor=pointer]
+              - button "TIU" [ref=f3e947] [cursor=pointer]
+              - button "TKP" [ref=f3e948] [cursor=pointer]
+          - generic [ref=f3e949]:
+            - generic [ref=f3e1314] [cursor=pointer]:
+              - generic [ref=f3e1315]:
+                - generic [ref=f3e1316]: No. 31
+                - generic [ref=f3e1317]: TIU
+                - generic [ref=f3e1318]: •
+                - generic [ref=f3e1319]: "Kemampuan Verbal: Analogi Kata"
+              - generic [ref=f3e1320]:
+                - generic [ref=f3e1321]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1322]
+            - generic [ref=f3e1326] [cursor=pointer]:
+              - generic [ref=f3e1327]:
+                - generic [ref=f3e1328]: No. 32
+                - generic [ref=f3e1329]: TIU
+                - generic [ref=f3e1330]: •
+                - generic [ref=f3e1331]: "Kemampuan Verbal: Analogi Kata"
+              - generic [ref=f3e1332]:
+                - generic [ref=f3e1333]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1334]
+            - generic [ref=f3e1338] [cursor=pointer]:
+              - generic [ref=f3e1339]:
+                - generic [ref=f3e1340]: No. 33
+                - generic [ref=f3e1341]: TIU
+                - generic [ref=f3e1342]: •
+                - generic [ref=f3e1343]: "Kemampuan Verbal: Analogi Kata"
+              - generic [ref=f3e1344]:
+                - generic [ref=f3e1345]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1346]
+            - generic [ref=f3e1350] [cursor=pointer]:
+              - generic [ref=f3e1351]:
+                - generic [ref=f3e1352]: No. 34
+                - generic [ref=f3e1353]: TIU
+                - generic [ref=f3e1354]: •
+                - generic [ref=f3e1355]: "Kemampuan Verbal: Analogi Kata"
+              - generic [ref=f3e1356]:
+                - generic [ref=f3e1357]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1358]
+            - generic [ref=f3e1362] [cursor=pointer]:
+              - generic [ref=f3e1363]:
+                - generic [ref=f3e1364]: No. 35
+                - generic [ref=f3e1365]: TIU
+                - generic [ref=f3e1366]: •
+                - generic [ref=f3e1367]: "Kemampuan Verbal: Analogi Kata"
+              - generic [ref=f3e1368]:
+                - generic [ref=f3e1369]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1370]
+            - generic [ref=f3e1374] [cursor=pointer]:
+              - generic [ref=f3e1375]:
+                - generic [ref=f3e1376]: No. 36
+                - generic [ref=f3e1377]: TIU
+                - generic [ref=f3e1378]: •
+                - generic [ref=f3e1379]: "Kemampuan Verbal: Silogisme Logis"
+              - generic [ref=f3e1380]:
+                - generic [ref=f3e1381]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1382]
+            - generic [ref=f3e1386] [cursor=pointer]:
+              - generic [ref=f3e1387]:
+                - generic [ref=f3e1388]: No. 37
+                - generic [ref=f3e1389]: TIU
+                - generic [ref=f3e1390]: •
+                - generic [ref=f3e1391]: "Kemampuan Verbal: Silogisme Logis"
+              - generic [ref=f3e1392]:
+                - generic [ref=f3e1393]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1394]
+            - generic [ref=f3e1398] [cursor=pointer]:
+              - generic [ref=f3e1399]:
+                - generic [ref=f3e1400]: No. 38
+                - generic [ref=f3e1401]: TIU
+                - generic [ref=f3e1402]: •
+                - generic [ref=f3e1403]: "Kemampuan Verbal: Silogisme Logis"
+              - generic [ref=f3e1404]:
+                - generic [ref=f3e1405]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1406]
+            - generic [ref=f3e1410] [cursor=pointer]:
+              - generic [ref=f3e1411]:
+                - generic [ref=f3e1412]: No. 39
+                - generic [ref=f3e1413]: TIU
+                - generic [ref=f3e1414]: •
+                - generic [ref=f3e1415]: "Kemampuan Verbal: Silogisme Logis"
+              - generic [ref=f3e1416]:
+                - generic [ref=f3e1417]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1418]
+            - generic [ref=f3e1422] [cursor=pointer]:
+              - generic [ref=f3e1423]:
+                - generic [ref=f3e1424]: No. 40
+                - generic [ref=f3e1425]: TIU
+                - generic [ref=f3e1426]: •
+                - generic [ref=f3e1427]: "Kemampuan Verbal: Silogisme Logis"
+              - generic [ref=f3e1428]:
+                - generic [ref=f3e1429]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1430]
+            - generic [ref=f3e1434] [cursor=pointer]:
+              - generic [ref=f3e1435]:
+                - generic [ref=f3e1436]: No. 41
+                - generic [ref=f3e1437]: TIU
+                - generic [ref=f3e1438]: •
+                - generic [ref=f3e1439]: "Kemampuan Numerik: Berhitung Cepat"
+              - generic [ref=f3e1440]:
+                - generic [ref=f3e1441]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1442]
+            - generic [ref=f3e1446] [cursor=pointer]:
+              - generic [ref=f3e1447]:
+                - generic [ref=f3e1448]: No. 42
+                - generic [ref=f3e1449]: TIU
+                - generic [ref=f3e1450]: •
+                - generic [ref=f3e1451]: "Kemampuan Numerik: Aljabar"
+              - generic [ref=f3e1452]:
+                - generic [ref=f3e1453]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1454]
+            - generic [ref=f3e1458] [cursor=pointer]:
+              - generic [ref=f3e1459]:
+                - generic [ref=f3e1460]: No. 43
+                - generic [ref=f3e1461]: TIU
+                - generic [ref=f3e1462]: •
+                - generic [ref=f3e1463]: "Kemampuan Numerik: Aljabar"
+              - generic [ref=f3e1464]:
+                - generic [ref=f3e1465]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1466]
+            - generic [ref=f3e1470] [cursor=pointer]:
+              - generic [ref=f3e1471]:
+                - generic [ref=f3e1472]: No. 44
+                - generic [ref=f3e1473]: TIU
+                - generic [ref=f3e1474]: •
+                - generic [ref=f3e1475]: "Kemampuan Numerik: Berhitung Cepat"
+              - generic [ref=f3e1476]:
+                - generic [ref=f3e1477]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1478]
+            - generic [ref=f3e1482] [cursor=pointer]:
+              - generic [ref=f3e1483]:
+                - generic [ref=f3e1484]: No. 45
+                - generic [ref=f3e1485]: TIU
+                - generic [ref=f3e1486]: •
+                - generic [ref=f3e1487]: "Kemampuan Numerik: Berhitung Cepat"
+              - generic [ref=f3e1488]:
+                - generic [ref=f3e1489]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1490]
+            - generic [ref=f3e1494] [cursor=pointer]:
+              - generic [ref=f3e1495]:
+                - generic [ref=f3e1496]: No. 46
+                - generic [ref=f3e1497]: TIU
+                - generic [ref=f3e1498]: •
+                - generic [ref=f3e1499]: "Kemampuan Numerik: Deret Bilangan"
+              - generic [ref=f3e1500]:
+                - generic [ref=f3e1501]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1502]
+            - generic [ref=f3e1506] [cursor=pointer]:
+              - generic [ref=f3e1507]:
+                - generic [ref=f3e1508]: No. 47
+                - generic [ref=f3e1509]: TIU
+                - generic [ref=f3e1510]: •
+                - generic [ref=f3e1511]: "Kemampuan Numerik: Deret Bilangan"
+              - generic [ref=f3e1512]:
+                - generic [ref=f3e1513]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1514]
+            - generic [ref=f3e1518] [cursor=pointer]:
+              - generic [ref=f3e1519]:
+                - generic [ref=f3e1520]: No. 48
+                - generic [ref=f3e1521]: TIU
+                - generic [ref=f3e1522]: •
+                - generic [ref=f3e1523]: "Kemampuan Numerik: Deret Bilangan"
+              - generic [ref=f3e1524]:
+                - generic [ref=f3e1525]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1526]
+            - generic [ref=f3e1530] [cursor=pointer]:
+              - generic [ref=f3e1531]:
+                - generic [ref=f3e1532]: No. 49
+                - generic [ref=f3e1533]: TIU
+                - generic [ref=f3e1534]: •
+                - generic [ref=f3e1535]: "Kemampuan Numerik: Deret Bilangan"
+              - generic [ref=f3e1536]:
+                - generic [ref=f3e1537]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1538]
+            - generic [ref=f3e1542] [cursor=pointer]:
+              - generic [ref=f3e1543]:
+                - generic [ref=f3e1544]: No. 50
+                - generic [ref=f3e1545]: TIU
+                - generic [ref=f3e1546]: •
+                - generic [ref=f3e1547]: "Kemampuan Numerik: Deret Bilangan"
+              - generic [ref=f3e1548]:
+                - generic [ref=f3e1549]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1550]
+            - generic [ref=f3e1554] [cursor=pointer]:
+              - generic [ref=f3e1555]:
+                - generic [ref=f3e1556]: No. 51
+                - generic [ref=f3e1557]: TIU
+                - generic [ref=f3e1558]: •
+                - generic [ref=f3e1559]: "Kemampuan Numerik: Perbandingan Berbalik Nilai"
+              - generic [ref=f3e1560]:
+                - generic [ref=f3e1561]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1562]
+            - generic [ref=f3e1566] [cursor=pointer]:
+              - generic [ref=f3e1567]:
+                - generic [ref=f3e1568]: No. 52
+                - generic [ref=f3e1569]: TIU
+                - generic [ref=f3e1570]: •
+                - generic [ref=f3e1571]: "Kemampuan Numerik: Kecepatan dan Jarak"
+              - generic [ref=f3e1572]:
+                - generic [ref=f3e1573]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1574]
+            - generic [ref=f3e1578] [cursor=pointer]:
+              - generic [ref=f3e1579]:
+                - generic [ref=f3e1580]: No. 53
+                - generic [ref=f3e1581]: TIU
+                - generic [ref=f3e1582]: •
+                - generic [ref=f3e1583]: "Kemampuan Numerik: Aritmetika Sosial"
+              - generic [ref=f3e1584]:
+                - generic [ref=f3e1585]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1586]
+            - generic [ref=f3e1590] [cursor=pointer]:
+              - generic [ref=f3e1591]:
+                - generic [ref=f3e1592]: No. 54
+                - generic [ref=f3e1593]: TIU
+                - generic [ref=f3e1594]: •
+                - generic [ref=f3e1595]: "Kemampuan Numerik: Rata-Rata Gabungan"
+              - generic [ref=f3e1596]:
+                - generic [ref=f3e1597]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1598]
+            - generic [ref=f3e1602] [cursor=pointer]:
+              - generic [ref=f3e1603]:
+                - generic [ref=f3e1604]: No. 55
+                - generic [ref=f3e1605]: TIU
+                - generic [ref=f3e1606]: •
+                - generic [ref=f3e1607]: "Kemampuan Numerik: Aritmetika Sosial Diskon Ganda"
+              - generic [ref=f3e1608]:
+                - generic [ref=f3e1609]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1610]
+            - generic [ref=f3e1614] [cursor=pointer]:
+              - generic [ref=f3e1615]:
+                - generic [ref=f3e1616]: No. 56
+                - generic [ref=f3e1617]: TIU
+                - generic [ref=f3e1618]: •
+                - generic [ref=f3e1619]: "Kemampuan Analitis: Posisi Meja Bundar"
+              - generic [ref=f3e1620]:
+                - generic [ref=f3e1621]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1622]
+            - generic [ref=f3e1626] [cursor=pointer]:
+              - generic [ref=f3e1627]:
+                - generic [ref=f3e1628]: No. 57
+                - generic [ref=f3e1629]: TIU
+                - generic [ref=f3e1630]: •
+                - generic [ref=f3e1631]: "Kemampuan Analitis: Urutan Kedatangan"
+              - generic [ref=f3e1632]:
+                - generic [ref=f3e1633]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1634]
+            - generic [ref=f3e1638] [cursor=pointer]:
+              - generic [ref=f3e1639]:
+                - generic [ref=f3e1640]: No. 58
+                - generic [ref=f3e1641]: TIU
+                - generic [ref=f3e1642]: •
+                - generic [ref=f3e1643]: "Kemampuan Analitis: Jadwal Shift Kerja"
+              - generic [ref=f3e1644]:
+                - generic [ref=f3e1645]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1646]
+            - generic [ref=f3e1650] [cursor=pointer]:
+              - generic [ref=f3e1651]:
+                - generic [ref=f3e1652]: No. 59
+                - generic [ref=f3e1653]: TIU
+                - generic [ref=f3e1654]: •
+                - generic [ref=f3e1655]: "Kemampuan Analitis: Peringkat Nilai"
+              - generic [ref=f3e1656]:
+                - generic [ref=f3e1657]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1658]
+            - generic [ref=f3e1662] [cursor=pointer]:
+              - generic [ref=f3e1663]:
+                - generic [ref=f3e1664]: No. 60
+                - generic [ref=f3e1665]: TIU
+                - generic [ref=f3e1666]: •
+                - generic [ref=f3e1667]: "Kemampuan Analitis: Kombinasi Kelompok"
+              - generic [ref=f3e1668]:
+                - generic [ref=f3e1669]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1670]
+            - generic [ref=f3e1674] [cursor=pointer]:
+              - generic [ref=f3e1675]:
+                - generic [ref=f3e1676]: No. 61
+                - generic [ref=f3e1677]: TIU
+                - generic [ref=f3e1678]: •
+                - generic [ref=f3e1679]: "Kemampuan Figural: Analogi Pola Geometris"
+              - generic [ref=f3e1680]:
+                - generic [ref=f3e1681]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1682]
+            - generic [ref=f3e1686] [cursor=pointer]:
+              - generic [ref=f3e1687]:
+                - generic [ref=f3e1688]: No. 62
+                - generic [ref=f3e1689]: TIU
+                - generic [ref=f3e1690]: •
+                - generic [ref=f3e1691]: "Kemampuan Figural: Serial & Rotasi Sudut"
+              - generic [ref=f3e1692]:
+                - generic [ref=f3e1693]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1694]
+            - generic [ref=f3e1698] [cursor=pointer]:
+              - generic [ref=f3e1699]:
+                - generic [ref=f3e1700]: No. 63
+                - generic [ref=f3e1701]: TIU
+                - generic [ref=f3e1702]: •
+                - generic [ref=f3e1703]: "Kemampuan Figural: Ketidaksamaan Pola (Odd One Out)"
+              - generic [ref=f3e1704]:
+                - generic [ref=f3e1705]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1706]
+            - generic [ref=f3e1709]:
+              - generic [ref=f3e1710] [cursor=pointer]:
+                - generic [ref=f3e1711]:
+                  - generic [ref=f3e1712]: No. 64
+                  - generic [ref=f3e1713]: TIU
+                  - generic [ref=f3e1714]: •
+                  - generic [ref=f3e1715]: "Kemampuan Figural: Matriks 9 Kotak (3x3 Grid)"
+                - generic [ref=f3e1716]:
+                  - generic [ref=f3e1717]: Benar (+5)
+                  - button "Tutup pembahasan" [ref=f3e2279]
+              - generic [ref=f3e2282]:
+                - generic [ref=f3e2283]:
+                  - img "Matriks 3x3 pola bentuk geometris dan arsir" [ref=f3e2284]
+                  - paragraph [ref=f3e2285]: Matriks 3x3 pola bentuk geometris dan arsir
+                - generic [ref=f3e2286]: Perhatikan matriks gambar 3x3 di bawah ini. Tentukan gambar pilihan yang tepat untuk melengkapi kotak bertanda tanya (?) berdasarkan relasi baris dan kolom!
+                - generic [ref=f3e2287]:
+                  - paragraph [ref=f3e2288]: "Pilihan Jawaban & Evaluasi:"
+                  - generic [ref=f3e2290]:
+                    - generic [ref=f3e2291]: A
+                    - generic [ref=f3e2292]:
+                      - img "Pilihan A"
+                  - generic [ref=f3e2294]:
+                    - generic [ref=f3e2295]: B
+                    - generic [ref=f3e2296]:
+                      - img "Pilihan B"
+                  - generic [ref=f3e2298]:
+                    - generic [ref=f3e2299]: C
+                    - generic [ref=f3e2300]:
+                      - img "Pilihan C"
+                  - generic [ref=f3e2301]:
+                    - generic [ref=f3e2302]:
+                      - generic [ref=f3e2303]: D
+                      - generic [ref=f3e2304]:
+                        - img "Pilihan D"
+                    - generic [ref=f3e2305]:
+                      - generic [ref=f3e2306]: Pilihan Anda
+                      - generic [ref=f3e2307]: Kunci Jawaban (+5)
+                  - generic [ref=f3e2309]:
+                    - generic [ref=f3e2310]: E
+                    - generic [ref=f3e2311]:
+                      - img "Pilihan E"
+                - generic [ref=f3e2312]:
+                  - generic [ref=f3e2313]: "Pembahasan Lengkap:"
+                  - paragraph [ref=f3e2317]: "Setiap baris memuat 3 bangun dasar: lingkaran, segitiga, dan persegi. Baris 1 berupa garis kontur, Baris 2 berupa arsiran penuh, dan Baris 3 memuat pola tanda silang (X) di dalam bangun. Pada Baris 3, bangun yang sudah ada adalah segitiga silang dan persegi silang, sehingga kotak tanda tanya wajib diisi oleh Lingkaran dengan tanda silang kuning (Opsi D)."
+                  - paragraph [ref=f3e2318]:
+                    - strong [ref=f3e2319]: "Rujukan / Dasar Hukum:"
+                    - text: Kemampuan Figural Matriks Penalaran Logis BKN 2026.
+            - generic [ref=f3e1725] [cursor=pointer]:
+              - generic [ref=f3e1726]:
+                - generic [ref=f3e1727]: No. 65
+                - generic [ref=f3e1728]: TIU
+                - generic [ref=f3e1729]: •
+                - generic [ref=f3e1730]: "Kemampuan Figural: Analogi Transformasi Bentuk"
+              - generic [ref=f3e1731]:
+                - generic [ref=f3e1732]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1733]
+  - button "Open Next.js Dev Tools" [ref=f3e160] [cursor=pointer]
+  - alert [ref=f3e164]

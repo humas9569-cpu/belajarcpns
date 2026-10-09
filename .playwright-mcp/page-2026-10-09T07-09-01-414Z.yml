@@ -1,0 +1,112 @@
+- generic [ref=f3e1]:
+  - generic [ref=f3e302]:
+    - banner [ref=f3e303]:
+      - generic [ref=f3e304]:
+        - generic [ref=f3e305]:
+          - generic [ref=f3e306]: CAT
+          - generic [ref=f3e307]:
+            - heading "Simulasi CAT SKD CPNS 2026 — Paket Latihan 01" [level=1] [ref=f3e308]
+            - paragraph [ref=f3e309]: "Peserta: Budi Santoso"
+        - generic [ref=f3e310]:
+          - generic [ref=f3e311]: Tersimpan
+          - generic [ref=f3e315]: 01:37:39
+          - button "Selesaikan Ujian" [ref=f3e320] [cursor=pointer]
+    - generic [ref=f3e321]:
+      - generic [ref=f3e323]:
+        - generic [ref=f3e324]:
+          - generic [ref=f3e325]:
+            - generic [ref=f3e326]:
+              - generic [ref=f3e327]: Soal No. 67
+              - generic [ref=f3e328]: / 110
+            - generic [ref=f3e329]:
+              - generic [ref=f3e330]: Tes Karakteristik Pribadi (TKP)
+              - generic [ref=f3e331]: •
+              - generic [ref=f3e332]: "Pelayanan Publik: Gangguan Server Daring Jam Pelayanan"
+          - generic [ref=f3e333]: Tepat pukul 10.00 saat pelayanan administrasi kependudukan sedang ramai, server pusat kementerian mengalami gangguan jaringan (down) sehingga verifikasi data terhenti total. Warga mulai resah dan memprotes keterlambatan. Tindakan Anda adalah...
+          - generic [ref=f3e334]:
+            - button "A Menutup loket dan meminta warga pulang untuk kembali besok hari" [ref=f3e753] [cursor=pointer]:
+              - generic [ref=f3e754]: A
+              - generic [ref=f3e755]: Menutup loket dan meminta warga pulang untuk kembali besok hari
+            - button "B Menjelaskan kendala teknis secara sopan, membuka pencatatan formulir alternatif secara manual, dan memberi perkiraan waktu kabar berikutnya" [active] [ref=f3e756] [cursor=pointer]:
+              - generic [ref=f3e757]: B
+              - generic [ref=f3e758]: Menjelaskan kendala teknis secara sopan, membuka pencatatan formulir alternatif secara manual, dan memberi perkiraan waktu kabar berikutnya
+            - button "C Menyalahkan vendor pihak ketiga penyedia jaringan di depan para pemohon" [ref=f3e759] [cursor=pointer]:
+              - generic [ref=f3e760]: C
+              - generic [ref=f3e761]: Menyalahkan vendor pihak ketiga penyedia jaringan di depan para pemohon
+            - button "D Meminta warga duduk tenang tanpa memberikan kejelasan langkah penyelesaian" [ref=f3e762] [cursor=pointer]:
+              - generic [ref=f3e763]: D
+              - generic [ref=f3e764]: Meminta warga duduk tenang tanpa memberikan kejelasan langkah penyelesaian
+            - button "E Mengumpulkan berkas warga dan menjanjikan menghubungi mereka melalui WhatsApp begitu server pulih" [ref=f3e765] [cursor=pointer]:
+              - generic [ref=f3e766]: E
+              - generic [ref=f3e767]: Mengumpulkan berkas warga dan menjanjikan menghubungi mereka melalui WhatsApp begitu server pulih
+        - generic [ref=f3e350]:
+          - button "Sebelumnya" [ref=f3e619] [cursor=pointer]
+          - button "Tandai Ragu-ragu" [ref=f3e351] [cursor=pointer]
+          - button "Selanjutnya" [ref=f3e354] [cursor=pointer]
+      - generic [ref=f3e358]:
+        - generic [ref=f3e359]:
+          - heading "Nomor Soal" [level=2] [ref=f3e360]
+          - generic [ref=f3e363]: 3/110 Selesai
+        - generic [ref=f3e364]:
+          - generic [ref=f3e365]:
+            - generic [ref=f3e366]: "3"
+            - generic [ref=f3e367]: Dijawab
+          - generic [ref=f3e368]:
+            - generic [ref=f3e369]: "0"
+            - generic [ref=f3e370]: Ragu-ragu
+          - generic [ref=f3e371]:
+            - generic [ref=f3e372]: "107"
+            - generic [ref=f3e373]: Kosong
+        - generic [ref=f3e374]:
+          - button "Semua" [ref=f3e375] [cursor=pointer]
+          - button "TWK" [ref=f3e376] [cursor=pointer]
+          - button "TIU" [ref=f3e377] [cursor=pointer]
+          - button "TKP" [ref=f3e378] [cursor=pointer]
+        - generic [ref=f3e380]:
+          - button "66" [ref=f3e648] [cursor=pointer]
+          - button "67" [ref=f3e650] [cursor=pointer]
+          - button "68" [ref=f3e652] [cursor=pointer]
+          - button "69" [ref=f3e654] [cursor=pointer]
+          - button "70" [ref=f3e656] [cursor=pointer]
+          - button "71" [ref=f3e658] [cursor=pointer]
+          - button "72" [ref=f3e660] [cursor=pointer]
+          - button "73" [ref=f3e662] [cursor=pointer]
+          - button "74" [ref=f3e664] [cursor=pointer]
+          - button "75" [ref=f3e666] [cursor=pointer]
+          - button "76" [ref=f3e668] [cursor=pointer]
+          - button "77" [ref=f3e670] [cursor=pointer]
+          - button "78" [ref=f3e672] [cursor=pointer]
+          - button "79" [ref=f3e674] [cursor=pointer]
+          - button "80" [ref=f3e676] [cursor=pointer]
+          - button "81" [ref=f3e678] [cursor=pointer]
+          - button "82" [ref=f3e680] [cursor=pointer]
+          - button "83" [ref=f3e682] [cursor=pointer]
+          - button "84" [ref=f3e684] [cursor=pointer]
+          - button "85" [ref=f3e686] [cursor=pointer]
+          - button "86" [ref=f3e688] [cursor=pointer]
+          - button "87" [ref=f3e690] [cursor=pointer]
+          - button "88" [ref=f3e692] [cursor=pointer]
+          - button "89" [ref=f3e694] [cursor=pointer]
+          - button "90" [ref=f3e696] [cursor=pointer]
+          - button "91" [ref=f3e698] [cursor=pointer]
+          - button "92" [ref=f3e700] [cursor=pointer]
+          - button "93" [ref=f3e702] [cursor=pointer]
+          - button "94" [ref=f3e704] [cursor=pointer]
+          - button "95" [ref=f3e706] [cursor=pointer]
+          - button "96" [ref=f3e708] [cursor=pointer]
+          - button "97" [ref=f3e710] [cursor=pointer]
+          - button "98" [ref=f3e712] [cursor=pointer]
+          - button "99" [ref=f3e714] [cursor=pointer]
+          - button "100" [ref=f3e716] [cursor=pointer]
+          - button "101" [ref=f3e718] [cursor=pointer]
+          - button "102" [ref=f3e720] [cursor=pointer]
+          - button "103" [ref=f3e722] [cursor=pointer]
+          - button "104" [ref=f3e724] [cursor=pointer]
+          - button "105" [ref=f3e726] [cursor=pointer]
+          - button "106" [ref=f3e728] [cursor=pointer]
+          - button "107" [ref=f3e730] [cursor=pointer]
+          - button "108" [ref=f3e732] [cursor=pointer]
+          - button "109" [ref=f3e734] [cursor=pointer]
+          - button "110" [ref=f3e736] [cursor=pointer]
+  - button "Open Next.js Dev Tools" [ref=f3e160] [cursor=pointer]
+  - alert [ref=f3e164]

@@ -1,0 +1,90 @@
+- generic [ref=f4e2]:
+  - complementary [ref=f4e3]:
+    - generic [ref=f4e4]:
+      - generic [ref=f4e5]:
+        - generic [ref=f4e6]:
+          - link "Simulasi CPNS Portal Peserta CAT" [ref=f4e7] [cursor=pointer]:
+            - /url: /dashboard
+            - generic [ref=f4e12]:
+              - generic [ref=f4e13]: Simulasi CPNS
+              - generic [ref=f4e14]: Portal Peserta CAT
+          - button "Ciutkan menu" [ref=f4e15] [cursor=pointer]
+        - navigation [ref=f4e18]:
+          - link "Dashboard" [ref=f4e19] [cursor=pointer]:
+            - /url: /dashboard
+          - link "Ujian SKD" [ref=f4e26] [cursor=pointer]:
+            - /url: /dashboard/ujian
+          - link "Riwayat Ujian" [ref=f4e31] [cursor=pointer]:
+            - /url: /dashboard/riwayat
+          - link "Materi Belajar" [ref=f4e37] [cursor=pointer]:
+            - /url: /dashboard/materi
+          - link "Profil Peserta" [ref=f4e41] [cursor=pointer]:
+            - /url: /dashboard/profil
+      - generic [ref=f4e47]:
+        - generic [ref=f4e48]:
+          - generic [ref=f4e49]: B
+          - generic [ref=f4e50]:
+            - generic [ref=f4e51]: Budi Santoso
+            - generic [ref=f4e52]: peserta@simulasicpns.id
+        - button "Keluar dari Akun" [ref=f4e54] [cursor=pointer]
+  - main [ref=f4e59]:
+    - generic [ref=f4e60]:
+      - generic [ref=f4e61]:
+        - generic [ref=f4e62]:
+          - heading "Ringkasan Performa Latihan" [level=1] [ref=f4e63]
+          - paragraph [ref=f4e64]: Pantau perkembangan nilai SKD Anda berdasarkan data simulasi riil
+        - link [ref=f4e66] [cursor=pointer]:
+          - /url: /dashboard/ujian
+          - button "Mulai Ujian Baru" [ref=f4e67]
+      - generic [ref=f4e70]:
+        - generic [ref=f4e73]:
+          - paragraph [ref=f4e74]: Ujian Diselesaikan
+          - paragraph [ref=f4e75]: 1 Sesi
+        - generic [ref=f4e82]:
+          - paragraph [ref=f4e83]: Skor Tertinggi
+          - paragraph [ref=f4e84]: 15 / 550
+        - generic [ref=f4e91]:
+          - paragraph [ref=f4e92]: Skor Terakhir
+          - generic [ref=f4e93]:
+            - generic [ref=f4e94]: "15"
+            - generic [ref=f4e95]: Belum Lulus
+        - generic [ref=f4e102]:
+          - paragraph [ref=f4e103]: Rata-rata Skor
+          - paragraph [ref=f4e104]: 15 Poin
+      - generic [ref=f4e109]:
+        - generic [ref=f4e110]:
+          - heading "Tren Capaian Skor SKD" [level=3] [ref=f4e111]
+          - paragraph [ref=f4e112]: Memuat visualisasi grafik performa...
+        - generic [ref=f4e113]: Memuat diagram...
+      - generic [ref=f4e114]:
+        - generic [ref=f4e115]:
+          - generic [ref=f4e116]:
+            - heading "Riwayat Ujian Terkini" [level=3] [ref=f4e117]
+            - paragraph [ref=f4e118]: Sesi simulasi yang telah Anda selesaikan baru-baru ini
+          - link [ref=f4e119] [cursor=pointer]:
+            - /url: /dashboard/riwayat
+            - button "Lihat Semua" [ref=f4e120]
+        - table [ref=f4e125]:
+          - rowgroup [ref=f4e126]:
+            - row [ref=f4e127]:
+              - columnheader "Paket Ujian" [ref=f4e128]
+              - columnheader "Tanggal" [ref=f4e129]
+              - columnheader "TWK" [ref=f4e130]
+              - columnheader "TIU" [ref=f4e131]
+              - columnheader "TKP" [ref=f4e132]
+              - columnheader "Total Skor" [ref=f4e133]
+              - columnheader "Status" [ref=f4e134]
+              - columnheader "Aksi" [ref=f4e135]
+          - rowgroup [ref=f4e136]:
+            - row [ref=f4e137]:
+              - cell "Simulasi CAT SKD CPNS 2026 — Paket Latihan 01" [ref=f4e138]
+              - cell "9 Okt 2026, 14.09" [ref=f4e139]
+              - cell "5" [ref=f4e140]
+              - cell "5" [ref=f4e141]
+              - cell "5" [ref=f4e142]
+              - cell "15" [ref=f4e143]
+              - cell "TIDAK LULUS" [ref=f4e144]
+              - cell [ref=f4e146]:
+                - link [ref=f4e147] [cursor=pointer]:
+                  - /url: /dashboard/hasil/cmv0mgvc60003vu5cv39w5zny
+                  - button "Pembahasan" [ref=f4e148]

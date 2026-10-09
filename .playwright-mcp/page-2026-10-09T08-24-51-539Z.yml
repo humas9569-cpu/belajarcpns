@@ -1,0 +1,20 @@
+- generic [ref=f1e2]:
+  - banner [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - link "Simulasi CPNS SKD" [ref=f1e5] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f1e11]: "KODE STATUS: 404"
+  - main [ref=f1e12]:
+    - generic [ref=f1e13]:
+      - generic [ref=f1e18]:
+        - paragraph [ref=f1e19]: Galat Penelusuran Halaman
+        - heading "404 — Halaman Tidak Ditemukan" [level=1] [ref=f1e20]
+        - paragraph [ref=f1e21]: Tautan atau modul yang Anda tuju tidak terdaftar di sistem simulasi CAT atau telah dipindahkan ke direktori lain.
+      - generic [ref=f1e22]:
+        - link [ref=f1e23] [cursor=pointer]:
+          - /url: /dashboard
+          - button "Kembali ke Dashboard" [ref=f1e24]
+        - link [ref=f1e27] [cursor=pointer]:
+          - /url: /dashboard/ujian
+          - button "Katalog Paket Ujian" [ref=f1e28]
+  - contentinfo [ref=f1e32]: Portal Simulasi Mandiri Berstandar Resmi CAT BKN • Republik Indonesia

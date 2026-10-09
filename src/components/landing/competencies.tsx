@@ -16,13 +16,15 @@ export function LandingCompetencies() {
 
         <div className="grid gap-8 md:grid-cols-3">
           {/* TWK Card */}
-          <div className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-slate-50/50 p-7 shadow-2xs hover:shadow-md transition-shadow">
+          <div className="flex flex-col justify-between rounded-2xl border border-slate-200/90 bg-white p-7 shadow-subtle hover:shadow-card transition-all duration-250">
             <div>
               <div className="flex items-center justify-between mb-5">
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-100 text-indigo-700">
+                <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-indigo-50 text-indigo-700 border border-indigo-100 shadow-2xs">
                   <Shield className="h-6 w-6" />
                 </div>
-                <Badge variant="twk">30 Butir Soal</Badge>
+                <span className="px-2.5 py-0.5 rounded-full text-2xs font-bold uppercase tracking-wider bg-indigo-50 text-indigo-700 border border-indigo-200">
+                  30 Butir Soal
+                </span>
               </div>
 
               <h3 className="text-xl font-bold text-slate-900">
@@ -48,22 +50,24 @@ export function LandingCompetencies() {
               </div>
             </div>
 
-            <div className="mt-8 pt-4 border-t border-slate-200/80 flex items-center justify-between text-xs">
-              <span className="text-slate-500 font-medium">Ambang Batas Minimal</span>
-              <span className="font-bold text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded-sm">
+            <div className="mt-8 pt-4 border-t border-slate-100 flex items-center justify-between text-xs">
+              <span className="text-slate-500 font-medium">Ambang Batas Kelulusan</span>
+              <span className="font-bold text-indigo-700 bg-indigo-50 px-2.5 py-0.5 rounded-md border border-indigo-200/80 font-tabular">
                 65 Poin
               </span>
             </div>
           </div>
 
           {/* TIU Card */}
-          <div className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-slate-50/50 p-7 shadow-2xs hover:shadow-md transition-shadow">
+          <div className="flex flex-col justify-between rounded-2xl border border-slate-200/90 bg-white p-7 shadow-subtle hover:shadow-card transition-all duration-250">
             <div>
               <div className="flex items-center justify-between mb-5">
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-teal-100 text-teal-700">
+                <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-teal-50 text-teal-700 border border-teal-100 shadow-2xs">
                   <Brain className="h-6 w-6" />
                 </div>
-                <Badge variant="tiu">35 Butir Soal</Badge>
+                <span className="px-2.5 py-0.5 rounded-full text-2xs font-bold uppercase tracking-wider bg-teal-50 text-teal-700 border border-teal-200">
+                  35 Butir Soal
+                </span>
               </div>
 
               <h3 className="text-xl font-bold text-slate-900">
@@ -89,22 +93,24 @@ export function LandingCompetencies() {
               </div>
             </div>
 
-            <div className="mt-8 pt-4 border-t border-slate-200/80 flex items-center justify-between text-xs">
-              <span className="text-slate-500 font-medium">Ambang Batas Minimal</span>
-              <span className="font-bold text-teal-700 bg-teal-50 px-2 py-0.5 rounded-sm">
+            <div className="mt-8 pt-4 border-t border-slate-100 flex items-center justify-between text-xs">
+              <span className="text-slate-500 font-medium">Ambang Batas Kelulusan</span>
+              <span className="font-bold text-teal-700 bg-teal-50 px-2.5 py-0.5 rounded-md border border-teal-200/80 font-tabular">
                 80 Poin
               </span>
             </div>
           </div>
 
           {/* TKP Card */}
-          <div className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-slate-50/50 p-7 shadow-2xs hover:shadow-md transition-shadow">
+          <div className="flex flex-col justify-between rounded-2xl border border-slate-200/90 bg-white p-7 shadow-subtle hover:shadow-card transition-all duration-250">
             <div>
               <div className="flex items-center justify-between mb-5">
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-purple-100 text-purple-700">
+                <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-purple-50 text-purple-700 border border-purple-100 shadow-2xs">
                   <HeartHandshake className="h-6 w-6" />
                 </div>
-                <Badge variant="tkp">45 Butir Soal</Badge>
+                <span className="px-2.5 py-0.5 rounded-full text-2xs font-bold uppercase tracking-wider bg-purple-50 text-purple-700 border border-purple-200">
+                  45 Butir Soal
+                </span>
               </div>
 
               <h3 className="text-xl font-bold text-slate-900">
@@ -125,14 +131,14 @@ export function LandingCompetencies() {
                 </div>
                 <div className="flex items-center gap-2">
                   <Check className="h-4 w-4 text-emerald-600 shrink-0" />
-                  <span>Bobot Opsi: 1 s/d 5 Poin (Tidak Ada Nilai Minus)</span>
+                  <span>Bobot Opsi: 1 s/d 5 Poin (Skala Bertingkat)</span>
                 </div>
               </div>
             </div>
 
-            <div className="mt-8 pt-4 border-t border-slate-200/80 flex items-center justify-between text-xs">
-              <span className="text-slate-500 font-medium">Ambang Batas Minimal</span>
-              <span className="font-bold text-purple-700 bg-purple-50 px-2 py-0.5 rounded-sm">
+            <div className="mt-8 pt-4 border-t border-slate-100 flex items-center justify-between text-xs">
+              <span className="text-slate-500 font-medium">Ambang Batas Kelulusan</span>
+              <span className="font-bold text-purple-700 bg-purple-50 px-2.5 py-0.5 rounded-md border border-purple-200/80 font-tabular">
                 166 Poin
               </span>
             </div>

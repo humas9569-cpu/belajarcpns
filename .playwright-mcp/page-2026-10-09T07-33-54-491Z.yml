@@ -1,0 +1,178 @@
+- generic [ref=f5e3]:
+  - banner [ref=f5e4]:
+    - generic [ref=f5e5]:
+      - generic [ref=f5e6]:
+        - generic [ref=f5e7]: CAT
+        - generic [ref=f5e8]:
+          - heading "Simulasi CAT SKD CPNS 2026 — Paket Latihan 01" [level=1] [ref=f5e9]
+          - paragraph [ref=f5e10]:
+            - generic [ref=f5e11]: "Peserta:"
+            - generic [ref=f5e12]: Budi Santoso
+      - generic [ref=f5e13]:
+        - generic [ref=f5e14]: Sinkron
+        - generic "Sisa waktu pengerjaan ujian" [ref=f5e19]: 01:15:30
+        - button "Selesaikan Ujian" [ref=f5e24] [cursor=pointer]
+  - generic [ref=f5e27]:
+    - generic [ref=f5e29]:
+      - generic [ref=f5e30]:
+        - generic [ref=f5e31]:
+          - generic [ref=f5e32]:
+            - generic [ref=f5e33]: Soal No. 1
+            - generic [ref=f5e34]: / 110
+          - generic [ref=f5e35]:
+            - generic [ref=f5e36]: Tes Wawasan Kebangsaan (TWK)
+            - generic [ref=f5e37]: •
+            - generic [ref=f5e38]: "Pancasila: Pengamalan Sila Pertama"
+        - generic [ref=f5e39]: Seorang ASN di kantor pelayanan terpadu memiliki rekan kerja satu tim yang sedang menjalankan ibadah keagamaan di tengah batas waktu penyelesaian laporan bersama. Tindakan yang paling mencerminkan implementasi Sila Pertama Pancasila dalam etika birokrasi adalah...
+        - generic [ref=f5e40]:
+          - button "A Menegur rekan tersebut karena menunda pekerjaan dinas bersama" [ref=f5e41] [cursor=pointer]:
+            - generic [ref=f5e42]: A
+            - generic [ref=f5e43]: Menegur rekan tersebut karena menunda pekerjaan dinas bersama
+          - button "B Memberikan ruang dan kesempatan beribadah dengan tetap mengatur pembagian tugas agar target layanan tercapai" [ref=f5e44] [cursor=pointer]:
+            - generic [ref=f5e45]: B
+            - generic [ref=f5e46]: Memberikan ruang dan kesempatan beribadah dengan tetap mengatur pembagian tugas agar target layanan tercapai
+          - button "C Meminta pimpinan memindahkan rekan tersebut ke divisi lain" [ref=f5e47] [cursor=pointer]:
+            - generic [ref=f5e48]: C
+            - generic [ref=f5e49]: Meminta pimpinan memindahkan rekan tersebut ke divisi lain
+          - button "D Mengambil alih seluruh pekerjaan dan menuntut kompensasi nilai kinerja" [ref=f5e50] [cursor=pointer]:
+            - generic [ref=f5e51]: D
+            - generic [ref=f5e52]: Mengambil alih seluruh pekerjaan dan menuntut kompensasi nilai kinerja
+          - button "E Menyelesaikan bagian sendiri dan membiarkan laporan terlambat diserahkan" [ref=f5e53] [cursor=pointer]:
+            - generic [ref=f5e54]: E
+            - generic [ref=f5e55]: Menyelesaikan bagian sendiri dan membiarkan laporan terlambat diserahkan
+      - generic [ref=f5e56]:
+        - generic [ref=f5e57]:
+          - button "Sebelumnya" [disabled]
+          - button "Tandai Ragu-ragu" [ref=f5e58] [cursor=pointer]
+          - button "Selanjutnya" [ref=f5e61] [cursor=pointer]
+        - paragraph [ref=f5e64]: "Pintasan Cepat: [A–E] Pilih Opsi • [R] Ragu-ragu • [← / →] Soal Sebelumnya / Selanjutnya"
+    - generic [ref=f5e66]:
+      - generic [ref=f5e67]:
+        - heading "Nomor Soal" [level=2] [ref=f5e68]
+        - generic [ref=f5e71]: 0/110 Selesai
+      - generic [ref=f5e72]:
+        - generic [ref=f5e73]:
+          - generic [ref=f5e74]: "0"
+          - generic [ref=f5e75]: Dijawab
+        - generic [ref=f5e76]:
+          - generic [ref=f5e77]: "0"
+          - generic [ref=f5e78]: Ragu-ragu
+        - generic [ref=f5e79]:
+          - generic [ref=f5e80]: "110"
+          - generic [ref=f5e81]: Kosong
+      - generic [ref=f5e82]:
+        - button "Semua" [ref=f5e83] [cursor=pointer]
+        - button "TWK" [ref=f5e84] [cursor=pointer]
+        - button "TIU" [ref=f5e85] [cursor=pointer]
+        - button "TKP" [ref=f5e86] [cursor=pointer]
+      - generic [ref=f5e88]:
+        - button "1" [ref=f5e89] [cursor=pointer]
+        - button "2" [ref=f5e91] [cursor=pointer]
+        - button "3" [ref=f5e93] [cursor=pointer]
+        - button "4" [ref=f5e95] [cursor=pointer]
+        - button "5" [ref=f5e97] [cursor=pointer]
+        - button "6" [ref=f5e99] [cursor=pointer]
+        - button "7" [ref=f5e101] [cursor=pointer]
+        - button "8" [ref=f5e103] [cursor=pointer]
+        - button "9" [ref=f5e105] [cursor=pointer]
+        - button "10" [ref=f5e107] [cursor=pointer]
+        - button "11" [ref=f5e109] [cursor=pointer]
+        - button "12" [ref=f5e111] [cursor=pointer]
+        - button "13" [ref=f5e113] [cursor=pointer]
+        - button "14" [ref=f5e115] [cursor=pointer]
+        - button "15" [ref=f5e117] [cursor=pointer]
+        - button "16" [ref=f5e119] [cursor=pointer]
+        - button "17" [ref=f5e121] [cursor=pointer]
+        - button "18" [ref=f5e123] [cursor=pointer]
+        - button "19" [ref=f5e125] [cursor=pointer]
+        - button "20" [ref=f5e127] [cursor=pointer]
+        - button "21" [ref=f5e129] [cursor=pointer]
+        - button "22" [ref=f5e131] [cursor=pointer]
+        - button "23" [ref=f5e133] [cursor=pointer]
+        - button "24" [ref=f5e135] [cursor=pointer]
+        - button "25" [ref=f5e137] [cursor=pointer]
+        - button "26" [ref=f5e139] [cursor=pointer]
+        - button "27" [ref=f5e141] [cursor=pointer]
+        - button "28" [ref=f5e143] [cursor=pointer]
+        - button "29" [ref=f5e145] [cursor=pointer]
+        - button "30" [ref=f5e147] [cursor=pointer]
+        - button "31" [ref=f5e149] [cursor=pointer]
+        - button "32" [ref=f5e151] [cursor=pointer]
+        - button "33" [ref=f5e153] [cursor=pointer]
+        - button "34" [ref=f5e155] [cursor=pointer]
+        - button "35" [ref=f5e157] [cursor=pointer]
+        - button "36" [ref=f5e159] [cursor=pointer]
+        - button "37" [ref=f5e161] [cursor=pointer]
+        - button "38" [ref=f5e163] [cursor=pointer]
+        - button "39" [ref=f5e165] [cursor=pointer]
+        - button "40" [ref=f5e167] [cursor=pointer]
+        - button "41" [ref=f5e169] [cursor=pointer]
+        - button "42" [ref=f5e171] [cursor=pointer]
+        - button "43" [ref=f5e173] [cursor=pointer]
+        - button "44" [ref=f5e175] [cursor=pointer]
+        - button "45" [ref=f5e177] [cursor=pointer]
+        - button "46" [ref=f5e179] [cursor=pointer]
+        - button "47" [ref=f5e181] [cursor=pointer]
+        - button "48" [ref=f5e183] [cursor=pointer]
+        - button "49" [ref=f5e185] [cursor=pointer]
+        - button "50" [ref=f5e187] [cursor=pointer]
+        - button "51" [ref=f5e189] [cursor=pointer]
+        - button "52" [ref=f5e191] [cursor=pointer]
+        - button "53" [ref=f5e193] [cursor=pointer]
+        - button "54" [ref=f5e195] [cursor=pointer]
+        - button "55" [ref=f5e197] [cursor=pointer]
+        - button "56" [ref=f5e199] [cursor=pointer]
+        - button "57" [ref=f5e201] [cursor=pointer]
+        - button "58" [ref=f5e203] [cursor=pointer]
+        - button "59" [ref=f5e205] [cursor=pointer]
+        - button "60" [ref=f5e207] [cursor=pointer]
+        - button "61" [ref=f5e209] [cursor=pointer]
+        - button "62" [ref=f5e211] [cursor=pointer]
+        - button "63" [ref=f5e213] [cursor=pointer]
+        - button "64" [ref=f5e215] [cursor=pointer]
+        - button "65" [ref=f5e217] [cursor=pointer]
+        - button "66" [ref=f5e219] [cursor=pointer]
+        - button "67" [ref=f5e221] [cursor=pointer]
+        - button "68" [ref=f5e223] [cursor=pointer]
+        - button "69" [ref=f5e225] [cursor=pointer]
+        - button "70" [ref=f5e227] [cursor=pointer]
+        - button "71" [ref=f5e229] [cursor=pointer]
+        - button "72" [ref=f5e231] [cursor=pointer]
+        - button "73" [ref=f5e233] [cursor=pointer]
+        - button "74" [ref=f5e235] [cursor=pointer]
+        - button "75" [ref=f5e237] [cursor=pointer]
+        - button "76" [ref=f5e239] [cursor=pointer]
+        - button "77" [ref=f5e241] [cursor=pointer]
+        - button "78" [ref=f5e243] [cursor=pointer]
+        - button "79" [ref=f5e245] [cursor=pointer]
+        - button "80" [ref=f5e247] [cursor=pointer]
+        - button "81" [ref=f5e249] [cursor=pointer]
+        - button "82" [ref=f5e251] [cursor=pointer]
+        - button "83" [ref=f5e253] [cursor=pointer]
+        - button "84" [ref=f5e255] [cursor=pointer]
+        - button "85" [ref=f5e257] [cursor=pointer]
+        - button "86" [ref=f5e259] [cursor=pointer]
+        - button "87" [ref=f5e261] [cursor=pointer]
+        - button "88" [ref=f5e263] [cursor=pointer]
+        - button "89" [ref=f5e265] [cursor=pointer]
+        - button "90" [ref=f5e267] [cursor=pointer]
+        - button "91" [ref=f5e269] [cursor=pointer]
+        - button "92" [ref=f5e271] [cursor=pointer]
+        - button "93" [ref=f5e273] [cursor=pointer]
+        - button "94" [ref=f5e275] [cursor=pointer]
+        - button "95" [ref=f5e277] [cursor=pointer]
+        - button "96" [ref=f5e279] [cursor=pointer]
+        - button "97" [ref=f5e281] [cursor=pointer]
+        - button "98" [ref=f5e283] [cursor=pointer]
+        - button "99" [ref=f5e285] [cursor=pointer]
+        - button "100" [ref=f5e287] [cursor=pointer]
+        - button "101" [ref=f5e289] [cursor=pointer]
+        - button "102" [ref=f5e291] [cursor=pointer]
+        - button "103" [ref=f5e293] [cursor=pointer]
+        - button "104" [ref=f5e295] [cursor=pointer]
+        - button "105" [ref=f5e297] [cursor=pointer]
+        - button "106" [ref=f5e299] [cursor=pointer]
+        - button "107" [ref=f5e301] [cursor=pointer]
+        - button "108" [ref=f5e303] [cursor=pointer]
+        - button "109" [ref=f5e305] [cursor=pointer]
+        - button "110" [ref=f5e307] [cursor=pointer]

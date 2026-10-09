@@ -1,0 +1,110 @@
+- generic [active] [ref=f1e1]:
+  - button "Open Next.js Dev Tools" [ref=f1e34] [cursor=pointer]
+  - alert [ref=f1e28]
+  - generic [ref=f1e38]:
+    - complementary [ref=f1e39]:
+      - generic [ref=f1e40]:
+        - generic [ref=f1e41]:
+          - generic [ref=f1e42]:
+            - link "Simulasi CPNS Portal Peserta CAT" [ref=f1e43] [cursor=pointer]:
+              - /url: /dashboard
+              - generic [ref=f1e48]:
+                - generic [ref=f1e49]: Simulasi CPNS
+                - generic [ref=f1e50]: Portal Peserta CAT
+            - button "Ciutkan menu" [ref=f1e51] [cursor=pointer]
+          - navigation [ref=f1e54]:
+            - link "Dashboard" [ref=f1e55] [cursor=pointer]:
+              - /url: /dashboard
+            - link "Ujian SKD" [ref=f1e62] [cursor=pointer]:
+              - /url: /dashboard/ujian
+            - link "Riwayat Ujian" [ref=f1e67] [cursor=pointer]:
+              - /url: /dashboard/riwayat
+            - link "Materi Belajar" [ref=f1e73] [cursor=pointer]:
+              - /url: /dashboard/materi
+            - link "Profil Peserta" [ref=f1e77] [cursor=pointer]:
+              - /url: /dashboard/profil
+        - generic [ref=f1e83]:
+          - generic [ref=f1e84]:
+            - generic [ref=f1e85]: B
+            - generic [ref=f1e86]:
+              - generic [ref=f1e87]: Budi Santoso
+              - generic [ref=f1e88]: peserta@simulasicpns.id
+          - button "Keluar dari Akun" [ref=f1e90] [cursor=pointer]
+    - main [ref=f1e95]:
+      - generic [ref=f1e96]:
+        - generic [ref=f1e97]:
+          - generic [ref=f1e98]:
+            - heading "Ringkasan Performa Latihan" [level=1] [ref=f1e99]
+            - paragraph [ref=f1e100]: Pantau perkembangan nilai SKD Anda berdasarkan data simulasi riil
+          - link [ref=f1e102] [cursor=pointer]:
+            - /url: /dashboard/ujian
+            - button "Mulai Ujian Baru" [ref=f1e103]
+        - generic [ref=f1e106]:
+          - generic [ref=f1e109]:
+            - paragraph [ref=f1e110]: Ujian Diselesaikan
+            - paragraph [ref=f1e111]: 1 Sesi
+          - generic [ref=f1e118]:
+            - paragraph [ref=f1e119]: Skor Tertinggi
+            - paragraph [ref=f1e120]: 15 / 550
+          - generic [ref=f1e127]:
+            - paragraph [ref=f1e128]: Skor Terakhir
+            - generic [ref=f1e129]:
+              - generic [ref=f1e130]: "15"
+              - generic [ref=f1e131]: Belum Lulus
+          - generic [ref=f1e138]:
+            - paragraph [ref=f1e139]: Rata-rata Skor
+            - paragraph [ref=f1e140]: 15 Poin
+        - generic [ref=f1e145]:
+          - generic [ref=f1e146]:
+            - generic [ref=f1e147]:
+              - heading "Tren Capaian Skor SKD" [level=3] [ref=f1e148]
+              - paragraph [ref=f1e149]: Perkembangan nilai per kategori (TWK, TIU, TKP) terhadap batas passing grade resmi
+            - generic [ref=f1e150]:
+              - generic [ref=f1e151]: TWK (PG 65)
+              - generic [ref=f1e153]: TIU (PG 80)
+              - generic [ref=f1e155]: TKP (PG 166)
+          - generic [ref=f1e160]:
+            - img [ref=f1e161]:
+              - generic [ref=f1e164]: Sesi 1
+              - generic [ref=f1e169]:
+                - generic [ref=f1e170]: "0"
+                - generic [ref=f1e172]: "60"
+                - generic [ref=f1e174]: "120"
+                - generic [ref=f1e176]: "225"
+            - list [ref=f1e188]:
+              - listitem [ref=f1e189]: TWK
+              - listitem [ref=f1e192]: TIU
+              - listitem [ref=f1e195]: TKP
+        - generic [ref=f1e198]:
+          - generic [ref=f1e199]:
+            - generic [ref=f1e200]:
+              - heading "Riwayat Ujian Terkini" [level=3] [ref=f1e201]
+              - paragraph [ref=f1e202]: Sesi simulasi yang telah Anda selesaikan baru-baru ini
+            - link [ref=f1e203] [cursor=pointer]:
+              - /url: /dashboard/riwayat
+              - button "Lihat Semua" [ref=f1e204]
+          - table [ref=f1e209]:
+            - rowgroup [ref=f1e210]:
+              - row [ref=f1e211]:
+                - columnheader "Paket Ujian" [ref=f1e212]
+                - columnheader "Tanggal" [ref=f1e213]
+                - columnheader "TWK" [ref=f1e214]
+                - columnheader "TIU" [ref=f1e215]
+                - columnheader "TKP" [ref=f1e216]
+                - columnheader "Total Skor" [ref=f1e217]
+                - columnheader "Status" [ref=f1e218]
+                - columnheader "Aksi" [ref=f1e219]
+            - rowgroup [ref=f1e220]:
+              - row [ref=f1e221]:
+                - cell "Simulasi CAT SKD CPNS 2026 — Paket Latihan 01" [ref=f1e222]
+                - cell "9 Okt 2026, 14.09" [ref=f1e223]
+                - cell "5" [ref=f1e224]
+                - cell "5" [ref=f1e225]
+                - cell "5" [ref=f1e226]
+                - cell "15" [ref=f1e227]
+                - cell "TIDAK LULUS" [ref=f1e228]
+                - cell [ref=f1e230]:
+                  - link [ref=f1e231] [cursor=pointer]:
+                    - /url: /dashboard/hasil/cmv0mgvc60003vu5cv39w5zny
+                    - button "Pembahasan" [ref=f1e232]
+  - generic [aria-hidden] [ref=f1e236]: "0"

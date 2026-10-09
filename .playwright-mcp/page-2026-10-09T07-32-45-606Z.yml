@@ -1,0 +1,869 @@
+- generic [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - complementary [ref=f2e3]:
+      - generic [ref=f2e1806]:
+        - generic [ref=f2e1807]:
+          - generic [ref=f2e1808]:
+            - link "Simulasi CPNS Portal Peserta CAT" [ref=f2e1809] [cursor=pointer]:
+              - /url: /dashboard
+              - generic [ref=f2e1814]:
+                - generic [ref=f2e1815]: Simulasi CPNS
+                - generic [ref=f2e1816]: Portal Peserta CAT
+            - button "Ciutkan menu" [ref=f2e1817] [cursor=pointer]
+          - navigation [ref=f2e1820]:
+            - link "Dashboard" [ref=f2e1821] [cursor=pointer]:
+              - /url: /dashboard
+            - link "Ujian SKD" [ref=f2e1828] [cursor=pointer]:
+              - /url: /dashboard/ujian
+            - link "Riwayat Ujian" [ref=f2e1833] [cursor=pointer]:
+              - /url: /dashboard/riwayat
+            - link "Materi Belajar" [ref=f2e1839] [cursor=pointer]:
+              - /url: /dashboard/materi
+            - link "Profil Peserta" [ref=f2e1843] [cursor=pointer]:
+              - /url: /dashboard/profil
+        - generic [ref=f2e1849]:
+          - generic [ref=f2e1850]:
+            - generic [ref=f2e1851]: B
+            - generic [ref=f2e1852]:
+              - generic [ref=f2e1853]: Budi Santoso
+              - generic [ref=f2e1854]: peserta@simulasicpns.id
+          - button "Keluar dari Akun" [ref=f2e1856] [cursor=pointer]
+    - main [ref=f2e59]:
+      - generic [ref=f2e60]:
+        - generic [ref=f2e61]:
+          - generic [ref=f2e62]:
+            - link [ref=f2e63] [cursor=pointer]:
+              - /url: /dashboard
+              - button "Kembali ke Dashboard" [ref=f2e64]
+            - heading "Hasil Evaluasi Ujian SKD" [level=1] [ref=f2e67]
+            - paragraph [ref=f2e68]: Simulasi CAT SKD CPNS 2026 — Paket Latihan 01 • Diselesaikan pada 9 Oktober 2026 pukul 14.09 WIB
+          - link [ref=f2e70] [cursor=pointer]:
+            - /url: /dashboard/ujian/cmv0luht60002vumwxwucy5bn
+            - button "Ujian Ulang" [ref=f2e71]
+        - generic [ref=f2e76]:
+          - generic [ref=f2e83]:
+            - generic [ref=f2e84]:
+              - generic [ref=f2e85]: BELUM MEMENUHI AMBANG BATAS SKD
+              - generic [ref=f2e86]: TIDAK LULUS
+            - paragraph [ref=f2e87]: Salah satu atau lebih komponen nilai belum mencapai ambang batas minimal yang ditentukan oleh Keputusan MenPAN-RB. Pelajari pembahasan pada butir-butir yang belum optimal.
+          - generic [ref=f2e88]:
+            - generic [ref=f2e89]: Skor Kumulatif
+            - generic [ref=f2e90]:
+              - text: "15"
+              - generic [ref=f2e91]: dari maksimal 550 poin
+        - generic [ref=f2e92]:
+          - generic [ref=f2e93]:
+            - 'heading "Tes Wawasan Kebangsaan PG: 65" [level=3] [ref=f2e95]':
+              - generic [ref=f2e96]: Tes Wawasan Kebangsaan
+              - generic [ref=f2e97]: "PG: 65"
+            - generic [ref=f2e99]:
+              - generic [ref=f2e100]: 5 / 150
+              - generic [ref=f2e101]: Di Bawah PG
+          - generic [ref=f2e104]:
+            - 'heading "Tes Inteligensia Umum PG: 80" [level=3] [ref=f2e106]':
+              - generic [ref=f2e107]: Tes Inteligensia Umum
+              - generic [ref=f2e108]: "PG: 80"
+            - generic [ref=f2e110]:
+              - generic [ref=f2e111]: 5 / 175
+              - generic [ref=f2e112]: Di Bawah PG
+          - generic [ref=f2e115]:
+            - 'heading "Tes Karakteristik Pribadi PG: 166" [level=3] [ref=f2e117]':
+              - generic [ref=f2e118]: Tes Karakteristik Pribadi
+              - generic [ref=f2e119]: "PG: 166"
+            - generic [ref=f2e121]:
+              - generic [ref=f2e122]: 5 / 225
+              - generic [ref=f2e123]: Di Bawah PG
+        - generic [ref=f2e126]:
+          - generic [ref=f2e127]:
+            - generic [ref=f2e128]:
+              - heading "Peninjauan & Pembahasan Butir Soal" [level=2] [ref=f2e129]
+              - paragraph [ref=f2e132]: Seluruh kartu berstatus tertutup secara default. Klik kartu untuk melihat pembahasan mendalam.
+            - generic [ref=f2e133]:
+              - button "Buka Semua" [ref=f2e134] [cursor=pointer]
+              - button "Tutup Semua" [active] [ref=f2e137] [cursor=pointer]
+          - generic [ref=f2e140]:
+            - generic [ref=f2e141]:
+              - generic [ref=f2e142]: "Status:"
+              - button "Semua" [ref=f2e145] [cursor=pointer]
+              - button "Benar (3)" [ref=f2e146] [cursor=pointer]
+              - button "Salah (0)" [ref=f2e147] [cursor=pointer]
+              - button "Kosong (107)" [ref=f2e148] [cursor=pointer]
+            - generic [ref=f2e149]:
+              - generic [ref=f2e150]: "Rumpun:"
+              - button "Semua" [ref=f2e151] [cursor=pointer]
+              - button "TWK" [ref=f2e152] [cursor=pointer]
+              - button "TIU" [ref=f2e153] [cursor=pointer]
+              - button "TKP" [ref=f2e154] [cursor=pointer]
+          - generic [ref=f2e155]:
+            - 'button "Soal No. 1 TWK • Pancasila: Pengamalan Sila Pertama Benar (+5)" [ref=f2e157] [cursor=pointer]':
+              - generic [ref=f2e158]:
+                - generic [ref=f2e159]: Soal No. 1
+                - generic [ref=f2e160]: TWK
+                - generic [ref=f2e161]: •
+                - generic [ref=f2e162]: "Pancasila: Pengamalan Sila Pertama"
+              - generic [ref=f2e163]: Benar (+5)
+            - 'button "Soal No. 2 TWK • Pancasila: Pengamalan Sila Kedua Kosong (0 Poin)" [ref=f2e172] [cursor=pointer]':
+              - generic [ref=f2e173]:
+                - generic [ref=f2e174]: Soal No. 2
+                - generic [ref=f2e175]: TWK
+                - generic [ref=f2e176]: •
+                - generic [ref=f2e177]: "Pancasila: Pengamalan Sila Kedua"
+              - generic [ref=f2e178]: Kosong (0 Poin)
+            - 'button "Soal No. 3 TWK • Pancasila: Pengamalan Sila Ketiga Kosong (0 Poin)" [ref=f2e187] [cursor=pointer]':
+              - generic [ref=f2e188]:
+                - generic [ref=f2e189]: Soal No. 3
+                - generic [ref=f2e190]: TWK
+                - generic [ref=f2e191]: •
+                - generic [ref=f2e192]: "Pancasila: Pengamalan Sila Ketiga"
+              - generic [ref=f2e193]: Kosong (0 Poin)
+            - 'button "Soal No. 4 TWK • Pancasila: Pengamalan Sila Keempat Kosong (0 Poin)" [ref=f2e202] [cursor=pointer]':
+              - generic [ref=f2e203]:
+                - generic [ref=f2e204]: Soal No. 4
+                - generic [ref=f2e205]: TWK
+                - generic [ref=f2e206]: •
+                - generic [ref=f2e207]: "Pancasila: Pengamalan Sila Keempat"
+              - generic [ref=f2e208]: Kosong (0 Poin)
+            - 'button "Soal No. 5 TWK • Pancasila: Pengamalan Sila Kelima Kosong (0 Poin)" [ref=f2e217] [cursor=pointer]':
+              - generic [ref=f2e218]:
+                - generic [ref=f2e219]: Soal No. 5
+                - generic [ref=f2e220]: TWK
+                - generic [ref=f2e221]: •
+                - generic [ref=f2e222]: "Pancasila: Pengamalan Sila Kelima"
+              - generic [ref=f2e223]: Kosong (0 Poin)
+            - 'button "Soal No. 6 TWK • UUD NRI 1945: Bentuk & Kedaulatan Negara Kosong (0 Poin)" [ref=f2e232] [cursor=pointer]':
+              - generic [ref=f2e233]:
+                - generic [ref=f2e234]: Soal No. 6
+                - generic [ref=f2e235]: TWK
+                - generic [ref=f2e236]: •
+                - generic [ref=f2e237]: "UUD NRI 1945: Bentuk & Kedaulatan Negara"
+              - generic [ref=f2e238]: Kosong (0 Poin)
+            - 'button "Soal No. 7 TWK • UUD NRI 1945: Lembaga Negara & Mahkamah Konstitusi Kosong (0 Poin)" [ref=f2e247] [cursor=pointer]':
+              - generic [ref=f2e248]:
+                - generic [ref=f2e249]: Soal No. 7
+                - generic [ref=f2e250]: TWK
+                - generic [ref=f2e251]: •
+                - generic [ref=f2e252]: "UUD NRI 1945: Lembaga Negara & Mahkamah Konstitusi"
+              - generic [ref=f2e253]: Kosong (0 Poin)
+            - 'button "Soal No. 8 TWK • UUD NRI 1945: Hak Asasi Manusia & Pembatasannya Kosong (0 Poin)" [ref=f2e262] [cursor=pointer]':
+              - generic [ref=f2e263]:
+                - generic [ref=f2e264]: Soal No. 8
+                - generic [ref=f2e265]: TWK
+                - generic [ref=f2e266]: •
+                - generic [ref=f2e267]: "UUD NRI 1945: Hak Asasi Manusia & Pembatasannya"
+              - generic [ref=f2e268]: Kosong (0 Poin)
+            - 'button "Soal No. 9 TWK • UUD NRI 1945: Perekonomian & Kesejahteraan Sosial Kosong (0 Poin)" [ref=f2e277] [cursor=pointer]':
+              - generic [ref=f2e278]:
+                - generic [ref=f2e279]: Soal No. 9
+                - generic [ref=f2e280]: TWK
+                - generic [ref=f2e281]: •
+                - generic [ref=f2e282]: "UUD NRI 1945: Perekonomian & Kesejahteraan Sosial"
+              - generic [ref=f2e283]: Kosong (0 Poin)
+            - 'button "Soal No. 10 TWK • UUD NRI 1945: Sejarah Amandemen Konstitusi Kosong (0 Poin)" [ref=f2e292] [cursor=pointer]':
+              - generic [ref=f2e293]:
+                - generic [ref=f2e294]: Soal No. 10
+                - generic [ref=f2e295]: TWK
+                - generic [ref=f2e296]: •
+                - generic [ref=f2e297]: "UUD NRI 1945: Sejarah Amandemen Konstitusi"
+              - generic [ref=f2e298]: Kosong (0 Poin)
+            - 'button "Soal No. 11 TWK • Bhinneka Tunggal Ika: Sejarah & Makna Filosofis Kosong (0 Poin)" [ref=f2e307] [cursor=pointer]':
+              - generic [ref=f2e308]:
+                - generic [ref=f2e309]: Soal No. 11
+                - generic [ref=f2e310]: TWK
+                - generic [ref=f2e311]: •
+                - generic [ref=f2e312]: "Bhinneka Tunggal Ika: Sejarah & Makna Filosofis"
+              - generic [ref=f2e313]: Kosong (0 Poin)
+            - 'button "Soal No. 12 TWK • Bhinneka Tunggal Ika: Ancaman Etnosentrisme Kosong (0 Poin)" [ref=f2e322] [cursor=pointer]':
+              - generic [ref=f2e323]:
+                - generic [ref=f2e324]: Soal No. 12
+                - generic [ref=f2e325]: TWK
+                - generic [ref=f2e326]: •
+                - generic [ref=f2e327]: "Bhinneka Tunggal Ika: Ancaman Etnosentrisme"
+              - generic [ref=f2e328]: Kosong (0 Poin)
+            - 'button "Soal No. 13 TWK • Bhinneka Tunggal Ika: Resolusi Konflik Horizontal Kosong (0 Poin)" [ref=f2e337] [cursor=pointer]':
+              - generic [ref=f2e338]:
+                - generic [ref=f2e339]: Soal No. 13
+                - generic [ref=f2e340]: TWK
+                - generic [ref=f2e341]: •
+                - generic [ref=f2e342]: "Bhinneka Tunggal Ika: Resolusi Konflik Horizontal"
+              - generic [ref=f2e343]: Kosong (0 Poin)
+            - 'button "Soal No. 14 TWK • NKRI: Deklarasi Djuanda & Kedaulatan Maritim Kosong (0 Poin)" [ref=f2e352] [cursor=pointer]':
+              - generic [ref=f2e353]:
+                - generic [ref=f2e354]: Soal No. 14
+                - generic [ref=f2e355]: TWK
+                - generic [ref=f2e356]: •
+                - generic [ref=f2e357]: "NKRI: Deklarasi Djuanda & Kedaulatan Maritim"
+              - generic [ref=f2e358]: Kosong (0 Poin)
+            - 'button "Soal No. 15 TWK • NKRI: Otonomi Daerah & Pemerintahan Kosong (0 Poin)" [ref=f2e367] [cursor=pointer]':
+              - generic [ref=f2e368]:
+                - generic [ref=f2e369]: Soal No. 15
+                - generic [ref=f2e370]: TWK
+                - generic [ref=f2e371]: •
+                - generic [ref=f2e372]: "NKRI: Otonomi Daerah & Pemerintahan"
+              - generic [ref=f2e373]: Kosong (0 Poin)
+            - 'button "Soal No. 16 TWK • NKRI: Wawasan Nusantara Kosong (0 Poin)" [ref=f2e382] [cursor=pointer]':
+              - generic [ref=f2e383]:
+                - generic [ref=f2e384]: Soal No. 16
+                - generic [ref=f2e385]: TWK
+                - generic [ref=f2e386]: •
+                - generic [ref=f2e387]: "NKRI: Wawasan Nusantara"
+              - generic [ref=f2e388]: Kosong (0 Poin)
+            - 'button "Soal No. 17 TWK • Nasionalisme: Cinta Produk Dalam Negeri Kosong (0 Poin)" [ref=f2e397] [cursor=pointer]':
+              - generic [ref=f2e398]:
+                - generic [ref=f2e399]: Soal No. 17
+                - generic [ref=f2e400]: TWK
+                - generic [ref=f2e401]: •
+                - generic [ref=f2e402]: "Nasionalisme: Cinta Produk Dalam Negeri"
+              - generic [ref=f2e403]: Kosong (0 Poin)
+            - 'button "Soal No. 18 TWK • Nasionalisme: Chauvinisme vs Nasionalisme Positif Kosong (0 Poin)" [ref=f2e412] [cursor=pointer]':
+              - generic [ref=f2e413]:
+                - generic [ref=f2e414]: Soal No. 18
+                - generic [ref=f2e415]: TWK
+                - generic [ref=f2e416]: •
+                - generic [ref=f2e417]: "Nasionalisme: Chauvinisme vs Nasionalisme Positif"
+              - generic [ref=f2e418]: Kosong (0 Poin)
+            - 'button "Soal No. 19 TWK • Bela Negara: Landasan Konstitusional Kosong (0 Poin)" [ref=f2e427] [cursor=pointer]':
+              - generic [ref=f2e428]:
+                - generic [ref=f2e429]: Soal No. 19
+                - generic [ref=f2e430]: TWK
+                - generic [ref=f2e431]: •
+                - generic [ref=f2e432]: "Bela Negara: Landasan Konstitusional"
+              - generic [ref=f2e433]: Kosong (0 Poin)
+            - 'button "Soal No. 20 TWK • Bela Negara: 5 Nilai Dasar Bela Negara Kosong (0 Poin)" [ref=f2e442] [cursor=pointer]':
+              - generic [ref=f2e443]:
+                - generic [ref=f2e444]: Soal No. 20
+                - generic [ref=f2e445]: TWK
+                - generic [ref=f2e446]: •
+                - generic [ref=f2e447]: "Bela Negara: 5 Nilai Dasar Bela Negara"
+              - generic [ref=f2e448]: Kosong (0 Poin)
+            - 'button "Soal No. 21 TWK • Bela Negara: Sistem Pertahanan Sishankamrata Kosong (0 Poin)" [ref=f2e457] [cursor=pointer]':
+              - generic [ref=f2e458]:
+                - generic [ref=f2e459]: Soal No. 21
+                - generic [ref=f2e460]: TWK
+                - generic [ref=f2e461]: •
+                - generic [ref=f2e462]: "Bela Negara: Sistem Pertahanan Sishankamrata"
+              - generic [ref=f2e463]: Kosong (0 Poin)
+            - 'button "Soal No. 22 TWK • Integritas: Nilai-Nilai Antikorupsi KPK Kosong (0 Poin)" [ref=f2e472] [cursor=pointer]':
+              - generic [ref=f2e473]:
+                - generic [ref=f2e474]: Soal No. 22
+                - generic [ref=f2e475]: TWK
+                - generic [ref=f2e476]: •
+                - generic [ref=f2e477]: "Integritas: Nilai-Nilai Antikorupsi KPK"
+              - generic [ref=f2e478]: Kosong (0 Poin)
+            - 'button "Soal No. 23 TWK • Integritas: Gratifikasi vs Suap Kosong (0 Poin)" [ref=f2e487] [cursor=pointer]':
+              - generic [ref=f2e488]:
+                - generic [ref=f2e489]: Soal No. 23
+                - generic [ref=f2e490]: TWK
+                - generic [ref=f2e491]: •
+                - generic [ref=f2e492]: "Integritas: Gratifikasi vs Suap"
+              - generic [ref=f2e493]: Kosong (0 Poin)
+            - 'button "Soal No. 24 TWK • Integritas: Konflik Kepentingan Kosong (0 Poin)" [ref=f2e502] [cursor=pointer]':
+              - generic [ref=f2e503]:
+                - generic [ref=f2e504]: Soal No. 24
+                - generic [ref=f2e505]: TWK
+                - generic [ref=f2e506]: •
+                - generic [ref=f2e507]: "Integritas: Konflik Kepentingan"
+              - generic [ref=f2e508]: Kosong (0 Poin)
+            - 'button "Soal No. 25 TWK • Sejarah Nasional: Sidang BPUPKI & Piagam Jakarta Kosong (0 Poin)" [ref=f2e517] [cursor=pointer]':
+              - generic [ref=f2e518]:
+                - generic [ref=f2e519]: Soal No. 25
+                - generic [ref=f2e520]: TWK
+                - generic [ref=f2e521]: •
+                - generic [ref=f2e522]: "Sejarah Nasional: Sidang BPUPKI & Piagam Jakarta"
+              - generic [ref=f2e523]: Kosong (0 Poin)
+            - 'button "Soal No. 26 TWK • Sejarah Nasional: Dekrit Presiden 5 Juli 1959 Kosong (0 Poin)" [ref=f2e532] [cursor=pointer]':
+              - generic [ref=f2e533]:
+                - generic [ref=f2e534]: Soal No. 26
+                - generic [ref=f2e535]: TWK
+                - generic [ref=f2e536]: •
+                - generic [ref=f2e537]: "Sejarah Nasional: Dekrit Presiden 5 Juli 1959"
+              - generic [ref=f2e538]: Kosong (0 Poin)
+            - 'button "Soal No. 27 TWK • Bahasa Indonesia: Kalimat Efektif Kosong (0 Poin)" [ref=f2e547] [cursor=pointer]':
+              - generic [ref=f2e548]:
+                - generic [ref=f2e549]: Soal No. 27
+                - generic [ref=f2e550]: TWK
+                - generic [ref=f2e551]: •
+                - generic [ref=f2e552]: "Bahasa Indonesia: Kalimat Efektif"
+              - generic [ref=f2e553]: Kosong (0 Poin)
+            - 'button "Soal No. 28 TWK • Bahasa Indonesia: Ejaan EYD V (Penulisan Huruf Kapital) Kosong (0 Poin)" [ref=f2e562] [cursor=pointer]':
+              - generic [ref=f2e563]:
+                - generic [ref=f2e564]: Soal No. 28
+                - generic [ref=f2e565]: TWK
+                - generic [ref=f2e566]: •
+                - generic [ref=f2e567]: "Bahasa Indonesia: Ejaan EYD V (Penulisan Huruf Kapital)"
+              - generic [ref=f2e568]: Kosong (0 Poin)
+            - 'button "Soal No. 29 TWK • Bahasa Indonesia: Kata Baku & Serapan Kosong (0 Poin)" [ref=f2e577] [cursor=pointer]':
+              - generic [ref=f2e578]:
+                - generic [ref=f2e579]: Soal No. 29
+                - generic [ref=f2e580]: TWK
+                - generic [ref=f2e581]: •
+                - generic [ref=f2e582]: "Bahasa Indonesia: Kata Baku & Serapan"
+              - generic [ref=f2e583]: Kosong (0 Poin)
+            - 'button "Soal No. 30 TWK • Bahasa Indonesia: Ide Pokok Paragraf Kosong (0 Poin)" [ref=f2e592] [cursor=pointer]':
+              - generic [ref=f2e593]:
+                - generic [ref=f2e594]: Soal No. 30
+                - generic [ref=f2e595]: TWK
+                - generic [ref=f2e596]: •
+                - generic [ref=f2e597]: "Bahasa Indonesia: Ide Pokok Paragraf"
+              - generic [ref=f2e598]: Kosong (0 Poin)
+            - 'button "Soal No. 31 TIU • Kemampuan Verbal: Analogi Kata Kosong (0 Poin)" [ref=f2e607] [cursor=pointer]':
+              - generic [ref=f2e608]:
+                - generic [ref=f2e609]: Soal No. 31
+                - generic [ref=f2e610]: TIU
+                - generic [ref=f2e611]: •
+                - generic [ref=f2e612]: "Kemampuan Verbal: Analogi Kata"
+              - generic [ref=f2e613]: Kosong (0 Poin)
+            - 'button "Soal No. 32 TIU • Kemampuan Verbal: Analogi Kata Kosong (0 Poin)" [ref=f2e622] [cursor=pointer]':
+              - generic [ref=f2e623]:
+                - generic [ref=f2e624]: Soal No. 32
+                - generic [ref=f2e625]: TIU
+                - generic [ref=f2e626]: •
+                - generic [ref=f2e627]: "Kemampuan Verbal: Analogi Kata"
+              - generic [ref=f2e628]: Kosong (0 Poin)
+            - 'button "Soal No. 33 TIU • Kemampuan Verbal: Analogi Kata Kosong (0 Poin)" [ref=f2e637] [cursor=pointer]':
+              - generic [ref=f2e638]:
+                - generic [ref=f2e639]: Soal No. 33
+                - generic [ref=f2e640]: TIU
+                - generic [ref=f2e641]: •
+                - generic [ref=f2e642]: "Kemampuan Verbal: Analogi Kata"
+              - generic [ref=f2e643]: Kosong (0 Poin)
+            - 'button "Soal No. 34 TIU • Kemampuan Verbal: Analogi Kata Kosong (0 Poin)" [ref=f2e652] [cursor=pointer]':
+              - generic [ref=f2e653]:
+                - generic [ref=f2e654]: Soal No. 34
+                - generic [ref=f2e655]: TIU
+                - generic [ref=f2e656]: •
+                - generic [ref=f2e657]: "Kemampuan Verbal: Analogi Kata"
+              - generic [ref=f2e658]: Kosong (0 Poin)
+            - 'button "Soal No. 35 TIU • Kemampuan Verbal: Analogi Kata Kosong (0 Poin)" [ref=f2e667] [cursor=pointer]':
+              - generic [ref=f2e668]:
+                - generic [ref=f2e669]: Soal No. 35
+                - generic [ref=f2e670]: TIU
+                - generic [ref=f2e671]: •
+                - generic [ref=f2e672]: "Kemampuan Verbal: Analogi Kata"
+              - generic [ref=f2e673]: Kosong (0 Poin)
+            - 'button "Soal No. 36 TIU • Kemampuan Verbal: Silogisme Logis Kosong (0 Poin)" [ref=f2e682] [cursor=pointer]':
+              - generic [ref=f2e683]:
+                - generic [ref=f2e684]: Soal No. 36
+                - generic [ref=f2e685]: TIU
+                - generic [ref=f2e686]: •
+                - generic [ref=f2e687]: "Kemampuan Verbal: Silogisme Logis"
+              - generic [ref=f2e688]: Kosong (0 Poin)
+            - 'button "Soal No. 37 TIU • Kemampuan Verbal: Silogisme Logis Kosong (0 Poin)" [ref=f2e697] [cursor=pointer]':
+              - generic [ref=f2e698]:
+                - generic [ref=f2e699]: Soal No. 37
+                - generic [ref=f2e700]: TIU
+                - generic [ref=f2e701]: •
+                - generic [ref=f2e702]: "Kemampuan Verbal: Silogisme Logis"
+              - generic [ref=f2e703]: Kosong (0 Poin)
+            - 'button "Soal No. 38 TIU • Kemampuan Verbal: Silogisme Logis Kosong (0 Poin)" [ref=f2e712] [cursor=pointer]':
+              - generic [ref=f2e713]:
+                - generic [ref=f2e714]: Soal No. 38
+                - generic [ref=f2e715]: TIU
+                - generic [ref=f2e716]: •
+                - generic [ref=f2e717]: "Kemampuan Verbal: Silogisme Logis"
+              - generic [ref=f2e718]: Kosong (0 Poin)
+            - 'button "Soal No. 39 TIU • Kemampuan Verbal: Silogisme Logis Kosong (0 Poin)" [ref=f2e727] [cursor=pointer]':
+              - generic [ref=f2e728]:
+                - generic [ref=f2e729]: Soal No. 39
+                - generic [ref=f2e730]: TIU
+                - generic [ref=f2e731]: •
+                - generic [ref=f2e732]: "Kemampuan Verbal: Silogisme Logis"
+              - generic [ref=f2e733]: Kosong (0 Poin)
+            - 'button "Soal No. 40 TIU • Kemampuan Verbal: Silogisme Logis Kosong (0 Poin)" [ref=f2e742] [cursor=pointer]':
+              - generic [ref=f2e743]:
+                - generic [ref=f2e744]: Soal No. 40
+                - generic [ref=f2e745]: TIU
+                - generic [ref=f2e746]: •
+                - generic [ref=f2e747]: "Kemampuan Verbal: Silogisme Logis"
+              - generic [ref=f2e748]: Kosong (0 Poin)
+            - 'button "Soal No. 41 TIU • Kemampuan Numerik: Berhitung Cepat Kosong (0 Poin)" [ref=f2e757] [cursor=pointer]':
+              - generic [ref=f2e758]:
+                - generic [ref=f2e759]: Soal No. 41
+                - generic [ref=f2e760]: TIU
+                - generic [ref=f2e761]: •
+                - generic [ref=f2e762]: "Kemampuan Numerik: Berhitung Cepat"
+              - generic [ref=f2e763]: Kosong (0 Poin)
+            - 'button "Soal No. 42 TIU • Kemampuan Numerik: Aljabar Kosong (0 Poin)" [ref=f2e772] [cursor=pointer]':
+              - generic [ref=f2e773]:
+                - generic [ref=f2e774]: Soal No. 42
+                - generic [ref=f2e775]: TIU
+                - generic [ref=f2e776]: •
+                - generic [ref=f2e777]: "Kemampuan Numerik: Aljabar"
+              - generic [ref=f2e778]: Kosong (0 Poin)
+            - 'button "Soal No. 43 TIU • Kemampuan Numerik: Aljabar Kosong (0 Poin)" [ref=f2e787] [cursor=pointer]':
+              - generic [ref=f2e788]:
+                - generic [ref=f2e789]: Soal No. 43
+                - generic [ref=f2e790]: TIU
+                - generic [ref=f2e791]: •
+                - generic [ref=f2e792]: "Kemampuan Numerik: Aljabar"
+              - generic [ref=f2e793]: Kosong (0 Poin)
+            - 'button "Soal No. 44 TIU • Kemampuan Numerik: Berhitung Cepat Kosong (0 Poin)" [ref=f2e802] [cursor=pointer]':
+              - generic [ref=f2e803]:
+                - generic [ref=f2e804]: Soal No. 44
+                - generic [ref=f2e805]: TIU
+                - generic [ref=f2e806]: •
+                - generic [ref=f2e807]: "Kemampuan Numerik: Berhitung Cepat"
+              - generic [ref=f2e808]: Kosong (0 Poin)
+            - 'button "Soal No. 45 TIU • Kemampuan Numerik: Berhitung Cepat Kosong (0 Poin)" [ref=f2e817] [cursor=pointer]':
+              - generic [ref=f2e818]:
+                - generic [ref=f2e819]: Soal No. 45
+                - generic [ref=f2e820]: TIU
+                - generic [ref=f2e821]: •
+                - generic [ref=f2e822]: "Kemampuan Numerik: Berhitung Cepat"
+              - generic [ref=f2e823]: Kosong (0 Poin)
+            - 'button "Soal No. 46 TIU • Kemampuan Numerik: Deret Bilangan Kosong (0 Poin)" [ref=f2e832] [cursor=pointer]':
+              - generic [ref=f2e833]:
+                - generic [ref=f2e834]: Soal No. 46
+                - generic [ref=f2e835]: TIU
+                - generic [ref=f2e836]: •
+                - generic [ref=f2e837]: "Kemampuan Numerik: Deret Bilangan"
+              - generic [ref=f2e838]: Kosong (0 Poin)
+            - 'button "Soal No. 47 TIU • Kemampuan Numerik: Deret Bilangan Kosong (0 Poin)" [ref=f2e847] [cursor=pointer]':
+              - generic [ref=f2e848]:
+                - generic [ref=f2e849]: Soal No. 47
+                - generic [ref=f2e850]: TIU
+                - generic [ref=f2e851]: •
+                - generic [ref=f2e852]: "Kemampuan Numerik: Deret Bilangan"
+              - generic [ref=f2e853]: Kosong (0 Poin)
+            - 'button "Soal No. 48 TIU • Kemampuan Numerik: Deret Bilangan Kosong (0 Poin)" [ref=f2e862] [cursor=pointer]':
+              - generic [ref=f2e863]:
+                - generic [ref=f2e864]: Soal No. 48
+                - generic [ref=f2e865]: TIU
+                - generic [ref=f2e866]: •
+                - generic [ref=f2e867]: "Kemampuan Numerik: Deret Bilangan"
+              - generic [ref=f2e868]: Kosong (0 Poin)
+            - 'button "Soal No. 49 TIU • Kemampuan Numerik: Deret Bilangan Kosong (0 Poin)" [ref=f2e877] [cursor=pointer]':
+              - generic [ref=f2e878]:
+                - generic [ref=f2e879]: Soal No. 49
+                - generic [ref=f2e880]: TIU
+                - generic [ref=f2e881]: •
+                - generic [ref=f2e882]: "Kemampuan Numerik: Deret Bilangan"
+              - generic [ref=f2e883]: Kosong (0 Poin)
+            - 'button "Soal No. 50 TIU • Kemampuan Numerik: Deret Bilangan Kosong (0 Poin)" [ref=f2e892] [cursor=pointer]':
+              - generic [ref=f2e893]:
+                - generic [ref=f2e894]: Soal No. 50
+                - generic [ref=f2e895]: TIU
+                - generic [ref=f2e896]: •
+                - generic [ref=f2e897]: "Kemampuan Numerik: Deret Bilangan"
+              - generic [ref=f2e898]: Kosong (0 Poin)
+            - 'button "Soal No. 51 TIU • Kemampuan Numerik: Perbandingan Berbalik Nilai Kosong (0 Poin)" [ref=f2e907] [cursor=pointer]':
+              - generic [ref=f2e908]:
+                - generic [ref=f2e909]: Soal No. 51
+                - generic [ref=f2e910]: TIU
+                - generic [ref=f2e911]: •
+                - generic [ref=f2e912]: "Kemampuan Numerik: Perbandingan Berbalik Nilai"
+              - generic [ref=f2e913]: Kosong (0 Poin)
+            - 'button "Soal No. 52 TIU • Kemampuan Numerik: Kecepatan dan Jarak Kosong (0 Poin)" [ref=f2e922] [cursor=pointer]':
+              - generic [ref=f2e923]:
+                - generic [ref=f2e924]: Soal No. 52
+                - generic [ref=f2e925]: TIU
+                - generic [ref=f2e926]: •
+                - generic [ref=f2e927]: "Kemampuan Numerik: Kecepatan dan Jarak"
+              - generic [ref=f2e928]: Kosong (0 Poin)
+            - 'button "Soal No. 53 TIU • Kemampuan Numerik: Aritmetika Sosial Kosong (0 Poin)" [ref=f2e937] [cursor=pointer]':
+              - generic [ref=f2e938]:
+                - generic [ref=f2e939]: Soal No. 53
+                - generic [ref=f2e940]: TIU
+                - generic [ref=f2e941]: •
+                - generic [ref=f2e942]: "Kemampuan Numerik: Aritmetika Sosial"
+              - generic [ref=f2e943]: Kosong (0 Poin)
+            - 'button "Soal No. 54 TIU • Kemampuan Numerik: Rata-Rata Gabungan Kosong (0 Poin)" [ref=f2e952] [cursor=pointer]':
+              - generic [ref=f2e953]:
+                - generic [ref=f2e954]: Soal No. 54
+                - generic [ref=f2e955]: TIU
+                - generic [ref=f2e956]: •
+                - generic [ref=f2e957]: "Kemampuan Numerik: Rata-Rata Gabungan"
+              - generic [ref=f2e958]: Kosong (0 Poin)
+            - 'button "Soal No. 55 TIU • Kemampuan Numerik: Aritmetika Sosial Diskon Ganda Kosong (0 Poin)" [ref=f2e967] [cursor=pointer]':
+              - generic [ref=f2e968]:
+                - generic [ref=f2e969]: Soal No. 55
+                - generic [ref=f2e970]: TIU
+                - generic [ref=f2e971]: •
+                - generic [ref=f2e972]: "Kemampuan Numerik: Aritmetika Sosial Diskon Ganda"
+              - generic [ref=f2e973]: Kosong (0 Poin)
+            - 'button "Soal No. 56 TIU • Kemampuan Analitis: Posisi Meja Bundar Kosong (0 Poin)" [ref=f2e982] [cursor=pointer]':
+              - generic [ref=f2e983]:
+                - generic [ref=f2e984]: Soal No. 56
+                - generic [ref=f2e985]: TIU
+                - generic [ref=f2e986]: •
+                - generic [ref=f2e987]: "Kemampuan Analitis: Posisi Meja Bundar"
+              - generic [ref=f2e988]: Kosong (0 Poin)
+            - 'button "Soal No. 57 TIU • Kemampuan Analitis: Urutan Kedatangan Kosong (0 Poin)" [ref=f2e997] [cursor=pointer]':
+              - generic [ref=f2e998]:
+                - generic [ref=f2e999]: Soal No. 57
+                - generic [ref=f2e1000]: TIU
+                - generic [ref=f2e1001]: •
+                - generic [ref=f2e1002]: "Kemampuan Analitis: Urutan Kedatangan"
+              - generic [ref=f2e1003]: Kosong (0 Poin)
+            - 'button "Soal No. 58 TIU • Kemampuan Analitis: Jadwal Shift Kerja Kosong (0 Poin)" [ref=f2e1012] [cursor=pointer]':
+              - generic [ref=f2e1013]:
+                - generic [ref=f2e1014]: Soal No. 58
+                - generic [ref=f2e1015]: TIU
+                - generic [ref=f2e1016]: •
+                - generic [ref=f2e1017]: "Kemampuan Analitis: Jadwal Shift Kerja"
+              - generic [ref=f2e1018]: Kosong (0 Poin)
+            - 'button "Soal No. 59 TIU • Kemampuan Analitis: Peringkat Nilai Kosong (0 Poin)" [ref=f2e1027] [cursor=pointer]':
+              - generic [ref=f2e1028]:
+                - generic [ref=f2e1029]: Soal No. 59
+                - generic [ref=f2e1030]: TIU
+                - generic [ref=f2e1031]: •
+                - generic [ref=f2e1032]: "Kemampuan Analitis: Peringkat Nilai"
+              - generic [ref=f2e1033]: Kosong (0 Poin)
+            - 'button "Soal No. 60 TIU • Kemampuan Analitis: Kombinasi Kelompok Kosong (0 Poin)" [ref=f2e1042] [cursor=pointer]':
+              - generic [ref=f2e1043]:
+                - generic [ref=f2e1044]: Soal No. 60
+                - generic [ref=f2e1045]: TIU
+                - generic [ref=f2e1046]: •
+                - generic [ref=f2e1047]: "Kemampuan Analitis: Kombinasi Kelompok"
+              - generic [ref=f2e1048]: Kosong (0 Poin)
+            - 'button "Soal No. 61 TIU • Kemampuan Figural: Analogi Pola Geometris Kosong (0 Poin)" [ref=f2e1057] [cursor=pointer]':
+              - generic [ref=f2e1058]:
+                - generic [ref=f2e1059]: Soal No. 61
+                - generic [ref=f2e1060]: TIU
+                - generic [ref=f2e1061]: •
+                - generic [ref=f2e1062]: "Kemampuan Figural: Analogi Pola Geometris"
+              - generic [ref=f2e1063]: Kosong (0 Poin)
+            - 'button "Soal No. 62 TIU • Kemampuan Figural: Serial & Rotasi Sudut Kosong (0 Poin)" [ref=f2e1072] [cursor=pointer]':
+              - generic [ref=f2e1073]:
+                - generic [ref=f2e1074]: Soal No. 62
+                - generic [ref=f2e1075]: TIU
+                - generic [ref=f2e1076]: •
+                - generic [ref=f2e1077]: "Kemampuan Figural: Serial & Rotasi Sudut"
+              - generic [ref=f2e1078]: Kosong (0 Poin)
+            - 'button "Soal No. 63 TIU • Kemampuan Figural: Ketidaksamaan Pola (Odd One Out) Kosong (0 Poin)" [ref=f2e1087] [cursor=pointer]':
+              - generic [ref=f2e1088]:
+                - generic [ref=f2e1089]: Soal No. 63
+                - generic [ref=f2e1090]: TIU
+                - generic [ref=f2e1091]: •
+                - generic [ref=f2e1092]: "Kemampuan Figural: Ketidaksamaan Pola (Odd One Out)"
+              - generic [ref=f2e1093]: Kosong (0 Poin)
+            - 'button "Soal No. 64 TIU • Kemampuan Figural: Matriks 9 Kotak (3x3 Grid) Benar (+5)" [ref=f2e1102] [cursor=pointer]':
+              - generic [ref=f2e1103]:
+                - generic [ref=f2e1104]: Soal No. 64
+                - generic [ref=f2e1105]: TIU
+                - generic [ref=f2e1106]: •
+                - generic [ref=f2e1107]: "Kemampuan Figural: Matriks 9 Kotak (3x3 Grid)"
+              - generic [ref=f2e1108]: Benar (+5)
+            - 'button "Soal No. 65 TIU • Kemampuan Figural: Analogi Transformasi Bentuk Kosong (0 Poin)" [ref=f2e1117] [cursor=pointer]':
+              - generic [ref=f2e1118]:
+                - generic [ref=f2e1119]: Soal No. 65
+                - generic [ref=f2e1120]: TIU
+                - generic [ref=f2e1121]: •
+                - generic [ref=f2e1122]: "Kemampuan Figural: Analogi Transformasi Bentuk"
+              - generic [ref=f2e1123]: Kosong (0 Poin)
+            - 'button "Soal No. 66 TKP • Pelayanan Publik: Penanganan Warga Disabilitas & Lansia Kosong (0 Poin)" [ref=f2e1132] [cursor=pointer]':
+              - generic [ref=f2e1133]:
+                - generic [ref=f2e1134]: Soal No. 66
+                - generic [ref=f2e1135]: TKP
+                - generic [ref=f2e1136]: •
+                - generic [ref=f2e1137]: "Pelayanan Publik: Penanganan Warga Disabilitas & Lansia"
+              - generic [ref=f2e1138]: Kosong (0 Poin)
+            - 'button "Soal No. 67 TKP • Pelayanan Publik: Gangguan Server Daring Jam Pelayanan 5 / 5 Poin" [ref=f2e1147] [cursor=pointer]':
+              - generic [ref=f2e1148]:
+                - generic [ref=f2e1149]: Soal No. 67
+                - generic [ref=f2e1150]: TKP
+                - generic [ref=f2e1151]: •
+                - generic [ref=f2e1152]: "Pelayanan Publik: Gangguan Server Daring Jam Pelayanan"
+              - generic [ref=f2e1153]: 5 / 5 Poin
+            - 'button "Soal No. 68 TKP • Pelayanan Publik: Keluhan Emosional Pemohon Kosong (0 Poin)" [ref=f2e1162] [cursor=pointer]':
+              - generic [ref=f2e1163]:
+                - generic [ref=f2e1164]: Soal No. 68
+                - generic [ref=f2e1165]: TKP
+                - generic [ref=f2e1166]: •
+                - generic [ref=f2e1167]: "Pelayanan Publik: Keluhan Emosional Pemohon"
+              - generic [ref=f2e1168]: Kosong (0 Poin)
+            - 'button "Soal No. 69 TKP • Pelayanan Publik: Permintaan Layanan di Luar Jam Operasional Kosong (0 Poin)" [ref=f2e1177] [cursor=pointer]':
+              - generic [ref=f2e1178]:
+                - generic [ref=f2e1179]: Soal No. 69
+                - generic [ref=f2e1180]: TKP
+                - generic [ref=f2e1181]: •
+                - generic [ref=f2e1182]: "Pelayanan Publik: Permintaan Layanan di Luar Jam Operasional"
+              - generic [ref=f2e1183]: Kosong (0 Poin)
+            - 'button "Soal No. 70 TKP • Pelayanan Publik: Kelengkapan Berkas Kurang Satu Dokumen Kosong (0 Poin)" [ref=f2e1192] [cursor=pointer]':
+              - generic [ref=f2e1193]:
+                - generic [ref=f2e1194]: Soal No. 70
+                - generic [ref=f2e1195]: TKP
+                - generic [ref=f2e1196]: •
+                - generic [ref=f2e1197]: "Pelayanan Publik: Kelengkapan Berkas Kurang Satu Dokumen"
+              - generic [ref=f2e1198]: Kosong (0 Poin)
+            - 'button "Soal No. 71 TKP • Pelayanan Publik: Inovasi Aksesibilitas Informasi Kosong (0 Poin)" [ref=f2e1207] [cursor=pointer]':
+              - generic [ref=f2e1208]:
+                - generic [ref=f2e1209]: Soal No. 71
+                - generic [ref=f2e1210]: TKP
+                - generic [ref=f2e1211]: •
+                - generic [ref=f2e1212]: "Pelayanan Publik: Inovasi Aksesibilitas Informasi"
+              - generic [ref=f2e1213]: Kosong (0 Poin)
+            - 'button "Soal No. 72 TKP • Pelayanan Publik: Menghadapi Calo di Sekitar Loket Kosong (0 Poin)" [ref=f2e1222] [cursor=pointer]':
+              - generic [ref=f2e1223]:
+                - generic [ref=f2e1224]: Soal No. 72
+                - generic [ref=f2e1225]: TKP
+                - generic [ref=f2e1226]: •
+                - generic [ref=f2e1227]: "Pelayanan Publik: Menghadapi Calo di Sekitar Loket"
+              - generic [ref=f2e1228]: Kosong (0 Poin)
+            - 'button "Soal No. 73 TKP • Pelayanan Publik: Kepuasan Pelanggan & Survei SKM Kosong (0 Poin)" [ref=f2e1237] [cursor=pointer]':
+              - generic [ref=f2e1238]:
+                - generic [ref=f2e1239]: Soal No. 73
+                - generic [ref=f2e1240]: TKP
+                - generic [ref=f2e1241]: •
+                - generic [ref=f2e1242]: "Pelayanan Publik: Kepuasan Pelanggan & Survei SKM"
+              - generic [ref=f2e1243]: Kosong (0 Poin)
+            - 'button "Soal No. 74 TKP • Jejaring Kerja: Pembagian Tugas Tim yang Tidak Merata Kosong (0 Poin)" [ref=f2e1252] [cursor=pointer]':
+              - generic [ref=f2e1253]:
+                - generic [ref=f2e1254]: Soal No. 74
+                - generic [ref=f2e1255]: TKP
+                - generic [ref=f2e1256]: •
+                - generic [ref=f2e1257]: "Jejaring Kerja: Pembagian Tugas Tim yang Tidak Merata"
+              - generic [ref=f2e1258]: Kosong (0 Poin)
+            - 'button "Soal No. 75 TKP • Jejaring Kerja: Perbedaan Pendapat Konsep Kegiatan Kosong (0 Poin)" [ref=f2e1267] [cursor=pointer]':
+              - generic [ref=f2e1268]:
+                - generic [ref=f2e1269]: Soal No. 75
+                - generic [ref=f2e1270]: TKP
+                - generic [ref=f2e1271]: •
+                - generic [ref=f2e1272]: "Jejaring Kerja: Perbedaan Pendapat Konsep Kegiatan"
+              - generic [ref=f2e1273]: Kosong (0 Poin)
+            - 'button "Soal No. 76 TKP • Jejaring Kerja: Membangun Sinergi dengan Instansi Luar Kosong (0 Poin)" [ref=f2e1282] [cursor=pointer]':
+              - generic [ref=f2e1283]:
+                - generic [ref=f2e1284]: Soal No. 76
+                - generic [ref=f2e1285]: TKP
+                - generic [ref=f2e1286]: •
+                - generic [ref=f2e1287]: "Jejaring Kerja: Membangun Sinergi dengan Instansi Luar"
+              - generic [ref=f2e1288]: Kosong (0 Poin)
+            - 'button "Soal No. 77 TKP • Jejaring Kerja: Rekan Baru Kesulitan Adaptasi Kosong (0 Poin)" [ref=f2e1297] [cursor=pointer]':
+              - generic [ref=f2e1298]:
+                - generic [ref=f2e1299]: Soal No. 77
+                - generic [ref=f2e1300]: TKP
+                - generic [ref=f2e1301]: •
+                - generic [ref=f2e1302]: "Jejaring Kerja: Rekan Baru Kesulitan Adaptasi"
+              - generic [ref=f2e1303]: Kosong (0 Poin)
+            - 'button "Soal No. 78 TKP • Jejaring Kerja: Rekan Mendapat Penghargaan atas Kerjasama Tim Kosong (0 Poin)" [ref=f2e1312] [cursor=pointer]':
+              - generic [ref=f2e1313]:
+                - generic [ref=f2e1314]: Soal No. 78
+                - generic [ref=f2e1315]: TKP
+                - generic [ref=f2e1316]: •
+                - generic [ref=f2e1317]: "Jejaring Kerja: Rekan Mendapat Penghargaan atas Kerjasama Tim"
+              - generic [ref=f2e1318]: Kosong (0 Poin)
+            - 'button "Soal No. 79 TKP • Jejaring Kerja: Komunikasi Asinkron Tim Lapangan Kosong (0 Poin)" [ref=f2e1327] [cursor=pointer]':
+              - generic [ref=f2e1328]:
+                - generic [ref=f2e1329]: Soal No. 79
+                - generic [ref=f2e1330]: TKP
+                - generic [ref=f2e1331]: •
+                - generic [ref=f2e1332]: "Jejaring Kerja: Komunikasi Asinkron Tim Lapangan"
+              - generic [ref=f2e1333]: Kosong (0 Poin)
+            - 'button "Soal No. 80 TKP • Jejaring Kerja: Mengakomodasi Masukan Eksternal Kosong (0 Poin)" [ref=f2e1342] [cursor=pointer]':
+              - generic [ref=f2e1343]:
+                - generic [ref=f2e1344]: Soal No. 80
+                - generic [ref=f2e1345]: TKP
+                - generic [ref=f2e1346]: •
+                - generic [ref=f2e1347]: "Jejaring Kerja: Mengakomodasi Masukan Eksternal"
+              - generic [ref=f2e1348]: Kosong (0 Poin)
+            - 'button "Soal No. 81 TKP • Jejaring Kerja: Pendelegasian Wewenang Saat Bertugas Luar Kosong (0 Poin)" [ref=f2e1357] [cursor=pointer]':
+              - generic [ref=f2e1358]:
+                - generic [ref=f2e1359]: Soal No. 81
+                - generic [ref=f2e1360]: TKP
+                - generic [ref=f2e1361]: •
+                - generic [ref=f2e1362]: "Jejaring Kerja: Pendelegasian Wewenang Saat Bertugas Luar"
+              - generic [ref=f2e1363]: Kosong (0 Poin)
+            - 'button "Soal No. 82 TKP • Sosial Budaya: Ditempatkan di Daerah dengan Adat Baru Kosong (0 Poin)" [ref=f2e1372] [cursor=pointer]':
+              - generic [ref=f2e1373]:
+                - generic [ref=f2e1374]: Soal No. 82
+                - generic [ref=f2e1375]: TKP
+                - generic [ref=f2e1376]: •
+                - generic [ref=f2e1377]: "Sosial Budaya: Ditempatkan di Daerah dengan Adat Baru"
+              - generic [ref=f2e1378]: Kosong (0 Poin)
+            - 'button "Soal No. 83 TKP • Sosial Budaya: Rekan Berbeda Keyakinan Merayakan Hari Besar Kosong (0 Poin)" [ref=f2e1387] [cursor=pointer]':
+              - generic [ref=f2e1388]:
+                - generic [ref=f2e1389]: Soal No. 83
+                - generic [ref=f2e1390]: TKP
+                - generic [ref=f2e1391]: •
+                - generic [ref=f2e1392]: "Sosial Budaya: Rekan Berbeda Keyakinan Merayakan Hari Besar"
+              - generic [ref=f2e1393]: Kosong (0 Poin)
+            - 'button "Soal No. 84 TKP • Sosial Budaya: Tradisi Jamuan Makan Daerah yang Tidak Biasa Kosong (0 Poin)" [ref=f2e1402] [cursor=pointer]':
+              - generic [ref=f2e1403]:
+                - generic [ref=f2e1404]: Soal No. 84
+                - generic [ref=f2e1405]: TKP
+                - generic [ref=f2e1406]: •
+                - generic [ref=f2e1407]: "Sosial Budaya: Tradisi Jamuan Makan Daerah yang Tidak Biasa"
+              - generic [ref=f2e1408]: Kosong (0 Poin)
+            - 'button "Soal No. 85 TKP • Sosial Budaya: Perbedaan Generasi (Senior vs Junior) Kosong (0 Poin)" [ref=f2e1417] [cursor=pointer]':
+              - generic [ref=f2e1418]:
+                - generic [ref=f2e1419]: Soal No. 85
+                - generic [ref=f2e1420]: TKP
+                - generic [ref=f2e1421]: •
+                - generic [ref=f2e1422]: "Sosial Budaya: Perbedaan Generasi (Senior vs Junior)"
+              - generic [ref=f2e1423]: Kosong (0 Poin)
+            - 'button "Soal No. 86 TKP • Sosial Budaya: Menghadapi Diskriminasi di Kalangan Staf Kosong (0 Poin)" [ref=f2e1432] [cursor=pointer]':
+              - generic [ref=f2e1433]:
+                - generic [ref=f2e1434]: Soal No. 86
+                - generic [ref=f2e1435]: TKP
+                - generic [ref=f2e1436]: •
+                - generic [ref=f2e1437]: "Sosial Budaya: Menghadapi Diskriminasi di Kalangan Staf"
+              - generic [ref=f2e1438]: Kosong (0 Poin)
+            - 'button "Soal No. 87 TKP • Sosial Budaya: Kebijakan Jam Kerja Khusus Bulan Ramadhan Kosong (0 Poin)" [ref=f2e1447] [cursor=pointer]':
+              - generic [ref=f2e1448]:
+                - generic [ref=f2e1449]: Soal No. 87
+                - generic [ref=f2e1450]: TKP
+                - generic [ref=f2e1451]: •
+                - generic [ref=f2e1452]: "Sosial Budaya: Kebijakan Jam Kerja Khusus Bulan Ramadhan"
+              - generic [ref=f2e1453]: Kosong (0 Poin)
+            - 'button "Soal No. 88 TKP • Sosial Budaya: Menjaga Netralitas dalam Isu Sosial Politik Kosong (0 Poin)" [ref=f2e1462] [cursor=pointer]':
+              - generic [ref=f2e1463]:
+                - generic [ref=f2e1464]: Soal No. 88
+                - generic [ref=f2e1465]: TKP
+                - generic [ref=f2e1466]: •
+                - generic [ref=f2e1467]: "Sosial Budaya: Menjaga Netralitas dalam Isu Sosial Politik"
+              - generic [ref=f2e1468]: Kosong (0 Poin)
+            - 'button "Soal No. 89 TKP • TIK: Migrasi Arsip Manual ke Sistem Komputasi Awan (Cloud) Kosong (0 Poin)" [ref=f2e1477] [cursor=pointer]':
+              - generic [ref=f2e1478]:
+                - generic [ref=f2e1479]: Soal No. 89
+                - generic [ref=f2e1480]: TKP
+                - generic [ref=f2e1481]: •
+                - generic [ref=f2e1482]: "TIK: Migrasi Arsip Manual ke Sistem Komputasi Awan (Cloud)"
+              - generic [ref=f2e1483]: Kosong (0 Poin)
+            - 'button "Soal No. 90 TKP • TIK: Kebocoran Kredensial Akun Sistem Kepegawaian Kosong (0 Poin)" [ref=f2e1492] [cursor=pointer]':
+              - generic [ref=f2e1493]:
+                - generic [ref=f2e1494]: Soal No. 90
+                - generic [ref=f2e1495]: TKP
+                - generic [ref=f2e1496]: •
+                - generic [ref=f2e1497]: "TIK: Kebocoran Kredensial Akun Sistem Kepegawaian"
+              - generic [ref=f2e1498]: Kosong (0 Poin)
+            - 'button "Soal No. 91 TKP • TIK: Pemanfaatan Kecerdasan Buatan (AI) dalam Pekerjaan Kosong (0 Poin)" [ref=f2e1507] [cursor=pointer]':
+              - generic [ref=f2e1508]:
+                - generic [ref=f2e1509]: Soal No. 91
+                - generic [ref=f2e1510]: TKP
+                - generic [ref=f2e1511]: •
+                - generic [ref=f2e1512]: "TIK: Pemanfaatan Kecerdasan Buatan (AI) dalam Pekerjaan"
+              - generic [ref=f2e1513]: Kosong (0 Poin)
+            - 'button "Soal No. 92 TKP • TIK: Munculnya Bug pada Aplikasi Pelayanan Baru Kosong (0 Poin)" [ref=f2e1522] [cursor=pointer]':
+              - generic [ref=f2e1523]:
+                - generic [ref=f2e1524]: Soal No. 92
+                - generic [ref=f2e1525]: TKP
+                - generic [ref=f2e1526]: •
+                - generic [ref=f2e1527]: "TIK: Munculnya Bug pada Aplikasi Pelayanan Baru"
+              - generic [ref=f2e1528]: Kosong (0 Poin)
+            - 'button "Soal No. 93 TKP • TIK: Disrupsi Rapat Daring (Webinar) oleh Kendala Teknis Kosong (0 Poin)" [ref=f2e1537] [cursor=pointer]':
+              - generic [ref=f2e1538]:
+                - generic [ref=f2e1539]: Soal No. 93
+                - generic [ref=f2e1540]: TKP
+                - generic [ref=f2e1541]: •
+                - generic [ref=f2e1542]: "TIK: Disrupsi Rapat Daring (Webinar) oleh Kendala Teknis"
+              - generic [ref=f2e1543]: Kosong (0 Poin)
+            - 'button "Soal No. 94 TKP • TIK: Permintaan Data Sensitif via Surel Tidak Dikenal Kosong (0 Poin)" [ref=f2e1552] [cursor=pointer]':
+              - generic [ref=f2e1553]:
+                - generic [ref=f2e1554]: Soal No. 94
+                - generic [ref=f2e1555]: TKP
+                - generic [ref=f2e1556]: •
+                - generic [ref=f2e1557]: "TIK: Permintaan Data Sensitif via Surel Tidak Dikenal"
+              - generic [ref=f2e1558]: Kosong (0 Poin)
+            - 'button "Soal No. 95 TKP • TIK: Pemanfaatan Otomasi Spreadsheet dalam Analisis Data Kosong (0 Poin)" [ref=f2e1567] [cursor=pointer]':
+              - generic [ref=f2e1568]:
+                - generic [ref=f2e1569]: Soal No. 95
+                - generic [ref=f2e1570]: TKP
+                - generic [ref=f2e1571]: •
+                - generic [ref=f2e1572]: "TIK: Pemanfaatan Otomasi Spreadsheet dalam Analisis Data"
+              - generic [ref=f2e1573]: Kosong (0 Poin)
+            - 'button "Soal No. 96 TKP • Profesionalisme: Tawaran Titipan Berkas dari Sahabat Dekat Kosong (0 Poin)" [ref=f2e1582] [cursor=pointer]':
+              - generic [ref=f2e1583]:
+                - generic [ref=f2e1584]: Soal No. 96
+                - generic [ref=f2e1585]: TKP
+                - generic [ref=f2e1586]: •
+                - generic [ref=f2e1587]: "Profesionalisme: Tawaran Titipan Berkas dari Sahabat Dekat"
+              - generic [ref=f2e1588]: Kosong (0 Poin)
+            - 'button "Soal No. 97 TKP • Profesionalisme: Lembur Mendadak di Hari Libur Kosong (0 Poin)" [ref=f2e1597] [cursor=pointer]':
+              - generic [ref=f2e1598]:
+                - generic [ref=f2e1599]: Soal No. 97
+                - generic [ref=f2e1600]: TKP
+                - generic [ref=f2e1601]: •
+                - generic [ref=f2e1602]: "Profesionalisme: Lembur Mendadak di Hari Libur"
+              - generic [ref=f2e1603]: Kosong (0 Poin)
+            - 'button "Soal No. 98 TKP • Profesionalisme: Mengakui Kekeliruan Perhitungan Data Kosong (0 Poin)" [ref=f2e1612] [cursor=pointer]':
+              - generic [ref=f2e1613]:
+                - generic [ref=f2e1614]: Soal No. 98
+                - generic [ref=f2e1615]: TKP
+                - generic [ref=f2e1616]: •
+                - generic [ref=f2e1617]: "Profesionalisme: Mengakui Kekeliruan Perhitungan Data"
+              - generic [ref=f2e1618]: Kosong (0 Poin)
+            - 'button "Soal No. 99 TKP • Profesionalisme: Sikap Saat Pimpinan Tidak Ada di Kantor Kosong (0 Poin)" [ref=f2e1627] [cursor=pointer]':
+              - generic [ref=f2e1628]:
+                - generic [ref=f2e1629]: Soal No. 99
+                - generic [ref=f2e1630]: TKP
+                - generic [ref=f2e1631]: •
+                - generic [ref=f2e1632]: "Profesionalisme: Sikap Saat Pimpinan Tidak Ada di Kantor"
+              - generic [ref=f2e1633]: Kosong (0 Poin)
+            - 'button "Soal No. 100 TKP • Profesionalisme: Evaluasi Kinerja Kritis dari Atasan Kosong (0 Poin)" [ref=f2e1642] [cursor=pointer]':
+              - generic [ref=f2e1643]:
+                - generic [ref=f2e1644]: Soal No. 100
+                - generic [ref=f2e1645]: TKP
+                - generic [ref=f2e1646]: •
+                - generic [ref=f2e1647]: "Profesionalisme: Evaluasi Kinerja Kritis dari Atasan"
+              - generic [ref=f2e1648]: Kosong (0 Poin)
+            - 'button "Soal No. 101 TKP • Profesionalisme: Penggunaan Fasilitas Dinas untuk Pribadi Kosong (0 Poin)" [ref=f2e1657] [cursor=pointer]':
+              - generic [ref=f2e1658]:
+                - generic [ref=f2e1659]: Soal No. 101
+                - generic [ref=f2e1660]: TKP
+                - generic [ref=f2e1661]: •
+                - generic [ref=f2e1662]: "Profesionalisme: Penggunaan Fasilitas Dinas untuk Pribadi"
+              - generic [ref=f2e1663]: Kosong (0 Poin)
+            - 'button "Soal No. 102 TKP • Profesionalisme: Menyikapi Mutasi ke Divisi Baru Kosong (0 Poin)" [ref=f2e1672] [cursor=pointer]':
+              - generic [ref=f2e1673]:
+                - generic [ref=f2e1674]: Soal No. 102
+                - generic [ref=f2e1675]: TKP
+                - generic [ref=f2e1676]: •
+                - generic [ref=f2e1677]: "Profesionalisme: Menyikapi Mutasi ke Divisi Baru"
+              - generic [ref=f2e1678]: Kosong (0 Poin)
+            - 'button "Soal No. 103 TKP • Profesionalisme: Menghadapi Tekanan Target Akhir Tahun Kosong (0 Poin)" [ref=f2e1687] [cursor=pointer]':
+              - generic [ref=f2e1688]:
+                - generic [ref=f2e1689]: Soal No. 103
+                - generic [ref=f2e1690]: TKP
+                - generic [ref=f2e1691]: •
+                - generic [ref=f2e1692]: "Profesionalisme: Menghadapi Tekanan Target Akhir Tahun"
+              - generic [ref=f2e1693]: Kosong (0 Poin)
+            - 'button "Soal No. 104 TKP • Anti-Radikalisme: Ajakan Intoleransi di Grup Percakapan Kedinasan Kosong (0 Poin)" [ref=f2e1702] [cursor=pointer]':
+              - generic [ref=f2e1703]:
+                - generic [ref=f2e1704]: Soal No. 104
+                - generic [ref=f2e1705]: TKP
+                - generic [ref=f2e1706]: •
+                - generic [ref=f2e1707]: "Anti-Radikalisme: Ajakan Intoleransi di Grup Percakapan Kedinasan"
+              - generic [ref=f2e1708]: Kosong (0 Poin)
+            - 'button "Soal No. 105 TKP • Anti-Radikalisme: Undangan Pengajian Ekstremis Tertutup Kosong (0 Poin)" [ref=f2e1717] [cursor=pointer]':
+              - generic [ref=f2e1718]:
+                - generic [ref=f2e1719]: Soal No. 105
+                - generic [ref=f2e1720]: TKP
+                - generic [ref=f2e1721]: •
+                - generic [ref=f2e1722]: "Anti-Radikalisme: Undangan Pengajian Ekstremis Tertutup"
+              - generic [ref=f2e1723]: Kosong (0 Poin)
+            - 'button "Soal No. 106 TKP • Anti-Radikalisme: Narasi Disinformasi Meruntuhkan Kepercayaan Negara Kosong (0 Poin)" [ref=f2e1732] [cursor=pointer]':
+              - generic [ref=f2e1733]:
+                - generic [ref=f2e1734]: Soal No. 106
+                - generic [ref=f2e1735]: TKP
+                - generic [ref=f2e1736]: •
+                - generic [ref=f2e1737]: "Anti-Radikalisme: Narasi Disinformasi Meruntuhkan Kepercayaan Negara"
+              - generic [ref=f2e1738]: Kosong (0 Poin)
+            - 'button "Soal No. 107 TKP • Anti-Radikalisme: Netralitas Pelayanan Publik Lintas Identitas Kosong (0 Poin)" [ref=f2e1747] [cursor=pointer]':
+              - generic [ref=f2e1748]:
+                - generic [ref=f2e1749]: Soal No. 107
+                - generic [ref=f2e1750]: TKP
+                - generic [ref=f2e1751]: •
+                - generic [ref=f2e1752]: "Anti-Radikalisme: Netralitas Pelayanan Publik Lintas Identitas"
+              - generic [ref=f2e1753]: Kosong (0 Poin)
+            - 'button "Soal No. 108 TKP • Anti-Radikalisme: Ajakan Membenci Kelompok Minoritas Tertentu Kosong (0 Poin)" [ref=f2e1762] [cursor=pointer]':
+              - generic [ref=f2e1763]:
+                - generic [ref=f2e1764]: Soal No. 108
+                - generic [ref=f2e1765]: TKP
+                - generic [ref=f2e1766]: •
+                - generic [ref=f2e1767]: "Anti-Radikalisme: Ajakan Membenci Kelompok Minoritas Tertentu"
+              - generic [ref=f2e1768]: Kosong (0 Poin)
+            - 'button "Soal No. 109 TKP • Anti-Radikalisme: Penggunaan Lambang Terlarang Kosong (0 Poin)" [ref=f2e1777] [cursor=pointer]':
+              - generic [ref=f2e1778]:
+                - generic [ref=f2e1779]: Soal No. 109
+                - generic [ref=f2e1780]: TKP
+                - generic [ref=f2e1781]: •
+                - generic [ref=f2e1782]: "Anti-Radikalisme: Penggunaan Lambang Terlarang"
+              - generic [ref=f2e1783]: Kosong (0 Poin)
+            - 'button "Soal No. 110 TKP • Anti-Radikalisme: Pendidikan Wawasan Kebangsaan untuk Staf Kosong (0 Poin)" [ref=f2e1792] [cursor=pointer]':
+              - generic [ref=f2e1793]:
+                - generic [ref=f2e1794]: Soal No. 110
+                - generic [ref=f2e1795]: TKP
+                - generic [ref=f2e1796]: •
+                - generic [ref=f2e1797]: "Anti-Radikalisme: Pendidikan Wawasan Kebangsaan untuk Staf"
+              - generic [ref=f2e1798]: Kosong (0 Poin)
+  - button "Open Next.js Dev Tools" [ref=f2e5980] [cursor=pointer]
+  - alert [ref=f2e5984]

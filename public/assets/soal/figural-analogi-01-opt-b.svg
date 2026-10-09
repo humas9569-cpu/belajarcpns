@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 90" width="100%" height="100%">
+    <rect width="90" height="90" fill="#0f172a" rx="6"/>
+    <rect x="5" y="5" width="80" height="80" fill="#1e293b" stroke="#38bdf8" stroke-width="2" rx="4"/>
+    <!-- Rotasi 90 searah jarum jam: posisi titik pindah ke pojok kanan atas -->
+    <rect x="30" y="30" width="30" height="30" fill="#f59e0b"/>
+    <circle cx="60" cy="30" r="6" fill="#38bdf8"/>
+  </svg>

@@ -1,0 +1,187 @@
+- generic:
+  - generic [aria-hidden]:
+    - generic:
+      - banner:
+        - generic:
+          - generic:
+            - generic: CAT
+            - generic:
+              - heading [level=1]: Simulasi CAT SKD CPNS 2026 — Paket Latihan 01
+              - paragraph: "Peserta: Budi Santoso"
+          - generic:
+            - generic: Siap
+            - generic: 01:37:35
+            - button: Selesaikan Ujian
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic: Soal No. 67
+                  - generic: / 110
+                - generic:
+                  - generic: Tes Karakteristik Pribadi (TKP)
+                  - generic: •
+                  - generic: "Pelayanan Publik: Gangguan Server Daring Jam Pelayanan"
+              - generic: Tepat pukul 10.00 saat pelayanan administrasi kependudukan sedang ramai, server pusat kementerian mengalami gangguan jaringan (down) sehingga verifikasi data terhenti total. Warga mulai resah dan memprotes keterlambatan. Tindakan Anda adalah...
+              - generic:
+                - button:
+                  - generic: A
+                  - generic: Menutup loket dan meminta warga pulang untuk kembali besok hari
+                - button:
+                  - generic: B
+                  - generic: Menjelaskan kendala teknis secara sopan, membuka pencatatan formulir alternatif secara manual, dan memberi perkiraan waktu kabar berikutnya
+                - button:
+                  - generic: C
+                  - generic: Menyalahkan vendor pihak ketiga penyedia jaringan di depan para pemohon
+                - button:
+                  - generic: D
+                  - generic: Meminta warga duduk tenang tanpa memberikan kejelasan langkah penyelesaian
+                - button:
+                  - generic: E
+                  - generic: Mengumpulkan berkas warga dan menjanjikan menghubungi mereka melalui WhatsApp begitu server pulih
+            - generic:
+              - button: Sebelumnya
+              - button: Tandai Ragu-ragu
+              - button: Selanjutnya
+        - generic:
+          - generic:
+            - generic:
+              - heading [level=2]: Nomor Soal
+              - generic: 3/110 Selesai
+            - generic:
+              - generic:
+                - generic: "3"
+                - generic: Dijawab
+              - generic:
+                - generic: "0"
+                - generic: Ragu-ragu
+              - generic:
+                - generic: "107"
+                - generic: Kosong
+            - generic:
+              - button: Semua
+              - button: TWK
+              - button: TIU
+              - button: TKP
+            - generic:
+              - generic:
+                - button:
+                  - generic: "66"
+                - button:
+                  - generic: "67"
+                - button:
+                  - generic: "68"
+                - button:
+                  - generic: "69"
+                - button:
+                  - generic: "70"
+                - button:
+                  - generic: "71"
+                - button:
+                  - generic: "72"
+                - button:
+                  - generic: "73"
+                - button:
+                  - generic: "74"
+                - button:
+                  - generic: "75"
+                - button:
+                  - generic: "76"
+                - button:
+                  - generic: "77"
+                - button:
+                  - generic: "78"
+                - button:
+                  - generic: "79"
+                - button:
+                  - generic: "80"
+                - button:
+                  - generic: "81"
+                - button:
+                  - generic: "82"
+                - button:
+                  - generic: "83"
+                - button:
+                  - generic: "84"
+                - button:
+                  - generic: "85"
+                - button:
+                  - generic: "86"
+                - button:
+                  - generic: "87"
+                - button:
+                  - generic: "88"
+                - button:
+                  - generic: "89"
+                - button:
+                  - generic: "90"
+                - button:
+                  - generic: "91"
+                - button:
+                  - generic: "92"
+                - button:
+                  - generic: "93"
+                - button:
+                  - generic: "94"
+                - button:
+                  - generic: "95"
+                - button:
+                  - generic: "96"
+                - button:
+                  - generic: "97"
+                - button:
+                  - generic: "98"
+                - button:
+                  - generic: "99"
+                - button:
+                  - generic: "100"
+                - button:
+                  - generic: "101"
+                - button:
+                  - generic: "102"
+                - button:
+                  - generic: "103"
+                - button:
+                  - generic: "104"
+                - button:
+                  - generic: "105"
+                - button:
+                  - generic: "106"
+                - button:
+                  - generic: "107"
+                - button:
+                  - generic: "108"
+                - button:
+                  - generic: "109"
+                - button:
+                  - generic: "110"
+  - button "Open Next.js Dev Tools" [ref=f3e160] [cursor=pointer]
+  - alert
+  - dialog [ref=f3e773]:
+    - generic [ref=f3e779]:
+      - heading "Konfirmasi Selesaikan Ujian" [level=2] [ref=f3e780]
+      - paragraph [ref=f3e781]: Pastikan Anda telah memeriksa kembali seluruh butir soal sebelum menyerahkan ujian.
+    - generic [ref=f3e782]:
+      - generic [ref=f3e783]:
+        - generic [ref=f3e784]:
+          - generic [ref=f3e785]: "3"
+          - text: Dijawab
+        - generic [ref=f3e786]:
+          - generic [ref=f3e787]: "0"
+          - text: Ragu-ragu
+        - generic [ref=f3e788]:
+          - generic [ref=f3e789]: "107"
+          - text: Belum Diisi
+      - paragraph [ref=f3e793]:
+        - text: Masih terdapat
+        - strong [ref=f3e794]: "107"
+        - text: soal belum diisi dan
+        - strong [ref=f3e795]: "0"
+        - text: soal ragu-ragu. Butir soal yang belum dijawab akan dihitung 0 poin.
+      - paragraph [ref=f3e796]: Setelah diserahkan, lembar ujian akan dikunci permanen dan sistem akan langsung menghitung skor resmi SKD Anda.
+    - generic [ref=f3e797]:
+      - button "Lanjut Mengerjakan" [active] [ref=f3e798] [cursor=pointer]
+      - button "Ya, Selesaikan Ujian" [ref=f3e799] [cursor=pointer]
+    - button "Tutup" [ref=f3e800] [cursor=pointer]

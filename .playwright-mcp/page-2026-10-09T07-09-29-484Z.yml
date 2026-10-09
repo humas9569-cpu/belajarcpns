@@ -1,0 +1,1088 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e2]:
+    - complementary [ref=f3e805]:
+      - generic [ref=f3e806]:
+        - generic [ref=f3e807]:
+          - generic [ref=f3e808]:
+            - link "Simulasi CPNS Portal Peserta CAT" [ref=f3e809] [cursor=pointer]:
+              - /url: /dashboard
+              - generic [ref=f3e814]:
+                - generic [ref=f3e815]: Simulasi CPNS
+                - generic [ref=f3e816]: Portal Peserta CAT
+            - button "Ciutkan menu" [ref=f3e817] [cursor=pointer]
+          - navigation [ref=f3e820]:
+            - link "Dashboard" [ref=f3e821] [cursor=pointer]:
+              - /url: /dashboard
+            - link "Ujian SKD" [ref=f3e828] [cursor=pointer]:
+              - /url: /dashboard/ujian
+            - link "Riwayat Ujian" [ref=f3e833] [cursor=pointer]:
+              - /url: /dashboard/riwayat
+            - link "Materi Belajar" [ref=f3e839] [cursor=pointer]:
+              - /url: /dashboard/materi
+            - link "Profil Peserta" [ref=f3e843] [cursor=pointer]:
+              - /url: /dashboard/profil
+        - generic [ref=f3e849]:
+          - generic [ref=f3e850]:
+            - generic [ref=f3e851]: B
+            - generic [ref=f3e852]:
+              - generic [ref=f3e853]: Budi Santoso
+              - generic [ref=f3e854]: peserta@simulasicpns.id
+          - button "Keluar dari Akun" [ref=f3e856] [cursor=pointer]
+    - main [ref=f3e861]:
+      - generic [ref=f3e862]:
+        - generic [ref=f3e863]:
+          - generic [ref=f3e864]:
+            - link [ref=f3e865] [cursor=pointer]:
+              - /url: /dashboard
+              - button "Kembali ke Dashboard" [ref=f3e866]
+            - heading "Hasil Evaluasi Ujian SKD" [level=1] [ref=f3e869]
+            - paragraph [ref=f3e870]: Simulasi CAT SKD CPNS 2026 — Paket Latihan 01 • Diselesaikan pada 9 Oktober 2026 pukul 14.09 WIB
+          - link [ref=f3e872] [cursor=pointer]:
+            - /url: /dashboard/ujian/cmv0luht60002vumwxwucy5bn
+            - button "Ujian Ulang" [ref=f3e873]
+        - generic [ref=f3e878]:
+          - generic [ref=f3e884]:
+            - generic [ref=f3e885]:
+              - generic [ref=f3e886]: BELUM MEMENUHI AMBANG BATAS SKD
+              - generic [ref=f3e887]: TIDAK LULUS
+            - paragraph [ref=f3e888]: Salah satu atau lebih komponen nilai belum mencapai ambang batas minimal yang ditentukan.
+          - generic [ref=f3e889]:
+            - generic [ref=f3e890]: Skor Kumulatif
+            - text: "15"
+            - generic [ref=f3e891]: Maksimal 550 Poin
+        - generic [ref=f3e892]:
+          - generic [ref=f3e893]:
+            - 'heading "Tes Wawasan Kebangsaan PG: 65" [level=3] [ref=f3e895]':
+              - generic [ref=f3e896]: Tes Wawasan Kebangsaan
+              - generic [ref=f3e897]: "PG: 65"
+            - generic [ref=f3e899]:
+              - generic [ref=f3e900]: "5"
+              - generic [ref=f3e901]: Di Bawah PG
+          - generic [ref=f3e902]:
+            - 'heading "Tes Inteligensia Umum PG: 80" [level=3] [ref=f3e904]':
+              - generic [ref=f3e905]: Tes Inteligensia Umum
+              - generic [ref=f3e906]: "PG: 80"
+            - generic [ref=f3e908]:
+              - generic [ref=f3e909]: "5"
+              - generic [ref=f3e910]: Di Bawah PG
+          - generic [ref=f3e911]:
+            - 'heading "Tes Karakteristik Pribadi PG: 166" [level=3] [ref=f3e913]':
+              - generic [ref=f3e914]: Tes Karakteristik Pribadi
+              - generic [ref=f3e915]: "PG: 166"
+            - generic [ref=f3e917]:
+              - generic [ref=f3e918]: "5"
+              - generic [ref=f3e919]: Di Bawah PG
+        - generic [ref=f3e920]:
+          - generic [ref=f3e921]:
+            - generic [ref=f3e922]:
+              - heading "Peninjauan & Pembahasan Butir Soal" [level=2] [ref=f3e923]
+              - paragraph [ref=f3e926]: Seluruh kartu berstatus tertutup secara default. Klik kartu untuk melihat pembahasan mendalam.
+            - generic [ref=f3e927]:
+              - button "Buka Semua" [ref=f3e928] [cursor=pointer]
+              - button "Tutup Semua" [ref=f3e931] [cursor=pointer]
+          - generic [ref=f3e934]:
+            - generic [ref=f3e935]:
+              - generic [ref=f3e936]: "Status:"
+              - button "Semua" [ref=f3e939] [cursor=pointer]
+              - button "Benar (3)" [ref=f3e940] [cursor=pointer]
+              - button "Salah (0)" [ref=f3e941] [cursor=pointer]
+              - button "Kosong (107)" [ref=f3e942] [cursor=pointer]
+            - generic [ref=f3e943]:
+              - generic [ref=f3e944]: "Rumpun:"
+              - button "Semua" [ref=f3e945] [cursor=pointer]
+              - button "TWK" [ref=f3e946] [cursor=pointer]
+              - button "TIU" [ref=f3e947] [cursor=pointer]
+              - button "TKP" [ref=f3e948] [cursor=pointer]
+          - generic [ref=f3e949]:
+            - generic [ref=f3e951] [cursor=pointer]:
+              - generic [ref=f3e952]:
+                - generic [ref=f3e953]: No. 1
+                - generic [ref=f3e954]: TWK
+                - generic [ref=f3e955]: •
+                - generic [ref=f3e956]: "Pancasila: Pengamalan Sila Pertama"
+              - generic [ref=f3e957]:
+                - generic [ref=f3e958]: Benar (+5)
+                - button "Buka pembahasan" [ref=f3e962]
+            - generic [ref=f3e966] [cursor=pointer]:
+              - generic [ref=f3e967]:
+                - generic [ref=f3e968]: No. 2
+                - generic [ref=f3e969]: TWK
+                - generic [ref=f3e970]: •
+                - generic [ref=f3e971]: "Pancasila: Pengamalan Sila Kedua"
+              - generic [ref=f3e972]:
+                - generic [ref=f3e973]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e974]
+            - generic [ref=f3e978] [cursor=pointer]:
+              - generic [ref=f3e979]:
+                - generic [ref=f3e980]: No. 3
+                - generic [ref=f3e981]: TWK
+                - generic [ref=f3e982]: •
+                - generic [ref=f3e983]: "Pancasila: Pengamalan Sila Ketiga"
+              - generic [ref=f3e984]:
+                - generic [ref=f3e985]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e986]
+            - generic [ref=f3e990] [cursor=pointer]:
+              - generic [ref=f3e991]:
+                - generic [ref=f3e992]: No. 4
+                - generic [ref=f3e993]: TWK
+                - generic [ref=f3e994]: •
+                - generic [ref=f3e995]: "Pancasila: Pengamalan Sila Keempat"
+              - generic [ref=f3e996]:
+                - generic [ref=f3e997]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e998]
+            - generic [ref=f3e1002] [cursor=pointer]:
+              - generic [ref=f3e1003]:
+                - generic [ref=f3e1004]: No. 5
+                - generic [ref=f3e1005]: TWK
+                - generic [ref=f3e1006]: •
+                - generic [ref=f3e1007]: "Pancasila: Pengamalan Sila Kelima"
+              - generic [ref=f3e1008]:
+                - generic [ref=f3e1009]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1010]
+            - generic [ref=f3e1014] [cursor=pointer]:
+              - generic [ref=f3e1015]:
+                - generic [ref=f3e1016]: No. 6
+                - generic [ref=f3e1017]: TWK
+                - generic [ref=f3e1018]: •
+                - generic [ref=f3e1019]: "UUD NRI 1945: Bentuk & Kedaulatan Negara"
+              - generic [ref=f3e1020]:
+                - generic [ref=f3e1021]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1022]
+            - generic [ref=f3e1026] [cursor=pointer]:
+              - generic [ref=f3e1027]:
+                - generic [ref=f3e1028]: No. 7
+                - generic [ref=f3e1029]: TWK
+                - generic [ref=f3e1030]: •
+                - generic [ref=f3e1031]: "UUD NRI 1945: Lembaga Negara & Mahkamah Konstitusi"
+              - generic [ref=f3e1032]:
+                - generic [ref=f3e1033]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1034]
+            - generic [ref=f3e1038] [cursor=pointer]:
+              - generic [ref=f3e1039]:
+                - generic [ref=f3e1040]: No. 8
+                - generic [ref=f3e1041]: TWK
+                - generic [ref=f3e1042]: •
+                - generic [ref=f3e1043]: "UUD NRI 1945: Hak Asasi Manusia & Pembatasannya"
+              - generic [ref=f3e1044]:
+                - generic [ref=f3e1045]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1046]
+            - generic [ref=f3e1050] [cursor=pointer]:
+              - generic [ref=f3e1051]:
+                - generic [ref=f3e1052]: No. 9
+                - generic [ref=f3e1053]: TWK
+                - generic [ref=f3e1054]: •
+                - generic [ref=f3e1055]: "UUD NRI 1945: Perekonomian & Kesejahteraan Sosial"
+              - generic [ref=f3e1056]:
+                - generic [ref=f3e1057]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1058]
+            - generic [ref=f3e1062] [cursor=pointer]:
+              - generic [ref=f3e1063]:
+                - generic [ref=f3e1064]: No. 10
+                - generic [ref=f3e1065]: TWK
+                - generic [ref=f3e1066]: •
+                - generic [ref=f3e1067]: "UUD NRI 1945: Sejarah Amandemen Konstitusi"
+              - generic [ref=f3e1068]:
+                - generic [ref=f3e1069]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1070]
+            - generic [ref=f3e1074] [cursor=pointer]:
+              - generic [ref=f3e1075]:
+                - generic [ref=f3e1076]: No. 11
+                - generic [ref=f3e1077]: TWK
+                - generic [ref=f3e1078]: •
+                - generic [ref=f3e1079]: "Bhinneka Tunggal Ika: Sejarah & Makna Filosofis"
+              - generic [ref=f3e1080]:
+                - generic [ref=f3e1081]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1082]
+            - generic [ref=f3e1086] [cursor=pointer]:
+              - generic [ref=f3e1087]:
+                - generic [ref=f3e1088]: No. 12
+                - generic [ref=f3e1089]: TWK
+                - generic [ref=f3e1090]: •
+                - generic [ref=f3e1091]: "Bhinneka Tunggal Ika: Ancaman Etnosentrisme"
+              - generic [ref=f3e1092]:
+                - generic [ref=f3e1093]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1094]
+            - generic [ref=f3e1098] [cursor=pointer]:
+              - generic [ref=f3e1099]:
+                - generic [ref=f3e1100]: No. 13
+                - generic [ref=f3e1101]: TWK
+                - generic [ref=f3e1102]: •
+                - generic [ref=f3e1103]: "Bhinneka Tunggal Ika: Resolusi Konflik Horizontal"
+              - generic [ref=f3e1104]:
+                - generic [ref=f3e1105]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1106]
+            - generic [ref=f3e1110] [cursor=pointer]:
+              - generic [ref=f3e1111]:
+                - generic [ref=f3e1112]: No. 14
+                - generic [ref=f3e1113]: TWK
+                - generic [ref=f3e1114]: •
+                - generic [ref=f3e1115]: "NKRI: Deklarasi Djuanda & Kedaulatan Maritim"
+              - generic [ref=f3e1116]:
+                - generic [ref=f3e1117]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1118]
+            - generic [ref=f3e1122] [cursor=pointer]:
+              - generic [ref=f3e1123]:
+                - generic [ref=f3e1124]: No. 15
+                - generic [ref=f3e1125]: TWK
+                - generic [ref=f3e1126]: •
+                - generic [ref=f3e1127]: "NKRI: Otonomi Daerah & Pemerintahan"
+              - generic [ref=f3e1128]:
+                - generic [ref=f3e1129]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1130]
+            - generic [ref=f3e1134] [cursor=pointer]:
+              - generic [ref=f3e1135]:
+                - generic [ref=f3e1136]: No. 16
+                - generic [ref=f3e1137]: TWK
+                - generic [ref=f3e1138]: •
+                - generic [ref=f3e1139]: "NKRI: Wawasan Nusantara"
+              - generic [ref=f3e1140]:
+                - generic [ref=f3e1141]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1142]
+            - generic [ref=f3e1146] [cursor=pointer]:
+              - generic [ref=f3e1147]:
+                - generic [ref=f3e1148]: No. 17
+                - generic [ref=f3e1149]: TWK
+                - generic [ref=f3e1150]: •
+                - generic [ref=f3e1151]: "Nasionalisme: Cinta Produk Dalam Negeri"
+              - generic [ref=f3e1152]:
+                - generic [ref=f3e1153]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1154]
+            - generic [ref=f3e1158] [cursor=pointer]:
+              - generic [ref=f3e1159]:
+                - generic [ref=f3e1160]: No. 18
+                - generic [ref=f3e1161]: TWK
+                - generic [ref=f3e1162]: •
+                - generic [ref=f3e1163]: "Nasionalisme: Chauvinisme vs Nasionalisme Positif"
+              - generic [ref=f3e1164]:
+                - generic [ref=f3e1165]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1166]
+            - generic [ref=f3e1170] [cursor=pointer]:
+              - generic [ref=f3e1171]:
+                - generic [ref=f3e1172]: No. 19
+                - generic [ref=f3e1173]: TWK
+                - generic [ref=f3e1174]: •
+                - generic [ref=f3e1175]: "Bela Negara: Landasan Konstitusional"
+              - generic [ref=f3e1176]:
+                - generic [ref=f3e1177]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1178]
+            - generic [ref=f3e1182] [cursor=pointer]:
+              - generic [ref=f3e1183]:
+                - generic [ref=f3e1184]: No. 20
+                - generic [ref=f3e1185]: TWK
+                - generic [ref=f3e1186]: •
+                - generic [ref=f3e1187]: "Bela Negara: 5 Nilai Dasar Bela Negara"
+              - generic [ref=f3e1188]:
+                - generic [ref=f3e1189]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1190]
+            - generic [ref=f3e1194] [cursor=pointer]:
+              - generic [ref=f3e1195]:
+                - generic [ref=f3e1196]: No. 21
+                - generic [ref=f3e1197]: TWK
+                - generic [ref=f3e1198]: •
+                - generic [ref=f3e1199]: "Bela Negara: Sistem Pertahanan Sishankamrata"
+              - generic [ref=f3e1200]:
+                - generic [ref=f3e1201]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1202]
+            - generic [ref=f3e1206] [cursor=pointer]:
+              - generic [ref=f3e1207]:
+                - generic [ref=f3e1208]: No. 22
+                - generic [ref=f3e1209]: TWK
+                - generic [ref=f3e1210]: •
+                - generic [ref=f3e1211]: "Integritas: Nilai-Nilai Antikorupsi KPK"
+              - generic [ref=f3e1212]:
+                - generic [ref=f3e1213]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1214]
+            - generic [ref=f3e1218] [cursor=pointer]:
+              - generic [ref=f3e1219]:
+                - generic [ref=f3e1220]: No. 23
+                - generic [ref=f3e1221]: TWK
+                - generic [ref=f3e1222]: •
+                - generic [ref=f3e1223]: "Integritas: Gratifikasi vs Suap"
+              - generic [ref=f3e1224]:
+                - generic [ref=f3e1225]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1226]
+            - generic [ref=f3e1230] [cursor=pointer]:
+              - generic [ref=f3e1231]:
+                - generic [ref=f3e1232]: No. 24
+                - generic [ref=f3e1233]: TWK
+                - generic [ref=f3e1234]: •
+                - generic [ref=f3e1235]: "Integritas: Konflik Kepentingan"
+              - generic [ref=f3e1236]:
+                - generic [ref=f3e1237]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1238]
+            - generic [ref=f3e1242] [cursor=pointer]:
+              - generic [ref=f3e1243]:
+                - generic [ref=f3e1244]: No. 25
+                - generic [ref=f3e1245]: TWK
+                - generic [ref=f3e1246]: •
+                - generic [ref=f3e1247]: "Sejarah Nasional: Sidang BPUPKI & Piagam Jakarta"
+              - generic [ref=f3e1248]:
+                - generic [ref=f3e1249]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1250]
+            - generic [ref=f3e1254] [cursor=pointer]:
+              - generic [ref=f3e1255]:
+                - generic [ref=f3e1256]: No. 26
+                - generic [ref=f3e1257]: TWK
+                - generic [ref=f3e1258]: •
+                - generic [ref=f3e1259]: "Sejarah Nasional: Dekrit Presiden 5 Juli 1959"
+              - generic [ref=f3e1260]:
+                - generic [ref=f3e1261]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1262]
+            - generic [ref=f3e1266] [cursor=pointer]:
+              - generic [ref=f3e1267]:
+                - generic [ref=f3e1268]: No. 27
+                - generic [ref=f3e1269]: TWK
+                - generic [ref=f3e1270]: •
+                - generic [ref=f3e1271]: "Bahasa Indonesia: Kalimat Efektif"
+              - generic [ref=f3e1272]:
+                - generic [ref=f3e1273]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1274]
+            - generic [ref=f3e1278] [cursor=pointer]:
+              - generic [ref=f3e1279]:
+                - generic [ref=f3e1280]: No. 28
+                - generic [ref=f3e1281]: TWK
+                - generic [ref=f3e1282]: •
+                - generic [ref=f3e1283]: "Bahasa Indonesia: Ejaan EYD V (Penulisan Huruf Kapital)"
+              - generic [ref=f3e1284]:
+                - generic [ref=f3e1285]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1286]
+            - generic [ref=f3e1290] [cursor=pointer]:
+              - generic [ref=f3e1291]:
+                - generic [ref=f3e1292]: No. 29
+                - generic [ref=f3e1293]: TWK
+                - generic [ref=f3e1294]: •
+                - generic [ref=f3e1295]: "Bahasa Indonesia: Kata Baku & Serapan"
+              - generic [ref=f3e1296]:
+                - generic [ref=f3e1297]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1298]
+            - generic [ref=f3e1302] [cursor=pointer]:
+              - generic [ref=f3e1303]:
+                - generic [ref=f3e1304]: No. 30
+                - generic [ref=f3e1305]: TWK
+                - generic [ref=f3e1306]: •
+                - generic [ref=f3e1307]: "Bahasa Indonesia: Ide Pokok Paragraf"
+              - generic [ref=f3e1308]:
+                - generic [ref=f3e1309]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1310]
+            - generic [ref=f3e1314] [cursor=pointer]:
+              - generic [ref=f3e1315]:
+                - generic [ref=f3e1316]: No. 31
+                - generic [ref=f3e1317]: TIU
+                - generic [ref=f3e1318]: •
+                - generic [ref=f3e1319]: "Kemampuan Verbal: Analogi Kata"
+              - generic [ref=f3e1320]:
+                - generic [ref=f3e1321]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1322]
+            - generic [ref=f3e1326] [cursor=pointer]:
+              - generic [ref=f3e1327]:
+                - generic [ref=f3e1328]: No. 32
+                - generic [ref=f3e1329]: TIU
+                - generic [ref=f3e1330]: •
+                - generic [ref=f3e1331]: "Kemampuan Verbal: Analogi Kata"
+              - generic [ref=f3e1332]:
+                - generic [ref=f3e1333]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1334]
+            - generic [ref=f3e1338] [cursor=pointer]:
+              - generic [ref=f3e1339]:
+                - generic [ref=f3e1340]: No. 33
+                - generic [ref=f3e1341]: TIU
+                - generic [ref=f3e1342]: •
+                - generic [ref=f3e1343]: "Kemampuan Verbal: Analogi Kata"
+              - generic [ref=f3e1344]:
+                - generic [ref=f3e1345]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1346]
+            - generic [ref=f3e1350] [cursor=pointer]:
+              - generic [ref=f3e1351]:
+                - generic [ref=f3e1352]: No. 34
+                - generic [ref=f3e1353]: TIU
+                - generic [ref=f3e1354]: •
+                - generic [ref=f3e1355]: "Kemampuan Verbal: Analogi Kata"
+              - generic [ref=f3e1356]:
+                - generic [ref=f3e1357]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1358]
+            - generic [ref=f3e1362] [cursor=pointer]:
+              - generic [ref=f3e1363]:
+                - generic [ref=f3e1364]: No. 35
+                - generic [ref=f3e1365]: TIU
+                - generic [ref=f3e1366]: •
+                - generic [ref=f3e1367]: "Kemampuan Verbal: Analogi Kata"
+              - generic [ref=f3e1368]:
+                - generic [ref=f3e1369]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1370]
+            - generic [ref=f3e1374] [cursor=pointer]:
+              - generic [ref=f3e1375]:
+                - generic [ref=f3e1376]: No. 36
+                - generic [ref=f3e1377]: TIU
+                - generic [ref=f3e1378]: •
+                - generic [ref=f3e1379]: "Kemampuan Verbal: Silogisme Logis"
+              - generic [ref=f3e1380]:
+                - generic [ref=f3e1381]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1382]
+            - generic [ref=f3e1386] [cursor=pointer]:
+              - generic [ref=f3e1387]:
+                - generic [ref=f3e1388]: No. 37
+                - generic [ref=f3e1389]: TIU
+                - generic [ref=f3e1390]: •
+                - generic [ref=f3e1391]: "Kemampuan Verbal: Silogisme Logis"
+              - generic [ref=f3e1392]:
+                - generic [ref=f3e1393]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1394]
+            - generic [ref=f3e1398] [cursor=pointer]:
+              - generic [ref=f3e1399]:
+                - generic [ref=f3e1400]: No. 38
+                - generic [ref=f3e1401]: TIU
+                - generic [ref=f3e1402]: •
+                - generic [ref=f3e1403]: "Kemampuan Verbal: Silogisme Logis"
+              - generic [ref=f3e1404]:
+                - generic [ref=f3e1405]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1406]
+            - generic [ref=f3e1410] [cursor=pointer]:
+              - generic [ref=f3e1411]:
+                - generic [ref=f3e1412]: No. 39
+                - generic [ref=f3e1413]: TIU
+                - generic [ref=f3e1414]: •
+                - generic [ref=f3e1415]: "Kemampuan Verbal: Silogisme Logis"
+              - generic [ref=f3e1416]:
+                - generic [ref=f3e1417]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1418]
+            - generic [ref=f3e1422] [cursor=pointer]:
+              - generic [ref=f3e1423]:
+                - generic [ref=f3e1424]: No. 40
+                - generic [ref=f3e1425]: TIU
+                - generic [ref=f3e1426]: •
+                - generic [ref=f3e1427]: "Kemampuan Verbal: Silogisme Logis"
+              - generic [ref=f3e1428]:
+                - generic [ref=f3e1429]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1430]
+            - generic [ref=f3e1434] [cursor=pointer]:
+              - generic [ref=f3e1435]:
+                - generic [ref=f3e1436]: No. 41
+                - generic [ref=f3e1437]: TIU
+                - generic [ref=f3e1438]: •
+                - generic [ref=f3e1439]: "Kemampuan Numerik: Berhitung Cepat"
+              - generic [ref=f3e1440]:
+                - generic [ref=f3e1441]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1442]
+            - generic [ref=f3e1446] [cursor=pointer]:
+              - generic [ref=f3e1447]:
+                - generic [ref=f3e1448]: No. 42
+                - generic [ref=f3e1449]: TIU
+                - generic [ref=f3e1450]: •
+                - generic [ref=f3e1451]: "Kemampuan Numerik: Aljabar"
+              - generic [ref=f3e1452]:
+                - generic [ref=f3e1453]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1454]
+            - generic [ref=f3e1458] [cursor=pointer]:
+              - generic [ref=f3e1459]:
+                - generic [ref=f3e1460]: No. 43
+                - generic [ref=f3e1461]: TIU
+                - generic [ref=f3e1462]: •
+                - generic [ref=f3e1463]: "Kemampuan Numerik: Aljabar"
+              - generic [ref=f3e1464]:
+                - generic [ref=f3e1465]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1466]
+            - generic [ref=f3e1470] [cursor=pointer]:
+              - generic [ref=f3e1471]:
+                - generic [ref=f3e1472]: No. 44
+                - generic [ref=f3e1473]: TIU
+                - generic [ref=f3e1474]: •
+                - generic [ref=f3e1475]: "Kemampuan Numerik: Berhitung Cepat"
+              - generic [ref=f3e1476]:
+                - generic [ref=f3e1477]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1478]
+            - generic [ref=f3e1482] [cursor=pointer]:
+              - generic [ref=f3e1483]:
+                - generic [ref=f3e1484]: No. 45
+                - generic [ref=f3e1485]: TIU
+                - generic [ref=f3e1486]: •
+                - generic [ref=f3e1487]: "Kemampuan Numerik: Berhitung Cepat"
+              - generic [ref=f3e1488]:
+                - generic [ref=f3e1489]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1490]
+            - generic [ref=f3e1494] [cursor=pointer]:
+              - generic [ref=f3e1495]:
+                - generic [ref=f3e1496]: No. 46
+                - generic [ref=f3e1497]: TIU
+                - generic [ref=f3e1498]: •
+                - generic [ref=f3e1499]: "Kemampuan Numerik: Deret Bilangan"
+              - generic [ref=f3e1500]:
+                - generic [ref=f3e1501]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1502]
+            - generic [ref=f3e1506] [cursor=pointer]:
+              - generic [ref=f3e1507]:
+                - generic [ref=f3e1508]: No. 47
+                - generic [ref=f3e1509]: TIU
+                - generic [ref=f3e1510]: •
+                - generic [ref=f3e1511]: "Kemampuan Numerik: Deret Bilangan"
+              - generic [ref=f3e1512]:
+                - generic [ref=f3e1513]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1514]
+            - generic [ref=f3e1518] [cursor=pointer]:
+              - generic [ref=f3e1519]:
+                - generic [ref=f3e1520]: No. 48
+                - generic [ref=f3e1521]: TIU
+                - generic [ref=f3e1522]: •
+                - generic [ref=f3e1523]: "Kemampuan Numerik: Deret Bilangan"
+              - generic [ref=f3e1524]:
+                - generic [ref=f3e1525]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1526]
+            - generic [ref=f3e1530] [cursor=pointer]:
+              - generic [ref=f3e1531]:
+                - generic [ref=f3e1532]: No. 49
+                - generic [ref=f3e1533]: TIU
+                - generic [ref=f3e1534]: •
+                - generic [ref=f3e1535]: "Kemampuan Numerik: Deret Bilangan"
+              - generic [ref=f3e1536]:
+                - generic [ref=f3e1537]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1538]
+            - generic [ref=f3e1542] [cursor=pointer]:
+              - generic [ref=f3e1543]:
+                - generic [ref=f3e1544]: No. 50
+                - generic [ref=f3e1545]: TIU
+                - generic [ref=f3e1546]: •
+                - generic [ref=f3e1547]: "Kemampuan Numerik: Deret Bilangan"
+              - generic [ref=f3e1548]:
+                - generic [ref=f3e1549]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1550]
+            - generic [ref=f3e1554] [cursor=pointer]:
+              - generic [ref=f3e1555]:
+                - generic [ref=f3e1556]: No. 51
+                - generic [ref=f3e1557]: TIU
+                - generic [ref=f3e1558]: •
+                - generic [ref=f3e1559]: "Kemampuan Numerik: Perbandingan Berbalik Nilai"
+              - generic [ref=f3e1560]:
+                - generic [ref=f3e1561]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1562]
+            - generic [ref=f3e1566] [cursor=pointer]:
+              - generic [ref=f3e1567]:
+                - generic [ref=f3e1568]: No. 52
+                - generic [ref=f3e1569]: TIU
+                - generic [ref=f3e1570]: •
+                - generic [ref=f3e1571]: "Kemampuan Numerik: Kecepatan dan Jarak"
+              - generic [ref=f3e1572]:
+                - generic [ref=f3e1573]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1574]
+            - generic [ref=f3e1578] [cursor=pointer]:
+              - generic [ref=f3e1579]:
+                - generic [ref=f3e1580]: No. 53
+                - generic [ref=f3e1581]: TIU
+                - generic [ref=f3e1582]: •
+                - generic [ref=f3e1583]: "Kemampuan Numerik: Aritmetika Sosial"
+              - generic [ref=f3e1584]:
+                - generic [ref=f3e1585]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1586]
+            - generic [ref=f3e1590] [cursor=pointer]:
+              - generic [ref=f3e1591]:
+                - generic [ref=f3e1592]: No. 54
+                - generic [ref=f3e1593]: TIU
+                - generic [ref=f3e1594]: •
+                - generic [ref=f3e1595]: "Kemampuan Numerik: Rata-Rata Gabungan"
+              - generic [ref=f3e1596]:
+                - generic [ref=f3e1597]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1598]
+            - generic [ref=f3e1602] [cursor=pointer]:
+              - generic [ref=f3e1603]:
+                - generic [ref=f3e1604]: No. 55
+                - generic [ref=f3e1605]: TIU
+                - generic [ref=f3e1606]: •
+                - generic [ref=f3e1607]: "Kemampuan Numerik: Aritmetika Sosial Diskon Ganda"
+              - generic [ref=f3e1608]:
+                - generic [ref=f3e1609]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1610]
+            - generic [ref=f3e1614] [cursor=pointer]:
+              - generic [ref=f3e1615]:
+                - generic [ref=f3e1616]: No. 56
+                - generic [ref=f3e1617]: TIU
+                - generic [ref=f3e1618]: •
+                - generic [ref=f3e1619]: "Kemampuan Analitis: Posisi Meja Bundar"
+              - generic [ref=f3e1620]:
+                - generic [ref=f3e1621]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1622]
+            - generic [ref=f3e1626] [cursor=pointer]:
+              - generic [ref=f3e1627]:
+                - generic [ref=f3e1628]: No. 57
+                - generic [ref=f3e1629]: TIU
+                - generic [ref=f3e1630]: •
+                - generic [ref=f3e1631]: "Kemampuan Analitis: Urutan Kedatangan"
+              - generic [ref=f3e1632]:
+                - generic [ref=f3e1633]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1634]
+            - generic [ref=f3e1638] [cursor=pointer]:
+              - generic [ref=f3e1639]:
+                - generic [ref=f3e1640]: No. 58
+                - generic [ref=f3e1641]: TIU
+                - generic [ref=f3e1642]: •
+                - generic [ref=f3e1643]: "Kemampuan Analitis: Jadwal Shift Kerja"
+              - generic [ref=f3e1644]:
+                - generic [ref=f3e1645]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1646]
+            - generic [ref=f3e1650] [cursor=pointer]:
+              - generic [ref=f3e1651]:
+                - generic [ref=f3e1652]: No. 59
+                - generic [ref=f3e1653]: TIU
+                - generic [ref=f3e1654]: •
+                - generic [ref=f3e1655]: "Kemampuan Analitis: Peringkat Nilai"
+              - generic [ref=f3e1656]:
+                - generic [ref=f3e1657]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1658]
+            - generic [ref=f3e1662] [cursor=pointer]:
+              - generic [ref=f3e1663]:
+                - generic [ref=f3e1664]: No. 60
+                - generic [ref=f3e1665]: TIU
+                - generic [ref=f3e1666]: •
+                - generic [ref=f3e1667]: "Kemampuan Analitis: Kombinasi Kelompok"
+              - generic [ref=f3e1668]:
+                - generic [ref=f3e1669]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1670]
+            - generic [ref=f3e1674] [cursor=pointer]:
+              - generic [ref=f3e1675]:
+                - generic [ref=f3e1676]: No. 61
+                - generic [ref=f3e1677]: TIU
+                - generic [ref=f3e1678]: •
+                - generic [ref=f3e1679]: "Kemampuan Figural: Analogi Pola Geometris"
+              - generic [ref=f3e1680]:
+                - generic [ref=f3e1681]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1682]
+            - generic [ref=f3e1686] [cursor=pointer]:
+              - generic [ref=f3e1687]:
+                - generic [ref=f3e1688]: No. 62
+                - generic [ref=f3e1689]: TIU
+                - generic [ref=f3e1690]: •
+                - generic [ref=f3e1691]: "Kemampuan Figural: Serial & Rotasi Sudut"
+              - generic [ref=f3e1692]:
+                - generic [ref=f3e1693]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1694]
+            - generic [ref=f3e1698] [cursor=pointer]:
+              - generic [ref=f3e1699]:
+                - generic [ref=f3e1700]: No. 63
+                - generic [ref=f3e1701]: TIU
+                - generic [ref=f3e1702]: •
+                - generic [ref=f3e1703]: "Kemampuan Figural: Ketidaksamaan Pola (Odd One Out)"
+              - generic [ref=f3e1704]:
+                - generic [ref=f3e1705]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1706]
+            - generic [ref=f3e1710] [cursor=pointer]:
+              - generic [ref=f3e1711]:
+                - generic [ref=f3e1712]: No. 64
+                - generic [ref=f3e1713]: TIU
+                - generic [ref=f3e1714]: •
+                - generic [ref=f3e1715]: "Kemampuan Figural: Matriks 9 Kotak (3x3 Grid)"
+              - generic [ref=f3e1716]:
+                - generic [ref=f3e1717]: Benar (+5)
+                - button "Buka pembahasan" [ref=f3e1721]
+            - generic [ref=f3e1725] [cursor=pointer]:
+              - generic [ref=f3e1726]:
+                - generic [ref=f3e1727]: No. 65
+                - generic [ref=f3e1728]: TIU
+                - generic [ref=f3e1729]: •
+                - generic [ref=f3e1730]: "Kemampuan Figural: Analogi Transformasi Bentuk"
+              - generic [ref=f3e1731]:
+                - generic [ref=f3e1732]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1733]
+            - generic [ref=f3e1737] [cursor=pointer]:
+              - generic [ref=f3e1738]:
+                - generic [ref=f3e1739]: No. 66
+                - generic [ref=f3e1740]: TKP
+                - generic [ref=f3e1741]: •
+                - generic [ref=f3e1742]: "Pelayanan Publik: Penanganan Warga Disabilitas & Lansia"
+              - generic [ref=f3e1743]:
+                - generic [ref=f3e1744]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1745]
+            - generic [ref=f3e1749] [cursor=pointer]:
+              - generic [ref=f3e1750]:
+                - generic [ref=f3e1751]: No. 67
+                - generic [ref=f3e1752]: TKP
+                - generic [ref=f3e1753]: •
+                - generic [ref=f3e1754]: "Pelayanan Publik: Gangguan Server Daring Jam Pelayanan"
+              - generic [ref=f3e1755]:
+                - generic [ref=f3e1756]: 5 / 5 Poin
+                - button "Buka pembahasan" [ref=f3e1760]
+            - generic [ref=f3e1764] [cursor=pointer]:
+              - generic [ref=f3e1765]:
+                - generic [ref=f3e1766]: No. 68
+                - generic [ref=f3e1767]: TKP
+                - generic [ref=f3e1768]: •
+                - generic [ref=f3e1769]: "Pelayanan Publik: Keluhan Emosional Pemohon"
+              - generic [ref=f3e1770]:
+                - generic [ref=f3e1771]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1772]
+            - generic [ref=f3e1776] [cursor=pointer]:
+              - generic [ref=f3e1777]:
+                - generic [ref=f3e1778]: No. 69
+                - generic [ref=f3e1779]: TKP
+                - generic [ref=f3e1780]: •
+                - generic [ref=f3e1781]: "Pelayanan Publik: Permintaan Layanan di Luar Jam Operasional"
+              - generic [ref=f3e1782]:
+                - generic [ref=f3e1783]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1784]
+            - generic [ref=f3e1788] [cursor=pointer]:
+              - generic [ref=f3e1789]:
+                - generic [ref=f3e1790]: No. 70
+                - generic [ref=f3e1791]: TKP
+                - generic [ref=f3e1792]: •
+                - generic [ref=f3e1793]: "Pelayanan Publik: Kelengkapan Berkas Kurang Satu Dokumen"
+              - generic [ref=f3e1794]:
+                - generic [ref=f3e1795]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1796]
+            - generic [ref=f3e1800] [cursor=pointer]:
+              - generic [ref=f3e1801]:
+                - generic [ref=f3e1802]: No. 71
+                - generic [ref=f3e1803]: TKP
+                - generic [ref=f3e1804]: •
+                - generic [ref=f3e1805]: "Pelayanan Publik: Inovasi Aksesibilitas Informasi"
+              - generic [ref=f3e1806]:
+                - generic [ref=f3e1807]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1808]
+            - generic [ref=f3e1812] [cursor=pointer]:
+              - generic [ref=f3e1813]:
+                - generic [ref=f3e1814]: No. 72
+                - generic [ref=f3e1815]: TKP
+                - generic [ref=f3e1816]: •
+                - generic [ref=f3e1817]: "Pelayanan Publik: Menghadapi Calo di Sekitar Loket"
+              - generic [ref=f3e1818]:
+                - generic [ref=f3e1819]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1820]
+            - generic [ref=f3e1824] [cursor=pointer]:
+              - generic [ref=f3e1825]:
+                - generic [ref=f3e1826]: No. 73
+                - generic [ref=f3e1827]: TKP
+                - generic [ref=f3e1828]: •
+                - generic [ref=f3e1829]: "Pelayanan Publik: Kepuasan Pelanggan & Survei SKM"
+              - generic [ref=f3e1830]:
+                - generic [ref=f3e1831]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1832]
+            - generic [ref=f3e1836] [cursor=pointer]:
+              - generic [ref=f3e1837]:
+                - generic [ref=f3e1838]: No. 74
+                - generic [ref=f3e1839]: TKP
+                - generic [ref=f3e1840]: •
+                - generic [ref=f3e1841]: "Jejaring Kerja: Pembagian Tugas Tim yang Tidak Merata"
+              - generic [ref=f3e1842]:
+                - generic [ref=f3e1843]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1844]
+            - generic [ref=f3e1848] [cursor=pointer]:
+              - generic [ref=f3e1849]:
+                - generic [ref=f3e1850]: No. 75
+                - generic [ref=f3e1851]: TKP
+                - generic [ref=f3e1852]: •
+                - generic [ref=f3e1853]: "Jejaring Kerja: Perbedaan Pendapat Konsep Kegiatan"
+              - generic [ref=f3e1854]:
+                - generic [ref=f3e1855]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1856]
+            - generic [ref=f3e1860] [cursor=pointer]:
+              - generic [ref=f3e1861]:
+                - generic [ref=f3e1862]: No. 76
+                - generic [ref=f3e1863]: TKP
+                - generic [ref=f3e1864]: •
+                - generic [ref=f3e1865]: "Jejaring Kerja: Membangun Sinergi dengan Instansi Luar"
+              - generic [ref=f3e1866]:
+                - generic [ref=f3e1867]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1868]
+            - generic [ref=f3e1872] [cursor=pointer]:
+              - generic [ref=f3e1873]:
+                - generic [ref=f3e1874]: No. 77
+                - generic [ref=f3e1875]: TKP
+                - generic [ref=f3e1876]: •
+                - generic [ref=f3e1877]: "Jejaring Kerja: Rekan Baru Kesulitan Adaptasi"
+              - generic [ref=f3e1878]:
+                - generic [ref=f3e1879]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1880]
+            - generic [ref=f3e1884] [cursor=pointer]:
+              - generic [ref=f3e1885]:
+                - generic [ref=f3e1886]: No. 78
+                - generic [ref=f3e1887]: TKP
+                - generic [ref=f3e1888]: •
+                - generic [ref=f3e1889]: "Jejaring Kerja: Rekan Mendapat Penghargaan atas Kerjasama Tim"
+              - generic [ref=f3e1890]:
+                - generic [ref=f3e1891]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1892]
+            - generic [ref=f3e1896] [cursor=pointer]:
+              - generic [ref=f3e1897]:
+                - generic [ref=f3e1898]: No. 79
+                - generic [ref=f3e1899]: TKP
+                - generic [ref=f3e1900]: •
+                - generic [ref=f3e1901]: "Jejaring Kerja: Komunikasi Asinkron Tim Lapangan"
+              - generic [ref=f3e1902]:
+                - generic [ref=f3e1903]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1904]
+            - generic [ref=f3e1908] [cursor=pointer]:
+              - generic [ref=f3e1909]:
+                - generic [ref=f3e1910]: No. 80
+                - generic [ref=f3e1911]: TKP
+                - generic [ref=f3e1912]: •
+                - generic [ref=f3e1913]: "Jejaring Kerja: Mengakomodasi Masukan Eksternal"
+              - generic [ref=f3e1914]:
+                - generic [ref=f3e1915]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1916]
+            - generic [ref=f3e1920] [cursor=pointer]:
+              - generic [ref=f3e1921]:
+                - generic [ref=f3e1922]: No. 81
+                - generic [ref=f3e1923]: TKP
+                - generic [ref=f3e1924]: •
+                - generic [ref=f3e1925]: "Jejaring Kerja: Pendelegasian Wewenang Saat Bertugas Luar"
+              - generic [ref=f3e1926]:
+                - generic [ref=f3e1927]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1928]
+            - generic [ref=f3e1932] [cursor=pointer]:
+              - generic [ref=f3e1933]:
+                - generic [ref=f3e1934]: No. 82
+                - generic [ref=f3e1935]: TKP
+                - generic [ref=f3e1936]: •
+                - generic [ref=f3e1937]: "Sosial Budaya: Ditempatkan di Daerah dengan Adat Baru"
+              - generic [ref=f3e1938]:
+                - generic [ref=f3e1939]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1940]
+            - generic [ref=f3e1944] [cursor=pointer]:
+              - generic [ref=f3e1945]:
+                - generic [ref=f3e1946]: No. 83
+                - generic [ref=f3e1947]: TKP
+                - generic [ref=f3e1948]: •
+                - generic [ref=f3e1949]: "Sosial Budaya: Rekan Berbeda Keyakinan Merayakan Hari Besar"
+              - generic [ref=f3e1950]:
+                - generic [ref=f3e1951]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1952]
+            - generic [ref=f3e1956] [cursor=pointer]:
+              - generic [ref=f3e1957]:
+                - generic [ref=f3e1958]: No. 84
+                - generic [ref=f3e1959]: TKP
+                - generic [ref=f3e1960]: •
+                - generic [ref=f3e1961]: "Sosial Budaya: Tradisi Jamuan Makan Daerah yang Tidak Biasa"
+              - generic [ref=f3e1962]:
+                - generic [ref=f3e1963]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1964]
+            - generic [ref=f3e1968] [cursor=pointer]:
+              - generic [ref=f3e1969]:
+                - generic [ref=f3e1970]: No. 85
+                - generic [ref=f3e1971]: TKP
+                - generic [ref=f3e1972]: •
+                - generic [ref=f3e1973]: "Sosial Budaya: Perbedaan Generasi (Senior vs Junior)"
+              - generic [ref=f3e1974]:
+                - generic [ref=f3e1975]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1976]
+            - generic [ref=f3e1980] [cursor=pointer]:
+              - generic [ref=f3e1981]:
+                - generic [ref=f3e1982]: No. 86
+                - generic [ref=f3e1983]: TKP
+                - generic [ref=f3e1984]: •
+                - generic [ref=f3e1985]: "Sosial Budaya: Menghadapi Diskriminasi di Kalangan Staf"
+              - generic [ref=f3e1986]:
+                - generic [ref=f3e1987]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e1988]
+            - generic [ref=f3e1992] [cursor=pointer]:
+              - generic [ref=f3e1993]:
+                - generic [ref=f3e1994]: No. 87
+                - generic [ref=f3e1995]: TKP
+                - generic [ref=f3e1996]: •
+                - generic [ref=f3e1997]: "Sosial Budaya: Kebijakan Jam Kerja Khusus Bulan Ramadhan"
+              - generic [ref=f3e1998]:
+                - generic [ref=f3e1999]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2000]
+            - generic [ref=f3e2004] [cursor=pointer]:
+              - generic [ref=f3e2005]:
+                - generic [ref=f3e2006]: No. 88
+                - generic [ref=f3e2007]: TKP
+                - generic [ref=f3e2008]: •
+                - generic [ref=f3e2009]: "Sosial Budaya: Menjaga Netralitas dalam Isu Sosial Politik"
+              - generic [ref=f3e2010]:
+                - generic [ref=f3e2011]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2012]
+            - generic [ref=f3e2016] [cursor=pointer]:
+              - generic [ref=f3e2017]:
+                - generic [ref=f3e2018]: No. 89
+                - generic [ref=f3e2019]: TKP
+                - generic [ref=f3e2020]: •
+                - generic [ref=f3e2021]: "TIK: Migrasi Arsip Manual ke Sistem Komputasi Awan (Cloud)"
+              - generic [ref=f3e2022]:
+                - generic [ref=f3e2023]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2024]
+            - generic [ref=f3e2028] [cursor=pointer]:
+              - generic [ref=f3e2029]:
+                - generic [ref=f3e2030]: No. 90
+                - generic [ref=f3e2031]: TKP
+                - generic [ref=f3e2032]: •
+                - generic [ref=f3e2033]: "TIK: Kebocoran Kredensial Akun Sistem Kepegawaian"
+              - generic [ref=f3e2034]:
+                - generic [ref=f3e2035]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2036]
+            - generic [ref=f3e2040] [cursor=pointer]:
+              - generic [ref=f3e2041]:
+                - generic [ref=f3e2042]: No. 91
+                - generic [ref=f3e2043]: TKP
+                - generic [ref=f3e2044]: •
+                - generic [ref=f3e2045]: "TIK: Pemanfaatan Kecerdasan Buatan (AI) dalam Pekerjaan"
+              - generic [ref=f3e2046]:
+                - generic [ref=f3e2047]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2048]
+            - generic [ref=f3e2052] [cursor=pointer]:
+              - generic [ref=f3e2053]:
+                - generic [ref=f3e2054]: No. 92
+                - generic [ref=f3e2055]: TKP
+                - generic [ref=f3e2056]: •
+                - generic [ref=f3e2057]: "TIK: Munculnya Bug pada Aplikasi Pelayanan Baru"
+              - generic [ref=f3e2058]:
+                - generic [ref=f3e2059]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2060]
+            - generic [ref=f3e2064] [cursor=pointer]:
+              - generic [ref=f3e2065]:
+                - generic [ref=f3e2066]: No. 93
+                - generic [ref=f3e2067]: TKP
+                - generic [ref=f3e2068]: •
+                - generic [ref=f3e2069]: "TIK: Disrupsi Rapat Daring (Webinar) oleh Kendala Teknis"
+              - generic [ref=f3e2070]:
+                - generic [ref=f3e2071]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2072]
+            - generic [ref=f3e2076] [cursor=pointer]:
+              - generic [ref=f3e2077]:
+                - generic [ref=f3e2078]: No. 94
+                - generic [ref=f3e2079]: TKP
+                - generic [ref=f3e2080]: •
+                - generic [ref=f3e2081]: "TIK: Permintaan Data Sensitif via Surel Tidak Dikenal"
+              - generic [ref=f3e2082]:
+                - generic [ref=f3e2083]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2084]
+            - generic [ref=f3e2088] [cursor=pointer]:
+              - generic [ref=f3e2089]:
+                - generic [ref=f3e2090]: No. 95
+                - generic [ref=f3e2091]: TKP
+                - generic [ref=f3e2092]: •
+                - generic [ref=f3e2093]: "TIK: Pemanfaatan Otomasi Spreadsheet dalam Analisis Data"
+              - generic [ref=f3e2094]:
+                - generic [ref=f3e2095]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2096]
+            - generic [ref=f3e2100] [cursor=pointer]:
+              - generic [ref=f3e2101]:
+                - generic [ref=f3e2102]: No. 96
+                - generic [ref=f3e2103]: TKP
+                - generic [ref=f3e2104]: •
+                - generic [ref=f3e2105]: "Profesionalisme: Tawaran Titipan Berkas dari Sahabat Dekat"
+              - generic [ref=f3e2106]:
+                - generic [ref=f3e2107]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2108]
+            - generic [ref=f3e2112] [cursor=pointer]:
+              - generic [ref=f3e2113]:
+                - generic [ref=f3e2114]: No. 97
+                - generic [ref=f3e2115]: TKP
+                - generic [ref=f3e2116]: •
+                - generic [ref=f3e2117]: "Profesionalisme: Lembur Mendadak di Hari Libur"
+              - generic [ref=f3e2118]:
+                - generic [ref=f3e2119]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2120]
+            - generic [ref=f3e2124] [cursor=pointer]:
+              - generic [ref=f3e2125]:
+                - generic [ref=f3e2126]: No. 98
+                - generic [ref=f3e2127]: TKP
+                - generic [ref=f3e2128]: •
+                - generic [ref=f3e2129]: "Profesionalisme: Mengakui Kekeliruan Perhitungan Data"
+              - generic [ref=f3e2130]:
+                - generic [ref=f3e2131]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2132]
+            - generic [ref=f3e2136] [cursor=pointer]:
+              - generic [ref=f3e2137]:
+                - generic [ref=f3e2138]: No. 99
+                - generic [ref=f3e2139]: TKP
+                - generic [ref=f3e2140]: •
+                - generic [ref=f3e2141]: "Profesionalisme: Sikap Saat Pimpinan Tidak Ada di Kantor"
+              - generic [ref=f3e2142]:
+                - generic [ref=f3e2143]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2144]
+            - generic [ref=f3e2148] [cursor=pointer]:
+              - generic [ref=f3e2149]:
+                - generic [ref=f3e2150]: No. 100
+                - generic [ref=f3e2151]: TKP
+                - generic [ref=f3e2152]: •
+                - generic [ref=f3e2153]: "Profesionalisme: Evaluasi Kinerja Kritis dari Atasan"
+              - generic [ref=f3e2154]:
+                - generic [ref=f3e2155]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2156]
+            - generic [ref=f3e2160] [cursor=pointer]:
+              - generic [ref=f3e2161]:
+                - generic [ref=f3e2162]: No. 101
+                - generic [ref=f3e2163]: TKP
+                - generic [ref=f3e2164]: •
+                - generic [ref=f3e2165]: "Profesionalisme: Penggunaan Fasilitas Dinas untuk Pribadi"
+              - generic [ref=f3e2166]:
+                - generic [ref=f3e2167]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2168]
+            - generic [ref=f3e2172] [cursor=pointer]:
+              - generic [ref=f3e2173]:
+                - generic [ref=f3e2174]: No. 102
+                - generic [ref=f3e2175]: TKP
+                - generic [ref=f3e2176]: •
+                - generic [ref=f3e2177]: "Profesionalisme: Menyikapi Mutasi ke Divisi Baru"
+              - generic [ref=f3e2178]:
+                - generic [ref=f3e2179]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2180]
+            - generic [ref=f3e2184] [cursor=pointer]:
+              - generic [ref=f3e2185]:
+                - generic [ref=f3e2186]: No. 103
+                - generic [ref=f3e2187]: TKP
+                - generic [ref=f3e2188]: •
+                - generic [ref=f3e2189]: "Profesionalisme: Menghadapi Tekanan Target Akhir Tahun"
+              - generic [ref=f3e2190]:
+                - generic [ref=f3e2191]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2192]
+            - generic [ref=f3e2196] [cursor=pointer]:
+              - generic [ref=f3e2197]:
+                - generic [ref=f3e2198]: No. 104
+                - generic [ref=f3e2199]: TKP
+                - generic [ref=f3e2200]: •
+                - generic [ref=f3e2201]: "Anti-Radikalisme: Ajakan Intoleransi di Grup Percakapan Kedinasan"
+              - generic [ref=f3e2202]:
+                - generic [ref=f3e2203]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2204]
+            - generic [ref=f3e2208] [cursor=pointer]:
+              - generic [ref=f3e2209]:
+                - generic [ref=f3e2210]: No. 105
+                - generic [ref=f3e2211]: TKP
+                - generic [ref=f3e2212]: •
+                - generic [ref=f3e2213]: "Anti-Radikalisme: Undangan Pengajian Ekstremis Tertutup"
+              - generic [ref=f3e2214]:
+                - generic [ref=f3e2215]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2216]
+            - generic [ref=f3e2220] [cursor=pointer]:
+              - generic [ref=f3e2221]:
+                - generic [ref=f3e2222]: No. 106
+                - generic [ref=f3e2223]: TKP
+                - generic [ref=f3e2224]: •
+                - generic [ref=f3e2225]: "Anti-Radikalisme: Narasi Disinformasi Meruntuhkan Kepercayaan Negara"
+              - generic [ref=f3e2226]:
+                - generic [ref=f3e2227]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2228]
+            - generic [ref=f3e2232] [cursor=pointer]:
+              - generic [ref=f3e2233]:
+                - generic [ref=f3e2234]: No. 107
+                - generic [ref=f3e2235]: TKP
+                - generic [ref=f3e2236]: •
+                - generic [ref=f3e2237]: "Anti-Radikalisme: Netralitas Pelayanan Publik Lintas Identitas"
+              - generic [ref=f3e2238]:
+                - generic [ref=f3e2239]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2240]
+            - generic [ref=f3e2244] [cursor=pointer]:
+              - generic [ref=f3e2245]:
+                - generic [ref=f3e2246]: No. 108
+                - generic [ref=f3e2247]: TKP
+                - generic [ref=f3e2248]: •
+                - generic [ref=f3e2249]: "Anti-Radikalisme: Ajakan Membenci Kelompok Minoritas Tertentu"
+              - generic [ref=f3e2250]:
+                - generic [ref=f3e2251]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2252]
+            - generic [ref=f3e2256] [cursor=pointer]:
+              - generic [ref=f3e2257]:
+                - generic [ref=f3e2258]: No. 109
+                - generic [ref=f3e2259]: TKP
+                - generic [ref=f3e2260]: •
+                - generic [ref=f3e2261]: "Anti-Radikalisme: Penggunaan Lambang Terlarang"
+              - generic [ref=f3e2262]:
+                - generic [ref=f3e2263]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2264]
+            - generic [ref=f3e2268] [cursor=pointer]:
+              - generic [ref=f3e2269]:
+                - generic [ref=f3e2270]: No. 110
+                - generic [ref=f3e2271]: TKP
+                - generic [ref=f3e2272]: •
+                - generic [ref=f3e2273]: "Anti-Radikalisme: Pendidikan Wawasan Kebangsaan untuk Staf"
+              - generic [ref=f3e2274]:
+                - generic [ref=f3e2275]: Tidak Dijawab (0 Poin)
+                - button "Buka pembahasan" [ref=f3e2276]
+  - button "Open Next.js Dev Tools" [ref=f3e160] [cursor=pointer]
+  - alert [ref=f3e164]

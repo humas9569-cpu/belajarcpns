@@ -1,0 +1,91 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e2]:
+    - complementary [ref=f3e3]:
+      - generic [ref=f3e165]:
+        - generic [ref=f3e166]:
+          - generic [ref=f3e167]:
+            - link "Simulasi CPNS Portal Peserta CAT" [ref=f3e168] [cursor=pointer]:
+              - /url: /dashboard
+              - generic [ref=f3e173]:
+                - generic [ref=f3e174]: Simulasi CPNS
+                - generic [ref=f3e175]: Portal Peserta CAT
+            - button "Ciutkan menu" [ref=f3e176] [cursor=pointer]
+          - navigation [ref=f3e179]:
+            - link "Dashboard" [ref=f3e180] [cursor=pointer]:
+              - /url: /dashboard
+            - link "Ujian SKD" [ref=f3e187] [cursor=pointer]:
+              - /url: /dashboard/ujian
+            - link "Riwayat Ujian" [ref=f3e192] [cursor=pointer]:
+              - /url: /dashboard/riwayat
+            - link "Materi Belajar" [ref=f3e198] [cursor=pointer]:
+              - /url: /dashboard/materi
+            - link "Profil Peserta" [ref=f3e202] [cursor=pointer]:
+              - /url: /dashboard/profil
+        - generic [ref=f3e208]:
+          - generic [ref=f3e209]:
+            - generic [ref=f3e210]: B
+            - generic [ref=f3e211]:
+              - generic [ref=f3e212]: Budi Santoso
+              - generic [ref=f3e213]: peserta@simulasicpns.id
+          - button "Keluar dari Akun" [ref=f3e215] [cursor=pointer]
+    - main [ref=f3e59]:
+      - generic [ref=f3e219]:
+        - link [ref=f3e221] [cursor=pointer]:
+          - /url: /dashboard/ujian
+          - button "Kembali ke Katalog" [ref=f3e222]
+        - generic [ref=f3e225]:
+          - generic [ref=f3e226]:
+            - generic [ref=f3e227]: Standar BKN 2026
+            - generic [ref=f3e228]: Komputer Assisted Test (CAT)
+          - heading "Simulasi CAT SKD CPNS 2026 — Paket Latihan 01" [level=1] [ref=f3e229]
+          - paragraph [ref=f3e230]: Paket simulasi komprehensif resmi BKN dengan komposisi lengkap 30 TWK, 35 TIU, dan 45 TKP durasi 100 menit berbobot nilai riil.
+        - generic [ref=f3e231]:
+          - generic [ref=f3e232]:
+            - 'heading "TWK Passing Grade: 65" [level=3] [ref=f3e234]':
+              - generic [ref=f3e235]: TWK
+              - generic [ref=f3e236]: "Passing Grade: 65"
+            - generic [ref=f3e237]:
+              - paragraph [ref=f3e238]: 30 Butir Soal
+              - paragraph [ref=f3e239]: "Benar: +5 poin"
+              - paragraph [ref=f3e240]: "Salah / Kosong: 0 poin"
+          - generic [ref=f3e241]:
+            - 'heading "TIU Passing Grade: 80" [level=3] [ref=f3e243]':
+              - generic [ref=f3e244]: TIU
+              - generic [ref=f3e245]: "Passing Grade: 80"
+            - generic [ref=f3e246]:
+              - paragraph [ref=f3e247]: 35 Butir Soal
+              - paragraph [ref=f3e248]: "Benar: +5 poin"
+              - paragraph [ref=f3e249]: "Salah / Kosong: 0 poin"
+          - generic [ref=f3e250]:
+            - 'heading "TKP Passing Grade: 166" [level=3] [ref=f3e252]':
+              - generic [ref=f3e253]: TKP
+              - generic [ref=f3e254]: "Passing Grade: 166"
+            - generic [ref=f3e255]:
+              - paragraph [ref=f3e256]: 45 Butir Soal
+              - paragraph [ref=f3e257]: "Bobot Nilai Opsi: 1 s/d 5 poin"
+              - paragraph [ref=f3e258]: "Tidak Menjawab: 0 poin"
+        - generic [ref=f3e259]:
+          - heading "Ketentuan & Tata Tertib Pengerjaan" [level=3] [ref=f3e261]
+          - generic [ref=f3e264]:
+            - paragraph [ref=f3e269]:
+              - strong [ref=f3e270]: "Batas Waktu 100 Menit:"
+              - text: Waktu berjalan terus menerus dihitung dari waktu mulai yang tercatat mutlak di server.
+            - paragraph [ref=f3e275]:
+              - strong [ref=f3e276]: "Penyimpanan Progresif Otomatis:"
+              - text: Setiap opsi yang Anda pilih akan disimpan seketika ke database tanpa perlu menekan tombol simpan khusus.
+            - paragraph [ref=f3e281]:
+              - strong [ref=f3e282]: "Penanda Ragu-ragu:"
+              - text: Gunakan tombol "Ragu-ragu" jika Anda belum yakin dengan jawaban. Soal akan ditandai dengan warna kuning di matriks nomor.
+            - paragraph [ref=f3e287]:
+              - strong [ref=f3e288]: "Kerahasiaan Kunci Jawaban:"
+              - text: Sesuai protokol ujian resmi BKN, kunci jawaban dan pembahasan hanya dapat diakses setelah lembar ujian difinalisasi.
+            - paragraph [ref=f3e292]:
+              - strong [ref=f3e293]: "Auto-Submit Saat Waktu Berakhir:"
+              - text: Bila countdown mencapai 00:00:00, seluruh jawaban terakhir yang tersimpan akan difinalisasi otomatis oleh sistem.
+        - generic [ref=f3e294]:
+          - generic [ref=f3e295]:
+            - paragraph [ref=f3e296]: Total 110 Butir Soal • Durasi 100 Menit
+            - paragraph [ref=f3e297]: Pastikan koneksi internet stabil sebelum menekan tombol pengerjaan.
+          - button "Mulai Ujian Sekarang" [ref=f3e299] [cursor=pointer]
+  - button "Open Next.js Dev Tools" [ref=f3e160] [cursor=pointer]
+  - alert [ref=f3e164]

@@ -1,0 +1,285 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link "Simulasi CPNS SKD" [ref=e5] [cursor=pointer]:
+          - /url: /
+        - navigation [ref=e11]:
+          - link "Materi Ujian" [ref=e12] [cursor=pointer]:
+            - /url: "#kompetensi"
+          - link "Tampilan CAT" [ref=e13] [cursor=pointer]:
+            - /url: "#pratinjau"
+          - link "Alur Simulasi" [ref=e14] [cursor=pointer]:
+            - /url: "#alur"
+          - link "Tanya Jawab" [ref=e15] [cursor=pointer]:
+            - /url: "#faq"
+        - generic [ref=e16]:
+          - link "Masuk" [ref=e17] [cursor=pointer]:
+            - /url: /login
+          - link [ref=e18] [cursor=pointer]:
+            - /url: /register
+            - button "Mulai Latihan" [ref=e19]
+    - main [ref=e20]:
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - generic [ref=e25]: Format Simulasi Berstandar Resmi CAT BKN
+          - heading "Persiapkan Ujian SKD CPNS dengan Simulasi CAT yang Akurat" [level=1] [ref=e29]
+          - paragraph [ref=e30]: Uji kesiapan kompetensi Anda melalui 110 butir soal berdurasi 100 menit dengan pembobotan nilai TKP bertingkat (1–5 poin) dan sistem peninjauan jawaban terstruktur tanpa spoiler kunci.
+          - generic [ref=e31]:
+            - link [ref=e32] [cursor=pointer]:
+              - /url: /register
+              - button "Mulai Ujian Sekarang" [ref=e33]
+            - link [ref=e36] [cursor=pointer]:
+              - /url: "#kompetensi"
+              - button "Pelajari Kisi-Kisi" [ref=e37]
+          - generic [ref=e38]:
+            - generic [ref=e39]: 110 Soal (TWK, TIU, TKP)
+            - generic [ref=e44]: Batas Waktu Otoritatif 100 Menit
+            - generic [ref=e49]: Pembahasan Tertutup Default
+        - generic [ref=e55]:
+          - generic [ref=e56]:
+            - generic [ref=e62]:
+              - generic [ref=e63]:
+                - generic [ref=e64]: Live Cockpit Simulasi BKN
+                - generic [ref=e65]: Live Demo
+              - paragraph [ref=e67]: 110 Butir Soal • Durasi 100 Menit
+            - generic [ref=e68]: 01:39:19
+          - generic [ref=e73]:
+            - button "TWK" [ref=e74] [cursor=pointer]
+            - button "TIU" [active] [ref=e75] [cursor=pointer]
+            - button "TKP" [ref=e76] [cursor=pointer]
+          - generic [ref=e77]:
+            - generic [ref=e78]:
+              - generic [ref=e79]:
+                - generic [ref=e80]: Soal No. 42
+                - generic [ref=e81]: TIU
+              - generic [ref=e82]: Tersimpan (180ms)
+            - paragraph [ref=e87]: Semua aparatur yang berintegritas menolak gratifikasi. Sebagian petugas pelayanan perizinan menerima parcel hari raya dari pemohon izin. Kesimpulan yang tepat adalah...
+            - generic [ref=e88]:
+              - button "A Semua petugas pelayanan perizinan bukan aparatur berintegritas." [ref=e438] [cursor=pointer]:
+                - generic [ref=e90]:
+                  - generic [ref=e91]: A
+                  - generic [ref=e92]: Semua petugas pelayanan perizinan bukan aparatur berintegritas.
+              - button "B Sebagian petugas pelayanan perizinan bukan aparatur yang berintegritas." [ref=e439] [cursor=pointer]:
+                - generic [ref=e95]:
+                  - generic [ref=e96]: B
+                  - generic [ref=e97]: Sebagian petugas pelayanan perizinan bukan aparatur yang berintegritas.
+              - button "C Sebagian aparatur yang berintegritas bekerja di pelayanan perizinan." [ref=e440] [cursor=pointer]:
+                - generic [ref=e100]:
+                  - generic [ref=e101]: C
+                  - generic [ref=e102]: Sebagian aparatur yang berintegritas bekerja di pelayanan perizinan.
+              - button "D Tidak ada petugas pelayanan perizinan yang menolak gratifikasi." [ref=e441] [cursor=pointer]:
+                - generic [ref=e105]:
+                  - generic [ref=e106]: D
+                  - generic [ref=e107]: Tidak ada petugas pelayanan perizinan yang menolak gratifikasi.
+              - button "E Parcel hari raya bukan termasuk bentuk gratifikasi kedinasan." [ref=e442] [cursor=pointer]:
+                - generic [ref=e110]:
+                  - generic [ref=e111]: E
+                  - generic [ref=e112]: Parcel hari raya bukan termasuk bentuk gratifikasi kedinasan.
+          - generic [ref=e114]: Klik salah satu opsi untuk menguji respons autosave real-time
+      - generic [ref=e121]:
+        - generic [ref=e122]:
+          - heading "Tiga Rumpun Kompetensi Standar SKD" [level=2] [ref=e123]
+          - paragraph [ref=e124]: Setiap kategori memiliki karakteristik pengujian dan sistem penilaian khusus yang harus dipenuhi secara serentak untuk lolos ambang batas kelulusan.
+        - generic [ref=e125]:
+          - generic [ref=e126]:
+            - generic [ref=e127]:
+              - generic [ref=e128]: 30 Butir Soal
+              - heading "Tes Wawasan Kebangsaan (TWK)" [level=3] [ref=e133]
+              - paragraph [ref=e134]: Menguji penguasaan wawasan nasional, ideologi Pancasila, konstitusi negara, dan integritas sebagai aparatur sipil.
+              - generic [ref=e135]:
+                - generic [ref=e136]: Pancasila, UUD 1945, NKRI, & Bhinneka Tunggal Ika
+                - generic [ref=e140]: Nasionalisme, Bela Negara, & Bahasa Indonesia
+                - generic [ref=e144]: "Benar: +5 Poin | Salah / Kosong: 0 Poin"
+            - generic [ref=e148]:
+              - generic [ref=e149]: Ambang Batas Kelulusan
+              - generic [ref=e150]: 65 Poin
+          - generic [ref=e151]:
+            - generic [ref=e152]:
+              - generic [ref=e153]: 35 Butir Soal
+              - heading "Tes Intelegensia Umum (TIU)" [level=3] [ref=e166]
+              - paragraph [ref=e167]: Mengukur kemampuan penalaran verbal, kuantitatif numerik, dan analisis logika posisi serta spasial figural.
+              - generic [ref=e168]:
+                - generic [ref=e169]: Analogi, Silogisme, & Penalaran Analitis
+                - generic [ref=e173]: Deret Angka, Aljabar, & Penalaran Figural Gambar
+                - generic [ref=e177]: "Benar: +5 Poin | Salah / Kosong: 0 Poin"
+            - generic [ref=e181]:
+              - generic [ref=e182]: Ambang Batas Kelulusan
+              - generic [ref=e183]: 80 Poin
+          - generic [ref=e184]:
+            - generic [ref=e185]:
+              - generic [ref=e186]: 45 Butir Soal
+              - heading "Tes Karakteristik Pribadi (TKP)" [level=3] [ref=e194]
+              - paragraph [ref=e195]: Menilai kepribadian, orientasi pelayanan publik, jejaring kerja, dan adaptasi teknologi melalui opsi bernilai skala 1 sampai 5.
+              - generic [ref=e196]:
+                - generic [ref=e197]: Pelayanan Publik & Profesionalisme Kerja
+                - generic [ref=e201]: Sosial Budaya, TIK, & Anti-Radikalisme
+                - generic [ref=e205]: "Bobot Opsi: 1 s/d 5 Poin (Skala Bertingkat)"
+            - generic [ref=e209]:
+              - generic [ref=e210]: Ambang Batas Kelulusan
+              - generic [ref=e211]: 166 Poin
+      - generic [ref=e213]:
+        - generic [ref=e214]:
+          - generic [ref=e215]: Antarmuka Terstandar
+          - heading "Desain Ujian & Peninjauan Hasil yang Tertata" [level=2] [ref=e216]
+          - paragraph [ref=e217]: Dirancang khusus untuk menghadirkan fokus penuh selama ujian, serta memudahkan analisis evaluasi tanpa spoiler pembahasan.
+        - generic [ref=e218]:
+          - generic [ref=e219]:
+            - generic [ref=e220]:
+              - generic [ref=e221]:
+                - generic [ref=e222]:
+                  - generic [ref=e223]: Soal No. 14 / 110
+                  - generic [ref=e224]: TIU
+                - generic [ref=e225]: 01:24:18
+              - paragraph [ref=e230]: Semua pegawai teladan selalu datang tepat waktu. Sebagian pegawai divisi logistik tidak datang tepat waktu. Kesimpulan yang tepat adalah...
+              - generic [ref=e231]:
+                - generic [ref=e232]:
+                  - generic [ref=e233]: A
+                  - generic [ref=e234]: Semua pegawai divisi logistik bukan pegawai teladan.
+                - generic [ref=e235]:
+                  - generic [ref=e236]: B
+                  - generic [ref=e237]: Sebagian pegawai divisi logistik bukan pegawai teladan.
+                - generic [ref=e238]:
+                  - generic [ref=e239]: C
+                  - generic [ref=e240]: Sebagian pegawai teladan berasal dari divisi logistik.
+                - generic [ref=e241]:
+                  - generic [ref=e242]: D
+                  - generic [ref=e243]: Tidak ada pegawai divisi logistik yang datang tepat waktu.
+                - generic [ref=e244]:
+                  - generic [ref=e245]: E
+                  - generic [ref=e246]: Pegawai teladan selalu bekerja di divisi logistik.
+            - generic [ref=e247]:
+              - generic [ref=e248]: Tandai Ragu-Ragu
+              - generic [ref=e252]:
+                - generic [ref=e253]: "13"
+                - generic [ref=e254]: "14"
+                - generic [ref=e255]: "15"
+                - generic [ref=e256]: "16"
+          - generic [ref=e257]:
+            - generic [ref=e258]:
+              - generic [ref=e260]:
+                - 'heading "Fitur Evaluasi: Collapsible Review" [level=3] [ref=e261]'
+                - paragraph [ref=e262]: Tertutup default untuk mencegah bocoran kunci jawaban
+              - generic [ref=e266]:
+                - generic [ref=e267]:
+                  - generic [ref=e268]: Soal 01
+                  - generic [ref=e269]: TWK
+                  - generic [ref=e270]: Benar (+5)
+                - generic [ref=e271] [cursor=pointer]: Lihat Pembahasan
+              - generic [ref=e275]:
+                - generic [ref=e276]:
+                  - generic [ref=e277]:
+                    - generic [ref=e278]: Soal 02
+                    - generic [ref=e279]: TWK
+                    - generic [ref=e280]: Salah (0)
+                  - generic [ref=e281]: Tutup Pembahasan
+                - paragraph [ref=e285]: Undang-Undang Dasar 1945 Pasal 1 ayat (2) menyatakan bahwa kedaulatan berada di tangan rakyat dan dilaksanakan menurut...
+                - generic [ref=e286]:
+                  - paragraph [ref=e287]: "Jawaban Anda: Opsi B (MPR)"
+                  - paragraph [ref=e288]: "Kunci Benar: Opsi D (Undang-Undang Dasar)"
+                  - paragraph [ref=e289]: "Pembahasan: Pasca amandemen ketiga UUD 1945, kedaulatan tidak lagi dilakukan sepenuhnya oleh MPR, melainkan menurut Undang-Undang Dasar."
+              - generic [ref=e290]:
+                - generic [ref=e291]:
+                  - generic [ref=e292]: Soal 03
+                  - generic [ref=e293]: TKP
+                  - generic [ref=e294]: "Skor: 4 / 5"
+                - generic [ref=e295]: Lihat Pembahasan
+            - paragraph [ref=e299]: "*Detail hanya tampil saat kartu dibuka secara sadar oleh peserta."
+      - generic [ref=e301]:
+        - generic [ref=e302]:
+          - generic [ref=e303]: Integritas & Keandalan Sistem
+          - heading "Arsitektur & Alur Ujian CAT Otoritatif" [level=2] [ref=e304]
+          - paragraph [ref=e305]: Bagaimana sistem CAT CPNS kami menjamin integritas kerahasiaan kunci jawaban, ketahanan autosave, dan keadilan penilaian.
+        - generic [ref=e306]:
+          - generic [ref=e307]:
+            - button "Fase 01 • Keamanan Sesi Zero-Leak Architecture" [ref=e308] [cursor=pointer]:
+              - generic [ref=e313]:
+                - generic [ref=e314]: Fase 01 • Keamanan Sesi
+                - generic [ref=e315]: Zero-Leak Architecture
+            - button "Fase 02 • Ketahanan Data Autosave Idempoten Progresif (< 300ms)" [ref=e316] [cursor=pointer]:
+              - generic [ref=e321]:
+                - generic [ref=e322]: Fase 02 • Ketahanan Data
+                - generic [ref=e323]: Autosave Idempoten Progresif (< 300ms)
+            - button "Fase 03 • Analisis Mandiri Scoring Engine Bertingkat" [ref=e324] [cursor=pointer]:
+              - generic [ref=e330]:
+                - generic [ref=e331]: Fase 03 • Analisis Mandiri
+                - generic [ref=e332]: Scoring Engine Bertingkat
+          - generic [ref=e333]:
+            - generic [ref=e334]:
+              - generic [ref=e335]:
+                - generic [ref=e336]: Fase 01
+                - generic [ref=e337]: •
+                - generic [ref=e338]: Keamanan Sesi
+              - heading "Zero-Leak Architecture & Server-Controlled Timer" [level=3] [ref=e339]
+              - paragraph [ref=e340]: Countdown 100 menit dikendalikan oleh server secara mutlak. Selama sesi aktif, API tidak pernah mengirimkan kunci jawaban maupun bobot nilai TKP ke browser, menjamin integritas simulasi murni.
+              - generic [ref=e341]:
+                - generic [ref=e342]: "Spesifikasi Arsitektur Sistem:"
+                - paragraph [ref=e343]: Payload pertanyaan di-strip dari field 'isCorrect' & 'explanation'. Durasi dihitung berdasarkan selisih waktu startedAt server.
+              - button "Pelajari Fase Berikutnya" [ref=e345] [cursor=pointer]
+            - generic [ref=e351]:
+              - generic [ref=e352]:
+                - generic [ref=e353]: SECURE PROTOCOL
+                - generic [ref=e354]: ZERO-LEAK VERIFIED
+              - img [ref=e356]:
+                - generic [ref=e358]: SERVER BKN
+                - generic [ref=e359]: 100m Timer
+                - generic [ref=e362]: NO-KEY
+                - generic [ref=e364]: BROWSER
+                - generic [ref=e365]: CAT Engine
+                - generic [ref=e367]: 110 Soal Murni
+              - paragraph [ref=e368]: Integritas jawaban 100% terjaga hingga peserta menekan tombol selesaikan ujian.
+      - generic [ref=e370]:
+        - generic [ref=e371]:
+          - heading "Pertanyaan yang Sering Diajukan" [level=2] [ref=e372]
+          - paragraph [ref=e373]: Informasi lengkap seputar mekanisme simulasi, penilaian bobot, dan teknis pelaksanaan latihan.
+        - generic [ref=e374]:
+          - heading [level=3] [ref=e376]:
+            - button "Apakah komposisi butir soal dan durasi waktu sesuai standar resmi CAT BKN?" [ref=e377] [cursor=pointer]
+          - heading [level=3] [ref=e381]:
+            - button "Bagaimana cara kerja penilaian pada kategori TKP?" [ref=e382] [cursor=pointer]
+          - heading [level=3] [ref=e386]:
+            - button "Mengapa kartu pembahasan berstatus tertutup (collapsible) saat hasil ujian pertama kali dimuat?" [ref=e387] [cursor=pointer]
+          - heading [level=3] [ref=e391]:
+            - button "Apakah progres jawaban tetap aman jika koneksi internet terputus di tengah pengerjaan?" [ref=e392] [cursor=pointer]
+          - heading [level=3] [ref=e396]:
+            - button "Apakah platform ini menjamin kelulusan peserta dalam seleksi CPNS?" [ref=e397] [cursor=pointer]
+    - contentinfo [ref=e400]:
+      - generic [ref=e401]:
+        - generic [ref=e402]:
+          - generic [ref=e403]:
+            - generic [ref=e404]: Simulasi CPNS SKD
+            - paragraph [ref=e410]: Platform latihan mandiri berbasis web untuk persiapan Seleksi Kompetensi Dasar (SKD) Calon Pegawai Negeri Sipil dengan sistem CAT berstandar resmi.
+          - generic [ref=e411]:
+            - heading "Navigasi Halaman" [level=4] [ref=e412]
+            - list [ref=e413]:
+              - listitem [ref=e414]:
+                - link "Materi TWK, TIU, TKP" [ref=e415] [cursor=pointer]:
+                  - /url: "#kompetensi"
+              - listitem [ref=e416]:
+                - link "Tampilan Antarmuka CAT" [ref=e417] [cursor=pointer]:
+                  - /url: "#pratinjau"
+              - listitem [ref=e418]:
+                - link "Alur Pengerjaan Ujian" [ref=e419] [cursor=pointer]:
+                  - /url: "#alur"
+              - listitem [ref=e420]:
+                - link "Tanya Jawab (FAQ)" [ref=e421] [cursor=pointer]:
+                  - /url: "#faq"
+          - generic [ref=e422]:
+            - heading "Akses Pengguna" [level=4] [ref=e423]
+            - list [ref=e424]:
+              - listitem [ref=e425]:
+                - link "Masuk Akun Peserta" [ref=e426] [cursor=pointer]:
+                  - /url: /login
+              - listitem [ref=e427]:
+                - link "Pendaftaran Akun Baru" [ref=e428] [cursor=pointer]:
+                  - /url: /register
+              - listitem [ref=e429]:
+                - link "Portal Administrator" [ref=e430] [cursor=pointer]:
+                  - /url: /admin/login
+        - generic [ref=e431]:
+          - paragraph [ref=e435]:
+            - strong [ref=e436]: "Penafian Resmi (Disclaimer):"
+            - text: Platform ini merupakan sarana simulasi edukatif independen untuk kebutuhan latihan mandiri calon peserta seleksi. Platform ini sama sekali tidak berafiliasi dengan Badan Kepegawaian Negara (BKN), Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (KemenPANRB), maupun instansi pemerintah Republik Indonesia. Tidak ada jaminan kelulusan resmi seleksi CPNS yang dijanjikan.
+          - paragraph [ref=e437]: © 2026 Simulasi CPNS SKD.
+  - button "Open Next.js Dev Tools" [ref=e448] [cursor=pointer]
+  - alert [ref=e452]

@@ -249,7 +249,7 @@ export function ExamRoom({
   const currentAns = answers[currentQuestion.id];
 
   return (
-    <div className="flex-1 flex flex-col h-screen overflow-hidden bg-slate-900">
+    <div className="flex-1 flex flex-col h-screen overflow-hidden bg-[#0B1120] text-slate-100">
       {/* 1. Top Header CAT */}
       <ExamHeader
         packageTitle={packageTitle}
@@ -260,9 +260,9 @@ export function ExamRoom({
       />
 
       {/* 2. Workspace Ruang Ujian CAT BKN (2 Kolom) */}
-      <div className="flex-1 max-w-7xl w-full mx-auto p-3 sm:p-5 grid grid-cols-1 lg:grid-cols-12 gap-4 overflow-hidden">
+      <div className="flex-1 max-w-7xl w-full mx-auto p-3 sm:p-5 grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 overflow-hidden">
         {/* Kolom Kiri / Utama: Butir Soal (Lg: 8 kolom) */}
-        <div className="lg:col-span-8 h-full overflow-y-auto pr-1">
+        <div className="lg:col-span-8 h-full overflow-y-auto pr-1 scrollbar-thin scrollbar-thumb-slate-700/80">
           <QuestionViewer
             question={currentQuestion}
             currentIndex={currentIndex}

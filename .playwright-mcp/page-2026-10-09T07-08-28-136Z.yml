@@ -1,0 +1,112 @@
+- generic [ref=f3e1]:
+  - generic [ref=f3e302]:
+    - banner [ref=f3e303]:
+      - generic [ref=f3e304]:
+        - generic [ref=f3e305]:
+          - generic [ref=f3e306]: CAT
+          - generic [ref=f3e307]:
+            - heading "Simulasi CAT SKD CPNS 2026 — Paket Latihan 01" [level=1] [ref=f3e308]
+            - paragraph [ref=f3e309]: "Peserta: Budi Santoso"
+        - generic [ref=f3e310]:
+          - generic [ref=f3e311]: Siap
+          - generic [ref=f3e315]: 01:38:13
+          - button "Selesaikan Ujian" [ref=f3e320] [cursor=pointer]
+    - generic [ref=f3e321]:
+      - generic [ref=f3e323]:
+        - generic [ref=f3e324]:
+          - generic [ref=f3e325]:
+            - generic [ref=f3e326]:
+              - generic [ref=f3e327]: Soal No. 66
+              - generic [ref=f3e328]: / 110
+            - generic [ref=f3e329]:
+              - generic [ref=f3e330]: Tes Karakteristik Pribadi (TKP)
+              - generic [ref=f3e331]: •
+              - generic [ref=f3e332]: "Pelayanan Publik: Penanganan Warga Disabilitas & Lansia"
+          - generic [ref=f3e333]: Saat loket pelayanan kantor Anda sedang dipadati antrean panjang pemohon, datang seorang kakek lanjut usia yang tampak kesulitan berdiri dan tidak memahami alur pendaftaran digital melalui mesin antrean. Sikap Anda sebagai petugas adalah...
+          - generic [ref=f3e334]:
+            - button "A Menyuruh kakek tersebut meminta tolong kepada pemohon lain yang ada di belakangnya" [ref=f3e738] [cursor=pointer]:
+              - generic [ref=f3e739]: A
+              - generic [ref=f3e740]: Menyuruh kakek tersebut meminta tolong kepada pemohon lain yang ada di belakangnya
+            - button "B Menghampiri kakek tersebut, mengarahkannya ke tempat duduk prioritas, dan membantunya menginput data antrean khusus kelompok rentan" [ref=f3e741] [cursor=pointer]:
+              - generic [ref=f3e742]: B
+              - generic [ref=f3e743]: Menghampiri kakek tersebut, mengarahkannya ke tempat duduk prioritas, dan membantunya menginput data antrean khusus kelompok rentan
+            - button "C Memanggil satpam untuk membawa kakek tersebut keluar dari ruang pelayanan utama" [ref=f3e744] [cursor=pointer]:
+              - generic [ref=f3e745]: C
+              - generic [ref=f3e746]: Memanggil satpam untuk membawa kakek tersebut keluar dari ruang pelayanan utama
+            - button "D Menyelesaikan nomor antrean saat ini, lalu memberi tahu kakek alur umum yang harus dilalui" [ref=f3e747] [cursor=pointer]:
+              - generic [ref=f3e748]: D
+              - generic [ref=f3e749]: Menyelesaikan nomor antrean saat ini, lalu memberi tahu kakek alur umum yang harus dilalui
+            - button "E Meminta izin kepada antrean di loket Anda untuk melayani berkas kakek tersebut secara cepat" [ref=f3e750] [cursor=pointer]:
+              - generic [ref=f3e751]: E
+              - generic [ref=f3e752]: Meminta izin kepada antrean di loket Anda untuk melayani berkas kakek tersebut secara cepat
+        - generic [ref=f3e350]:
+          - button "Sebelumnya" [ref=f3e619] [cursor=pointer]
+          - button "Tandai Ragu-ragu" [ref=f3e351] [cursor=pointer]
+          - button "Selanjutnya" [ref=f3e354] [cursor=pointer]
+      - generic [ref=f3e358]:
+        - generic [ref=f3e359]:
+          - heading "Nomor Soal" [level=2] [ref=f3e360]
+          - generic [ref=f3e363]: 2/110 Selesai
+        - generic [ref=f3e364]:
+          - generic [ref=f3e365]:
+            - generic [ref=f3e366]: "2"
+            - generic [ref=f3e367]: Dijawab
+          - generic [ref=f3e368]:
+            - generic [ref=f3e369]: "0"
+            - generic [ref=f3e370]: Ragu-ragu
+          - generic [ref=f3e371]:
+            - generic [ref=f3e372]: "108"
+            - generic [ref=f3e373]: Kosong
+        - generic [ref=f3e374]:
+          - button "Semua" [ref=f3e375] [cursor=pointer]
+          - button "TWK" [ref=f3e376] [cursor=pointer]
+          - button "TIU" [ref=f3e377] [cursor=pointer]
+          - button "TKP" [ref=f3e378] [cursor=pointer]
+        - generic [ref=f3e380]:
+          - button "66" [active] [ref=f3e648] [cursor=pointer]
+          - button "67" [ref=f3e650] [cursor=pointer]
+          - button "68" [ref=f3e652] [cursor=pointer]
+          - button "69" [ref=f3e654] [cursor=pointer]
+          - button "70" [ref=f3e656] [cursor=pointer]
+          - button "71" [ref=f3e658] [cursor=pointer]
+          - button "72" [ref=f3e660] [cursor=pointer]
+          - button "73" [ref=f3e662] [cursor=pointer]
+          - button "74" [ref=f3e664] [cursor=pointer]
+          - button "75" [ref=f3e666] [cursor=pointer]
+          - button "76" [ref=f3e668] [cursor=pointer]
+          - button "77" [ref=f3e670] [cursor=pointer]
+          - button "78" [ref=f3e672] [cursor=pointer]
+          - button "79" [ref=f3e674] [cursor=pointer]
+          - button "80" [ref=f3e676] [cursor=pointer]
+          - button "81" [ref=f3e678] [cursor=pointer]
+          - button "82" [ref=f3e680] [cursor=pointer]
+          - button "83" [ref=f3e682] [cursor=pointer]
+          - button "84" [ref=f3e684] [cursor=pointer]
+          - button "85" [ref=f3e686] [cursor=pointer]
+          - button "86" [ref=f3e688] [cursor=pointer]
+          - button "87" [ref=f3e690] [cursor=pointer]
+          - button "88" [ref=f3e692] [cursor=pointer]
+          - button "89" [ref=f3e694] [cursor=pointer]
+          - button "90" [ref=f3e696] [cursor=pointer]
+          - button "91" [ref=f3e698] [cursor=pointer]
+          - button "92" [ref=f3e700] [cursor=pointer]
+          - button "93" [ref=f3e702] [cursor=pointer]
+          - button "94" [ref=f3e704] [cursor=pointer]
+          - button "95" [ref=f3e706] [cursor=pointer]
+          - button "96" [ref=f3e708] [cursor=pointer]
+          - button "97" [ref=f3e710] [cursor=pointer]
+          - button "98" [ref=f3e712] [cursor=pointer]
+          - button "99" [ref=f3e714] [cursor=pointer]
+          - button "100" [ref=f3e716] [cursor=pointer]
+          - button "101" [ref=f3e718] [cursor=pointer]
+          - button "102" [ref=f3e720] [cursor=pointer]
+          - button "103" [ref=f3e722] [cursor=pointer]
+          - button "104" [ref=f3e724] [cursor=pointer]
+          - button "105" [ref=f3e726] [cursor=pointer]
+          - button "106" [ref=f3e728] [cursor=pointer]
+          - button "107" [ref=f3e730] [cursor=pointer]
+          - button "108" [ref=f3e732] [cursor=pointer]
+          - button "109" [ref=f3e734] [cursor=pointer]
+          - button "110" [ref=f3e736] [cursor=pointer]
+  - button "Open Next.js Dev Tools" [ref=f3e160] [cursor=pointer]
+  - alert [ref=f3e164]

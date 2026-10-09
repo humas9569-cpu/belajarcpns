@@ -56,27 +56,27 @@ export default function RegisterPage() {
   };
 
   return (
-    <Card className="border border-slate-200/90 shadow-md">
-      <CardHeader className="space-y-1 text-center">
-        <CardTitle className="text-2xl font-bold tracking-tight text-slate-900">
+    <Card className="border border-slate-200/90 rounded-2xl shadow-card bg-white p-2 sm:p-3">
+      <CardHeader className="space-y-1.5 text-center pb-4">
+        <CardTitle className="text-2xl font-extrabold tracking-tight text-slate-900">
           Buat Akun Peserta
         </CardTitle>
-        <CardDescription className="text-slate-500">
+        <CardDescription className="text-xs sm:text-sm text-slate-500">
           Mulai latihan simulasi CAT SKD CPNS dan pantau perkembangan nilai Anda
         </CardDescription>
       </CardHeader>
 
       <form onSubmit={handleSubmit}>
-        <CardContent className="space-y-4">
+        <CardContent className="space-y-4 pt-0">
           {error && (
-            <div className="flex items-center gap-2 rounded-lg border border-red-200 bg-red-50 p-3 text-sm text-red-800">
-              <AlertCircle className="h-4 w-4 shrink-0 text-red-600" />
+            <div className="flex items-center gap-2.5 rounded-xl border border-rose-200 bg-rose-50 p-3.5 text-xs sm:text-sm text-rose-800 shadow-2xs">
+              <AlertCircle className="h-4 w-4 shrink-0 text-rose-600" />
               <span>{error}</span>
             </div>
           )}
 
           {success && (
-            <div className="flex items-center gap-2 rounded-lg border border-emerald-200 bg-emerald-50 p-3 text-sm text-emerald-800">
+            <div className="flex items-center gap-2.5 rounded-xl border border-emerald-200 bg-emerald-50 p-3.5 text-xs sm:text-sm text-emerald-800 shadow-2xs">
               <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
               <span>{success}</span>
             </div>
@@ -98,6 +98,7 @@ export default function RegisterPage() {
               required
               disabled={loading}
               autoComplete="name"
+              className="rounded-xl h-11 border-slate-200/90 focus-ring"
             />
           </div>
 
@@ -117,6 +118,7 @@ export default function RegisterPage() {
               required
               disabled={loading}
               autoComplete="email"
+              className="rounded-xl h-11 border-slate-200/90 focus-ring"
             />
           </div>
 
@@ -136,6 +138,7 @@ export default function RegisterPage() {
               required
               disabled={loading}
               autoComplete="new-password"
+              className="rounded-xl h-11 border-slate-200/90 focus-ring"
             />
           </div>
 
@@ -155,14 +158,15 @@ export default function RegisterPage() {
               required
               disabled={loading}
               autoComplete="new-password"
+              className="rounded-xl h-11 border-slate-200/90 focus-ring"
             />
           </div>
         </CardContent>
 
-        <CardFooter className="flex flex-col space-y-4">
+        <CardFooter className="flex flex-col space-y-4 pt-2">
           <Button
             type="submit"
-            className="w-full font-semibold"
+            className="w-full h-11 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-semibold shadow-subtle text-sm"
             disabled={loading}
           >
             {loading ? (
@@ -171,15 +175,15 @@ export default function RegisterPage() {
                 Mendaftarkan Akun...
               </>
             ) : (
-              "Daftar Akun Sekarang"
+              "Daftar Akun Baru"
             )}
           </Button>
 
           <p className="text-center text-xs text-slate-500">
-            Sudah memiliki akun latihan?{" "}
+            Sudah memiliki akun?{" "}
             <Link
               href="/login"
-              className="font-medium text-slate-900 underline underline-offset-4 hover:text-slate-800"
+              className="font-semibold text-teal-700 underline underline-offset-4 hover:text-teal-800"
             >
               Masuk di sini
             </Link>
