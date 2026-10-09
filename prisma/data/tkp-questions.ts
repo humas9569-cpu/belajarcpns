@@ -3,1575 +3,1890 @@ import { SeedQuestion } from "./twk-questions";
 export const tkpQuestions: SeedQuestion[] = [
   {
     "category": "TKP",
-    "topic": "Pelayanan Publik: Penanganan Warga Disabilitas & Lansia",
+    "topic": "Pelayanan Publik – Penanganan Warga Lansia di Jam Istirahat",
     "difficulty": "SEDANG",
-    "questionText": "Saat loket pelayanan kantor Anda sedang dipadati antrean panjang pemohon, datang seorang kakek lanjut usia yang tampak kesulitan berdiri dan tidak memahami alur pendaftaran digital melalui mesin antrean. Sikap Anda sebagai petugas adalah...",
-    "explanation": "Indikator Berorientasi Pelayanan: Memberikan perhatian afirmatif kepada kelompok rentan tanpa memutus alur keadilan antrean pemohon lain secara proporsional.",
-    "reference": "PermenPANRB No. 38/2017 & UU No. 25/2009 tentang Pelayanan Publik.",
+    "questionText": "Ketika jam istirahat kantor pelayanan baru saja dimulai dan Anda sedang bersiap untuk makan siang, seorang kakek berusia 75 tahun datang dengan terengah-engah dari desa terpencil untuk mengurus surat keterangan bantuan sosial. Loket secara resmi telah ditutup dan baru akan dibuka kembali satu jam kemudian. Sikap Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Sikap berorientasi pelayanan prima (C: 5) menunjukkan empati tinggi dan kerelaan berkorban waktu bagi kelompok rentan/lansia yang menempuh perjalanan jauh. Pilihan A (4) cukup solutif namun menunda kebutuhan mendesak lansia. Pilihan E (1) sangat tidak mencerminkan jiwa pelayanan aparatur.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Menyuruh kakek tersebut meminta tolong kepada pemohon lain yang ada di belakangnya",
-        "scoreWeight": 1
+        "optionText": "Meminta kakek tersebut untuk duduk tenang di ruang tunggu berpendingin udara dan berjanji akan menjadi orang pertama yang dilayani setelah jam istirahat selesai.",
+        "isCorrect": false,
+        "scoreWeight": 4
       },
       {
         "label": "B",
-        "optionText": "Menghampiri kakek tersebut, mengarahkannya ke tempat duduk prioritas, dan membantunya menginput data antrean khusus kelompok rentan",
-        "scoreWeight": 5
-      },
-      {
-        "label": "C",
-        "optionText": "Memanggil satpam untuk membawa kakek tersebut keluar dari ruang pelayanan utama",
+        "optionText": "Menjelaskan dengan sopan bahwa loket sedang istirahat dan menyarankan beliau untuk makan siang terlebih dahulu di kantin sekitar kantor.",
+        "isCorrect": false,
         "scoreWeight": 2
       },
       {
+        "label": "C",
+        "optionText": "Membatalkan sejenak rencana makan siang Anda, menyapa kakek dengan ramah, dan segera memeriksa kelengkapan berkasnya serta memproses surat tersebut hingga tuntas.",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
         "label": "D",
-        "optionText": "Menyelesaikan nomor antrean saat ini, lalu memberi tahu kakek alur umum yang harus dilalui",
+        "optionText": "Meminta rekan kerja yang masih berada di ruangan untuk menggantikan Anda melayani kakek tersebut agar Anda tetap bisa beristirahat tepat waktu.",
+        "isCorrect": false,
         "scoreWeight": 3
       },
       {
         "label": "E",
-        "optionText": "Meminta izin kepada antrean di loket Anda untuk melayani berkas kakek tersebut secara cepat",
-        "scoreWeight": 4
+        "optionText": "Menutup loket dan keluar kantor tanpa memedulikan kehadiran kakek tersebut karena jam kerja sudah diatur secara formal.",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Pelayanan Publik: Gangguan Server Daring Jam Pelayanan",
+    "topic": "Pelayanan Publik – Keluhan Warga Akibat Gangguan Server",
     "difficulty": "SEDANG",
-    "questionText": "Tepat pukul 10.00 saat pelayanan administrasi kependudukan sedang ramai, server pusat kementerian mengalami gangguan jaringan (down) sehingga verifikasi data terhenti total. Warga mulai resah dan memprotes keterlambatan. Tindakan Anda adalah...",
-    "explanation": "Responsif, transparan, dan menyediakan solusi darurat (mitigasi pencatatan manual) agar warga mendapatkan kepastian layanan.",
-    "reference": "Standar Operasional Prosedur Penanganan Kontingensi Pelayanan Publik.",
+    "questionText": "Sistem aplikasi pelayanan kependudukan terpadu tiba-tiba mengalami *downtime* (gangguan server pusat), menyebabkan antrean puluhan warga di kantor Anda menjadi terhambat. Sejumlah warga mulai meluapkan emosi dan berteriak memprotes ketidaksiapan kantor Anda. Respon Anda sebagai petugas terdepan adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Petugas prima (B: 5) menunjukkan komunikasi krisis yang tanggap, berani meminta maaf atas ketidaknyamanan, memberikan informasi faktual, serta menghadirkan *contingency plan* (pencatatan manual). Melempar kesalahan ke instansi pusat (D: 2) atau lari dari masalah (A: 2) merusak kepercayaan publik.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Menutup loket dan meminta warga pulang untuk kembali besok hari",
-        "scoreWeight": 1
+        "optionText": "Masuk ke ruang staf dan menunggu sampai sistem server pulih kembali agar terhindar dari amukan warga.",
+        "isCorrect": false,
+        "scoreWeight": 2
       },
       {
         "label": "B",
-        "optionText": "Menjelaskan kendala teknis secara sopan, membuka pencatatan formulir alternatif secara manual, dan memberi perkiraan waktu kabar berikutnya",
+        "optionText": "Segera keluar menemui warga antrean, menyampaikan permohonan maaf secara tulus, menjelaskan secara transparan estimasi penanganan tim IT, dan menawarkan pencatatan berkas secara manual agar warga tidak menunggu sia-sia.",
+        "isCorrect": false,
         "scoreWeight": 5
       },
       {
         "label": "C",
-        "optionText": "Menyalahkan vendor pihak ketiga penyedia jaringan di depan para pemohon",
-        "scoreWeight": 2
-      },
-      {
-        "label": "D",
-        "optionText": "Meminta warga duduk tenang tanpa memberikan kejelasan langkah penyelesaian",
+        "optionText": "Meminta petugas keamanan (satpam) untuk menertibkan warga yang berteriak-teriak dan mengancam tidak melayani mereka yang membuat onar.",
+        "isCorrect": false,
         "scoreWeight": 3
       },
       {
+        "label": "D",
+        "optionText": "Menjelaskan bahwa gangguan tersebut adalah kesalahan kementerian pusat di Jakarta dan bukan tanggung jawab kantor daerah.",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
         "label": "E",
-        "optionText": "Mengumpulkan berkas warga dan menjanjikan menghubungi mereka melalui WhatsApp begitu server pulih",
-        "scoreWeight": 4
+        "optionText": "Tetap duduk diam di loket dan meminta warga untuk sabar tanpa memberikan penjelasan apa pun.",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Pelayanan Publik: Keluhan Emosional Pemohon",
+    "topic": "Pelayanan Publik – Tekanan Permintaan Jalur Khusus Pejabat",
     "difficulty": "SEDANG",
-    "questionText": "Seorang warga mendatangi meja Anda dengan nada tinggi dan marah karena berkas perizinannya belum selesai melebihi janji layanan yang tertera di standar pelayanan operasional. Sikap yang Anda tunjukkan adalah...",
-    "explanation": "Pengendalian diri prima, mendengar aktif keluhan tanpa mendebat balik, lalu menelusuri kendala berkas secara transparan.",
-    "reference": "Standar Kompetensi Manajerial Pelayanan Publik: Mengelola Emosi dan Berorientasi Solusi.",
+    "questionText": "Seorang kerabat dari pejabat daerah terkemuka datang ke meja pelayanan Anda dan meminta agar berkas perizinan tempat usahanya didahulukan tanpa perlu mengambil nomor antrean, dengan alasan pejabat tersebut telah menyetujui secara lisan. Sikap Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Keadilan tanpa diskriminasi merupakan asas utama pelayanan publik. Opsi C (5) menolak perlakuan khusus secara tegas namun tetap mengedepankan etika komunikasi santun dan membantu pemohon mengikuti prosedur yang benar.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Mendengarkan dengan tenang, meminta maaf atas keterlambatan, mengecek posisi berkas di sistem, dan memberikan komitmen waktu penyelesaian yang pasti",
-        "scoreWeight": 1
-      },
-      {
-        "label": "B",
-        "optionText": "Membalas dengan nada tegas agar warga tersebut menjaga etika kesopanan di kantor dinas",
+        "optionText": "Langsung melayaninya terlebih dahulu agar tidak menimbulkan masalah dengan pejabat terkait di kemudian hari.",
+        "isCorrect": false,
         "scoreWeight": 2
       },
       {
-        "label": "C",
-        "optionText": "Memanggil petugas keamanan untuk mengamankan warga yang bersangkutan keluar ruangan",
+        "label": "B",
+        "optionText": "Menolak dengan nada keras di hadapan warga lainnya untuk membuktikan bahwa Anda adalah petugas yang bersih dan tidak pandang bulu.",
+        "isCorrect": false,
         "scoreWeight": 3
       },
       {
-        "label": "D",
-        "optionText": "Menjelaskan bahwa bukan Anda yang memproses berkas tersebut melainkan seksi lain",
+        "label": "C",
+        "optionText": "Menjelaskan dengan sopan dan tenang bahwa seluruh warga negara memiliki hak yang setara dalam antrean sistem digital, lalu membantunya mengambil nomor antrean resmi dan melayaninya secara profesional saat nomornya terpanggil.",
+        "isCorrect": false,
         "scoreWeight": 5
       },
       {
+        "label": "D",
+        "optionText": "Meminta izin kepada atasan langsung apakah permohonan kerabat pejabat tersebut boleh diprioritaskan.",
+        "isCorrect": false,
+        "scoreWeight": 3
+      },
+      {
         "label": "E",
-        "optionText": "Mencatat nomor registrasinya dan berjanji akan menanyakannya kepada pimpinan nanti sore",
-        "scoreWeight": 4
+        "optionText": "Pura-pura tidak mendengar permintaannya dan mengabaikan orang tersebut di depan meja.",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Pelayanan Publik: Permintaan Layanan di Luar Jam Operasional",
+    "topic": "Pelayanan Publik – Masukan Kritis Warga Terhadap Kualitas Toilet & Fasilitas",
     "difficulty": "SEDANG",
-    "questionText": "Jam pelayanan kantor telah resmi ditutup 15 menit lalu dan Anda sedang mengemas perlengkapan kerja. Tiba-tiba seorang warga yang datang dari desa terpencil memohon agar berkas persyaratan beasiswanya diverifikasi hari ini karena batas akhir pengumpulan malam ini. Anda akan...",
-    "explanation": "Integritas pelayanan prima dengan kepekaan empati tinggi selagi tidak melanggar ketentuan hukum substantif.",
-    "reference": "Pelayanan Publik Inklusif & Komitmen ASN BerAKHLAK.",
+    "questionText": "Seorang warga yang baru selesai mengurus perizinan menyampaikan kritik pedas melalui kotak saran dan secara langsung kepada Anda bahwa fasilitas toilet dan ruang laktasi di kantor pelayanan Anda sangat kotor dan tidak terawat. Tindakan Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Responsivitas terhadap *customer feedback* (A: 5) mengubah komplain menjadi aksi nyata perbaikan seketika (*quick win*) dan perbaikan sistemik jangka panjang.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Menolak tegas karena jam operasional kantor telah ditutup dan sistem telah logout",
-        "scoreWeight": 2
-      },
-      {
-        "label": "B",
-        "optionText": "Menyalakan kembali komputer, memverifikasi kelengkapan berkasnya dengan teliti, dan mengesahkannya agar hak beasiswa warga tersebut tidak hangus",
+        "optionText": "Mengucapkan terima kasih dengan tulus atas masukan tersebut, segera berkoordinasi dengan petugas kebersihan (*cleaning service*) untuk pembersihan darurat hari itu juga, dan melaporkannya ke bagian umum untuk perbaikan fasilitas rutin.",
+        "isCorrect": false,
         "scoreWeight": 5
       },
       {
-        "label": "C",
-        "optionText": "Meminta warga tersebut memberikan imbalan uang lembur jika ingin dibantu",
-        "scoreWeight": 1
+        "label": "B",
+        "optionText": "Menjelaskan bahwa kantor kekurangan staf kebersihan sehingga warga seharusnya ikut memaklumi keterbatasan tersebut.",
+        "isCorrect": false,
+        "scoreWeight": 2
       },
       {
-        "label": "D",
-        "optionText": "Memberi tahu warga untuk menyerahkan berkas ke satpam dan menunggu diperiksa besok pagi",
+        "label": "C",
+        "optionText": "Meminta warga tersebut untuk mengadu langsung kepada kepala kantor bagian sarana dan prasarana.",
+        "isCorrect": false,
         "scoreWeight": 3
       },
       {
+        "label": "D",
+        "optionText": "Mengabaikan kritik tersebut karena tugas utama Anda adalah mengurus berkas perizinan, bukan mengurusi kebersihan fasilitas kantor.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
         "label": "E",
-        "optionText": "Menghubungi rekan kerja lain yang masih di kantor untuk meminta pendapat",
-        "scoreWeight": 4
+        "optionText": "Merasa tersinggung karena merasa kantor Anda sudah berusaha memberikan pelayanan terbaik.",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Pelayanan Publik: Kelengkapan Berkas Kurang Satu Dokumen",
+    "topic": "Pelayanan Publik – Permohonan Pelayanan di Luar Jam Dinas oleh Warga Terkendala Jarak",
     "difficulty": "SEDANG",
-    "questionText": "Seorang ibu rumah tangga mengajukan permohonan surat keterangan bantuan sosial, namun satu lembar surat pengantar RT tertinggal di rumahnya yang berjarak 20 km. Berkas lain sudah lengkap dan sah. Tindakan Anda adalah...",
-    "explanation": "Memberi solusi tanpa melanggar regulasi dasar, misalnya melalui koordinasi transmisi digital/foto dokumen dari pihak RT.",
-    "reference": "Prinsip Efisiensi dan Kemudahan Pelayanan Publik (E-Government Integration).",
+    "questionText": "Waktu operasional loket pelayanan telah resmi berakhir pada pukul 16.00 WIB. Tepat pukul 16.05 WIB, seorang petani miskin datang dengan tergesa-gesa karena baru saja menempuh perjalanan 4 jam dengan sepeda motor untuk mengambil kartu bantuan bibit yang sangat diperlukannya esok pagi. Sikap Anda yang masih berada di meja kerja adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Melayani dengan empati dan fleksibilitas kemanusiaan (B: 5) bagi masyarakat yang sangat membutuhkan tanpa melanggar substansi verifikasi data. Opsi C (1) merupakan bentuk pungutan liar dan pelanggaran etik berat.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Menolak berkas dan menyuruh ibu tersebut pulang mengambil surat aslinya",
-        "scoreWeight": 2
-      },
-      {
-        "label": "B",
-        "optionText": "Memproses berkas tanpa syarat surat pengantar RT sama sekali",
+        "optionText": "Menolak melayani karena jam operasional kantor telah berakhir dan memintanya datang kembali esok hari pukul 08.00 WIB.",
+        "isCorrect": false,
         "scoreWeight": 3
       },
       {
-        "label": "C",
-        "optionText": "Membantu memverifikasi berkas yang ada sambil memintanya menghubungi pihak RT untuk mengirimkan foto dokumen via saluran resmi, dengan janji berkas asli disusulkan",
+        "label": "B",
+        "optionText": "Menyambut petani tersebut, mendengarkan alasannya, dan dengan senang hati meluangkan waktu 10 menit untuk memproses kartu tersebut hingga tuntas agar ia tidak perlu mengeluarkan biaya menginap di kota.",
+        "isCorrect": false,
         "scoreWeight": 5
       },
       {
-        "label": "D",
-        "optionText": "Meminta uang jaminan agar berkas dapat ditandatangani hari ini",
+        "label": "C",
+        "optionText": "Meminta uang lelah lembur kepada petani tersebut jika ingin dilayani di luar jam dinas.",
+        "isCorrect": false,
         "scoreWeight": 1
       },
       {
+        "label": "D",
+        "optionText": "Meminta satpam untuk mengunci pintu gerbang agar pemohon tidak bisa masuk setelah jam 16.00 WIB.",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
         "label": "E",
-        "optionText": "Menyimpan berkasnya dan menunggu hingga ibu tersebut membawa dokumen pelengkap besok",
-        "scoreWeight": 4
+        "optionText": "Memberikan kartu tersebut begitu saja tanpa melakukan verifikasi identitas resmi demi mengejar waktu pulang.",
+        "isCorrect": false,
+        "scoreWeight": 2
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Pelayanan Publik: Inovasi Aksesibilitas Informasi",
-    "difficulty": "MUDAH",
-    "questionText": "Banyak pemohon layanan mengeluhkan kebingungan mengenai syarat perizinan yang terlalu rumit dan sering bolak-balik karena informasi di papan pengumuman tidak terbarui. Sebagai staf penerima berkas, Anda berinisiatif...",
-    "explanation": "Proaktif mengidentifikasi celah informasi publik dan membuat inovasi sederhana yang berdampak langsung bagi pemohon.",
-    "reference": "Inovasi Pelayanan Publik Berkelanjutan KemenPANRB.",
-    "options": [
-      {
-        "label": "A",
-        "optionText": "Mengusulkan pembuatan lembar panduan infografis ringkas berbarcode QR dan membagikannya secara gratis di meja depan",
-        "scoreWeight": 5
-      },
-      {
-        "label": "B",
-        "optionText": "Membiarkan hal tersebut karena penyusunan papan informasi adalah tanggung jawab humas",
-        "scoreWeight": 1
-      },
-      {
-        "label": "C",
-        "optionText": "Menjawab setiap pertanyaan warga satu per satu meskipun melelahkan",
-        "scoreWeight": 3
-      },
-      {
-        "label": "D",
-        "optionText": "Menyarankan warga mencari informasi sendiri di media sosial instansi",
-        "scoreWeight": 2
-      },
-      {
-        "label": "E",
-        "optionText": "Menulis catatan kecil di loket Anda sendiri tanpa berkoordinasi dengan tim",
-        "scoreWeight": 4
-      }
-    ]
-  },
-  {
-    "category": "TKP",
-    "topic": "Pelayanan Publik: Menghadapi Calo di Sekitar Loket",
+    "topic": "Pelayanan Publik – Kendala Komunikasi Bahasa Daerah Warga Pedalaman",
     "difficulty": "SEDANG",
-    "questionText": "Anda mendapati ada oknum pihak ketiga (calo) yang menawarkan jasa percepatan pembuatan dokumen kepada antrean warga dengan memungut biaya tidak resmi di luar kantor. Tindakan prioritas Anda adalah...",
-    "explanation": "Tindakan tegas melindungi hak warga masyarakat dari pungli dan berkoordinasi dengan pengamanan serta pimpinan dinas.",
-    "reference": "Satgas Saber Pungli & Integritas Wilayah Bebas Korupsi (WBK).",
+    "questionText": "Seorang warga lansia dari pedalaman mendatangi loket Anda untuk mengurus dokumen sertifikat tanah adat, namun warga tersebut hanya fasih berkomunikasi dalam bahasa daerah setempat dan sama sekali tidak memahami istilah-istilah birokrasi dalam bahasa Indonesia. Anda sendiri belum mahir bahasa daerah tersebut. Tindakan Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Pelayanan inklusif dan solutif (B: 5) tidak mempersulit warga, melainkan aktif mencari jembatan komunikasi melalui rekan sejawat agar hak warga negara atas layanan tetap terpenuhi secara bermartabat.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Mendiamkannya selama oknum tersebut tidak mengganggu di dalam ruangan loket",
-        "scoreWeight": 1
-      },
-      {
-        "label": "B",
-        "optionText": "Segera berkoordinasi dengan petugas keamanan dan melaporkan kepada pimpinan untuk menertibkan oknum serta mengumumkan imbauan anticalo kepada pemohon",
+        "optionText": "Menyuruh warga tersebut pulang dan kembali lagi membawa penerjemah pribadi dari desanya.",
+        "isCorrect": false,
         "scoreWeight": 2
       },
       {
-        "label": "C",
-        "optionText": "Menegur oknum tersebut seorang diri secara agresif di hadapan warga",
+        "label": "B",
+        "optionText": "Mencari rekan kerja di kantor yang memahami bahasa daerah setempat untuk mendampingi proses komunikasi, atau menggunakan gestur ramah dan bahasa sederhana secara sabar agar maksud warga tersampaikan.",
+        "isCorrect": false,
         "scoreWeight": 5
       },
       {
+        "label": "C",
+        "optionText": "Berbicara dengan nada tinggi dan lambat dengan harapan warga tersebut akhirnya mengerti bahasa Indonesia.",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
         "label": "D",
-        "optionText": "Memperlambat pelayanan bagi warga yang dicurigai memakai jasa calo",
+        "optionText": "Memberikan formulir berbahasa Indonesia dan menyuruh warga tersebut mengisinya sendiri di rumah.",
+        "isCorrect": false,
         "scoreWeight": 3
       },
       {
         "label": "E",
-        "optionText": "Memasang spanduk larangan calo tanpa menindak oknum yang sedang beroperasi",
-        "scoreWeight": 4
+        "optionText": "Menolak berkas warga tersebut karena dianggap tidak memenuhi prasyarat komunikasi administrasi negara.",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Pelayanan Publik: Kepuasan Pelanggan & Survei SKM",
-    "difficulty": "MUDAH",
-    "questionText": "Setelah selesai melayani permohonan warga, bagaimana sikap Anda mengenai pengisian Survei Kepuasan Masyarakat (SKM)?",
-    "explanation": "Menyediakan akses survei objektif tanpa intervensi demi evaluasi perbaikan kualitas layanan berkelanjutan.",
-    "reference": "PermenPANRB No. 14 Tahun 2017 tentang Pedoman Penyusunan SKM.",
-    "options": [
-      {
-        "label": "A",
-        "optionText": "Mengarahkan warga untuk mengisi nilai 'Sangat Puas' agar nilai kinerja loket Anda aman",
-        "scoreWeight": 2
-      },
-      {
-        "label": "B",
-        "optionText": "Mempersilakan warga memberikan penilaian objektif pada instrumen survei/mesin kepuasan secara sukarela dan transparan",
-        "scoreWeight": 5
-      },
-      {
-        "label": "C",
-        "optionText": "Mengabaikan survei kepuasan karena hanya menambah waktu antrean",
-        "scoreWeight": 3
-      },
-      {
-        "label": "D",
-        "optionText": "Mengisi survei kepuasan sendiri mewakili warga yang terburu-buru pulang",
-        "scoreWeight": 1
-      },
-      {
-        "label": "E",
-        "optionText": "Hanya meminta survei diisi oleh warga yang terlihat puas dengan layanan",
-        "scoreWeight": 4
-      }
-    ]
-  },
-  {
-    "category": "TKP",
-    "topic": "Jejaring Kerja: Pembagian Tugas Tim yang Tidak Merata",
+    "topic": "Pelayanan Publik – Inovasi Pemangkasan Antrean Fisik",
     "difficulty": "SEDANG",
-    "questionText": "Dalam penyusunan laporan strategis instansi lintas seksi, salah satu anggota tim tampak pasif dan sering terlambat menyerahkan analisis bagian tugasnya, sehingga membebani anggota tim lainnya. Sebagai salah satu anggota tim, sikap Anda adalah...",
-    "explanation": "Membangun komunikasi asertif, mengidentifikasi akar hambatan rekan, dan mendorong akuntabilitas bersama tanpa saling menyalahkan.",
-    "reference": "Dimensi Kolaboratif Core Values BerAKHLAK.",
+    "questionText": "Anda melihat antrean masyarakat di kantor layanan sering mengular hingga ke luar gedung setiap awal bulan, yang mengakibatkan ketidaknyamanan bagi para lansia dan ibu hamil. Sebagai staf muda di kantor tersebut, kontribusi yang paling tepat Anda usulkan kepada manajemen adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Inovasi berorientasi pada penyelesaian akar masalah (*root-cause*) melalui integrasi teknologi dan keberpihakan pada kelompok rentan (B: 5). Menambah kursi (A: 3) hanya mengatasi gejala lahiriah, sedangkan membatasi kuota (D: 2) merugikan masyarakat luas.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Mengeluarkan rekan tersebut dari grup koordinasi dan mengerjakannya bersama anggota yang aktif saja",
-        "scoreWeight": 2
+        "optionText": "Mengusulkan pengadaan tenda tambahan dan kursi yang lebih banyak di halaman luar kantor.",
+        "isCorrect": false,
+        "scoreWeight": 3
       },
       {
         "label": "B",
-        "optionText": "Mengajaknya berdiskusi secara personal untuk memahami kendalanya, memberi dukungan teknis, dan menyepakati kembali tenggat waktu penyelesaian",
+        "optionText": "Merancang usulan sistem antrean berbasis reservasi online/WhatsApp yang terintegrasi dengan pemilahan jalur prioritas (*fast-track*) khusus lansia dan ibu hamil.",
+        "isCorrect": false,
         "scoreWeight": 5
       },
       {
         "label": "C",
-        "optionText": "Melaporkan kemalasannya langsung kepada kepala dinas agar dikenai sanksi pemotongan tunjangan",
-        "scoreWeight": 3
-      },
-      {
-        "label": "D",
-        "optionText": "Menyindir perilakunya di depan forum rapat tim mingguan",
+        "optionText": "Membiarkan antrean tersebut berjalan karena hal itu membuktikan bahwa instansi Anda sangat diminati masyarakat.",
+        "isCorrect": false,
         "scoreWeight": 1
       },
       {
+        "label": "D",
+        "optionText": "Mengusulkan agar jumlah pemohon per hari dibatasi separuhnya saja agar staf tidak kelelahan.",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
         "label": "E",
-        "optionText": "Membagi ulang porsi kerjanya kepada seluruh anggota yang lain tanpa konfirmasi",
-        "scoreWeight": 4
+        "optionText": "Menyarankan pimpinan untuk menambah petugas keamanan agar antrean lebih tertib.",
+        "isCorrect": false,
+        "scoreWeight": 2
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Jejaring Kerja: Perbedaan Pendapat Konsep Kegiatan",
+    "topic": "Pelayanan Publik – Menjaga Keramahan Saat Kelelahan Ekstrem",
     "difficulty": "SEDANG",
-    "questionText": "Saat mendesain konsep sosialisasi program kerja, terjadi perdebatan sengit antara rekan kerja yang menginginkan format tatap muka tradisional dengan rekan lain yang menginginkan format webinar digital. Anda akan...",
-    "explanation": "Sikap sintesis/mediasi kolaboratif: Mengintegrasikan keunggulan kedua gagasan (hybrid) untuk mencapai target jangkauan yang optimal.",
-    "reference": "Kompetensi Perekat Bangsa & Manajemen Konflik Tim Kerja.",
+    "questionText": "Hari ini volume pemohon layanan meningkat tiga kali lipat dari hari biasa akibat batas akhir pendaftaran beasiswa daerah. Anda telah melayani lebih dari 150 orang sejak pagi dan merasa sangat lelah fisik maupun mental. Pada pemohon ke-151, warga tersebut tampak bingung dan banyak bertanya hal-hal dasar yang sebenarnya sudah tertera di spanduk informasi. Sikap Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Profesionalisme pelayanan prima menuntut pengendalian emosi dan *emotional resilience* (B: 5). Sikap ketus atau melepaskan rasa lelah ke publik (A & E) mencoreng marwah institusi pemerintah.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Memihak rekan yang lebih senior demi menjaga keharmonisan pertemanan",
+        "optionText": "Menjawab pertanyaannya dengan nada ketus dan menunjuk spanduk informasi agar warga tersebut membaca sendiri.",
+        "isCorrect": false,
         "scoreWeight": 2
       },
       {
         "label": "B",
-        "optionText": "Mengusulkan format hybrid (kombinasi tatap muka terbatas dengan siaran langsung daring) agar menjangkau seluruh segmen sasaran",
+        "optionText": "Menarik napas panjang untuk menenangkan diri, tersenyum ramah, dan menjelaskan poin-poin penting secara ringkas dan sabar agar warga tersebut dapat segera menyelesaikan urusannya.",
+        "isCorrect": false,
         "scoreWeight": 5
       },
       {
         "label": "C",
-        "optionText": "Membiarkan perdebatan berlangsung hingga batas akhir waktu persiapan",
-        "scoreWeight": 1
-      },
-      {
-        "label": "D",
-        "optionText": "Meminta pimpinan memutuskan sepihak tanpa memberi ruang masukan tambahan",
+        "optionText": "Meminta pemohon tersebut minggir dari antrean dan memanggil nomor berikutnya.",
+        "isCorrect": false,
         "scoreWeight": 3
       },
       {
+        "label": "D",
+        "optionText": "Menutup loket secara sepihak selama 30 menit tanpa berkoordinasi dengan supervisor.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
         "label": "E",
-        "optionText": "Memilih opsi yang memerlukan anggaran paling sedikit tanpa melihat efektivitas",
-        "scoreWeight": 4
+        "optionText": "Mengeluhkan kelelahan Anda kepada warga tersebut agar ia merasa bersalah karena banyak bertanya.",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Jejaring Kerja: Membangun Sinergi dengan Instansi Luar",
+    "topic": "Jejaring Kerja – Pembagian Tugas dalam Tim Lintas Divisi",
     "difficulty": "SEDANG",
-    "questionText": "Unit kerja Anda ditugaskan membangun sistem data terintegrasi bersama instansi kementerian lain yang memiliki budaya birokrasi dan standar sistem berbeda. Langkah awal yang paling tepat adalah...",
-    "explanation": "Membangun komunikasi terbuka, menyamakan frekuensi tujuan bersama (shared vision), dan menetapkan protokol koordinasi formal.",
-    "reference": "Whole of Government (WoG) & Kolaborasi Antar-Lembaga Pemerintah.",
+    "questionText": "Anda ditunjuk menjadi koordinator proyek reformasi birokrasi yang anggotanya terdiri dari pejabat fungsional dari tiga divisi berbeda yang belum pernah bekerja sama sebelumnya. Beberapa anggota tim tampak pasif dan hanya menunggu arahan kaku dari pimpinan. Langkah pertama yang akan Anda lakukan adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Pemimpin jejaring kerja yang unggul (C: 5) membangun *trust*, *shared vision*, dan *clarity of role* secara kolaboratif. Mengerjakan sendiri (A: 2) membunuh semangat tim, sedangkan melaporkan langsung ke atasan (B: 2) merusak atmosfer kepercayaan internal.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Menuntut instansi mitra mengikuti sepenuhnya standar sistem yang berlaku di kantor Anda",
+        "optionText": "Mengerjakan sendiri sebagian besar proyek tersebut agar cepat selesai dan terhindar dari dinamika koordinasi yang lambat.",
+        "isCorrect": false,
         "scoreWeight": 2
       },
       {
         "label": "B",
-        "optionText": "Menjadwalkan pertemuan konsolidasi awal untuk menyelaraskan tujuan bersama, memetakan kebutuhan interoperabilitas, dan membentuk narahubung kerja tetap",
-        "scoreWeight": 5
+        "optionText": "Melaporkan anggota tim yang pasif kepada pimpinan masing-masing divisi agar mereka ditegur.",
+        "isCorrect": false,
+        "scoreWeight": 2
       },
       {
         "label": "C",
-        "optionText": "Menunggu inisiatif pihak mitra untuk menghubungi kantor Anda terlebih dahulu",
-        "scoreWeight": 3
+        "optionText": "Mengadakan pertemuan informal awal untuk memetakan keahlian masing-masing anggota, menyepakati tujuan bersama secara partisipatif, dan membagi peran yang jelas sesuai kompetensi.",
+        "isCorrect": false,
+        "scoreWeight": 5
       },
       {
         "label": "D",
-        "optionText": "Mengirimkan draf kerja jadi dan meminta mereka menandatanganinya langsung",
-        "scoreWeight": 4
+        "optionText": "Memberikan tenggat waktu yang ketat dan memberlakukan sanksi bagi anggota yang tidak mencapai target mingguan.",
+        "isCorrect": false,
+        "scoreWeight": 3
       },
       {
         "label": "E",
-        "optionText": "Mendelegasikan proyek integrasi kepada pihak konsultan swasta tanpa pengawasan",
+        "optionText": "Membiarkan tim bekerja tanpa arahan spesifik untuk melihat siapa yang memiliki inisiatif paling tinggi.",
+        "isCorrect": false,
         "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Jejaring Kerja: Rekan Baru Kesulitan Adaptasi",
-    "difficulty": "MUDAH",
-    "questionText": "Seorang pegawai CPNS baru ditempatkan di ruangan Anda dan terlihat canggung serta kebingungan dalam mengoperasikan sistem administrasi persuratan kantor. Sikap Anda adalah...",
-    "explanation": "Menunjukkan keramahan, membimbing rekan kerja baru secara proaktif untuk mempercepat adaptasi kinerja unit.",
-    "reference": "Budaya Kerja Positif & Onboarding Rekan Kerja.",
-    "options": [
-      {
-        "label": "A",
-        "optionText": "Membiarkannya belajar mandiri melalui buku manual agar terlatih mandiri",
-        "scoreWeight": 3
-      },
-      {
-        "label": "B",
-        "optionText": "Menyapa dengan hangat, mendampingi pengenalan alur sistem persuratan, dan membuka diri jika ada hal yang ingin ditanyakan",
-        "scoreWeight": 5
-      },
-      {
-        "label": "C",
-        "optionText": "Memberikannya tumpukan berkas tugas berat untuk menguji ketahanannya",
-        "scoreWeight": 1
-      },
-      {
-        "label": "D",
-        "optionText": "Menyuruhnya bertanya langsung kepada kepala seksi yang sedang sibuk",
-        "scoreWeight": 2
-      },
-      {
-        "label": "E",
-        "optionText": "Membantunya hanya saat pimpinan sedang berada di dalam ruangan",
-        "scoreWeight": 4
-      }
-    ]
-  },
-  {
-    "category": "TKP",
-    "topic": "Jejaring Kerja: Rekan Mendapat Penghargaan atas Kerjasama Tim",
+    "topic": "Jejaring Kerja – Sinergi Antar-Instansi Mengatasi Ego Sektoral",
     "difficulty": "SEDANG",
-    "questionText": "Proyek kolaborasi yang Anda kerjakan bersama tim berhasil sukses besar, namun pada saat penganugerahan, pimpinan hanya menyebut dan mengapresiasi ketua tim di depan publik. Respon Anda adalah...",
-    "explanation": "Kedewasaan emosional tinggi: Bahagia atas kesuksesan tim, menjaga kekompakan, dan fokus pada dampak kemanfaatan proyek.",
-    "reference": "Integritas & Kematangan Emosional Tim Kerja ASN.",
+    "questionText": "Program penanganan stunting di wilayah kerja Anda mengalami kendala karena Dinas Kesehatan dan Dinas Sosial saling melempar tanggung jawab terkait validasi data keluarga miskin penerima bantuan pangan bergizi. Anda adalah staf perencana yang ditugaskan memfasilitasi kerja sama ini. Sikap Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Mengikis ego sektoral lewat pendekatan solutif integrasi data (B: 5) adalah bukti kepemimpinan jejaring kerja yang visioner dan berdampak nyata bagi kepentingan masyarakat.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Mengucapkan selamat kepada ketua tim dengan tulus dan bangga bahwa kerja keras kolektif tim telah membuahkan hasil nyata",
-        "scoreWeight": 5
+        "optionText": "Menyerahkan masalah tersebut kepada Sekretaris Daerah untuk memutuskan instansi mana yang wajib bertanggung jawab.",
+        "isCorrect": false,
+        "scoreWeight": 4
       },
       {
         "label": "B",
-        "optionText": "Menyebarkan kabar di media sosial bahwa Anda yang sebenarnya paling banyak bekerja",
-        "scoreWeight": 1
+        "optionText": "Menginisiasi forum rekonsiliasi data gabungan (*interoperabilitas data*), memaparkan tujuan mulia keselamatan anak bangsa di atas ego sektoral, dan merumuskan mekanisme berbagi pakai data yang legal dan transparan.",
+        "isCorrect": false,
+        "scoreWeight": 5
       },
       {
         "label": "C",
-        "optionText": "Menuntut ketua tim membagi piala dan sertifikat penghargaan secara fisik",
-        "scoreWeight": 3
-      },
-      {
-        "label": "D",
-        "optionText": "Mengundurkan diri dari proyek-proyek kolaborasi tim di masa mendatang",
+        "optionText": "Memilih memihak pada dinas tempat Anda bernaung dan menyalahkan ketidakakuratan data dinas mitra.",
+        "isCorrect": false,
         "scoreWeight": 2
       },
       {
+        "label": "D",
+        "optionText": "Menghentikan program stunting sementara waktu sampai kedua instansi mencapai kesepakatan sendiri.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
         "label": "E",
-        "optionText": "Menegur ketua tim di ruang makan karena tidak menyebut nama seluruh anggota",
-        "scoreWeight": 4
+        "optionText": "Mempublikasikan perselisihan data kedua dinas tersebut ke media lokal agar keduanya merasa malu dan segera berbenah.",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Jejaring Kerja: Komunikasi Asinkron Tim Lapangan",
+    "topic": "Jejaring Kerja – Kolaborasi dengan Komunitas Pemuda Lokal",
     "difficulty": "SEDANG",
-    "questionText": "Tim survei lapangan sering mengalami miskomunikasi dengan tim administrasi di kantor pusat terkait pemutakhiran data verifikasi. Sebagai koordinator penghubung, Anda akan...",
-    "explanation": "Membuat saluran komunikasi terstandar dan instrumen pelaporan real-time yang mudah diakses kedua belah pihak.",
-    "reference": "Efektivitas Komunikasi Kerja Organisasi Publik.",
+    "questionText": "Instansi Anda memiliki target program pelestarian cagar budaya daerah, namun anggaran sosialisasi dan jumlah pegawai sangat terbatas. Sikap Anda untuk memperluas jangkauan keberhasilan program ini adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Jejaring kerja cerdas (B: 5) memaksimalkan modal sosial (*social capital*) dan sinergi *pentahelix* (pemerintah, komunitas, kreator) untuk mencapai dampak maksimal di tengah keterbatasan fiskal.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Menyusun format checklist pelaporan digital harian terpusat yang dapat diakses langsung oleh kedua tim secara real-time",
-        "scoreWeight": 5
-      },
-      {
-        "label": "B",
-        "optionText": "Mewajibkan tim lapangan kembali ke kantor pusat setiap siang hari untuk melapor lisan",
+        "optionText": "Membatasi kegiatan sosialisasi hanya di lingkungan kantor dinas agar tidak melebihi anggaran yang ada.",
+        "isCorrect": false,
         "scoreWeight": 3
       },
       {
+        "label": "B",
+        "optionText": "Menjalin kemitraan strategis dengan komunitas sejarah, pegiat konten kreatif anak muda, dan relawan lokal untuk berkolaborasi mengampanyekan cagar budaya secara viral di media sosial tanpa beban biaya besar.",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
         "label": "C",
-        "optionText": "Memarahi kedua belah pihak di grup percakapan saat terjadi kekeliruan data",
-        "scoreWeight": 1
+        "optionText": "Meminta tambahan anggaran kepada pemerintah pusat dan menolak menjalankan program jika anggaran belum dicairkan.",
+        "isCorrect": false,
+        "scoreWeight": 2
       },
       {
         "label": "D",
-        "optionText": "Menyerahkan persoalan komunikasi kepada pimpinan seksi",
-        "scoreWeight": 4
+        "optionText": "Mengerjakan sosialisasi seadanya sesuai ketersediaan anggaran tanpa perlu melibatkan pihak luar.",
+        "isCorrect": false,
+        "scoreWeight": 2
       },
       {
         "label": "E",
-        "optionText": "Menghentikan sementara survei lapangan hingga kedua tim rukun",
-        "scoreWeight": 2
+        "optionText": "Menyewa agensi periklanan ternama dengan mengajukan utang dinas kepada pihak ketiga.",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Jejaring Kerja: Mengakomodasi Masukan Eksternal",
+    "topic": "Jejaring Kerja – Berbagi Pengetahuan (*Knowledge Sharing*) dengan Rekan Kerja",
     "difficulty": "SEDANG",
-    "questionText": "Lembaga Swadaya Masyarakat (LSM) setempat menyampaikan kritik tajam dan data temuan terkait kelemahan program bansos yang dikelola kantor Anda. Langkah Anda adalah...",
-    "explanation": "Terbuka terhadap kritik konstruktif, memverifikasi fakta data, dan menjadikannya peluang perbaikan kebijakan.",
-    "reference": "Prinsip Partisipasi Publik dan Akuntabilitas Birokrasi.",
+    "questionText": "Anda baru saja menyelesaikan pelatihan internasional mengenai teknik analisis big data untuk perencanaan publik yang dibiayai oleh beasiswa negara. Sepulangnya ke unit kerja, banyak rekan kerja senior yang belum memahami metode baru tersebut. Yang akan Anda lakukan adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Kemampuan jejaring internal diukur dari kerendahan hati dan kemauan menumbuhkan kapasitas kolektif organisasi (*learning organization*) (B: 5), bukan kompetisi individual yang egois (A & D).",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Mengabaikan kritik tersebut karena LSM bukan instansi pengawas resmi pemerintah",
+        "optionText": "Menyimpan ilmu tersebut untuk diri sendiri agar Anda tetap menjadi pegawai yang paling diandalkan oleh pimpinan saat penilaian kinerja.",
+        "isCorrect": false,
         "scoreWeight": 2
       },
       {
         "label": "B",
-        "optionText": "Menerima perwakilan LSM dengan baik, mengkaji data temuannya secara objektif bersama tim, dan menindaklanjuti perbaikan yang diperlukan",
+        "optionText": "Mengusulkan dan menyelenggarakan sesi lokakarya mini mingguan (*knowledge sharing*) di divisi Anda untuk mentransfer keahlian tersebut serta menyusun panduan praktis yang mudah dipelajari rekan-rekan.",
+        "isCorrect": false,
         "scoreWeight": 5
       },
       {
         "label": "C",
-        "optionText": "Menyerang balik kredibilitas LSM tersebut di media cetak lokal",
-        "scoreWeight": 1
-      },
-      {
-        "label": "D",
-        "optionText": "Menolak berdialog sebelum LSM tersebut mencabut kritiknya secara tertulis",
+        "optionText": "Menunggu sampai ada perintah resmi dan anggaran khusus dari pimpinan untuk membagikan materi tersebut.",
+        "isCorrect": false,
         "scoreWeight": 3
       },
       {
+        "label": "D",
+        "optionText": "Memamerkan sertifikat pelatihan di meja kerja agar rekan-rekan mengetahui kapasitas intelektual Anda.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
         "label": "E",
-        "optionText": "Membuat laporan sanggahan tanpa memeriksa kebenaran data di lapangan",
-        "scoreWeight": 4
+        "optionText": "Mengkritik metode analisis rekan kerja senior yang dianggap sudah kuno dan tidak relevan.",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Jejaring Kerja: Pendelegasian Wewenang Saat Bertugas Luar",
+    "topic": "Jejaring Kerja – Mengelola Perbedaan Pendapat dalam Tim",
     "difficulty": "SEDANG",
-    "questionText": "Anda ditugaskan dinas luar kota selama seminggu penuh, sementara di kantor ada beberapa berkas persetujuan rutin yang tidak boleh tertunda demi kepentingan pemohon. Anda akan...",
-    "explanation": "Pendelegasian akuntabel dengan mandat resmi dan SOP yang jelas agar roda birokrasi tidak terhenti.",
-    "reference": "Manajemen Pendelegasian Wewenang Administrasi Pemerintahan.",
+    "questionText": "Dalam rapat finalisasi perancangan anggaran tahun depan, dua rekan satu tim Anda berdebat sangat sengit mengenai alokasi pos anggaran kegiatan publik hingga suasananya menjadi tidak kondusif dan saling menyerang secara personal. Sebagai anggota tim lainnya, tindakan Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Menjadi mediator yang konstruktif dan *objective-oriented* (C: 5) mengembalikan arah dinamika kelompok pada sasaran kinerja bersama tanpa membiarkan keretakan relasi personal.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Mendelegasikan kewenangan verifikasi secara resmi kepada wakil/staf senior yang kompeten sesuai SOP dan tetap memantau berkala melalui sistem daring",
-        "scoreWeight": 5
-      },
-      {
-        "label": "B",
-        "optionText": "Membiarkan berkas menumpuk di meja dan mengerjakannya lembur setelah pulang dinas",
-        "scoreWeight": 3
-      },
-      {
-        "label": "C",
-        "optionText": "Memberikan tanda tangan kosong pada kertas formulir sebelum berangkat",
-        "scoreWeight": 1
-      },
-      {
-        "label": "D",
-        "optionText": "Menolak penugasan dinas luar kota karena tidak ada yang menggantikan",
+        "optionText": "Keluar dari ruang rapat dan membiarkan mereka menyelesaikan perselisihannya sendiri.",
+        "isCorrect": false,
         "scoreWeight": 2
       },
       {
+        "label": "B",
+        "optionText": "Mengambil posisi membela rekan yang lebih akrab dengan Anda agar ia memenangkan perdebatan.",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
+        "label": "C",
+        "optionText": "Mengajak kedua pihak untuk tenang, mengembalikan fokus perdebatan pada substansi data indikator kinerja utama (IKU) dan kepentingan publik, serta menawarkan alternatif solusi kompromi yang rasional.",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "D",
+        "optionText": "Memanas-manasi suasana agar perdebatan semakin seru dan terlihat siapa yang paling cerdas.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
         "label": "E",
-        "optionText": "Menyuruh pemohon menunggu seminggu lagi hingga Anda kembali",
-        "scoreWeight": 4
+        "optionText": "Langsung memotong perdebatan dan memaksakan ide pribadi Anda sebagai jalan keluar tunggal.",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Sosial Budaya: Ditempatkan di Daerah dengan Adat Baru",
+    "topic": "Jejaring Kerja – Membangun Relasi dengan Rekan Baru di Unit Berbeda",
     "difficulty": "SEDANG",
-    "questionText": "Anda dipindahtugaskan ke wilayah pedalaman di provinsi lain yang memiliki adat istiadat dan norma pergaulan yang sangat berbeda dari daerah asal Anda. Cara adaptasi terbaik Anda adalah...",
-    "explanation": "Menghargai keberagaman, rendah hati mempelajari kearifan lokal, dan berbaur secara wajar dengan warga setempat.",
-    "reference": "Kompetensi Sosio-Kultural ASN: Perekat Bangsa dalam Keberagaman.",
+    "questionText": "Anda baru saja dimutasikan ke sebuah kantor dinas cabang di kabupaten lain di mana Anda sama sekali belum mengenal siapa pun. Saat jam istirahat pertama di hari pertama bekerja, suasana ruang makan terasa canggung karena pegawai lama berkumpul dalam kelompoknya masing-masing. Sikap Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Inisiatif proaktif dalam beradaptasi dan membuka relasi baru (*relationship building*) (B: 5) mencerminkan kematangan sosial dan mempermudah koordinasi kerja di masa depan.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Hanya bergaul dengan sesama pegawai perantau yang berasal dari suku yang sama",
-        "scoreWeight": 3
+        "optionText": "Memilih makan siang sendirian di meja kerja sambil bermain gawai agar tidak dianggap mengganggu kenyamanan mereka.",
+        "isCorrect": false,
+        "scoreWeight": 2
       },
       {
         "label": "B",
-        "optionText": "Bersikap terbuka, menghormati tokoh adat, mempelajari kebiasaan positif setempat, serta berinteraksi secara santun dengan masyarakat lokal",
+        "optionText": "Menghampiri salah satu meja kelompok dengan sopan, tersenyum ramah, memperkenalkan diri dengan hangat, dan membuka percakapan ringan mengenai lingkungan kerja setempat.",
+        "isCorrect": false,
         "scoreWeight": 5
       },
       {
         "label": "C",
-        "optionText": "Mengajak warga setempat mengubah tradisi mereka agar sesuai standar modern perkotaan",
-        "scoreWeight": 2
+        "optionText": "Menunggu sampai ada pegawai lama yang berinisiatif mendatangi meja Anda terlebih dahulu.",
+        "isCorrect": false,
+        "scoreWeight": 3
       },
       {
         "label": "D",
-        "optionText": "Membatasi diri hanya berada di dalam rumah dinas setelah jam kantor usai",
-        "scoreWeight": 4
+        "optionText": "Langsung menceritakan prestasi-prestasi Anda di kantor dinas yang lama agar mereka segan kepada Anda.",
+        "isCorrect": false,
+        "scoreWeight": 1
       },
       {
         "label": "E",
-        "optionText": "Mengajukan mutasi kembali ke kota asal secepat mungkin",
+        "optionText": "Menghubungi teman-teman di kantor lama dan mengeluhkan bahwa lingkungan kantor baru Anda tidak ramah.",
+        "isCorrect": false,
         "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Sosial Budaya: Rekan Berbeda Keyakinan Merayakan Hari Besar",
-    "difficulty": "MUDAH",
-    "questionText": "Menjelang hari raya keagamaan salah satu rekan kerja minoritas di kantor, banyak pegawai lain yang mengambil cuti tahunan sehingga kantor kekurangan petugas piket pelayanan. Sikap Anda adalah...",
-    "explanation": "Toleransi aktif dan kerelaan saling menopang dalam bingkai kebersamaan aparatur negara.",
-    "reference": "Nilai Harmonis & Moderasi Beragama di Lingkungan Birokrasi.",
-    "options": [
-      {
-        "label": "A",
-        "optionText": "Bersedia mengambil giliran piket dinas agar rekan yang merayakan hari raya dapat beribadah dan berkumpul bersama keluarganya",
-        "scoreWeight": 5
-      },
-      {
-        "label": "B",
-        "optionText": "Ikut-ikutan mengajukan cuti agar tidak mendapat beban kerja tambahan",
-        "scoreWeight": 2
-      },
-      {
-        "label": "C",
-        "optionText": "Menuntut insentif tambahan berlipat ganda di depan rekan yang sedang bersiap cuti",
-        "scoreWeight": 1
-      },
-      {
-        "label": "D",
-        "optionText": "Menyalahkan pimpinan karena tidak membagi jatah cuti secara merata",
-        "scoreWeight": 3
-      },
-      {
-        "label": "E",
-        "optionText": "Bekerja sambil mengeluhkan ketidakhadiran rekan lain di hadapan pemohon",
-        "scoreWeight": 4
-      }
-    ]
-  },
-  {
-    "category": "TKP",
-    "topic": "Sosial Budaya: Tradisi Jamuan Makan Daerah yang Tidak Biasa",
+    "topic": "Jejaring Kerja – Mengatasi Rekan Kerja yang Melalaikan Tanggung Jawab",
     "difficulty": "SEDANG",
-    "questionText": "Saat menghadiri kunjungan kerja di desa binaan, Anda dijamu hidangan tradisional khas warga yang belum pernah Anda santap sebelumnya dan aromanya kurang Anda sukai. Anda akan...",
-    "explanation": "Menjaga kehormatan dan perasaan tuan rumah dengan tetap mengapresiasi jamuan secara santun dan bijaksana.",
-    "reference": "Etika Diplomasi Sosial Budaya ASN.",
+    "questionText": "Tim Anda sedang menghadapi batas waktu (*deadline*) pengunggahan berkas laporan audit esok hari. Salah seorang rekan tim yang bertugas menyusun rekapitulasi data keuangan tiba-tiba tidak masuk kerja tanpa kabar dan nomor teleponnya tidak dapat dihubungi. Respon tim yang Anda pimpin adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Sikap berorientasi solusi tim (*team resilience & mutual support*) (B: 5): prioritas pertama adalah menyelamatkan mandat organisasi agar tidak gagal memenuhi target, diikuti dengan penelusuran masalah secara objektif setelah krisis teratasi.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Menolak hidangan secara terang-terangan dan meminta makanan instan lain",
-        "scoreWeight": 1
+        "optionText": "Menghentikan pekerjaan dan menunggu sampai rekan tersebut masuk kerja esok hari untuk meminta pertanggungjawabannya.",
+        "isCorrect": false,
+        "scoreWeight": 2
       },
       {
         "label": "B",
-        "optionText": "Mencicipi hidangan tersebut dengan sopan sebagai bentuk apresiasi keramahan warga, seraya berterima kasih atas jamuan hangat yang diberikan",
+        "optionText": "Bersama anggota tim yang hadir segera membagi sisa beban tugas rekan tersebut secara adil dan bekerja sama menyelesaikannya hingga tuntas malam ini, baru kemudian menelusuri kendala yang dihadapi rekan tersebut secara manusiawi keesokan harinya.",
+        "isCorrect": false,
         "scoreWeight": 5
       },
       {
         "label": "C",
-        "optionText": "Membuat ekspresi jijik di depan kepala desa saat makanan dihidangkan",
-        "scoreWeight": 2
+        "optionText": "Melaporkan rekan tersebut ke pihak kepolisian atas tuduhan sabotase dokumen negara.",
+        "isCorrect": false,
+        "scoreWeight": 1
       },
       {
         "label": "D",
-        "optionText": "Membawa pulang makanan tersebut diam-diam lalu membuangnya di perjalanan",
-        "scoreWeight": 3
+        "optionText": "Menyalahkan pimpinan karena telah memilih anggota tim yang tidak kompeten dan tidak bertanggung jawab.",
+        "isCorrect": false,
+        "scoreWeight": 1
       },
       {
         "label": "E",
-        "optionText": "Mengatakan bahwa Anda sedang diet ketat agar tidak perlu menyentuh makanan",
-        "scoreWeight": 4
+        "optionText": "Mengerjakan laporan tersebut tanpa data keuangan dan membiarkan laporan tersebut dinyatakan tidak lengkap oleh auditor.",
+        "isCorrect": false,
+        "scoreWeight": 2
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Sosial Budaya: Perbedaan Generasi (Senior vs Junior)",
+    "topic": "Jejaring Kerja – Membina Hubungan dengan Pemangku Kepentingan Luar (*Stakeholder*)",
     "difficulty": "SEDANG",
-    "questionText": "Dalam suatu seksi, terdapat jurang komunikasi antara pegawai senior yang terbiasa dengan pola kerja hierarkis manual dan pegawai junior yang terbiasa dengan gaya serba digital dan fleksibel. Sebagai jembatan, Anda akan...",
-    "explanation": "Memposisikan diri secara inklusif, menghormati kebijaksanaan senior seraya mengedukasi efisiensi cara baru secara persuasif.",
-    "reference": "Manajemen Lintas Generasi (Cross-Generational Synergy) di Sektor Publik.",
+    "questionText": "Dalam merancang program pemberdayaan UMKM pedesaan, seorang tokoh masyarakat lokal yang memiliki pengaruh besar tampak skeptis dan enggan mendukung program pemerintah karena pengalaman program sebelumnya yang dinilai tidak tepat sasaran. Tindakan Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Pelibatan pemangku kepentingan (*stakeholder engagement*) melalui empati, transparansi, dan partisipasi aktif (B: 5) mengubah penolakan menjadi dukungan kemitraan yang kokoh dan berkelanjutan.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Mendukung generasi muda untuk mengabaikan saran pegawai senior yang dinilai kuno",
-        "scoreWeight": 2
+        "optionText": "Mengabaikan tokoh masyarakat tersebut dan langsung menjalankan program kepada warga desa yang bersedia saja.",
+        "isCorrect": false,
+        "scoreWeight": 3
       },
       {
         "label": "B",
-        "optionText": "Menjembatani komunikasi dengan menghormati pengalaman senior serta secara santun mendemonstrasikan manfaat kemudahan alat digital",
+        "optionText": "Melakukan pendekatan personal secara santun, mendengarkan kritik dan trauma masa lalunya dengan empati, menjelaskan transparansi mekanisme program baru, serta mengajaknya ikut mengawasi penyaluran bantuan secara langsung.",
+        "isCorrect": false,
         "scoreWeight": 5
       },
       {
         "label": "C",
-        "optionText": "Memilih tidak mencampuri dinamika tersebut dan fokus pada kerja sendiri",
-        "scoreWeight": 3
+        "optionText": "Mengancam akan mencabut alokasi bantuan pembangunan desa jika sang tokoh tetap tidak mau mendukung program dinas.",
+        "isCorrect": false,
+        "scoreWeight": 1
       },
       {
         "label": "D",
-        "optionText": "Menyindir pegawai senior di media sosial kantor",
+        "optionText": "Meminta pihak keamanan untuk mengintimidasi tokoh tersebut agar tidak memprovokasi warga lain.",
+        "isCorrect": false,
         "scoreWeight": 1
       },
       {
         "label": "E",
-        "optionText": "Meminta pimpinan memisahkan ruangan kantor berdasarkan kelompok usia",
-        "scoreWeight": 4
+        "optionText": "Mengalihkan seluruh program ke desa lain tanpa melakukan upaya dialog apa pun.",
+        "isCorrect": false,
+        "scoreWeight": 2
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Sosial Budaya: Menghadapi Diskriminasi di Kalangan Staf",
+    "topic": "Sosial Budaya – Penugasan di Wilayah Baru dengan Adat Istiadat Asing",
     "difficulty": "SEDANG",
-    "questionText": "Anda mendengar beberapa rekan kerja mengejek logat bicara dan latar belakang daerah salah seorang staf baru di kantin kantor. Sikap Anda adalah...",
-    "explanation": "Berani bersuara menegakkan nilai kesetaraan dan inklusivitas tanpa menciptakan kegaduhan agresif.",
-    "reference": "Nilai Etika Keberagaman dan Anti-Perundungan ASN.",
+    "questionText": "Anda baru saja ditempatkan sebagai pejabat teknis di daerah terpencil yang masyarakatnya sangat menjunjung tinggi hukum adat dan tradisi musyawarah balai desa. Pada minggu pertama kedatangan Anda, para tetua adat mengadakan upacara penyambutan dengan hidangan tradisional yang cara makannya sangat berbeda dari kebiasaan Anda di kampung halaman. Sikap Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Adaptasi sosio-kultural yang matang (B: 5) menunjukkan rasa hormat terhadap keberagaman budaya dan membangun jembatan emosional pertama dengan masyarakat yang dilayani (*cultural competence*).",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Ikut tertawa agar dianggap akrab oleh kelompok rekan kerja tersebut",
-        "scoreWeight": 1
+        "optionText": "Menolak menghadiri upacara tersebut dengan alasan sedang sibuk mempelajari berkas dinas di kantor.",
+        "isCorrect": false,
+        "scoreWeight": 2
       },
       {
         "label": "B",
-        "optionText": "Mengingatkan rekan-rekan secara santun dan tegas bahwa keberagaman logat adalah kekayaan bangsa serta mengajak mereka menghargai staf baru tersebut",
+        "optionText": "Menghadiri upacara dengan rasa hormat, bersikap rendah hati, menyantap hidangan adat dengan tulus sebagai bentuk apresiasi budaya, dan memanfaatkannya untuk mengenal kearifan lokal setempat.",
+        "isCorrect": false,
         "scoreWeight": 5
       },
       {
         "label": "C",
-        "optionText": "Merekam percakapan tersebut dan menyebarkannya di grup umum instansi",
-        "scoreWeight": 2
+        "optionText": "Menghadiri upacara namun secara terang-terangan menunjukkan rasa jijik atau canggung saat hidangan disajikan.",
+        "isCorrect": false,
+        "scoreWeight": 1
       },
       {
         "label": "D",
-        "optionText": "Pura-pura tidak mendengar dan segera pergi dari kantin",
-        "scoreWeight": 4
+        "optionText": "Menasihati tetua adat bahwa tradisi penyambutan seperti itu membuang-buang anggaran dan sudah ketinggalan zaman.",
+        "isCorrect": false,
+        "scoreWeight": 1
       },
       {
         "label": "E",
-        "optionText": "Menyuruh staf baru tersebut mengubah logat aslinya secepat mungkin",
+        "optionText": "Hanya datang untuk foto bersama pejabat desa lalu segera pamit pulang tanpa menyentuh apa pun.",
+        "isCorrect": false,
         "scoreWeight": 3
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Sosial Budaya: Kebijakan Jam Kerja Khusus Bulan Ramadhan",
-    "difficulty": "MUDAH",
-    "questionText": "Pada bulan puasa Ramadhan, pemerintah menyesuaikan jam kerja instansi. Anda yang tidak menjalankan puasa melihat beberapa rekan muslim sedang lemas saat siang hari. Anda akan...",
-    "explanation": "Toleransi berempati, tidak mencolok saat makan/minum, dan siap membantu kelancaran tugas bersama.",
-    "reference": "Prinsip Nilai Harmonis dan Toleransi Antarumat Beragama.",
-    "options": [
-      {
-        "label": "A",
-        "optionText": "Makan dan minum secara santun di ruang makan khusus serta saling mendukung agar ritme pelayanan kantor tetap prima",
-        "scoreWeight": 5
-      },
-      {
-        "label": "B",
-        "optionText": "Makan camilan dan minuman dingin di depan meja kerja rekan yang sedang berpuasa",
-        "scoreWeight": 1
-      },
-      {
-        "label": "C",
-        "optionText": "Menuntut agar jam kerja pegawai non-muslim dikurangi lebih banyak",
-        "scoreWeight": 2
-      },
-      {
-        "label": "D",
-        "optionText": "Mengeluh di media sosial karena rekan yang berpuasa bekerja lebih lambat",
-        "scoreWeight": 3
-      },
-      {
-        "label": "E",
-        "optionText": "Mengambil alih seluruh pekerjaan dan menuntut penilaian SKP tertinggi",
-        "scoreWeight": 4
-      }
-    ]
-  },
-  {
-    "category": "TKP",
-    "topic": "Sosial Budaya: Menjaga Netralitas dalam Isu Sosial Politik",
+    "topic": "Sosial Budaya – Toleransi Beragama di Lingkungan Kerja",
     "difficulty": "SEDANG",
-    "questionText": "Di grup alumni kampus Anda, terjadi perdebatan panas berbau SARA terkait salah satu calon kepala daerah. Rekan-rekan menuntut Anda sebagai ASN untuk menyatakan sikap dukungan. Anda akan...",
-    "explanation": "Menjaga netralitas mutlak ASN dan mengajak rekan berdiskusi secara sehat tanpa polarisasi.",
-    "reference": "Asas Netralitas ASN Berdasarkan UU No. 20 Tahun 2023.",
+    "questionText": "Di kantor Anda, rekan kerja yang berbeda keyakinan sedang merayakan hari raya keagamaan mereka dan membutuhkan izin libur cuti bersama. Sementara itu, beban piket kantor harus tetap berjalan untuk mengantisipasi layanan kedaruratan. Sikap Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Wujud toleransi dan persaudaraan kebangsaan yang sejati (A: 5) tercermin dari kerelaan saling mendukung dalam perayaan keagamaan tanpa pamrih (*reciprocal respect*).",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Menegaskan netralitas Anda sebagai ASN yang terikat kode etik, tidak memihak, dan mengajak rekan grup untuk menjaga persaudaraan tanpa ujaran kebencian",
+        "optionText": "Bersedia secara sukarela mengambil giliran piket kantor menggantikan rekan yang merayakan hari raya, agar mereka dapat beribadah dengan tenang bersama keluarganya.",
+        "isCorrect": false,
         "scoreWeight": 5
       },
       {
         "label": "B",
-        "optionText": "Mendukung salah satu calon secara terang-terangan karena dilakukan di grup pribadi",
-        "scoreWeight": 2
-      },
-      {
-        "label": "C",
-        "optionText": "Keluar dari grup alumni dengan membanting pintu virtual (marah-marah)",
+        "optionText": "Menolak piket karena menganggap hari libur keagamaan adalah hak seluruh warga negara tanpa kecuali.",
+        "isCorrect": false,
         "scoreWeight": 3
       },
       {
+        "label": "C",
+        "optionText": "Menuntut uang kompensasi tiga kali lipat kepada rekan tersebut jika Anda harus menggantikannya piket.",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
         "label": "D",
-        "optionText": "Membuat akun palsu untuk ikut memanas-manasi perdebatan",
+        "optionText": "Memprotes kebijakan dinas yang memberikan toleransi cuti kepada pemeluk agama tertentu.",
+        "isCorrect": false,
         "scoreWeight": 1
       },
       {
         "label": "E",
-        "optionText": "Diam saja namun membagikan pesan provokatif ke teman dekat Anda",
-        "scoreWeight": 4
+        "optionText": "Menerima piket dengan menggerutu dan tidak melayani warga yang datang selama piket berlangsung.",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "TIK: Migrasi Arsip Manual ke Sistem Komputasi Awan (Cloud)",
+    "topic": "Sosial Budaya – Penanganan Perbedaan Pendapat Berlatar Belakang SARA",
     "difficulty": "SEDANG",
-    "questionText": "Instansi Anda mencanangkan digitalisasi seluruh arsip surat fisik ke aplikasi persuratan berbasis komputasi awan. Beberapa rekan senior enggan menginput data dan meminta Anda mengerjakan seluruh input arsip mereka. Anda akan...",
-    "explanation": "Mendorong adopsi teknologi secara kolaboratif: Membimbing rekan senior dengan sabar agar mandiri mengoperasikan aplikasi.",
-    "reference": "Transformasi Digital Pemerintahan (SPBE Nasional).",
+    "questionText": "Di sebuah forum rapat warga perumahan dinas, timbul ketegangan antara dua kelompok penghuni mengenai penggunaan fasilitas balai warga untuk kegiatan keagamaan tertentu. Masing-masing pihak mulai menggunakan sentimen primordial untuk membenarkan pandangannya. Tindakan Anda sebagai salah satu penghuni adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Sikap perekat bangsa (*peacebuilder*) (C: 5) meredam potensi konflik SARA melalui musyawarah berkeadilan dan penegakan toleransi yang setara bagi semua pihak.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Menolak mentah-mentah dan membiarkan arsip mereka menumpuk terbengkalai",
-        "scoreWeight": 2
-      },
-      {
-        "label": "B",
-        "optionText": "Menyediakan waktu khusus untuk membimbing rekan senior tahap demi tahap dengan sabar hingga mereka lancar menginput arsip secara mandiri",
-        "scoreWeight": 5
-      },
-      {
-        "label": "C",
-        "optionText": "Menerima dan mengerjakan semua berkas mereka asalkan Anda dibelikan makan siang",
+        "optionText": "Memilih diam dan tidak ikut campur karena takut dimusuhi oleh salah satu kelompok tetangga.",
+        "isCorrect": false,
         "scoreWeight": 3
       },
       {
+        "label": "B",
+        "optionText": "Mengusulkan pembongkaran balai warga agar tidak lagi menjadi sumber konflik perumahan dinas.",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
+        "label": "C",
+        "optionText": "Mengambil inisiatif menawarkan musyawarah penataan jadwal penggunaan balai warga secara adil dan transparan, serta mengingatkan nilai persatuan warga di atas sekat primordial.",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
         "label": "D",
-        "optionText": "Melaporkan rekan-rekan senior tersebut kepada pimpinan sebagai pegawai gagap teknologi",
+        "optionText": "Membela kelompok yang seagama dengan Anda secara mutlak tanpa memedulikan argumen pihak lain.",
+        "isCorrect": false,
         "scoreWeight": 1
       },
       {
         "label": "E",
-        "optionText": "Mengerjakannya separuh dan meninggalkan sisanya tanpa penjelasan",
-        "scoreWeight": 4
+        "optionText": "Memperkeruh perdebatan di media sosial warga agar mendapat perhatian aparat kepolisian.",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "TIK: Kebocoran Kredensial Akun Sistem Kepegawaian",
-    "difficulty": "SULIT",
-    "questionText": "Anda melihat sebuah memo tempel (sticky note) berisi username dan kata sandi akses database kepegawaian rahasia tertempel di monitor rekan kerja Anda di area yang mudah dilihat tamu kantor. Sikap Anda adalah...",
-    "explanation": "Kesadaran keamanan siber tinggi (cyber security awareness): Mengamankan data sensitif dan mengedukasi rekan.",
-    "reference": "Prinsip Keamanan Informasi Siber Badan Siber dan Sandi Negara (BSSN).",
-    "options": [
-      {
-        "label": "A",
-        "optionText": "Segera mengingatkan rekan tersebut secara personal mengenai bahaya keamanan data dan menyarankannya mengganti kata sandi serta menyimpannya di pengelola sandi aman",
-        "scoreWeight": 5
-      },
-      {
-        "label": "B",
-        "optionText": "Memotret catatan tersebut dan mengirimkannya ke grup obrolan kantor untuk memperingatkan",
-        "scoreWeight": 2
-      },
-      {
-        "label": "C",
-        "optionText": "Mencoba masuk ke sistem menggunakan akun tersebut untuk membuktikan keamanannya",
-        "scoreWeight": 1
-      },
-      {
-        "label": "D",
-        "optionText": "Membiarkannya karena itu adalah hak dan kecerobohan rekan tersebut",
-        "scoreWeight": 3
-      },
-      {
-        "label": "E",
-        "optionText": "Membuang kertas catatan tersebut ke tempat sampah tanpa memberi tahu pemiliknya",
-        "scoreWeight": 4
-      }
-    ]
-  },
-  {
-    "category": "TKP",
-    "topic": "TIK: Pemanfaatan Kecerdasan Buatan (AI) dalam Pekerjaan",
+    "topic": "Sosial Budaya – Menghadapi Diskriminasi Etnis terhadap Rekan Kerja",
     "difficulty": "SEDANG",
-    "questionText": "Dalam menyusun draf materi publikasi kebijakan publik, Anda disarankan memanfaatkan alat bantu kecerdasan buatan (Generative AI). Cara kerja yang paling bijak dan berintegritas adalah...",
-    "explanation": "Memanfaatkan AI secara etis dan produktif sebagai akselerator ide, tetapi tetap memvalidasi fakta secara independen dan menjaga kerahasiaan data negara.",
-    "reference": "Pedoman Etika Kecerdasan Buatan Kementerian Kominfo & KemenPANRB.",
+    "questionText": "Seorang pegawai baru dari suku minoritas luar pulau sering dijadikan bahan lelucon dan ejekan (*stereotyping*) logat bicara oleh beberapa rekan senior saat jam makan siang santai di ruang istirahat. Pegawai baru tersebut tampak tertekan dan menarik diri. Sikap Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Menentang *microaggression* dan rasisme secara asertif serta melindungi martabat rekan kerja minoritas (B: 5) adalah kewajiban etis aparatur sebagai perekat dan pemersatu bangsa.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Menggunakan AI untuk mempercepat riset awal, lalu memverifikasi akurasi data regulasi secara mendalam serta memastikan tidak ada data rahasia instansi yang diunggah ke AI publik",
-        "scoreWeight": 5
-      },
-      {
-        "label": "B",
-        "optionText": "Menyalin seluruh output teks AI mentah-mentah ke dalam naskah resmi dinas tanpa dibaca ulang",
-        "scoreWeight": 2
-      },
-      {
-        "label": "C",
-        "optionText": "Menolak menggunakan teknologi AI sama sekali karena dianggap bertentangan dengan tradisi birokrasi",
-        "scoreWeight": 4
-      },
-      {
-        "label": "D",
-        "optionText": "Mengunggah data pribadi warga masyarakat ke AI agar mendapat analisis otomatis",
+        "optionText": "Ikut tertawa agar tidak dianggap kaku oleh para senior di kantor.",
+        "isCorrect": false,
         "scoreWeight": 1
       },
       {
-        "label": "E",
-        "optionText": "Menyuruh pihak ketiga membuatkan materi menggunakan AI berbayar",
+        "label": "B",
+        "optionText": "Menghampiri rekan senior tersebut secara bijak dan mengingatkan bahwa lelucon stereotip etnis tidak pantas dilakukan di lingkungan kerja ASN, lalu merangkul pegawai baru tersebut agar merasa diterima dan dihargai.",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "C",
+        "optionText": "Mengabaikan kejadian tersebut karena menganggap hal itu hanyalah candaan biasa untuk mencairkan suasana.",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
+        "label": "D",
+        "optionText": "Menyarankan pegawai baru tersebut untuk belajar mengubah logat bicaranya agar tidak diejek lagi.",
+        "isCorrect": false,
         "scoreWeight": 3
+      },
+      {
+        "label": "E",
+        "optionText": "Memvideokan lelucon tersebut dan mengunggahnya ke media sosial untuk menjatuhkan nama kantor.",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "TIK: Munculnya Bug pada Aplikasi Pelayanan Baru",
+    "topic": "Sosial Budaya – Tanggap Musibah Komunitas Lokal",
     "difficulty": "SEDANG",
-    "questionText": "Saat menguji aplikasi antrean online versi baru di loket, Anda menemukan sebuah bug di mana nomor antrean sesekali terlewat. Tim pengembang mengatakan jadwal rilis sudah mepet hari ini. Sikap Anda adalah...",
-    "explanation": "Fokus pada keandalan sistem pelayanan: Mendokumentasikan bug secara presisi dan merekomendasikan perbaikan cepat sebelum dilepas ke publik.",
-    "reference": "Quality Assurance & Keandalan Sistem Pelayanan Publik Berbasis Elektronik.",
+    "questionText": "Permukiman warga padat penduduk di dekat kantor instansi Anda mengalami kebakaran hebat yang menyebabkan puluhan kepala keluarga kehilangan tempat tinggal dan pakaian. Di kantor Anda belum ada instruksi resmi dari pimpinan pusat mengenai bantuan sosial bencana. Sikap yang Anda ambil adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Kepekaan sosial (*social responsiveness*) dan kemanusiaan melampaui sekat kekakuan birokrasi (B: 5) ketika keselamatan warga sekitar kantor terancam bencana mendesak.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Mendiamkan bug tersebut dan berharap tidak terjadi saat warga menggunakannya",
-        "scoreWeight": 2
+        "optionText": "Menunggu surat edaran resmi dari kementerian pusat sebelum melakukan tindakan bantuan apa pun.",
+        "isCorrect": false,
+        "scoreWeight": 3
       },
       {
         "label": "B",
-        "optionText": "Mendokumentasikan langkah reproduksi bug secara rinci, menyampaikannya segera ke tim teknis, dan menyiapkan alur mitigasi manual sementara perbaikan dilakukan",
+        "optionText": "Berinisiatif mengajak rekan-rekan kerja menggalang donasi spontan (pakaian layak, makanan siap saji, dan air bersih) serta membuka posko penampungan darurat sementara di selasar kantor bagi para korban.",
+        "isCorrect": false,
         "scoreWeight": 5
       },
       {
         "label": "C",
-        "optionText": "Menolak menggunakan aplikasi baru tersebut selamanya",
-        "scoreWeight": 3
+        "optionText": "Menganggap kebakaran tersebut sebagai urusan pribadi warga dan bukan tanggung jawab instansi dinas.",
+        "isCorrect": false,
+        "scoreWeight": 2
       },
       {
         "label": "D",
-        "optionText": "Menyebarkan kabar di media sosial bahwa sistem kantor Anda bermasalah",
+        "optionText": "Mengunggah foto-foto korban kebakaran ke akun pribadi Anda untuk menaikkan pengikut (*followers*).",
+        "isCorrect": false,
         "scoreWeight": 1
       },
       {
         "label": "E",
-        "optionText": "Menyerahkan urusan aplikasi kepada satpam yang bertugas memanggil nomor",
-        "scoreWeight": 4
+        "optionText": "Meminta warga korban kebakaran untuk tidak mendekati area kantor dinas agar keamanan kantor tetap steril.",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "TIK: Disrupsi Rapat Daring (Webinar) oleh Kendala Teknis",
+    "topic": "Sosial Budaya – Menghargai Praktik Tradisional yang Tidak Bertentangan dengan Hukum",
     "difficulty": "SEDANG",
-    "questionText": "Anda ditugaskan sebagai operator teknis rapat koordinasi nasional via Zoom. Di tengah paparan menteri, suara pembicara tiba-tiba terputus akibat gangguan sinyal audio. Tindakan cepat Anda adalah...",
-    "explanation": "Tenang di bawah tekanan, sigap beralih ke saluran audio cadangan (dial-in / mic laptop), dan mengomunikasikan status di kolom chat moderator.",
-    "reference": "Kesiapsiagaan Fasilitasi Teknologi Acara Publik.",
+    "questionText": "Dalam pelaksanaan program imunisasi balita di wilayah pedesaan, beberapa ibu menolak imunisasi karena memercayai ramuan herbal warisan nenek moyang mereka. Pendekatan sosial budaya yang paling bijak Anda terapkan adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Pendekatan komunikasi persuasif berbasis kearifan lokal (*cultural mediation*) (B: 5) menjamin kepatuhan kesehatan masyarakat tanpa memicu konflik horizontal atau merendahkan tradisi warga.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Panik dan langsung mematikan aplikasi Zoom seketika",
-        "scoreWeight": 1
+        "optionText": "Menghukum para ibu tersebut dengan mencoret nama mereka dari daftar penerima bantuan sembako pemerintah.",
+        "isCorrect": false,
+        "scoreWeight": 2
       },
       {
         "label": "B",
-        "optionText": "Segera memandu pembicara beralih ke mikrofon cadangan via pesan privat, mengumumkan kendala singkat di kolom chat resmi, dan memulihkan audio dalam hitungan detik",
+        "optionText": "Mengedukasi warga secara persuasif bersama tokoh adat dan tokoh agama setempat, menjelaskan bahwa imunisasi medis melengkapi kekebalan tubuh tanpa harus menolak sepenuhnya khasiat tanaman obat lokal yang higienis.",
+        "isCorrect": false,
         "scoreWeight": 5
       },
       {
         "label": "C",
-        "optionText": "Menyalahkan jaringan internet pembicara melalui pengeras suara forum",
-        "scoreWeight": 2
+        "optionText": "Memaksa menyuntikkan vaksin kepada balita dengan bantuan aparat kepolisian secara represif.",
+        "isCorrect": false,
+        "scoreWeight": 1
       },
       {
         "label": "D",
-        "optionText": "Menunggu hingga pembicara menyadari sendiri suaranya tidak terdengar",
-        "scoreWeight": 3
+        "optionText": "Membiarkan para balita tersebut tidak diimunisasi dan tidak perlu kembali lagi ke desa tersebut.",
+        "isCorrect": false,
+        "scoreWeight": 2
       },
       {
         "label": "E",
-        "optionText": "Menyerahkan laptop operator kepada peserta lain",
-        "scoreWeight": 4
+        "optionText": "Menyatakan bahwa seluruh tradisi nenek moyang warga desa adalah ajaran sesat dan berbahaya.",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "TIK: Permintaan Data Sensitif via Surel Tidak Dikenal",
+    "topic": "Sosial Budaya – Dinamika Kepemimpinan Wanita di Lingkungan Budaya Patriarki",
     "difficulty": "SEDANG",
-    "questionText": "Anda menerima surel (email) mencurigakan yang mengatasnamakan inspektorat kementerian dan meminta pengiriman file rekapitulasi data Nomor Induk Pegawai (NIP) dan nomor rekening gaji. Anda akan...",
-    "explanation": "Kewaspadaan anti-phishing: Menolak memberikan data sensitif sebelum verifikasi resmi ke unit inspektorat melalui saluran terpercaya.",
-    "reference": "Standar Keamanan Siber BSSN: Pencegahan Social Engineering & Phishing.",
+    "questionText": "Sebuah kantor dinas di daerah yang menganut budaya patriarki kuat baru saja dipimpin oleh seorang pejabat wanita berprestasi tinggi. Beberapa tokoh masyarakat dan staf pria senior merasa enggan menerima arahan dari pimpinan wanita tersebut. Sebagai staf di kantor itu, sikap Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Menjunjung asas kesetaraan meritokrasi dan profesionalisme hukum negara di atas prasangka gender primordial (B: 5).",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Segera membalas dan melampirkan file data tersebut karena takut ditegur inspektorat",
-        "scoreWeight": 1
+        "optionText": "Ikut bersikap sinis terhadap pimpinan wanita tersebut demi solidaritas budaya lokal.",
+        "isCorrect": false,
+        "scoreWeight": 2
       },
       {
         "label": "B",
-        "optionText": "Tidak membalas surel, memverifikasi keabsahan surat tugas ke kontak resmi inspektorat, dan melaporkan indikasi phishing ke unit pengelola TIK",
+        "optionText": "Tetap bekerja profesional, mematuhi arahan sah pimpinan berbasis kompetensi dan aturan kedinasan, serta aktif menunjukkan teladan kerja sama positif kepada rekan-rekan lainnya tanpa bias gender.",
+        "isCorrect": false,
         "scoreWeight": 5
       },
       {
         "label": "C",
-        "optionText": "Meneruskan surel tersebut ke grup chat kantor tanpa penjelasan",
-        "scoreWeight": 2
+        "optionText": "Menuntut pimpinan wanita tersebut untuk mengundurkan diri demi ketenangan situasi kantor.",
+        "isCorrect": false,
+        "scoreWeight": 1
       },
       {
         "label": "D",
-        "optionText": "Menghapus surel tersebut tanpa melakukan tindakan pengamanan apapun",
-        "scoreWeight": 4
+        "optionText": "Memilih bersikap pasif dan menunggu sampai pimpinan tersebut digantikan oleh pejabat pria.",
+        "isCorrect": false,
+        "scoreWeight": 3
       },
       {
         "label": "E",
-        "optionText": "Mengirimkan data separuh saja untuk menguji keaslian pengirim",
-        "scoreWeight": 3
+        "optionText": "Mengadu domba antara tokoh masyarakat dan pimpinan wanita agar terjadi demonstrasi pergantian jabatan.",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "TIK: Pemanfaatan Otomasi Spreadsheet dalam Analisis Data",
-    "difficulty": "MUDAH",
-    "questionText": "Setiap akhir bulan, seksi Anda menghabiskan 3 hari untuk merekapitulasi data survei secara manual satu per satu. Anda menguasai rumus formula dan automasi spreadsheet sederhana. Anda akan...",
-    "explanation": "Inisiatif meningkatkan efisiensi proses kerja melalui inovasi keterampilan digital.",
-    "reference": "Kompetensi Adaptif & Peningkatan Efisiensi Birokrasi ASN.",
-    "options": [
-      {
-        "label": "A",
-        "optionText": "Merancang template formula otomatisasi rekapitulasi data, mengujinya bersama tim, dan berbagi ilmu cara penggunaannya kepada seluruh rekan",
-        "scoreWeight": 5
-      },
-      {
-        "label": "B",
-        "optionText": "Menyimpan keahlian tersebut untuk diri sendiri agar Anda tampak paling pintar di kantor",
-        "scoreWeight": 2
-      },
-      {
-        "label": "C",
-        "optionText": "Mengerjakan tugas rekap manual seperti biasa agar jam kerja tetap terisi penuh",
-        "scoreWeight": 4
-      },
-      {
-        "label": "D",
-        "optionText": "Menawarkan jasa automasi kepada dinas dengan tarif komersial pribadi",
-        "scoreWeight": 1
-      },
-      {
-        "label": "E",
-        "optionText": "Mengkritik rekan kerja yang masih merekap data secara manual tanpa memberi solusi",
-        "scoreWeight": 3
-      }
-    ]
-  },
-  {
-    "category": "TKP",
-    "topic": "Profesionalisme: Tawaran Titipan Berkas dari Sahabat Dekat",
+    "topic": "Sosial Budaya – Partisipasi Gotong Royong Warga Sekitar",
     "difficulty": "SEDANG",
-    "questionText": "Sahabat karib Anda meminta bantuan agar berkas pendaftaran usahanya diloloskan verifikasi faktual tanpa inspeksi lapangan karena Anda adalah salah satu anggota tim pemeriksa. Sikap Anda adalah...",
-    "explanation": "Menjunjung tinggi integritas profesional dan menolak intervensi personal yang melanggar SOP pelayanan.",
-    "reference": "Kode Etik & Kode Perilaku ASN: Nilai Akuntabel dan Netralitas.",
+    "questionText": "Pengurus RT tempat tinggal Anda mengundang seluruh warga untuk melakukan kerja bakti membersihkan saluran drainase menjelang musim penghujan pada hari Minggu pagi. Di sisi lain, Anda baru saja menyelesaikan tugas luar kota larut malam sebelumnya dan merasa sangat lelah. Sikap Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Keseimbangan antara kesehatan fisik dan kewajiban integrasi sosial kemasyarakatan (B: 5) memperkokoh jalinan kekeluargaan dan kerukunan tetangga.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Membantu meloloskan berkasnya secara rahasia demi menjaga tali persahabatan",
+        "optionText": "Memilih tidur seharian dan sama sekali tidak menghiraukan undangan kegiatan RT tersebut.",
+        "isCorrect": false,
         "scoreWeight": 2
       },
       {
         "label": "B",
-        "optionText": "Menolak dengan tegas namun santun, menjelaskan bahwa inspeksi lapangan adalah kewajiban regulasi demi keabsahan izinnya, dan siap memandunya melengkapi syarat secara resmi",
+        "optionText": "Beristirahat secukupnya, lalu menyusul hadir ke lokasi kerja bakti membantu semampunya seraya menyumbangkan konsumsi ringan bagi warga yang sedang bekerja bersama.",
+        "isCorrect": false,
         "scoreWeight": 5
       },
       {
         "label": "C",
-        "optionText": "Menerima berkasnya tetapi meminta imbalan sejumlah uang jasa",
-        "scoreWeight": 1
-      },
-      {
-        "label": "D",
-        "optionText": "Memutuskan kontak pertemanan dengan sahabat tersebut seketika",
+        "optionText": "Membayar denda kas RT agar Anda tidak perlu repot-repot keluar rumah menyapa tetangga.",
+        "isCorrect": false,
         "scoreWeight": 3
       },
       {
+        "label": "D",
+        "optionText": "Menegur pengurus RT karena mengadakan kegiatan warga di hari libur akhir pekan yang mengganggu privasi.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
         "label": "E",
-        "optionText": "Melemparkan berkas sahabat tersebut kepada rekan pemeriksa lain tanpa catatan",
-        "scoreWeight": 4
+        "optionText": "Menghindari tetangga dengan pergi meninggalkan rumah sejak subuh agar tidak terlihat sedang beristirahat di rumah.",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Profesionalisme: Lembur Mendadak di Hari Libur",
+    "topic": "TIK – Transisi dari Arsip Kertas ke Sistem Awan (*Cloud Archiving*)",
     "difficulty": "SEDANG",
-    "questionText": "Pada hari Sabtu saat Anda sedang berkumpul bersama keluarga, pimpinan menelpon meminta bantuan darurat untuk menyelesaikan dokumen bahan rapat kabinet presiden yang harus diserahkan Minggu pagi. Anda akan...",
-    "explanation": "Komitmen pengabdian dan loyalitas tugas kenegaraan yang mendesak dengan komunikasi bijak kepada keluarga.",
-    "reference": "Nilai Loyal ASN BerAKHLAK: Mengutamakan Kepentingan Bangsa dan Negara.",
+    "questionText": "Instansi Anda baru saja meluncurkan sistem manajemen arsip digital berbasis komputasi awan untuk menggantikan tumpukan berkas map fisik. Sebagian pegawai senior merasa enggan belajar aplikasi baru tersebut karena dianggap rumit dan lebih nyaman memakai kertas manual. Tindakan Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "ASN adaptif digital (B: 5) bertindak sebagai agen perubahan (*change agent*) yang merangkul dan mengakselerasi literasi teknologi tim secara empatik, bukan apatis atau arogan.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Mematikan ponsel dan berpura-pura tidak membaca panggilan pimpinan",
+        "optionText": "Mengikuti cara pegawai senior tetap memakai map kertas manual agar tidak terjadi ketegangan antar-generasi.",
+        "isCorrect": false,
         "scoreWeight": 2
       },
       {
         "label": "B",
-        "optionText": "Memberi pengertian secara hangat kepada keluarga mengenai urgensi tugas negara, lalu segera berkoordinasi dan menyelesaikan dokumen tersebut dengan tuntas",
+        "optionText": "Segera menguasai fitur aplikasi baru tersebut secara mendalam, lalu secara proaktif menawarkan diri membuat panduan singkat bertahap (*cheatsheet*) serta mendampingi rekan kerja senior sampai mereka terbiasa menggunakannya.",
+        "isCorrect": false,
         "scoreWeight": 5
       },
       {
         "label": "C",
-        "optionText": "Menerima tugas dengan menggerutu dan bekerja asal-asalan dari rumah",
-        "scoreWeight": 3
+        "optionText": "Menertawakan ketidakmampuan rekan senior di hadapan pimpinan divisi.",
+        "isCorrect": false,
+        "scoreWeight": 1
       },
       {
         "label": "D",
-        "optionText": "Meminta rekan kerja lain yang sedang lajang untuk menggantikan Anda",
-        "scoreWeight": 4
+        "optionText": "Meminta pimpinan membatalkan sistem digital dan kembali ke format kertas manual.",
+        "isCorrect": false,
+        "scoreWeight": 1
       },
       {
         "label": "E",
-        "optionText": "Menuntut uang lembur tiga kali lipat di muka sebelum mulai bekerja",
-        "scoreWeight": 1
+        "optionText": "Menggunakan aplikasi baru tersebut untuk keperluan diri sendiri saja dan menolak membantu rekan yang mengalami kesulitan.",
+        "isCorrect": false,
+        "scoreWeight": 3
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Profesionalisme: Mengakui Kekeliruan Perhitungan Data",
+    "topic": "TIK – Keamanan Siber & Kebocoran Kata Sandi (*Cybersecurity*)",
     "difficulty": "SEDANG",
-    "questionText": "Setelah laporan tahunan dicetak dan diserahkan ke pimpinan, Anda menyadari ada kekeliruan perhitungan pada rumus salah satu tabel anggaran yang Anda buat. Tindakan Anda adalah...",
-    "explanation": "Akuntabilitas dan kejujuran berani: Segera melapor secara proaktif disertai dokumen ralat perbaikan sebelum data beredar luas.",
-    "reference": "Prinsip Akuntabilitas Kinerja Instansi Pemerintah.",
+    "questionText": "Seorang rekan kerja satu ruangan meminta Anda meminjamkan akun login dan kata sandi sistem database kepegawaian Anda dengan alasan akun miliknya sedang terblokir dan ia harus segera mencetak data profil rekannya. Sikap Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Kepatuhan mutlak terhadap prinsip keamanan data (*cyber hygiene*) (B: 5) melindungi integritas data institusi tanpa mengorbankan bantuan solusi administratif (membantu hubungi helpdesk IT).",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Segera menghadap pimpinan, mengakui kekeliruan perhitungan tersebut secara jujur dan ksatria, serta menyerahkan lembar ralat (errata) yang telah diperbaiki",
-        "scoreWeight": 5
-      },
-      {
-        "label": "B",
-        "optionText": "Mendiamkannya dengan harapan tidak ada auditor yang menyadari kekeliruan rumus tersebut",
+        "optionText": "Memberikan akun dan kata sandi Anda kepadanya karena sudah saling percaya sebagai teman dekat.",
+        "isCorrect": false,
         "scoreWeight": 2
       },
       {
+        "label": "B",
+        "optionText": "Menolak memberikan kredensial akun pribadi Anda secara tegas demi standar operasional keamanan data (*zero-trust security*), lalu membantunya menghubungi tim IT helpdesk untuk mereset akun miliknya yang terblokir secara resmi.",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
         "label": "C",
-        "optionText": "Menyalahkan staf magang yang ikut membantu memasukkan angka",
+        "optionText": "Menuliskan kata sandi Anda di secarik kertas dan menaruhnya di meja kerjanya.",
+        "isCorrect": false,
         "scoreWeight": 1
       },
       {
         "label": "D",
-        "optionText": "Mengganti lembar laporan secara diam-diam tanpa sepengetahuan pimpinan",
-        "scoreWeight": 4
+        "optionText": "Memarahi rekan tersebut di depan pimpinan karena berani melanggar aturan dinas.",
+        "isCorrect": false,
+        "scoreWeight": 3
       },
       {
         "label": "E",
-        "optionText": "Menunggu hingga inspektorat menemukan kesalahan tersebut saat audit resmi",
-        "scoreWeight": 3
+        "optionText": "Memberikan akun Anda namun meminta imbalan sejumlah uang jasa.",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Profesionalisme: Sikap Saat Pimpinan Tidak Ada di Kantor",
-    "difficulty": "MUDAH",
-    "questionText": "Seluruh pimpinan unit kerja Anda sedang menghadiri lokakarya di luar kota selama tiga hari. Suasana kantor menjadi sepi dan beberapa rekan tampak bersantai dan menonton film di jam kerja. Sikap Anda adalah...",
-    "explanation": "Disiplin diri tinggi: Bekerja dengan standar integritas yang sama baik diawasi maupun tidak diawasi pimpinan.",
-    "reference": "Integritas Diri & Budaya Disiplin Kerja ASN (PP No. 94 Tahun 2021).",
-    "options": [
-      {
-        "label": "A",
-        "optionText": "Ikut bersantai karena target laporan bulan ini sudah selesai",
-        "scoreWeight": 3
-      },
-      {
-        "label": "B",
-        "optionText": "Tetap konsisten menjalankan target tugas pokok kerja, merapikan administrasi yang tertunda, dan memanfaatkan waktu untuk meningkatkan kompetensi secara mandiri",
-        "scoreWeight": 5
-      },
-      {
-        "label": "C",
-        "optionText": "Pulang ke rumah lebih cepat dari jam kepulangan resmi",
-        "scoreWeight": 2
-      },
-      {
-        "label": "D",
-        "optionText": "Memotret rekan-rekan yang menonton dan mengunggahnya ke media sosial",
-        "scoreWeight": 1
-      },
-      {
-        "label": "E",
-        "optionText": "Hanya bekerja jika ada tamu atau pemohon yang datang ke meja Anda",
-        "scoreWeight": 4
-      }
-    ]
-  },
-  {
-    "category": "TKP",
-    "topic": "Profesionalisme: Evaluasi Kinerja Kritis dari Atasan",
+    "topic": "TIK – Pemanfaatan AI / Otomasi untuk Efisiensi Kerja",
     "difficulty": "SEDANG",
-    "questionText": "Dalam sesi evaluasi kinerja berkala, pimpinan memberikan catatan kritis yang tajam bahwa kecepatan kerja Anda dalam menyusun naskah dinas masih di bawah ekspektasi tim. Sikap Anda adalah...",
-    "explanation": "Terbuka menerima umpan balik evaluasi (growth mindset), menyusun rencana aksi perbaikan, dan berkonsultasi.",
-    "reference": "Manajemen Kinerja Pegawai (PermenPANRB No. 6 Tahun 2022).",
+    "questionText": "Anda mendapati tugas rekapitulasi data survei kepuasan pelanggan bulanan membutuhkan waktu kerja 4 hari jika dikerjakan secara manual baris per baris. Anda memiliki keterampilan menggunakan skrip formula otomatisasi dan pengolah data modern yang dapat menyelesaikan pekerjaan tersebut dalam waktu 3 jam saja. Sikap Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Pemanfaatan teknologi untuk produktivitas maksimal organisasi (B: 5) yang disertai integritas waktu kerja, bukan manipulasi waktu (*slacking*) atau kemalasan birokratis.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Menerima masukan tersebut secara objektif, menanyakan aspek konkret yang perlu diperbaiki, dan berkomitmen menyusun strategi percepatan kerja",
-        "scoreWeight": 5
+        "optionText": "Tetap mengerjakannya secara manual selama 4 hari penuh agar terlihat sangat sibuk di mata atasan.",
+        "isCorrect": false,
+        "scoreWeight": 2
       },
       {
         "label": "B",
-        "optionText": "Merasa tersinggung dan menganggap pimpinan memiliki sentimen pribadi terhadap Anda",
-        "scoreWeight": 3
+        "optionText": "Menerapkan otomatisasi data tersebut secara tuntas dan teliti, memvalidasi keakuratan hasilnya, dan memanfaatkan sisa waktu kerja untuk menyelesaikan proyek strategis lain serta membagikan skrip efisiensi tersebut kepada tim.",
+        "isCorrect": false,
+        "scoreWeight": 5
       },
       {
         "label": "C",
-        "optionText": "Membela diri dengan membandingkan hasil kerja Anda dengan rekan lain yang lebih lambat",
-        "scoreWeight": 4
+        "optionText": "Menyelesaikan dalam 3 jam tetapi menyimpannya diam-diam dan bermain gim di komputer kantor selama sisa waktu 4 hari.",
+        "isCorrect": false,
+        "scoreWeight": 3
       },
       {
         "label": "D",
-        "optionText": "Mengundurkan diri dari seksi tersebut karena merasa tidak dihargai",
+        "optionText": "Menolak mengerjakan tugas tersebut karena format formulir belum sesuai standar pribadi Anda.",
+        "isCorrect": false,
         "scoreWeight": 1
       },
       {
         "label": "E",
-        "optionText": "Mendengarkan tanpa niat melakukan perbaikan metode kerja",
-        "scoreWeight": 2
+        "optionText": "Mengerjakannya dengan otomatisasi tetapi meminta uang lembur 4 hari penuh kepada bendahara kantor.",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Profesionalisme: Penggunaan Fasilitas Dinas untuk Pribadi",
-    "difficulty": "MUDAH",
-    "questionText": "Rekan kerja Anda meminjam printer dinas dan kertas kantor untuk mencetak ratusan lembar proposal kegiatan organisasi keluarga pribadinya. Sikap Anda adalah...",
-    "explanation": "Menjaga aset milik negara dari penyalahgunaan non-dinas demi menegakkan tertib administrasi barang milik negara.",
-    "reference": "Prinsip Akuntabilitas Pengelolaan Barang Milik Negara (BMN).",
-    "options": [
-      {
-        "label": "A",
-        "optionText": "Mengingatkan rekan tersebut secara santun bahwa fasilitas kantor dibiayai anggaran negara khusus untuk keperluan kedinasan",
-        "scoreWeight": 5
-      },
-      {
-        "label": "B",
-        "optionText": "Ikut memanfaatkan printer dinas untuk keperluan mencetak tugas kuliah anak Anda",
-        "scoreWeight": 2
-      },
-      {
-        "label": "C",
-        "optionText": "Membiarkannya karena kertas kantor masih tersedia sangat banyak di gudang",
-        "scoreWeight": 3
-      },
-      {
-        "label": "D",
-        "optionText": "Merusak kabel printer agar rekan tersebut tidak bisa mencetak lagi",
-        "scoreWeight": 1
-      },
-      {
-        "label": "E",
-        "optionText": "Melaporkannya langsung ke polisi tanpa memberi tahu rekan tersebut",
-        "scoreWeight": 4
-      }
-    ]
-  },
-  {
-    "category": "TKP",
-    "topic": "Profesionalisme: Menyikapi Mutasi ke Divisi Baru",
+    "topic": "TIK – Waspada Terhadap Serangan *Phishing* di Email Kedinasan",
     "difficulty": "SEDANG",
-    "questionText": "Anda dimutasikan ke divisi perencanaan yang membutuhkan keahlian analisis statistik yang belum Anda kuasai secara mendalam. Anda akan...",
-    "explanation": "Adaptabilitas prima dan semangat belajar berkelanjutan (continuous learning) menghadapi tantangan baru.",
-    "reference": "Nilai Kompeten Core Values BerAKHLAK.",
+    "questionText": "Anda menerima sebuah email di kotak masuk akun kedinasan Anda yang mengatasnamakan \"Divisi Keuangan Sekretariat Negara\" dengan lampiran tautan berkas mencurigakan yang meminta Anda segera memperbarui identitas rekening bank dalam waktu 24 jam agar tunjangan kinerja tidak dibekukan. Tindakan Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Literasi keamanan siber yang waspada (B: 5) mencegah infeksi *malware/phishing* ke jaringan intranet pemerintah dan mengamankan aset rekan kerja melalui pelaporan resmi.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Mengeluh kepada bagian kepegawaian bahwa penempatan Anda tidak linier dengan jurusan",
-        "scoreWeight": 2
+        "optionText": "Segera mengeklik tautan tersebut dan memasukkan nomor rekening serta kata sandi karena takut tunjangan tidak cair.",
+        "isCorrect": false,
+        "scoreWeight": 1
       },
       {
         "label": "B",
-        "optionText": "Menerima tantangan tugas dengan antusias, segera mempelajari materi dan perangkat analisis statistik melalui kursus/bimbingan rekan, serta aktif bertanya",
+        "optionText": "Tidak mengeklik tautan apa pun, memeriksa alamat domain pengirim secara teliti, segera melaporkan email mencurigakan tersebut ke Tim Tanggap Insiden Keamanan Siber (CSIRT) instansi, dan menginformasikan rekan kerja satu divisi agar waspada.",
+        "isCorrect": false,
         "scoreWeight": 5
       },
       {
         "label": "C",
-        "optionText": "Bekerja seadanya dan menunggu dipindahkan lagi pada periode mutasi berikutnya",
-        "scoreWeight": 3
+        "optionText": "Meneruskan (*forward*) email tersebut ke seluruh grup WhatsApp kantor tanpa keterangan apa pun.",
+        "isCorrect": false,
+        "scoreWeight": 2
       },
       {
         "label": "D",
-        "optionText": "Mengajukan cuti panjang untuk menghindari penugasan awal",
-        "scoreWeight": 1
+        "optionText": "Menghapus email tersebut begitu saja tanpa memberitahu siapa pun.",
+        "isCorrect": false,
+        "scoreWeight": 3
       },
       {
         "label": "E",
-        "optionText": "Menyerahkan seluruh analisis data kepada staf bawahan",
-        "scoreWeight": 4
+        "optionText": "Membalas email tersebut dengan kata-kata makian kepada si pengirim.",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Profesionalisme: Menghadapi Tekanan Target Akhir Tahun",
+    "topic": "TIK – Etika Penggunaan Media Sosial Pribadi bagi ASN",
     "difficulty": "SEDANG",
-    "questionText": "Menjelang akhir tahun anggaran, beban verifikasi SPJ keuangan melonjak 3 kali lipat dengan batas waktu yang sangat ketat. Anda mulai merasakan kelelahan mental. Strategi Anda adalah...",
-    "explanation": "Manajemen stres dan prioritas kerja (time management) yang efektif agar akurasi kerja tetap terjaga prima.",
-    "reference": "Ketahanan Kerja & Manajemen Beban Kerja Birokrasi.",
+    "questionText": "Di linimasa media sosial pribadi Anda, sedang viral perdebatan mengenai kebocoran draf rancangan peraturan menteri di instansi Anda yang belum disahkan secara resmi. Beberapa kawan warganet menandai (*tag*) akun Anda dan meminta klarifikasi serta bocoran isi pasal-pasal tersebut. Tindakan beretika Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "ASN wajib memegang teguh rahasia jabatan dan mematuhi etika bermedia sosial (B: 5) sesuai UU ASN dan peraturan kehumasan pemerintah.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Menyusun skala prioritas berkas, membagi target harian secara realistis, menjaga kesehatan fisik, dan berkoordinasi dengan tim jika butuh dukungan",
-        "scoreWeight": 5
-      },
-      {
-        "label": "B",
-        "optionText": "Menandatangani berkas tanpa verifikasi mendalam agar target waktu tercapai",
-        "scoreWeight": 2
-      },
-      {
-        "label": "C",
-        "optionText": "Mengambil izin sakit palsu untuk menghindari beban kerja puncak",
+        "optionText": "Mengunggah seluruh draf dokumen tersebut ke status media sosial Anda agar dinilai sebagai sumber informasi terdepan.",
+        "isCorrect": false,
         "scoreWeight": 1
       },
       {
-        "label": "D",
-        "optionText": "Marah-marah kepada pemohon yang menanyakan status berkas",
-        "scoreWeight": 3
-      },
-      {
-        "label": "E",
-        "optionText": "Mengerjakan berkas sekenanya tanpa mempedulikan kelengkapan lampiran",
-        "scoreWeight": 4
-      }
-    ]
-  },
-  {
-    "category": "TKP",
-    "topic": "Anti-Radikalisme: Ajakan Intoleransi di Grup Percakapan Kedinasan",
-    "difficulty": "SULIT",
-    "questionText": "Seorang rekan membagikan konten video di grup WhatsApp internal kantor yang mendiskreditkan ideologi Pancasila dan mengajak menolak hormat bendera Merah Putih. Tindakan tegas dan bijak Anda adalah...",
-    "explanation": "Keteguhan komitmen terhadap konsensus kebangsaan: Menegur di forum dengan bukti aturan, menghentikan penyebaran, dan melaporkan jika diperlukan.",
-    "reference": "Surat Edaran Bersama MenPANRB & Kepala BKN tentang Penanganan Radikalisme ASN.",
-    "options": [
-      {
-        "label": "A",
-        "optionText": "Ikut membagikan video tersebut ke media sosial untuk mengetahui tanggapan masyarakat",
-        "scoreWeight": 2
-      },
-      {
         "label": "B",
-        "optionText": "Mengingatkan dengan tegas dan santun bahwa konten tersebut melanggar sumpah janji ASN dan ideologi negara, meminta menghapusnya, serta berkoordinasi dengan pimpinan",
+        "optionText": "Menahan diri untuk tidak membocorkan dokumen yang belum berstatus publik, tidak memperkeruh spekulasi di ruang digital, dan mengarahkan warganet secara sopan untuk menunggu rilis resmi dari bagian humas instansi.",
+        "isCorrect": false,
         "scoreWeight": 5
       },
       {
         "label": "C",
-        "optionText": "Mendiamkannya karena menganggap itu hak kebebasan berekspresi pribadi",
-        "scoreWeight": 4
+        "optionText": "Ikut berkomentar pedas dan menjelek-jelekkan kementerian Anda sendiri menggunakan akun samaran (*fake account*).",
+        "isCorrect": false,
+        "scoreWeight": 2
       },
       {
         "label": "D",
-        "optionText": "Membalas dengan kata-kata makian kasar di dalam grup",
+        "optionText": "Menjual dokumen draf tersebut kepada jurnalis investigasi yang menghubungi Anda secara pribadi.",
+        "isCorrect": false,
         "scoreWeight": 1
       },
       {
         "label": "E",
-        "optionText": "Langsung keluar dari grup kantor tanpa melakukan apa-apa",
+        "optionText": "Menghapus seluruh akun media sosial Anda dan tidak mau bergaul di dunia digital lagi.",
+        "isCorrect": false,
         "scoreWeight": 3
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Anti-Radikalisme: Undangan Pengajian Ekstremis Tertutup",
+    "topic": "TIK – Penanganan Gangguan Koneksi Internet Saat Rapat Daring Penting",
     "difficulty": "SEDANG",
-    "questionText": "Anda diajak oleh salah satu tokoh di lingkungan tempat tinggal untuk menghadiri kajian keagamaan eksklusif yang mewajibkan baiat setia kepada kelompok tertentu dan menolak mengakui kedaulatan NKRI. Anda akan...",
-    "explanation": "Kewaspadaan dini terhadap paham ekstremisme berbasis doktrin in-group out-group yang mengancam kedaulatan NKRI.",
-    "reference": "Pedoman Pencegahan Paham Ekstremisme Kekerasan Badan Nasional Penanggulangan Terorisme (BNPT).",
+    "questionText": "Anda dijadwalkan memaparkan presentasi evaluasi anggaran di hadapan pimpinan kementerian secara daring melalui aplikasi konferensi video. Sepuluh menit sebelum giliran Anda, koneksi Wi-Fi kantor tiba-tiba terputus akibat gangguan kabel optik penyedia layanan. Tindakan sigap Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "*Contingency planning* dan kesiapan teknis mandiri (B: 5) mencerminkan tanggung jawab tinggi seorang aparatur yang tidak mudah menyerah pada kendala teknis minor.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Menolak tegas ajakan tersebut, menjauhkan diri dari kegiatan kelompok tersebut, serta melaporkan indikasi paham intoleran kepada aparat berwenang",
-        "scoreWeight": 5
-      },
-      {
-        "label": "B",
-        "optionText": "Mengikuti kajian tersebut untuk sekadar menjaga pertemanan dengan tetangga",
-        "scoreWeight": 3
-      },
-      {
-        "label": "C",
-        "optionText": "Ikut berbaiat asalkan tidak disuruh melakukan aksi kekerasan fisik",
-        "scoreWeight": 1
-      },
-      {
-        "label": "D",
-        "optionText": "Mengajak seluruh rekan kantor untuk ikut menghadiri pengajian tersebut",
+        "optionText": "Menghubungi panitia dan meminta agar sesi presentasi Anda dibatalkan saja karena gangguan jaringan di luar kendali Anda.",
+        "isCorrect": false,
         "scoreWeight": 2
       },
       {
+        "label": "B",
+        "optionText": "Segera mengaktifkan *tethering hotspot* internet cadangan dari ponsel pintar pribadi Anda, memastikan dokumen presentasi siap tayang secara lokal di laptop, dan mengabari panitia bahwa Anda siap melakukan presentasi tepat waktu.",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "C",
+        "optionText": "Menunggu petugas teknisi kantor memperbaiki kabel optik tanpa melakukan usaha alternatif apa pun.",
+        "isCorrect": false,
+        "scoreWeight": 3
+      },
+      {
+        "label": "D",
+        "optionText": "Marah-marah kepada staf umum bagian kelistrikan dan jaringan di kantor.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
         "label": "E",
-        "optionText": "Mendengarkan rekamannya saja dari rumah",
-        "scoreWeight": 4
+        "optionText": "Keluar dari ruang kerja dan pulang lebih awal karena merasa hari kerja sudah rusak oleh koneksi buruk.",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Anti-Radikalisme: Narasi Disinformasi Meruntuhkan Kepercayaan Negara",
+    "topic": "TIK – Pemanfaatan Portal Data Terbuka (*Open Data*)",
     "difficulty": "SEDANG",
-    "questionText": "Di linimasa media sosial Anda beredar kabar bohong (hoaks) yang menuduh pemerintah sengaja meracuni anak-anak melalui program imunisasi nasional. Anda melihat banyak warga mempercayai kabar tersebut. Sikap Anda adalah...",
-    "explanation": "ASN sebagai agen literasi publik: Membagikan rujukan ilmiah resmi Kemenkes untuk meredam kepanikan masyarakat.",
-    "reference": "Literasi Digital & Komunikasi Krisis Pemerintahan.",
+    "questionText": "Instansi Anda mengumpulkan ribuan data statistik publik yang selama ini hanya disimpan dalam lemari arsip berdebu dan jarang diakses masyarakat. Anda melihat potensi besar data tersebut untuk riset akademisi dan pelaku usaha rintisan (*startup*). Langkah inovatif yang sebaiknya Anda inisiasi adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Inovasi keterbukaan informasi publik yang mematuhi UU Perlindungan Data Pribadi (B: 5) meningkatkan nilai tambah tata kelola data pemerintah (*government-as-a-platform*).",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Menyebarkan kembali postingan tersebut ke grup keluarga untuk bahan diskusi",
-        "scoreWeight": 2
+        "optionText": "Menjual data mentah tersebut kepada perusahaan riset swasta asing secara pribadi untuk menambah penghasilan.",
+        "isCorrect": false,
+        "scoreWeight": 1
       },
       {
         "label": "B",
-        "optionText": "Membagikan rujukan klarifikasi fakta resmi dari instansi kesehatan dan mengedukasi masyarakat secara persuasif mengenai pentingnya imunisasi",
+        "optionText": "Mengusulkan inisiatif portal Satu Data Terbuka (*Open Data Portal*) yang telah disanitasi dari informasi rahasia individu agar dapat diunduh bebas oleh publik guna mendorong ekosistem riset dan inovasi ekonomi daerah.",
+        "isCorrect": false,
         "scoreWeight": 5
       },
       {
         "label": "C",
-        "optionText": "Mengejek netizen yang mempercayai kabar bohong tersebut dengan kata-kata merendahkan",
-        "scoreWeight": 1
+        "optionText": "Memusnahkan data-data tersebut agar gudang arsip kantor menjadi lebih longgar.",
+        "isCorrect": false,
+        "scoreWeight": 2
       },
       {
         "label": "D",
-        "optionText": "Tidak peduli karena Anda bukan pejabat humas kementerian kesehatan",
-        "scoreWeight": 4
+        "optionText": "Membiarkan data tersebut tetap di lemari karena membuka data publik dinilai hanya menambah beban pekerjaan kantor.",
+        "isCorrect": false,
+        "scoreWeight": 3
       },
       {
         "label": "E",
-        "optionText": "Memutuskan sambungan internet kantor",
-        "scoreWeight": 3
+        "optionText": "Mempublikasikan data mentah tersebut tanpa sensor termasuk data pribadi NIK dan riwayat kesehatan masyarakat.",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Anti-Radikalisme: Netralitas Pelayanan Publik Lintas Identitas",
-    "difficulty": "MUDAH",
-    "questionText": "Seorang warga yang berpakaian khas kelompok aliran tertentu mendatangi loket Anda. Rekan Anda berbisik menyuruh Anda melayani dengan lambat karena curiga. Tindakan Anda adalah...",
-    "explanation": "Profesionalitas dan non-diskriminasi mutlak dalam pelayanan publik: Melayani setiap warga negara dengan standar yang sama.",
-    "reference": "Asas Nondiskriminasi UU Pelayanan Publik & Kode Etik ASN.",
-    "options": [
-      {
-        "label": "A",
-        "optionText": "Mengikuti saran rekan kerja dan menunda proses berkas pemohon tersebut",
-        "scoreWeight": 2
-      },
-      {
-        "label": "B",
-        "optionText": "Melayani warga tersebut dengan standar keramahan, kecepatan, dan keprofesionalan yang sama tanpa prasangka apapun",
-        "scoreWeight": 5
-      },
-      {
-        "label": "C",
-        "optionText": "Menginterogasi pandangan politik dan keyakinan warga tersebut sebelum memeriksa berkas",
-        "scoreWeight": 1
-      },
-      {
-        "label": "D",
-        "optionText": "Meminta petugas intelijen memeriksa warga tersebut terlebih dahulu",
-        "scoreWeight": 3
-      },
-      {
-        "label": "E",
-        "optionText": "Melemparkan pelayanan tersebut ke meja rekan lain",
-        "scoreWeight": 4
-      }
-    ]
-  },
-  {
-    "category": "TKP",
-    "topic": "Anti-Radikalisme: Ajakan Membenci Kelompok Minoritas Tertentu",
+    "topic": "Profesionalisme – Bekerja di Bawah Tekanan & Tenggat Ketat (*Deadlines*)",
     "difficulty": "SEDANG",
-    "questionText": "Dalam suatu obrolan santai saat makan siang, seorang pegawai senior mengemukakan narasi kebencian terhadap suku tertentu dan mengajak seluruh staf untuk tidak berbelanja di toko milik suku tersebut. Respon Anda adalah...",
-    "explanation": "Menolak narasi rasisme dan disintegrasi sosial secara asertif serta menjaga persatuan bangsa.",
-    "reference": "Nilai Perekat Bangsa ASN dalam Menghadapi Diskriminasi Rasial & Etnis.",
+    "questionText": "Pada hari Jumat pukul 15.30 WIB menjelang kepulangan akhir pekan, atasan Anda memanggil Anda ke ruangannya dan memberikan penugasan mendesak dari Menteri untuk menyusun bahan paparan sidang kabinet yang harus diserahkan pada hari Sabtu pagi pukul 08.00 WIB. Padahal Anda sudah memiliki janji makan malam keluarga. Tindakan profesional Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Komitmen pengabdian aparatur negara pada situasi kritis strategis nasional (B: 5) dibarengi kemampuan komunikasi keluarga yang matang tanpa mengorbankan mutu kerja kedinasan.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Menyetujui ajakan tersebut demi menjaga hubungan baik dengan pegawai senior",
+        "optionText": "Menolak perintah atasan dengan alasan jam kerja dinas resmi hari Jumat hampir berakhir dan Anda memiliki urusan keluarga.",
+        "isCorrect": false,
         "scoreWeight": 2
       },
       {
         "label": "B",
-        "optionText": "Menyampaikan pandangan secara santun bahwa keberagaman suku adalah anugerah bangsa dan setiap warga negara memiliki hak yang setara dalam berusaha",
+        "optionText": "Menerima tanggung jawab tersebut dengan penuh komitmen, menghubungi keluarga secara baik-baik untuk menjadwalkan ulang janji makan malam, dan fokus menyelesaikan paparan berkualitas tinggi hingga tuntas sebelum batas waktu.",
+        "isCorrect": false,
         "scoreWeight": 5
       },
       {
         "label": "C",
-        "optionText": "Merekam video pegawai senior tersebut dan mengunggahnya agar diviralkan warganet",
+        "optionText": "Menerima tugas tersebut namun mengerjakannya secara asal-asalan copy-paste dari materi lama yang tidak relevan agar bisa cepat pulang.",
+        "isCorrect": false,
+        "scoreWeight": 3
+      },
+      {
+        "label": "D",
+        "optionText": "Membebankan seluruh pekerjaan tersebut kepada staf magang di ruangan Anda dan Anda tetap pergi makan malam.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
+        "label": "E",
+        "optionText": "Pura-pura sakit mendadak agar terbebas dari penugasan lembur tersebut.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      }
+    ]
+  },
+  {
+    "category": "TKP",
+    "topic": "Profesionalisme – Menjaga Akuntabilitas Finansial saat Bertugas di Luar Kota",
+    "difficulty": "SEDANG",
+    "questionText": "Dalam perjalanan dinas ke luar daerah, pihak pengelola hotel menawarkan Anda kuitansi kosong atau kuitansi dengan tarif kamar kelas eksekutif yang nilainya jauh lebih tinggi dari kamar standar yang sebenarnya Anda tempati, agar sisa selisih uang harian tiket dinas dapat Anda klaim sebagai keuntungan pribadi. Sikap Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Kepatuhan mutlak pada prinsip pertanggungjawaban belanja negara berbasis riil (*at-cost accountability*) (B: 5) menolak segala bentuk korupsi manipulasi dokumen perjalanan dinas.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
+    "options": [
+      {
+        "label": "A",
+        "optionText": "Menerima kuitansi mark-up tersebut karena rekan-rekan dinas lainnya juga terbiasa melakukan hal yang sama sebagai pengganti uang lelah perjalanan.",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
+        "label": "B",
+        "optionText": "Menolak tegas tawaran tersebut, meminta kuitansi resmi sesuai dengan biaya riil kamar yang Anda tempati, dan melaporkan pertanggungjawaban keuangan secara transparan apa adanya (*at-cost*).",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "C",
+        "optionText": "Menerima tawaran hotel tersebut dan membagi uang selisihnya dengan resepsionis hotel.",
+        "isCorrect": false,
         "scoreWeight": 1
       },
       {
         "label": "D",
-        "optionText": "Tertawa kecil lalu mengalihkan topik obrolan ke sepak bola tanpa membantah",
-        "scoreWeight": 4
+        "optionText": "Menginap di hotel bintang lima sekalian tanpa izin agar kuitansi mahalnya menjadi sah.",
+        "isCorrect": false,
+        "scoreWeight": 1
       },
       {
         "label": "E",
-        "optionText": "Memboikot seluruh toko yang ada di kota tersebut",
+        "optionText": "Tidak mengambil kuitansi hotel sama sekali dan mengklaim biaya hotel hilang dalam perjalanan.",
+        "isCorrect": false,
         "scoreWeight": 3
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Anti-Radikalisme: Penggunaan Lambang Terlarang",
-    "difficulty": "SULIT",
-    "questionText": "Anda melihat ada stiker simbol organisasi terlarang yang menolak Pancasila tertempel di salah satu dinding fasilitas umum kantor Anda. Sikap Anda adalah...",
-    "explanation": "Responsif mengamankan lingkungan kantor dari propaganda ormas terlarang dan berkoordinasi dengan pengamanan serta pimpinan.",
-    "reference": "Kesiapsiagaan Keamanan Lingkungan Instansi Pemerintah.",
+    "topic": "Profesionalisme – Mengakui Kesalahan Kerja dan Melakukan Koreksi Cepat",
+    "difficulty": "SEDANG",
+    "questionText": "Anda menyadari bahwa dalam laporan kompilasi data statistik yang baru saja Anda kirimkan ke meja direktur terdapat kesalahan pengetikan angka desimal pada pos alokasi subsidi, yang jika tidak diperbaiki dapat menyebabkan kesalahan fatal dalam proyeksi belanja tahunan. Tindakan yang Anda ambil adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Integritas dan *ownership* profesional (B: 5): keberanian mengakui kesalahan, mengambil tanggung jawab pribadi tanpa melempar kesalahan ke bawahan, dan menghadirkan solusi korektif seketika.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Segera melapor ke bagian keamanan internal kantor untuk mendokumentasikan, melepaskan stiker tersebut, dan menelusuri rekaman CCTV",
-        "scoreWeight": 5
+        "optionText": "Membiarkan laporan tersebut dengan harapan tidak ada pejabat yang menyadari kesalahan kecil desimal tersebut.",
+        "isCorrect": false,
+        "scoreWeight": 2
       },
       {
         "label": "B",
-        "optionText": "Membiarkan stiker tersebut sampai ada orang lain yang melepasnya",
-        "scoreWeight": 4
+        "optionText": "Segera menghadap direktur secara kesatria, mengakui kekeliruan perhitungan tersebut secara jujur, menyerahkan revisi data yang telah diverifikasi benar, dan menyampaikan permohonan maaf serta langkah pencegahan ke depan.",
+        "isCorrect": false,
+        "scoreWeight": 5
       },
       {
         "label": "C",
-        "optionText": "Menempelkan stiker lain di atasnya secara sembarangan",
-        "scoreWeight": 3
+        "optionText": "Menyalahkan staf junior yang membantu menginput data sebagai biang keladi kesalahan tersebut.",
+        "isCorrect": false,
+        "scoreWeight": 1
       },
       {
         "label": "D",
-        "optionText": "Memotret stiker tersebut dan menjadikannya foto profil akun pribadi Anda",
+        "optionText": "Menarik kembali dokumen tersebut secara diam-diam dari meja direktur tanpa memberitahu siapa pun.",
+        "isCorrect": false,
+        "scoreWeight": 3
+      },
+      {
+        "label": "E",
+        "optionText": "Berbohong bahwa sistem komputasi spreadsheet mengalami malafungsi sehingga angkanya berubah sendiri.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      }
+    ]
+  },
+  {
+    "category": "TKP",
+    "topic": "Profesionalisme – Kemandirian Mengembangkan Kompetensi Diri",
+    "difficulty": "SEDANG",
+    "questionText": "Unit kerja Anda menghadapi tuntutan standarisasi akreditasi internasional baru yang memerlukan penguasaan metodologi manajemen risiko bersertifikasi. Instansi belum memiliki anggaran pelatihan untuk mengirimkan pegawai tahun ini. Sikap Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Pola pikir pembelajar mandiri (*growth mindset & self-development*) (B: 5) tidak membatasi peningkatan kapasitas diri semata-mata pada ketersediaan dana anggaran dinas.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
+    "options": [
+      {
+        "label": "A",
+        "optionText": "Menunggu sampai instansi memiliki anggaran pelatihan resmi beberapa tahun ke depan sebelum mulai belajar.",
+        "isCorrect": false,
+        "scoreWeight": 3
+      },
+      {
+        "label": "B",
+        "optionText": "Mengambil inisiatif belajar mandiri melalui kursus daring terbuka (*MOOC*), membaca literatur standar internasional secara berkala, dan menerapkan prinsip manajemen risiko tersebut secara bertahap pada tugas harian Anda.",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "C",
+        "optionText": "Mengeluh di media sosial bahwa kantor tidak memfasilitasi pengembangan karier para pegawainya.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
+        "label": "D",
+        "optionText": "Menolak mengerjakan tugas manajemen risiko karena belum memiliki sertifikat resmi.",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
+        "label": "E",
+        "optionText": "Membeli sertifikat bodong dari lembaga tidak resmi untuk memenuhi kelengkapan administrasi kantor.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      }
+    ]
+  },
+  {
+    "category": "TKP",
+    "topic": "Profesionalisme – Menjaga Fokus Kerja di Tengah Masalah Pribadi",
+    "difficulty": "SEDANG",
+    "questionText": "Anda sedang mengalami persoalan rumah tangga yang cukup berat dan menguras emosi Anda di rumah. Di kantor, Anda tetap harus memimpin rapat koordinasi dengan mitra perbankan untuk pencairan kredit usaha rakyat. Tindakan profesional Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Pemisahan tegas (*compartmentalization*) antara ranah privat dan kewajiban profesional publik (B: 5) merupakan ciri aparatur yang berintegritas tinggi dan berkarakter matang.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
+    "options": [
+      {
+        "label": "A",
+        "optionText": "Membatalkan rapat tersebut secara sepihak karena suasana hati Anda sedang tidak memungkinkan untuk berdiskusi bisnis.",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
+        "label": "B",
+        "optionText": "Menata mental dan profesionalisme Anda, memisahkan beban urusan pribadi dari kewajiban pekerjaan kantor, serta memimpin rapat dengan fokus, lugas, dan optimal demi kelancaran hak masyarakat.",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "C",
+        "optionText": "Melampiaskan kemarahan dan frustrasi pribadi Anda kepada para peserta rapat.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
+        "label": "D",
+        "optionText": "Menceritakan masalah rumah tangga Anda kepada mitra perbankan di tengah-tengah rapat untuk mendapatkan simpati.",
+        "isCorrect": false,
         "scoreWeight": 1
       },
       {
         "label": "E",
-        "optionText": "Takut dan pura-pura tidak melihat",
+        "optionText": "Hadir di ruang rapat namun hanya diam melamun sepanjang waktu tanpa memberikan arahan apa pun.",
+        "isCorrect": false,
+        "scoreWeight": 3
+      }
+    ]
+  },
+  {
+    "category": "TKP",
+    "topic": "Profesionalisme – Konsistensi Disiplin Kehadiran Kerja",
+    "difficulty": "SEDANG",
+    "questionText": "Sistem absensi sidik jari (*fingerprint*) kantor Anda sedang dalam masa perbaikan sehingga absensi kehadiran dilakukan secara manual di buku tanda tangan pos jaga. Sebagian pegawai memanfaatkan celah ini untuk pulang satu jam lebih awal dari jam kerja resmi. Sikap Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Disiplin sejati berpijak pada integritas internal (*internalized ethics*) (B: 5) yang tetap teguh ada atau tidak adanya pengawasan teknologi eksternal. Titip absensi (D: 1) merupakan pelanggaran berat.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
+    "options": [
+      {
+        "label": "A",
+        "optionText": "Ikut pulang lebih awal karena tidak akan ada bukti digital yang mendeteksi kepulangan Anda.",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
+        "label": "B",
+        "optionText": "Tetap mematuhi jam kerja dinas secara tertib, menuntaskan seluruh tugas di meja kerja hingga jam operasional berakhir, karena disiplin adalah komitmen moral diri sendiri kepada bangsa dan Tuhan.",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "C",
+        "optionText": "Menegur rekan-rekan yang pulang awal dengan nada keras dan membentak mereka di depan satpam.",
+        "isCorrect": false,
+        "scoreWeight": 3
+      },
+      {
+        "label": "D",
+        "optionText": "Menandatangani absensi rekan-rekan yang sudah pulang agar mereka tidak terkena sanksi pemotongan tunjangan.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
+        "label": "E",
+        "optionText": "Pulang lebih awal tetapi meminta izin secara bohong kepada rekan kerja bahwa Anda sedang sakit.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      }
+    ]
+  },
+  {
+    "category": "TKP",
+    "topic": "Profesionalisme – Sikap Menghadapi Kritik Pedas dari Rekan Sejawat",
+    "difficulty": "SEDANG",
+    "questionText": "Dalam sesi evaluasi kinerja tim, seorang rekan sejawat mengkritik secara tajam draf rencana kerja yang Anda susun, menyatakan bahwa analisis data Anda terlalu dangkal dan tidak realistis. Respon profesional Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Kematangan emosional dan keterbukaan terhadap kritik analitis (*coachability & emotional maturity*) (B: 5) memisahkan masukan substansi kerja dari sentimen harga diri personal.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
+    "options": [
+      {
+        "label": "A",
+        "optionText": "Membalas kritikannya dengan menyerang kinerja pribadinya yang juga memiliki banyak kekurangan.",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
+        "label": "B",
+        "optionText": "Mendengarkan kritik tersebut dengan kepala dingin dan terbuka, meminta penjelasan detail pada bagian data mana yang dinilai kurang realistis, dan menjadikannya bahan evaluasi konstruktif untuk menyempurnakan rencana kerja.",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "C",
+        "optionText": "Merasa tersinggung dan memutuskan untuk tidak lagi bertegur sapa dengan rekan tersebut di kantor.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
+        "label": "D",
+        "optionText": "Menangis di depan forum rapat agar rekan-rekan lain menyalahkan rekan yang melontarkan kritik.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
+        "label": "E",
+        "optionText": "Menarik kembali seluruh draf dan meminta rekan tersebut yang menyusunnya dari nol sendirian.",
+        "isCorrect": false,
+        "scoreWeight": 3
+      }
+    ]
+  },
+  {
+    "category": "TKP",
+    "topic": "Profesionalisme – Loyalitas pada Kebijakan Pimpinan yang Sah",
+    "difficulty": "SEDANG",
+    "questionText": "Pimpinan kementerian baru saja mengeluarkan kebijakan efisiensi anggaran perjalanan dinas yang dialihkan untuk subsidi pendidikan daerah terluar. Kebijakan ini membuat Anda dan rekan-rekan tidak lagi sering mendapatkan uang saku perjalanan dinas luar kota seperti tahun-tahun sebelumnya. Sikap Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Kedewasaan aparatur dalam memahami prioritas kemaslahatan publik yang lebih luhur (A: 5) daripada kenyamanan fasilitas finansial pribadi (*public interest over self-interest*).",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
+    "options": [
+      {
+        "label": "A",
+        "optionText": "Memahami dan mendukung penuh kebijakan pimpinan tersebut sebagai langkah pemerataan keadilan sosial bagi masyarakat pelosok, serta memaksimalkan koordinasi kerja melalui sarana digital yang hemat biaya.",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "B",
+        "optionText": "Menggalang mosi tidak percaya bersama serikat pegawai untuk menuntut pengembalian anggaran perjalanan dinas.",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
+        "label": "C",
+        "optionText": "Menurunkan kualitas kerja harian Anda secara sengaja sebagai bentuk protes pasif terhadap penurunan pemasukan uang dinas.",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
+        "label": "D",
+        "optionText": "Menyebarkan fitnah bahwa pimpinan mengorupsi anggaran perjalanan dinas para pegawai.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
+        "label": "E",
+        "optionText": "Bekerja santai dan tidak peduli terhadap pencapaian target dinas lagi.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      }
+    ]
+  },
+  {
+    "category": "TKP",
+    "topic": "Anti-Radikalisme – Deteksi Materi Ekstremis di Grup Komunikasi Kantor",
+    "difficulty": "SEDANG",
+    "questionText": "Di grup WhatsApp internal non-formal rekan-rekan kantor, seorang pegawai membagikan tautan video ceramah yang secara eksplisit mengajak aparatur negara untuk membangkang terhadap konstitusi Pancasila dan menggantinya dengan sistem khilafah transnasional. Sikap Anda sebagai sesama ASN di grup tersebut adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Ketegasan bersikap menolak propaganda anti-Pancasila (B: 5) melalui mekanisme hukum kedinasan yang proporsional, berani menyuarakan kebenaran dan melibatkan aparat pembina kepegawaian.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
+    "options": [
+      {
+        "label": "A",
+        "optionText": "Ikut menyebarkan video tersebut ke grup keluarga untuk melihat bagaimana reaksi mereka.",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
+        "label": "B",
+        "optionText": "Menegur secara santun namun tegas di grup bahwa materi tersebut bertentangan dengan sumpah janji ASN dan ideologi negara, lalu jika yang bersangkutan membela diri, segera melaporkan temuan tersebut kepada unit kepatuhan internal/inspektorat untuk penanganan preventif.",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "C",
+        "optionText": "Memilih diam dan segera keluar dari grup agar tidak ikut terseret masalah politik.",
+        "isCorrect": false,
+        "scoreWeight": 3
+      },
+      {
+        "label": "D",
+        "optionText": "Memberikan tanda jempol (*like*) pada video tersebut demi menghargai kebebasan berpendapat teman.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
+        "label": "E",
+        "optionText": "Mengajak rekan-rekan lainnya untuk memukuli pegawai tersebut di tempat parkir kantor.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      }
+    ]
+  },
+  {
+    "category": "TKP",
+    "topic": "Anti-Radikalisme – Perubahan Perilaku Eksklusif Rekan Kerja",
+    "difficulty": "SEDANG",
+    "questionText": "Seorang rekan kerja yang sebelumnya sangat ramah dan aktif bergaul dengan seluruh pegawai tiba-tiba berubah menjadi sangat tertutup, menolak bersalaman dengan rekan beda keyakinan/gender, dan mulai melabeli rekan kerja lain yang tidak sealiran sebagai kelompok yang sesat. Pendekatan yang Anda lakukan adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Upaya deradikalisasi/pencegahan dini berbasis dialog persuasif dan moderasi kebangsaan (B: 5) adalah langkah pembinaan pertama sebelum penegakan hukum represif.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
+    "options": [
+      {
+        "label": "A",
+        "optionText": "Mengucilkan rekan tersebut dan melarang seluruh pegawai berbicara dengannya agar ia merasa terasing.",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
+        "label": "B",
+        "optionText": "Melakukan pendekatan personal secara empatik dari hati ke hati, mengajak berdiskusi mengenai moderasi beragama dan toleransi kebangsaan secara santun, seraya memantau perkembangannya dan berkoordinasi dengan atasan jika terindikasi paparan ideologi radikal ekstrem.",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "C",
+        "optionText": "Membiarkan perubahan tersebut karena menganggap keyakinan agama adalah hak asasi mutlak yang tidak boleh diintervensi oleh siapa pun.",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
+        "label": "D",
+        "optionText": "Langsung melaporkan rekan tersebut ke Detasemen Khusus anti-teror agar ditangkap malam itu juga.",
+        "isCorrect": false,
+        "scoreWeight": 3
+      },
+      {
+        "label": "E",
+        "optionText": "Mengikuti ajaran rekan tersebut agar tidak dicap sebagai orang yang sesat.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      }
+    ]
+  },
+  {
+    "category": "TKP",
+    "topic": "Anti-Radikalisme – Penolakan Rumah Ibadah Agama Lain di Lingkungan Tempat Tinggal",
+    "difficulty": "SEDANG",
+    "questionText": "Di komplek perumahan tempat tinggal Anda, sekelompok massa mengadakan aksi provokatif menolak renovasi rumah ibadah warga minoritas yang perizinannya secara sah telah disetujui oleh Forum Kerukunan Umat Beragama (FKUB) dan pemerintah daerah. Sikap Anda sebagai tokoh intelektual ASN di lingkungan tersebut adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Keberanian menjadi jangkar hukum dan toleransi konstitusi di tengah masyarakat (B: 5) melindungi hak asasi beribadah (Pasal 29 UUD 1945) dari ancaman tirani massa.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
+    "options": [
+      {
+        "label": "A",
+        "optionText": "Ikut bergabung dengan kelompok massa agar diakui sebagai warga yang kompak dengan mayoritas.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
+        "label": "B",
+        "optionText": "Bersama pengurus RT dan tokoh masyarakat moderat menenangkan warga, mengedukasi tentang kepatuhan hukum atas izin resmi FKUB, serta menegaskan hak konstitusional setiap warga negara untuk beribadah menurut agamanya secara damai.",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "C",
+        "optionText": "Mengunci pintu rumah rapat-rapat dan pura-pura tidak mendengar keributan di luar.",
+        "isCorrect": false,
+        "scoreWeight": 3
+      },
+      {
+        "label": "D",
+        "optionText": "Menyerukan kepada kelompok minoritas untuk pindah ke kota lain saja agar tidak memicu keributan.",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
+        "label": "E",
+        "optionText": "Mengunggah narasi kebencian di media sosial untuk membakar emosi kedua belah pihak.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      }
+    ]
+  },
+  {
+    "category": "TKP",
+    "topic": "Anti-Radikalisme – Undangan Pengajian Tertutup yang Mencurigakan",
+    "difficulty": "SEDANG",
+    "questionText": "Anda diajak oleh seorang kenalan lama untuk mengikuti kajian keagamaan eksklusif yang diadakan secara sembunyi-sembunyi di sebuah rumah tertutup dengan syarat gawai peserta harus dimatikan dan tidak boleh diceritakan kepada keluarga. Dalam undangan tersebut, tersirat narasi penggalangan dana untuk perjuangan pemberontakan di luar negeri. Tindakan Anda adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Kewaspadaan dini terhadap sel perekrutan dan pendanaan terorisme (*combating the financing of terrorism*) (B: 5) adalah wujud nyata kewajiban bela negara aparatur.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
+    "options": [
+      {
+        "label": "A",
+        "optionText": "Mengikuti kajian tersebut karena penasaran dan ingin tahu siapa saja tokoh-tokoh penting yang hadir.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
+        "label": "B",
+        "optionText": "Menolak tegas ajakan tersebut, tidak menyumbangkan uang sepeser pun, dan melaporkan indikasi aktivitas perkumpulan mencurigakan tersebut kepada aparat keamanan yang berwenang demi menjaga keselamatan negara.",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "C",
+        "optionText": "Mentransfer sejumlah uang sumbangan saja agar tidak dicap pelit oleh teman lama tersebut tetapi tidak hadir secara fisik.",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
+        "label": "D",
+        "optionText": "Mengajak rekan kerja lain untuk ikut bersama Anda agar Anda tidak sendirian saat hadir.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
+        "label": "E",
+        "optionText": "Menyimpan informasi tersebut rapat-rapat agar tidak memutus tali silaturahmi dengan kenalan lama.",
+        "isCorrect": false,
         "scoreWeight": 2
       }
     ]
   },
   {
     "category": "TKP",
-    "topic": "Anti-Radikalisme: Pendidikan Wawasan Kebangsaan untuk Staf",
-    "difficulty": "MUDAH",
-    "questionText": "Pimpinan mengumumkan dibukanya pendaftaran pelatihan internal Penguatan Moderasi Beragama dan Wawasan Kebangsaan bagi pegawai. Sikap Anda adalah...",
-    "explanation": "Antusiasme memperdalam wawasan kebangsaan dan ketahanan ideologi Pancasila.",
-    "reference": "Pengembangan Kompetensi Wawasan Kebangsaan ASN Lembaga Administrasi Negara (LAN RI).",
+    "topic": "Anti-Radikalisme – Peringatan Hari Pahlawan di Sekolah Anak",
+    "difficulty": "SEDANG",
+    "questionText": "Di sekolah dasar tempat anak Anda belajar, salah seorang komite orang tua mengusulkan agar upacara penghormatan bendera merah putih pada peringatan Hari Pahlawan ditiadakan karena dianggap sebagai tindakan syirik dan memuja benda mati. Sikap Anda sebagai wali murid yang berjiwa Pancasila adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Meluruskan salah kaprah doktrin fundamentalisme sempit secara bernalar dan santun (B: 5) menjaga generasi muda penerus bangsa dari degradasi cinta tanah air.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Segera mendaftarkan diri secara antusias untuk memperkaya wawasan serta memperkuat peran sebagai agen perekat persatuan bangsa di lingkungan kerja",
-        "scoreWeight": 5
-      },
-      {
-        "label": "B",
-        "optionText": "Menghindari pelatihan tersebut karena menganggapnya hanya formalitas menghabiskan anggaran",
+        "optionText": "Menyetujui usulan tersebut agar tidak menimbulkan perdebatan agama di lingkungan sekolah anak.",
+        "isCorrect": false,
         "scoreWeight": 2
       },
       {
-        "label": "C",
-        "optionText": "Mendaftar hanya jika diwajibkan secara mutlak oleh kepala bagian",
-        "scoreWeight": 4
+        "label": "B",
+        "optionText": "Memberikan pencerahan dalam musyawarah komite bahwa menghormati bendera merah putih adalah simbol penghormatan terhadap pengorbanan darah para syuhada dan pahlawan bangsa, bukan menyembah berhala, serta mendorong sekolah tetap menggelar upacara kenegaraan.",
+        "isCorrect": false,
+        "scoreWeight": 5
       },
       {
-        "label": "D",
-        "optionText": "Menyuruh rekan lain yang Anda anggap radikal untuk mengikuti pelatihan tersebut",
+        "label": "C",
+        "optionText": "Memindahkan anak Anda ke sekolah lain tanpa memberikan argumen atau klarifikasi apa pun.",
+        "isCorrect": false,
         "scoreWeight": 3
       },
       {
+        "label": "D",
+        "optionText": "Memaki-maki orang tua pengusul tersebut di depan anak-anak sekolah.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
         "label": "E",
-        "optionText": "Mengikuti pelatihan namun titip absen saat sesi pemaparan berlangsung",
+        "optionText": "Memboikot seluruh kegiatan sekolah dan tidak membayar SPP anak.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      }
+    ]
+  },
+  {
+    "category": "TKP",
+    "topic": "Anti-Radikalisme – Komitmen Sumpah Jabatan ASN terhadap Pancasila",
+    "difficulty": "SEDANG",
+    "questionText": "Sebagai seorang calon aparatur sipil negara yang kelak akan memangku amanah pelayanan masyarakat dan tata kelola pemerintahan, makna hakiki dari kesetiaan mutlak pada Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika dalam pelaksanaan tugas sehari-hari adalah...",
+    "imageUrl": null,
+    "imageAlt": null,
+    "explanation": "Puncak kompetensi TKP (B: 5) merangkum internalisasi nilai luhur dasar negara menjadi aksi nyata integritas, pelayanan tanpa sekat, toleransi, dan komitmen penjaga persatuan NKRI sepanjang masa pengabdian.",
+    "reference": "PermenPAN-RB No. 38/2017 & Standar Kompetensi Manajerial Sosio-Kultural ASN.",
+    "options": [
+      {
+        "label": "A",
+        "optionText": "Cukup dengan hafal teks pembukaan UUD 1945 dan butir-butir Pancasila di luar kepala.",
+        "isCorrect": false,
+        "scoreWeight": 3
+      },
+      {
+        "label": "B",
+        "optionText": "Menjadikan nilai-nilai kebangsaan sebagai pedoman moral operasional: melayani seluruh rakyat dengan adil tanpa diskriminasi, menolak segala bentuk ekstremisme pemecah belah, dan mengutamakan keutuhan bangsa di atas kepentingan golongan.",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "C",
+        "optionText": "Mengutamakan kepentingan organisasi keagamaan pribadi di atas kepentingan institusi negara.",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
+        "label": "D",
+        "optionText": "Menjalankan tugas dinas hanya jika diawasi oleh pimpinan dan aparat keamanan.",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
+        "label": "E",
+        "optionText": "Menuntut fasilitas dinas yang mewah sebagai kompensasi atas kesetiaan kepada negara.",
+        "isCorrect": false,
         "scoreWeight": 1
       }
     ]

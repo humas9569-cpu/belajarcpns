@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 110" width="100%" height="100%">
+    <rect width="470" height="110" fill="#0f172a" rx="8"/>
+    
+  <!-- Kotak 1: 1 bintang -->
+  <g transform="translate(15, 15)">
+    <rect width="80" height="80" fill="#1e293b" stroke="#475569" stroke-width="1.5" rx="6"/>
+    <circle cx="40" cy="40" r="12" fill="#38bdf8"/>
+  </g>
+  <!-- Kotak 2: 2 lingkaran -->
+  <g transform="translate(105, 15)">
+    <rect width="80" height="80" fill="#1e293b" stroke="#475569" stroke-width="1.5" rx="6"/>
+    <circle cx="28" cy="40" r="10" fill="#38bdf8"/>
+    <circle cx="52" cy="40" r="10" fill="#38bdf8"/>
+  </g>
+  <!-- Kotak 3: 3 lingkaran segitiga -->
+  <g transform="translate(195, 15)">
+    <rect width="80" height="80" fill="#1e293b" stroke="#475569" stroke-width="1.5" rx="6"/>
+    <circle cx="40" cy="28" r="9" fill="#38bdf8"/>
+    <circle cx="27" cy="52" r="9" fill="#38bdf8"/>
+    <circle cx="53" cy="52" r="9" fill="#38bdf8"/>
+  </g>
+  <!-- Kotak 4: 4 lingkaran persegi -->
+  <g transform="translate(285, 15)">
+    <rect width="80" height="80" fill="#1e293b" stroke="#475569" stroke-width="1.5" rx="6"/>
+    <circle cx="28" cy="28" r="8" fill="#38bdf8"/>
+    <circle cx="52" cy="28" r="8" fill="#38bdf8"/>
+    <circle cx="28" cy="52" r="8" fill="#38bdf8"/>
+    <circle cx="52" cy="52" r="8" fill="#38bdf8"/>
+  </g>
+  <!-- Kotak 5: ? -->
+  <g transform="translate(375, 15)">
+    <rect width="80" height="80" fill="#1e293b" stroke="#f59e0b" stroke-dasharray="4,4" stroke-width="2" rx="6"/>
+    <text x="40" y="50" fill="#fbbf24" font-family="sans-serif" font-size="28" font-weight="bold" text-anchor="middle">?</text>
+  </g>
+
+  </svg>

@@ -1,0 +1,61 @@
+- generic [active] [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e34] [cursor=pointer]
+  - alert [ref=e28]
+  - generic [ref=e38]:
+    - complementary [ref=e39]:
+      - generic [ref=e139]:
+        - generic [ref=e140]:
+          - generic [ref=e141]:
+            - link "Simulasi CPNS Portal Peserta CAT" [ref=e142] [cursor=pointer]:
+              - /url: /dashboard
+              - generic [ref=e147]:
+                - generic [ref=e148]: Simulasi CPNS
+                - generic [ref=e149]: Portal Peserta CAT
+            - button "Ciutkan menu" [ref=e150] [cursor=pointer]
+          - navigation [ref=e153]:
+            - link "Dashboard" [ref=e154] [cursor=pointer]:
+              - /url: /dashboard
+            - link "Ujian SKD" [ref=e161] [cursor=pointer]:
+              - /url: /dashboard/ujian
+            - link "Riwayat Ujian" [ref=e166] [cursor=pointer]:
+              - /url: /dashboard/riwayat
+            - link "Materi Belajar" [ref=e172] [cursor=pointer]:
+              - /url: /dashboard/materi
+            - link "Profil Peserta" [ref=e176] [cursor=pointer]:
+              - /url: /dashboard/profil
+        - generic [ref=e182]:
+          - generic [ref=e183]:
+            - generic [ref=e184]: B
+            - generic [ref=e185]:
+              - generic [ref=e186]: Budi Santoso
+              - generic [ref=e187]: peserta@simulasicpns.id
+          - button "Keluar dari Akun" [ref=e189] [cursor=pointer]
+    - main [ref=e95]:
+      - generic [ref=e193]:
+        - generic [ref=e194]:
+          - heading "Katalog Simulasi Ujian SKD" [level=1] [ref=e195]
+          - paragraph [ref=e196]: Pilih paket latihan simulasi Computer Assisted Test (CAT) resmi sesuai standar BKN
+        - generic [ref=e198]:
+          - generic [ref=e199]:
+            - generic [ref=e200]: Standar BKN 2026
+            - heading "Simulasi CAT SKD CPNS 2026 — Paket Latihan 01" [level=3] [ref=e202]
+            - paragraph [ref=e203]: Paket simulasi komprehensif resmi BKN dengan komposisi lengkap 30 TWK, 35 TIU, dan 45 TKP durasi 100 menit berbobot nilai riil.
+          - generic [ref=e204]:
+            - generic [ref=e205]:
+              - generic [ref=e206]: 100 Menit
+              - generic [ref=e211]: 110 Butir Soal
+            - generic [ref=e216]:
+              - generic [ref=e217]: "Ambang Batas (Passing Grade):"
+              - generic [ref=e222]:
+                - generic [ref=e223]:
+                  - text: "TWK:"
+                  - strong [ref=e224]: "65"
+                - generic [ref=e225]:
+                  - text: "TIU:"
+                  - strong [ref=e226]: "80"
+                - generic [ref=e227]:
+                  - text: "TKP:"
+                  - strong [ref=e228]: "166"
+          - link [ref=e230] [cursor=pointer]:
+            - /url: /dashboard/ujian/cmv0s0ex00002vuhw68sp9g5x
+            - button "Petunjuk & Mulai Ujian" [ref=e231]

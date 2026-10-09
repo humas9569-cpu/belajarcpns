@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 90" width="100%" height="100%">
+    <rect width="90" height="90" fill="#0f172a" rx="6"/>
+    <rect x="5" y="5" width="80" height="80" fill="#1e293b" stroke="#475569" stroke-width="1.5" rx="4"/>
+    
+  <!-- Jam 7.30 (225°) -->
+  <circle cx="45" cy="45" r="28" fill="none" stroke="#334155" stroke-dasharray="3,3"/>
+  <line x1="45" y1="45" x2="29" y2="61" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="26,64 34,61 29,56" fill="#38bdf8"/>
+  <circle cx="45" cy="45" r="4" fill="#fbbf24"/>
+
+  </svg>
