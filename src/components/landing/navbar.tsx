@@ -2,7 +2,8 @@
 
 import * as React from "react";
 import Link from "next/link";
-import { Award, Menu, X } from "lucide-react";
+import Image from "next/image";
+import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export function LandingNavbar() {
@@ -11,11 +12,19 @@ export function LandingNavbar() {
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur-md">
       <div className="container mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
-        <Link href="/" className="flex items-center gap-2.5">
-          <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-900 text-white shadow-xs">
-            <Award className="h-5 w-5 text-teal-400" />
+        <Link href="/" className="flex items-center gap-2.5 group">
+          <div className="relative flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-lg shadow-2xs group-hover:scale-105 transition-transform">
+            <Image
+              src="/logo.png"
+              alt="Logo Simulasi CPNS SKD"
+              width={36}
+              height={36}
+              style={{ width: "auto", height: "auto" }}
+              className="max-h-9 max-w-9 object-contain"
+              priority
+            />
           </div>
-          <span className="font-bold text-lg tracking-tight text-slate-900">
+          <span className="font-bold text-lg tracking-tight text-slate-900 group-hover:text-teal-700 transition-colors">
             Simulasi CPNS SKD
           </span>
         </Link>

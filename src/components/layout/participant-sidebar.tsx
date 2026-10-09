@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import {
   LayoutDashboard,
@@ -13,7 +14,6 @@ import {
   ChevronLeft,
   ChevronRight,
   Menu,
-  Award,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
@@ -116,8 +116,15 @@ export function ParticipantSidebar({ user }: ParticipantSidebarProps) {
                 href="/dashboard"
                 className="flex items-center gap-2.5 overflow-hidden"
               >
-                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-teal-600 text-white shadow-xs">
-                  <Award className="h-5 w-5" />
+                <div className="relative flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-lg shadow-xs">
+                  <Image
+                    src="/logo.png"
+                    alt="Logo Simulasi CPNS"
+                    width={36}
+                    height={36}
+                    style={{ width: "auto", height: "auto" }}
+                    className="max-h-9 max-w-9 object-contain"
+                  />
                 </div>
                 {!isIconOnly && (
                   <div className="flex flex-col truncate">

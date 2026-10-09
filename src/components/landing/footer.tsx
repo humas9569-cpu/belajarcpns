@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { Award, ShieldAlert } from "lucide-react";
+import Image from "next/image";
+import { ShieldAlert } from "lucide-react";
 
 export function LandingFooter() {
   return (
@@ -9,8 +10,15 @@ export function LandingFooter() {
           {/* Brand & Value */}
           <div className="md:col-span-2 space-y-4">
             <div className="flex items-center gap-2.5">
-              <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-white text-slate-900 font-bold shadow-xs">
-                <Award className="h-5 w-5 text-teal-600" />
+              <div className="relative flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-lg shadow-xs">
+                <Image
+                  src="/logo.png"
+                  alt="Logo Simulasi CPNS SKD"
+                  width={32}
+                  height={32}
+                  style={{ width: "auto", height: "auto" }}
+                  className="max-h-8 max-w-8 object-contain"
+                />
               </div>
               <span className="font-bold text-lg tracking-tight text-white">
                 Simulasi CPNS SKD

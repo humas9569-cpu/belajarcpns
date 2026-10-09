@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import {
   LayoutDashboard,
@@ -66,8 +67,15 @@ export function AdminSidebar({ adminName, adminEmail }: AdminSidebarProps) {
     <aside className="w-64 bg-slate-950 border-r border-slate-800 text-slate-100 flex flex-col shrink-0 min-h-screen">
       {/* 1. Header Sidebar */}
       <div className="h-16 flex items-center gap-3 px-5 border-b border-slate-800">
-        <div className="h-9 w-9 rounded-lg bg-amber-500/20 text-amber-400 border border-amber-500/30 flex items-center justify-center font-bold text-base shrink-0">
-          <ShieldCheck className="h-5 w-5" />
+        <div className="relative h-9 w-9 rounded-lg overflow-hidden shrink-0 shadow-xs">
+          <Image
+            src="/logo.png"
+            alt="Logo Admin Console"
+            width={36}
+            height={36}
+            style={{ width: "auto", height: "auto" }}
+            className="max-h-9 max-w-9 object-contain"
+          />
         </div>
         <div className="min-w-0">
           <span className="font-bold text-sm tracking-tight text-white block truncate">

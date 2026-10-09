@@ -114,6 +114,12 @@ Dokumen ini memuat roadmap implementasi terstruktur per irisan vertikal (*vertic
 - [x] **T-061**: Pembuatan Skrip Seeder / Import Paket Ujian 02 ke PostgreSQL dan validasi kuota 110 butir soal.
 - [x] **T-062**: Verifikasi Kurasi Paket Ujian 02 pada Web Admin & Uji Kelayakan Alur Ujian.
 
+### Milestone 13: Integrasi Brand Logo Baru & Hero Motion Experience (heroSkd.tsx)
+- [x] **T-063**: Pemasangan Brand Logo & Favicon Web (`public/logo.png`, `public/icon.png`, `src/app/icon.png`, dan integrasi pada Navbar, Footer, serta Sidebar Shell).
+- [x] **T-064**: Integrasi Penuh Komponen `HeroSkd` ke dalam `src/components/landing/hero.tsx` (Motion Graphic 4-Scene: Zero-Leak Inspector, 110-Soal & Timer Server, TKP 1-5, dan Passing Grade Result).
+- [x] **T-065**: Refaktor & Eliminasi Redundansi Elemen Landing Page (`src/app/page.tsx`) agar terpadu 100% tanpa komponen bentrok.
+- [x] **T-066**: Verifikasi Visual Playwright MCP & Validasi Build Bebas Eror.
+
 ---
 
 ## 🎨 Roadmap Frontend Pro — Arah 2: Ergonomis Modern & Adaptif
