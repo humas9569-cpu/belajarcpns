@@ -90,7 +90,7 @@ if (initialOpenCardIds.size !== 0) {
 
 // Simulasi aksi buka satu kartu
 initialOpenCardIds.add("twk_1");
-if (initialOpenCardIds.size !== 1 || !initialOpenCardIds.has("twk_1")) {
+if ((initialOpenCardIds.size as number) !== 1 || !initialOpenCardIds.has("twk_1")) {
   throw new Error("Gagal: Selektif toggle kartu gagal.");
 }
 

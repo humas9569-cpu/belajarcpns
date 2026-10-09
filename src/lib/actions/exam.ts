@@ -31,17 +31,19 @@ export interface FinalizeExamResult {
 }
 
 /**
- * Memulai sesi ujian baru atau mengambil sesi yang sedang berjalan (idempoten)
+ * Internal logic untuk memulai sesi ujian baru atau mengambil sesi yang sedang berjalan
+ * (Aman dipanggil di dalam Server Component render karena tidak memanggil revalidatePath)
  */
-export async function startExamAttemptAction(packageId: string): Promise<StartExamResult> {
+export async function createExamAttemptInternal(
+  userId: string,
+  packageId: string
+): Promise<StartExamResult> {
   try {
-    const user = await requireAuth();
-
     // 1. Cek apakah ada attempt aktif untuk paket ini yang belum kedaluwarsa
     const now = new Date();
     const existingActiveAttempt = await prisma.examAttempt.findFirst({
       where: {
-        userId: user.id,
+        userId,
         packageId,
         isCompleted: false,
         expiresAt: {
@@ -94,7 +96,7 @@ export async function startExamAttemptAction(packageId: string): Promise<StartEx
     // 4. Buat record ExamAttempt baru
     const newAttempt = await prisma.examAttempt.create({
       data: {
-        userId: user.id,
+        userId,
         packageId: examPackage.id,
         startedAt,
         expiresAt,
@@ -102,15 +104,35 @@ export async function startExamAttemptAction(packageId: string): Promise<StartEx
       },
     });
 
-    revalidatePath("/dashboard");
-    revalidatePath("/dashboard/ujian");
-
     return {
       success: true,
       attemptId: newAttempt.id,
     };
   } catch (error) {
     console.error("Gagal memulai attempt ujian:", error);
+    return {
+      success: false,
+      error: error instanceof Error ? error.message : "Terjadi kesalahan internal sistem.",
+    };
+  }
+}
+
+/**
+ * Server Action: Memulai sesi ujian dari interaksi klien (dengan revalidatePath)
+ */
+export async function startExamAttemptAction(packageId: string): Promise<StartExamResult> {
+  try {
+    const user = await requireAuth();
+    const result = await createExamAttemptInternal(user.id, packageId);
+
+    if (result.success) {
+      revalidatePath("/dashboard");
+      revalidatePath("/dashboard/ujian");
+    }
+
+    return result;
+  } catch (error) {
+    console.error("Gagal memulai attempt ujian via action:", error);
     return {
       success: false,
       error: error instanceof Error ? error.message : "Terjadi kesalahan internal sistem.",
@@ -197,15 +219,14 @@ export async function saveAnswerAction(
 }
 
 /**
- * Finalisasi sesi ujian, perhitungan skor resmi SKD, dan penerbitan hasil
+ * Internal logic untuk finalisasi sesi ujian dan perhitungan skor
+ * (Aman dipanggil di dalam Server Component render karena tidak memanggil revalidatePath)
  */
-export async function finalizeExamAttemptAction(attemptId: string): Promise<FinalizeExamResult> {
+export async function finalizeExamAttemptInternal(
+  attemptId: string,
+  userId?: string
+): Promise<FinalizeExamResult> {
   try {
-    const user = await getCurrentUser();
-    if (!user) {
-      return { success: false, error: "Sesi tidak valid." };
-    }
-
     // Ambil data attempt bersama relasi paket dan jawaban yang telah tersimpan
     const attempt = await prisma.examAttempt.findUnique({
       where: { id: attemptId },
@@ -231,7 +252,7 @@ export async function finalizeExamAttemptAction(attemptId: string): Promise<Fina
       },
     });
 
-    if (!attempt || attempt.userId !== user.id) {
+    if (!attempt || (userId && attempt.userId !== userId)) {
       return { success: false, error: "Sesi ujian tidak ditemukan." };
     }
 
@@ -311,10 +332,6 @@ export async function finalizeExamAttemptAction(attemptId: string): Promise<Fina
       });
     });
 
-    revalidatePath("/dashboard");
-    revalidatePath("/dashboard/riwayat");
-    revalidatePath(`/dashboard/hasil/${attempt.id}`);
-
     return {
       success: true,
       attemptId: attempt.id,
@@ -326,6 +343,34 @@ export async function finalizeExamAttemptAction(attemptId: string): Promise<Fina
     };
   } catch (error) {
     console.error("Gagal memfinalisasi ujian:", error);
+    return {
+      success: false,
+      error: "Gagal memproses evaluasi hasil ujian.",
+    };
+  }
+}
+
+/**
+ * Finalisasi sesi ujian dari interaksi klien (dengan revalidatePath)
+ */
+export async function finalizeExamAttemptAction(attemptId: string): Promise<FinalizeExamResult> {
+  try {
+    const user = await getCurrentUser();
+    if (!user) {
+      return { success: false, error: "Sesi tidak valid." };
+    }
+
+    const result = await finalizeExamAttemptInternal(attemptId, user.id);
+
+    if (result.success) {
+      revalidatePath("/dashboard");
+      revalidatePath("/dashboard/riwayat");
+      revalidatePath(`/dashboard/hasil/${attemptId}`);
+    }
+
+    return result;
+  } catch (error) {
+    console.error("Gagal memfinalisasi ujian via action:", error);
     return {
       success: false,
       error: "Gagal memproses evaluasi hasil ujian.",

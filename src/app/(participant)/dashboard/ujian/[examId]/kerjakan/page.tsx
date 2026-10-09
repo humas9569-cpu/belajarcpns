@@ -2,7 +2,7 @@ import { notFound, redirect } from "next/navigation";
 import { getCurrentUser } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
 import { ExamRoom } from "@/components/exam/exam-room";
-import { finalizeExamAttemptAction, startExamAttemptAction } from "@/lib/actions/exam";
+import { createExamAttemptInternal, finalizeExamAttemptInternal } from "@/lib/actions/exam";
 import { QuestionCategory } from "@/types";
 
 export const dynamic = "force-dynamic";
@@ -79,7 +79,7 @@ export default async function KerjakanUjianPage(props: {
 
   // Jika belum ada attempt aktif, inisialisasi attempt baru
   if (!attempt) {
-    const startResult = await startExamAttemptAction(examPackage.id);
+    const startResult = await createExamAttemptInternal(user.id, examPackage.id);
     if (!startResult.success || !startResult.attemptId) {
       redirect(`/dashboard/ujian/${examPackage.id}`);
     }
@@ -103,7 +103,7 @@ export default async function KerjakanUjianPage(props: {
 
   if (now > attempt.expiresAt) {
     // Waktu habis, proses finalisasi otomatis
-    await finalizeExamAttemptAction(attempt.id);
+    await finalizeExamAttemptInternal(attempt.id, user.id);
     redirect(`/dashboard/hasil/${attempt.id}`);
   }
 
