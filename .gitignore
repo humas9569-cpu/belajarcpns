@@ -64,3 +64,5 @@ next-env.d.ts
 # ==========================================
 /temp-app
 /scratch/
+
+.vercel

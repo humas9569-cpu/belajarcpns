@@ -120,6 +120,12 @@ Dokumen ini memuat roadmap implementasi terstruktur per irisan vertikal (*vertic
 - [x] **T-065**: Refaktor & Eliminasi Redundansi Elemen Landing Page (`src/app/page.tsx`) agar terpadu 100% tanpa komponen bentrok.
 - [x] **T-066**: Verifikasi Visual Playwright MCP & Validasi Build Bebas Eror.
 
+### Milestone 14: Migrasi Database Cloud Neon & Persiapan Rilis Vercel
+- [x] **T-067**: Konfigurasi Kredensial Neon Cloud Database (`DATABASE_URL` pooled & `DIRECT_URL`).
+- [x] **T-068**: Eksekusi Sinkronisasi Skema Basis Data ke Neon Cloud (`prisma db push`).
+- [x] **T-069**: Eksekusi Seeder Komprehensif ke Neon (Admin, Peserta, Materi Belajar, 110 Soal Paket 01, dan 110 Soal Paket 02).
+- [x] **T-070**: Verifikasi Integritas Data Cloud & Panduan Finalisasi Environment Variables di Vercel.
+
 ---
 
 ## 🎨 Roadmap Frontend Pro — Arah 2: Ergonomis Modern & Adaptif
