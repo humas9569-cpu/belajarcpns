@@ -29,11 +29,14 @@ Dokumen ini merupakan panduan operasional wajib bagi seluruh agen kecerdasan bua
 
 ## 2. Prosedur Pelaksanaan Tugas (Task Execution Protocol)
 
-1. Sebelum mengimplementasikan fitur baru, periksa dan rujuk ID tugas terkait di [tasks.md](file:///e:/CPNS/tasks.md).
-2. Setelah menyelesaikan tugas dan memverifikasi fungsionalitasnya, perbarui status tugas di [tasks.md](file:///e:/CPNS/tasks.md) dari `- [ ]` menjadi `- [x]`.
-3. Selalu rujuk spesifikasi resmi:
+1. **Periksa Memori Proyek**: Sebelum merancang atau memodifikasi kode, agen wajib membaca berkas memori di [memori/README.md](file:///e:/CPNS/memori/README.md), khususnya [kesepakatan.md](file:///e:/CPNS/memori/kesepakatan.md) dan [fitur-terlindungi.md](file:///e:/CPNS/memori/fitur-terlindungi.md).
+2. **Rujuk Roadmap & Tugas**: Sebelum mengimplementasikan fitur baru, periksa dan rujuk ID tugas terkait di [tasks.md](file:///e:/CPNS/tasks.md).
+3. **Pembaruan Status**: Setelah menyelesaikan tugas dan memverifikasi fungsionalitasnya, perbarui status tugas di [tasks.md](file:///e:/CPNS/tasks.md) dari `- [ ]` menjadi `- [x]` dan sinkronkan ke [memori/status.md](file:///e:/CPNS/memori/status.md).
+4. **Selalu Rujuk Spesifikasi Resmi**:
+   * Pusat Memori Proyek: [memori/README.md](file:///e:/CPNS/memori/README.md)
    * Kebutuhan Produk: [prd.md](file:///e:/CPNS/prd.md)
    * Arsitektur Sistem: [architecture.md](file:///e:/CPNS/architecture.md)
    * Desain & UI: [design-system.md](file:///e:/CPNS/design-system.md)
    * Skema Data: [docs/database.md](file:///e:/CPNS/docs/database.md)
    * Kontrak API: [docs/api-spec.md](file:///e:/CPNS/docs/api-spec.md)
+
