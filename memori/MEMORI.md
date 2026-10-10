@@ -15,7 +15,7 @@ Platform SaaS Simulasi Ujian SKD CPNS berbasis Computer Assisted Test (CAT) resm
 ---
 
 ## 2. Indeks Berkas Memori (`memori/`)
-* [kesepakatan.md](file:///e:/CPNS/memori/kesepakatan.md): Register 10 batasan arsitektur tetap (KS-001 s/d KS-010).
+* [kesepakatan.md](file:///e:/CPNS/memori/kesepakatan.md): Register 13 batasan arsitektur tetap (KS-001 s/d KS-013).
 * [fitur-terlindungi.md](file:///e:/CPNS/memori/fitur-terlindungi.md): Registri fitur Terkunci (Immutable) & Jaga (Guarded).
 * [peta-fitur.md](file:///e:/CPNS/memori/peta-fitur.md): Peta keterkaitan fitur ke rute, komponen, API, dan model DB (analisis CodeGraph).
 * [status.md](file:///e:/CPNS/memori/status.md): Status terkini milestone, kesehatan build, dan titik berhenti.
@@ -32,9 +32,11 @@ Platform SaaS Simulasi Ujian SKD CPNS berbasis Computer Assisted Test (CAT) resm
 4. **Collapsible Review Card**: Seluruh kartu pembahasan pada `/dashboard/hasil/[attemptId]` wajib berstatus **COLLAPSED (TERTUTUP)** secara default.
 5. **Dukungan Gambar Soal**: Field `imageUrl` didukung untuk soal figural TIU & diagram TKP via `/public/assets/soal/`.
 6. **Optimasi Latensi**: Region Vercel `sin1`, kueri sesi `getCurrentUser()` dibungkus `React.cache()`, suspense `loading.tsx` aktif, prefetch aktif.
+7. **Portabilitas Basis Data**: Standar PostgreSQL murni terjaga agar siap dimigrasikan ke VPS mandiri jika beralih langganan di masa depan.
+8. **Skalabilitas Regulasi BKN**: Passing grade, jumlah soal, dan durasi wajib dinamis per paket (`ExamPackage`) untuk adaptasi kebijakan baru (misal: 2027+).
 
 ---
 
 ## 4. Peran & Pemilik Keputusan
-* **Pemilik Produk & Keputusan Final**: User (Lukman Adiansyah).
+* **Pemilik Produk & Keputusan Final**: User (**Lukman Adiansyah**) — Otoritas tunggal atas seluruh arsitektur dan produk (KS-011).
 * **AI Assistant**: Melaksanakan tugas berdasar PRD, Roadmap, dan Kesepakatan. Dilarang menghapus atau merombak fitur terlindungi tanpa persetujuan eksplisit.

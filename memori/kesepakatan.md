@@ -73,3 +73,25 @@ Dokumen ini mencatat seluruh keputusan arsitektural dan kesepakatan mutlak (*inv
   * Dilarang menggunakan *card filler* kosong demi simetri grid semata.
   * Seluruh teks label dan antarmuka wajib Bahasa Indonesia baku tanpa percampuran dwibahasa dalam satu label.
 * **Penjaga**: [design-system.md](file:///e:/CPNS/design-system.md) dan [AGENTS.md](file:///e:/CPNS/AGENTS.md).
+
+---
+
+### KS-011: Otoritas Tunggal Pengambil Keputusan (Sole Decision Authority)
+* **Aturan**: Pengambil keputusan tunggal (*single point of truth & decision maker*) atas seluruh fitur produk, arsitektur sistem, dan tata kelola repositori adalah pengguna (**Lukman Adiansyah**).
+* **Konsekuensi**: AI Assistant dilarang mengambil keputusan perombakan arsitektural mayor tanpa konfirmasi dan persetujuan langsung.
+* **Sumber**: Wawancara Inisiasi Memori (Poin 7).
+
+---
+
+### KS-012: Portabilitas Basis Data & Kesiapan Migrasi VPS (DB Portability)
+* **Aturan**: Walaupun saat ini final menggunakan Neon Serverless PostgreSQL (AWS Singapore `ap-southeast-1`) via PgBouncer dan Vercel region `sin1`, arsitektur basis data wajib menjaga kompatibilitas standar PostgreSQL murni.
+* **Tujuan**: Memungkinkan migrasi mulus tanpa *vendor lock-in* jika di masa depan dialihkan ke database PostgreSQL mandiri pada infrastruktur VPS, cukup melalui pembaruan variabel lingkungan `DATABASE_URL` dan konfigurasi pooler.
+* **Sumber**: Wawancara Inisiasi Memori (Poin 2).
+
+---
+
+### KS-013: Skalabilitas Parameter Kebijakan BKN (Adaptive Passing Grade & Policy Scalability)
+* **Aturan**: Standar acuan saat ini mutlak mengikuti ketentuan MenPAN-RB BKN (TWK 65, TIU 80, TKP 166, 110 butir soal, 100 menit). Namun, seluruh batasan ambang batas ini wajib tersimpan secara dinamis per entitas paket (`ExamPackage`) dan engine scoring (`src/lib/scoring.ts`).
+* **Tujuan**: Menjamin kesiapan platform (*future-proof & scalable*) apabila pada seleksi CPNS tahun 2027 atau masa mendatang pemerintah menerbitkan perubahan regulasi ambang batas, perubahan jumlah butir soal, atau penyesuaian durasi waktu pengerjaan.
+* **Sumber**: Wawancara Inisiasi Memori (Poin 6).
+
