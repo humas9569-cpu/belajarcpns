@@ -40,3 +40,14 @@ Dokumen ini merupakan panduan operasional wajib bagi seluruh agen kecerdasan bua
    * Skema Data: [docs/database.md](file:///e:/CPNS/docs/database.md)
    * Kontrak API: [docs/api-spec.md](file:///e:/CPNS/docs/api-spec.md)
 
+---
+
+## 3. Memori Proyek (WAJIB)
+
+1. Awal sesi: jalankan `/mem-baca` (baca [`memori/MEMORI.md`](file:///e:/CPNS/memori/MEMORI.md)).
+2. Sebelum menghapus, mengganti nama, memindahkan, atau mengubah perilaku fitur apa pun: jalankan `/mem-cek-dampak`. Jangan menghapus karena dianggap "tidak terpakai".
+3. Fitur di [`memori/fitur-terlindungi.md`](file:///e:/CPNS/memori/fitur-terlindungi.md) tidak boleh dihapus atau diubah tanpa izin eksplisit pengguna di percakapan.
+4. Saat pengguna menyepakati sesuatu, usulkan `/mem-simpan`.
+5. Setelah mengubah kode: `/mem-periksa-diff`. Akhir sesi: `/mem-serah-sesi`.
+
+
