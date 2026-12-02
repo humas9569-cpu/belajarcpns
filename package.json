@@ -9,7 +9,7 @@
     "start": "next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
-    "test": "tsx tests/unit/scoring.test.ts && tsx tests/unit/validation.test.ts && tsx tests/integration/zero-leak.test.ts && tsx tests/e2e/exam-flow.test.ts"
+    "test": "tsx tests/unit/scoring.test.ts && tsx tests/unit/validation.test.ts && tsx tests/unit/package-import.test.ts && tsx tests/integration/zero-leak.test.ts && tsx tests/e2e/exam-flow.test.ts"
   },
   "prisma": {
     "seed": "npx tsx prisma/seed.ts"

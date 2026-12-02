@@ -244,36 +244,94 @@ Semua Server Action di bawah diproteksi oleh fungsi `requireAdmin()` dan mewajib
   }
   ```
 
-#### `importExamPackageAction(jsonData: string)`
-* **Deskripsi**: Mengimpor secara massal satu paket ujian baru berserta butir soal dari data terstruktur JSON (mendukung ekspor/impor spreadsheet). Memvalidasi kuota tepat PermenPAN-RB (30 TWK, 35 TIU, 45 TKP) dan kelengkapan 5 opsi (A–E).
+#### `previewImportPackageAction(raw: unknown)`
+* **Deskripsi**: Memeriksa berkas impor paket ujian tanpa menulis apa pun ke basis data. Memparse `raw` dengan skema zod, lalu menjalankan audit yang sama dengan `importExamPackageAction` terhadap komposisi `DEFAULT_PACKAGE_COMPOSITION` (30 TWK, 35 TIU, 45 TKP, dari `src/lib/exam-policy.ts`). Sebagai tambahan, sistem mencari teks soal yang sama persis (setelah trim) di bank soal yang sudah ada dan menambahkannya sebagai WARNING (soal bergambar dikecualikan karena kalimat tanya figural sering sama walau gambarnya berbeda).
 * **Akses**: `ADMIN`.
-* **Format Struktur Data JSON**:
+* **Payload Request**: objek paket dengan format yang sama seperti `importExamPackageAction` di bawah.
+* **Respons Berhasil**: laporan audit berisi daftar `errors`, `warnings`, jumlah per kategori (`counts`), dan `total`, ditambah `imageRefs` (daftar unik rujukan gambar yang lolos validasi, dipakai untuk thumbnail pratinjau). Laporan yang berisi ERROR tetap dikembalikan dengan `success: true`. Setiap isu memuat `questionIndex` (0-based, `null` untuk isu tingkat paket), `code`, dan `message` berbahasa Indonesia yang menyebut nomor soal (1-based).
+  ```json
+  {
+    "success": true,
+    "report": {
+      "errors": [
+        { "questionIndex": 4, "code": "SOAL_DUPLIKAT", "message": "Soal 5 memiliki teks yang sama dengan soal 2." }
+      ],
+      "warnings": [
+        { "questionIndex": null, "code": "KUNCI_POSISI_TIMPANG", "message": "Kunci TWK didominasi huruf C (45%)." }
+      ],
+      "counts": { "TWK": 30, "TIU": 35, "TKP": 45 },
+      "total": 110
+    }
+  }
+  ```
+* **Respons Gagal**: `{ "success": false, "error": "..." }` bila akses ditolak atau `raw` bukan objek paket yang dapat diparse.
+* **Kode ERROR (memblokir impor dan publikasi)**:
+  * `LABEL_OPSI_TIDAK_VALID`: label opsi tidak tepat A–E atau ada yang duplikat.
+  * `SOAL_DUPLIKAT`: teks soal sama dengan soal lain dalam berkas (normalisasi: trim, huruf kecil, spasi ganda dianggap satu). Untuk soal bergambar, yang dibandingkan adalah teks, gambar, dan seluruh opsi sekaligus.
+  * `KUNCI_TIDAK_TEPAT_SATU`: soal TWK/TIU tidak memiliki tepat satu opsi dengan `isCorrect: true`.
+  * `TKP_BOBOT_TIDAK_VALID`: bobot opsi TKP bukan bilangan bulat 1–5 (0 atau kosong juga ditolak; nilai tidak dikoersi).
+  * `TKP_BOBOT_LIMA_TIDAK_TEPAT_SATU`: soal TKP tidak memiliki tepat satu opsi bernilai 5.
+  * `KOMPOSISI_TIDAK_SESUAI`: jumlah soal per kategori tidak sama dengan komposisi (satu isu per kategori, menyebut harapan dan jumlah aktual).
+* **Kode WARNING (tidak memblokir)**:
+  * `KUNCI_POSISI_TIMPANG`: pada kategori TWK/TIU dengan minimal 10 soal, satu huruf menjadi kunci pada lebih dari 40% soal.
+  * `KUNCI_HURUF_TIDAK_PERNAH`: ada huruf A–E yang tidak pernah menjadi kunci pada kategori TWK/TIU dengan minimal 10 soal.
+  * `KUNCI_OPSI_TERPANJANG`: opsi terpanjang (opsi gambar diabaikan) menjadi kunci pada lebih dari 50% soal TWK/TIU, atau opsi bobot 5 terpanjang pada lebih dari 50% soal TKP.
+  * `TKP_BOBOT_TIDAK_BERBEDA`: bobot opsi TKP tidak saling berbeda dalam satu soal.
+  * `ALT_GAMBAR_HILANG`: soal dengan `imageUrl` atau opsi gambar tanpa `imageAlt`.
+  * `SOAL_SUDAH_ADA_DI_BANK`: teks soal (tanpa gambar) sama persis dengan soal yang sudah ada di basis data. Hanya dari `previewImportPackageAction`.
+* **Efek samping**: tidak ada. Pemeriksaan ini hanya membaca data dan tidak menulis ke basis data.
+
+#### `importExamPackageAction(raw: unknown)`
+* **Deskripsi**: Mengimpor satu berkas JSON menjadi satu paket ujian utuh berstatus `DRAFT`. Server memvalidasi ulang seluruh isi `raw` dengan skema zod dan menjalankan audit yang sama seperti `previewImportPackageAction`. Impor ditolak bila ada satu pun ERROR, dan laporan audit dikembalikan. Bila lolos, soal disimpan dalam transaksi (`timeout` 60 detik) dengan urutan sistem TWK → TIU → TKP (urutan kemunculan di berkas dipertahankan di dalam tiap kategori), dan `orderIndex` diberi nomor 1..n berurutan.
+* **Akses**: `ADMIN`. Setiap impor yang berhasil tercatat di audit log.
+* **Perilaku khusus**:
+  * Field `number` atau `orderIndex` pada berkas diabaikan; urutan ditentukan sistem.
+  * `imageAlt` disimpan pada soal (opsi tidak memiliki kolom keterangan gambar).
+  * Opsi yang teksnya diawali `/` atau berakhiran ekstensi gambar diperlakukan sebagai gambar dan wajib memenuhi aturan `imageRefSchema`.
+  * Nilai yang tidak valid ditolak, tidak dikoersi diam-diam (misalnya `|| 1` atau pemotongan rentang).
+  * Status paket tetap `DRAFT` setelah impor.
+* **Format Struktur Data JSON** (`raw`):
   ```json
   {
     "title": "Simulasi CAT SKD CPNS 2026 — Paket Latihan 02",
-    "description": "Paket soal resmi latihan SKD berbasis kisi-kisi terbaru.",
+    "description": "Paket soal latihan SKD berbasis kisi-kisi terbaru.",
     "durationMinutes": 100,
     "twkPassingGrade": 65,
     "tiuPassingGrade": 80,
     "tkpPassingGrade": 166,
     "questions": [
       {
-        "orderIndex": 1,
         "category": "TWK",
         "topic": "Nasionalisme",
         "difficulty": "SEDANG",
         "questionText": "...",
         "imageUrl": null,
+        "imageAlt": null,
         "explanation": "...",
         "reference": "...",
         "options": [
-          { "label": "A", "optionText": "...", "isCorrect": true, "scoreWeight": 0 },
-          { "label": "B", "optionText": "...", "isCorrect": false, "scoreWeight": 0 }
+          { "label": "A", "optionText": "...", "isCorrect": true },
+          { "label": "B", "optionText": "...", "isCorrect": false }
+        ]
+      },
+      {
+        "category": "TKP",
+        "topic": "Pelayanan Publik",
+        "difficulty": "SEDANG",
+        "questionText": "...",
+        "imageUrl": null,
+        "imageAlt": null,
+        "explanation": "...",
+        "reference": "...",
+        "options": [
+          { "label": "A", "optionText": "...", "scoreWeight": 1 },
+          { "label": "B", "optionText": "...", "scoreWeight": 5 }
         ]
       }
     ]
   }
   ```
+  Catatan: contoh di atas dipotong; paket nyata wajib berisi tepat 30 soal TWK, 35 soal TIU, dan 45 soal TKP (110 soal). Setiap soal wajib memiliki tepat 5 opsi berlabel A–E. `imageUrl` harus berupa `/assets/soal/<nama-berkas>` atau URL `https://`. Pada TWK/TIU, `scoreWeight` tidak dipakai; pada TKP, setiap opsi wajib memiliki `scoreWeight` 1–5 dan tepat satu opsi bernilai 5.
 * **Respons Berhasil**:
   ```json
   {
@@ -282,4 +340,8 @@ Semua Server Action di bawah diproteksi oleh fungsi `requireAdmin()` dan mewajib
     "packageId": "cuid_imported_package"
   }
   ```
+* **Respons Ditolak** (ada ERROR): `{ "success": false, "report": { "errors": [...], "warnings": [...], "counts": {...}, "total": n } }`, dengan struktur isu yang sama seperti `previewImportPackageAction`.
+
+#### Gerbang publikasi (`togglePackageStatusAction`)
+* **Deskripsi**: Ketika status paket diubah menjadi `PUBLISHED`, server memuat seluruh soal dan opsi paket, lalu menjalankan audit yang sama dengan impor. Bila ada ERROR, perubahan status ditolak dan pesan ringkas dikembalikan (maksimal 5 isu pertama, ditambah "dan N lainnya"). WARNING tidak menghalangi publikasi. Perubahan ke status lain tidak berubah perilakunya.
 

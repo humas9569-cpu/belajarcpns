@@ -105,6 +105,7 @@ Dokumen ini memuat roadmap implementasi terstruktur per irisan vertikal (*vertic
 - [x] **T-054**: Implementasi Server Action & Drawer Edit Cepat Butir Soal (`updateQuestionAction`): revisi narasi, opsi teks/gambar SVG, kunci benar / bobot 1-5 TKP, pembahasan, dan audit log.
 - [x] **T-055**: Implementasi Fitur Duplikasi / Kloning Paket Ujian (`cloneExamPackageAction`): pembuatan paket baru dari paket rujukan dengan 1 klik.
 - [x] **T-056**: Implementasi Fitur Bulk Import Spreadsheet/CSV/JSON per Paket Ujian (`importExamPackageAction`): validasi kuota otomatis dan upload instan.
+  > Catatan (2026-12-02): validasi kuota saat runtime baru benar-benar diterapkan oleh task gerbang validasi impor (T-077 sampai T-080). Centang T-056 tidak diubah.
 - [x] **T-057**: Sinkronisasi dokumentasi sistem di `docs/` dan verifikasi visual Playwright MCP & automated test suites.
 
 ### Milestone 12: Penyusunan Bank Soal HOTS Paket 02 & Integrasi Skalabilitas
@@ -133,6 +134,12 @@ Dokumen ini memuat roadmap implementasi terstruktur per irisan vertikal (*vertic
 - [x] **T-074**: Integrasi `MathRenderer` pada Kartu Pembahasan Evaluasi (`collapsible-question-card.tsx`) dan Kurator Admin (`package-question-curator.tsx` & `question-list.tsx`).
 - [x] **T-075**: Verifikasi kompilasi produksi Next.js, live deployment ke Vercel, dan pengujian rendering formula matematika via Playwright MCP.
 - [x] **T-076**: Dukungan parsing Markdown Emphasis (Bold `**teks**` dan Italic `*teks*`) pada `MathRenderer` untuk mengeliminasi karakter bintang mentah pada stimulus naskah soal dan pembahasan.
+
+### Milestone 16: Gerbang Validasi Impor Paket Soal (Komposisi, Kunci, & Bobot TKP)
+- [ ] **T-077**: Modul validasi murni `src/lib/validations/package-import.ts` (skema zod impor, `imageRefSchema`, `auditPackage`, `orderForStorage`, `hasBlockingErrors`) dan konstanta `src/lib/exam-policy.ts`, beserta unit test `tests/unit/package-import.test.ts`.
+- [ ] **T-078**: Server action `previewImportPackageAction` (pemeriksaan tanpa tulis, termasuk peringatan duplikat terhadap bank soal) dan penguatan `importExamPackageAction(raw: unknown)` agar memvalidasi ulang di server, mengurutkan TWK→TIU→TKP, dan menyimpan `imageAlt`.
+- [ ] **T-079**: Gerbang publikasi pada `togglePackageStatusAction` yang menolak status `PUBLISHED` bila audit paket menemukan ERROR.
+- [ ] **T-080**: Dialog impor dua tahap pada `src/components/admin/package-manager.tsx` (periksa berkas, ringkasan kesalahan dan peringatan, tombol simpan aktif hanya setelah pemeriksaan tanpa kesalahan) beserta sinkronisasi dokumen `docs/api-spec.md`.
 
 ---
 

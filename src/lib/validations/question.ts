@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { imageRefSchema } from "./package-import";
 
 export const answerOptionSchema = z.object({
   label: z.enum(["A", "B", "C", "D", "E"]),
@@ -12,12 +13,7 @@ export const questionSchema = z.object({
   topic: z.string().min(1, { message: "Topik materi wajib diisi" }),
   difficulty: z.enum(["MUDAH", "SEDANG", "SULIT"]).default("SEDANG"),
   questionText: z.string().min(5, { message: "Teks soal minimal 5 karakter" }),
-  imageUrl: z
-    .string()
-    .url({ message: "Format URL gambar tidak valid" })
-    .optional()
-    .nullable()
-    .or(z.literal("")),
+  imageUrl: imageRefSchema.optional().nullable().or(z.literal("")),
   imageAlt: z.string().optional().nullable(),
   explanation: z.string().min(5, { message: "Pembahasan soal wajib diisi" }),
   reference: z.string().optional().nullable(),

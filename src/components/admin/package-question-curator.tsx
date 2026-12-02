@@ -22,6 +22,7 @@ import {
   Layers,
 } from "lucide-react";
 import { MathRenderer } from "@/components/common/math-renderer";
+import { DEFAULT_PACKAGE_COMPOSITION } from "@/lib/exam-policy";
 
 export interface PackageDetailQuestion {
   id: string;
@@ -173,14 +174,14 @@ export function PackageQuestionCurator({ packageData }: PackageQuestionCuratorPr
         <div className="p-3.5 rounded-xl border border-slate-800 bg-slate-950 space-y-1">
           <div className="flex items-center justify-between text-xs">
             <span className="text-indigo-400 font-medium">TWK (Ambang 65)</span>
-            <span className={`font-bold font-mono ${twkCount === 30 ? "text-emerald-400" : "text-amber-400"}`}>
-              {twkCount}/30
+            <span className={`font-bold font-mono ${twkCount === DEFAULT_PACKAGE_COMPOSITION.TWK ? "text-emerald-400" : "text-amber-400"}`}>
+              {twkCount}/{DEFAULT_PACKAGE_COMPOSITION.TWK}
             </span>
           </div>
           <div className="h-1.5 w-full bg-slate-800 rounded-full overflow-hidden">
             <div
               className="h-full bg-indigo-500 rounded-full transition-all"
-              style={{ width: `${Math.min(100, (twkCount / 30) * 100)}%` }}
+              style={{ width: `${Math.min(100, (twkCount / DEFAULT_PACKAGE_COMPOSITION.TWK) * 100)}%` }}
             />
           </div>
         </div>
@@ -188,14 +189,14 @@ export function PackageQuestionCurator({ packageData }: PackageQuestionCuratorPr
         <div className="p-3.5 rounded-xl border border-slate-800 bg-slate-950 space-y-1">
           <div className="flex items-center justify-between text-xs">
             <span className="text-cyan-400 font-medium">TIU (Ambang 80)</span>
-            <span className={`font-bold font-mono ${tiuCount === 35 ? "text-emerald-400" : "text-amber-400"}`}>
-              {tiuCount}/35
+            <span className={`font-bold font-mono ${tiuCount === DEFAULT_PACKAGE_COMPOSITION.TIU ? "text-emerald-400" : "text-amber-400"}`}>
+              {tiuCount}/{DEFAULT_PACKAGE_COMPOSITION.TIU}
             </span>
           </div>
           <div className="h-1.5 w-full bg-slate-800 rounded-full overflow-hidden">
             <div
               className="h-full bg-cyan-500 rounded-full transition-all"
-              style={{ width: `${Math.min(100, (tiuCount / 35) * 100)}%` }}
+              style={{ width: `${Math.min(100, (tiuCount / DEFAULT_PACKAGE_COMPOSITION.TIU) * 100)}%` }}
             />
           </div>
         </div>
@@ -203,14 +204,14 @@ export function PackageQuestionCurator({ packageData }: PackageQuestionCuratorPr
         <div className="p-3.5 rounded-xl border border-slate-800 bg-slate-950 space-y-1">
           <div className="flex items-center justify-between text-xs">
             <span className="text-teal-400 font-medium">TKP (Ambang 166)</span>
-            <span className={`font-bold font-mono ${tkpCount === 45 ? "text-emerald-400" : "text-amber-400"}`}>
-              {tkpCount}/45
+            <span className={`font-bold font-mono ${tkpCount === DEFAULT_PACKAGE_COMPOSITION.TKP ? "text-emerald-400" : "text-amber-400"}`}>
+              {tkpCount}/{DEFAULT_PACKAGE_COMPOSITION.TKP}
             </span>
           </div>
           <div className="h-1.5 w-full bg-slate-800 rounded-full overflow-hidden">
             <div
               className="h-full bg-teal-500 rounded-full transition-all"
-              style={{ width: `${Math.min(100, (tkpCount / 45) * 100)}%` }}
+              style={{ width: `${Math.min(100, (tkpCount / DEFAULT_PACKAGE_COMPOSITION.TKP) * 100)}%` }}
             />
           </div>
         </div>

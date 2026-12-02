@@ -27,6 +27,14 @@
 
 ---
 
+## 🛠️ Perubahan Sedang Dikerjakan (2026-12-02)
+
+* Gerbang validasi impor paket soal (Milestone 16, T-077 sampai T-080) sedang diimplementasikan: modul audit murni, `previewImportPackageAction`, gerbang publikasi, dan dialog impor dua tahap.
+* Komposisi paket 30/35/45 dipusatkan di `DEFAULT_PACKAGE_COMPOSITION` (`src/lib/exam-policy.ts`) dan kurator admin memakainya.
+* Status: belum selesai. Verifikasi (tsc, unit test, build, dan uji UI) belum dijalankan untuk seluruh perubahan.
+
+---
+
 ## 📊 Indikator Kesehatan Sistem (System Health)
 
 * **TypeScript Compilation**: `Strict Mode` 100% Lulus (0 Tipe `any`, 0 Error)
