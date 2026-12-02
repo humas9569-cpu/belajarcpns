@@ -1,13 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Opsi B soal 062: F diputar 90 derajat searah jarum jam -->
   <rect width="200" height="200" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" rx="8"/>
-  
-      <g transform="translate(35, 35)">
-        <rect width="130" height="130" fill="#ffffff" stroke="#94a3b8" stroke-width="2" rx="6"/>
-        <g transform="translate(65, 65) rotate(72)">
-          <polygon points="0,-40 -35,30 35,30" fill="#0284c7" opacity="0.85"/>
-          <circle cx="0" cy="5" r="12" fill="#0f172a"/>
-        </g>
-        <text x="20" y="30" font-family="sans-serif" font-size="16" font-weight="bold" fill="#64748b">B</text>
-      </g>
-    
+  <g transform="translate(35, 35)">
+    <rect width="130" height="130" fill="#ffffff" stroke="#94a3b8" stroke-width="2" rx="6"/>
+    <g transform="translate(65, 65) rotate(90)">
+      <path d="M-15,35 L-15,-35 L15,-35 M-15,0 L5,0" fill="none" stroke="#0f172a" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter"/>
+    </g>
+  </g>
 </svg>

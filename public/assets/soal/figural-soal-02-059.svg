@@ -1,17 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 150" width="450" height="150">
-    <rect width="450" height="150" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" rx="8"/>
-    <g transform="translate(20, 20)">
-      <rect width="110" height="110" fill="#ffffff" stroke="#64748b" stroke-width="2" rx="6"/>
-      <polygon points="75,25 35,95 115,95" fill="#3b82f6" opacity="0.8"/>
-      <circle cx="75" cy="65" r="12" fill="#1e293b"/>
-    </g>
-    <g transform="translate(170, 20)">
-      <rect width="110" height="110" fill="#ffffff" stroke="#64748b" stroke-width="2" rx="6"/>
-      <polygon points="75,95 35,25 115,25" fill="#3b82f6" opacity="0.8"/>
-      <circle cx="75" cy="55" r="16" fill="#0284c7"/>
-    </g>
-    <g transform="translate(320, 20)">
-      <rect width="110" height="110" fill="#ffffff" stroke="#64748b" stroke-width="2" stroke-dasharray="4,4" rx="6"/>
-      <text x="55" y="65" font-family="sans-serif" font-size="28" fill="#64748b" text-anchor="middle">?</text>
-    </g>
-  </svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 150" width="600" height="150">
+  <!-- Soal 059: analogi; bangun dibalik atas-bawah dan garis tepi tegas menjadi putus-putus -->
+  <rect width="600" height="150" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" rx="8"/>
+  <g transform="translate(10, 10)">
+    <rect width="130" height="130" fill="#ffffff" stroke="#94a3b8" stroke-width="2" rx="6"/>
+    <polygon points="25,100 25,30 105,100" fill="#3b82f6" fill-opacity="0.85" stroke="#334155" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(157, 10)">
+    <rect width="130" height="130" fill="#ffffff" stroke="#94a3b8" stroke-width="2" rx="6"/>
+    <polygon points="25,30 25,100 105,30" fill="#3b82f6" fill-opacity="0.85" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8,6"/>
+  </g>
+  <g transform="translate(304, 10)">
+    <rect width="130" height="130" fill="#ffffff" stroke="#94a3b8" stroke-width="2" rx="6"/>
+    <polygon points="25,30 70,30 105,100 25,100" fill="#3b82f6" fill-opacity="0.85" stroke="#334155" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(451, 10)">
+    <rect width="130" height="130" fill="#ffffff" stroke="#94a3b8" stroke-width="2" rx="6" stroke-dasharray="6,5"/>
+    <text x="65" y="79" font-family="sans-serif" font-size="40" fill="#64748b" text-anchor="middle">?</text>
+  </g>
+  <line x1="142.5" y1="75" x2="149.5" y2="75" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="155.5,75 149.5,69 149.5,81" fill="#94a3b8"/>
+  <circle cx="295.5" cy="68" r="3" fill="#94a3b8"/>
+  <circle cx="295.5" cy="82" r="3" fill="#94a3b8"/>
+  <line x1="436.5" y1="75" x2="443.5" y2="75" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="449.5,75 443.5,69 443.5,81" fill="#94a3b8"/>
+</svg>
