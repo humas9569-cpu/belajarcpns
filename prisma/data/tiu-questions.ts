@@ -1053,12 +1053,12 @@ export const tiuQuestions: SeedQuestion[] = [
   },
   {
     "category": "TIU",
-    "topic": "Figural – Analogi Pola Geometris (Rotasi & Pergeseran Elemen)",
+    "topic": "Figural – Analogi (Rotasi Bangun & Pergeseran Titik)",
     "difficulty": "SEDANG",
-    "questionText": "Perhatikan diagram hubungan bentuk di atas. Pola pertama mengalami transformasi rotasi 90 derajat searah jarum jam disertai pergeseran elemen titik penanda. Tentukan bentuk kelanjutan yang logis untuk pola pasangan ketiga!",
+    "questionText": "Hubungan antara gambar pertama dan gambar kedua juga berlaku antara gambar ketiga dan gambar yang dicari. Gambar manakah yang tepat menggantikan tanda tanya?",
     "imageUrl": "/assets/soal/figural-analogi-01.svg",
-    "imageAlt": "Diagram analogi transformasi bentuk geometris figural",
-    "explanation": "Pada premis pertama, segitiga berotasi 90 derajat searah jarum jam dan elemen lingkaran kuning bergeser ke sudut kanan bawah. Dengan pola transformasi yang sama, bujur sangkar oranye dengan titik biru di sudut kiri atas akan mempertahankan bentuknya tetapi titik biru bergeser ke sudut kanan atas (Opsi B).",
+    "imageAlt": "Pasangan analogi bangun bertitik penanda; pasangan kedua belum lengkap",
+    "explanation": "Dari gambar pertama ke gambar kedua, bangun diputar 90° searah jarum jam sehingga titik penanda ikut berpindah dari sudut kanan atas ke sudut kanan bawah. Pada gambar ketiga, titik berada di sudut kiri atas persegi. Putaran 90° searah jarum jam memindahkan titik itu ke sudut kanan atas, sedangkan bentuk persegi tidak berubah. Jawaban: B. Opsi A belum diputar, opsi C dan D mengganti bentuk bangun, dan opsi E menempatkan titik di kanan bawah (putaran 180°).",
     "reference": "Silabus Resmi TIU BKN — Figural – Analogi Pola Geometris (Rotasi & Pergeseran Elemen).",
     "options": [
       {
@@ -1095,12 +1095,12 @@ export const tiuQuestions: SeedQuestion[] = [
   },
   {
     "category": "TIU",
-    "topic": "Figural – Analogi Gambar (Jumlah Elemen Sisi Poligon)",
+    "topic": "Figural – Serial (Putaran Jarum 45°)",
     "difficulty": "SEDANG",
-    "questionText": "*Pola:*  \n[Bujursangkar (4 sisi) : Di dalamnya terdapat 3 bintang hitam] setara dengan [Segi enam (6 sisi) : Di dalamnya terdapat ... ]",
+    "questionText": "Perhatikan deret gambar di atas. Gambar manakah yang tepat menggantikan tanda tanya?",
     "imageUrl": "/assets/soal/figural-serial-02.svg",
-    "imageAlt": "Deret serial rotasi sudut jarum jam 45 derajat",
-    "explanation": "Pola keteraturan: Jumlah elemen bintang di dalam bangun poligon tepat sama dengan (Jumlah sisi poligon $- 1$).  \nPada bujursangkar: $4 - 1 = 3$ bintang.  \nPada segi enam: $6 - 1 = 5$ bintang hitam.",
+    "imageAlt": "Deret empat jam analog dengan posisi jarum berbeda dan satu kotak tanda tanya",
+    "explanation": "Jarum berputar 45° searah jarum jam pada setiap langkah: ke atas (arah jam 12.00), kanan atas (01.30), kanan (03.00), lalu kanan bawah (04.30). Langkah berikutnya menunjuk lurus ke bawah (06.00), yaitu opsi C. Opsi B (07.30) melompati satu langkah, opsi D (12.00) dan E (01.30) mengulang posisi sebelumnya, dan opsi A menunjuk ke kiri (09.00).",
     "reference": "Silabus Resmi TIU BKN — Figural – Analogi Gambar (Jumlah Elemen Sisi Poligon).",
     "options": [
       {
@@ -1112,13 +1112,13 @@ export const tiuQuestions: SeedQuestion[] = [
       {
         "label": "B",
         "optionText": "/assets/soal/figural-serial-02-opt-b.svg",
-        "isCorrect": true,
+        "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "C",
         "optionText": "/assets/soal/figural-serial-02-opt-c.svg",
-        "isCorrect": false,
+        "isCorrect": true,
         "scoreWeight": 0
       },
       {
@@ -1137,12 +1137,12 @@ export const tiuQuestions: SeedQuestion[] = [
   },
   {
     "category": "TIU",
-    "topic": "Figural – Analogi Gambar (Pemotongan Garis Simetri)",
+    "topic": "Figural – Ketidaksamaan (Jumlah Sisi dan Titik)",
     "difficulty": "SULIT",
-    "questionText": "Sebuah lingkaran utuh dibagi 4 kuadran dengan 1 kuadran diarsir hitam berubah menjadi 3 kuadran tersisa tanpa arsiran yang terpisah merenggang ke luar.  \nAnaloginya, sebuah persegi utuh dibagi 4 bagian dengan 1 bagian diarsir hitam akan berubah menjadi...",
+    "questionText": "Empat dari lima gambar berikut mengikuti aturan yang sama. Gambar manakah yang tidak mengikuti aturan tersebut?",
     "imageUrl": null,
-    "imageAlt": "Ketidaksamaan bangun geometris figural",
-    "explanation": "Bagian yang diarsir dibuang, sedangkan 3 bagian yang tidak diarsir dipertahankan bentuk dasarnya (persegi kecil) dan mengalami pergeseran posisi menjauhi titik pusat (merenggang ke luar).",
+    "imageAlt": null,
+    "explanation": "Pada opsi A sampai D, banyak titik di dalam bangun sama dengan banyak sisinya: segitiga berisi 3 titik, persegi 4 titik, segi lima 5 titik, dan segi enam 6 titik. Opsi E adalah segi delapan yang hanya berisi 4 titik, sehingga tidak mengikuti aturan. Jawaban: E.",
     "reference": "Silabus Resmi TIU BKN — Figural – Analogi Gambar (Pemotongan Garis Simetri).",
     "options": [
       {
@@ -1160,7 +1160,7 @@ export const tiuQuestions: SeedQuestion[] = [
       {
         "label": "C",
         "optionText": "/assets/soal/figural-odd-03-opt-c.svg",
-        "isCorrect": true,
+        "isCorrect": false,
         "scoreWeight": 0
       },
       {
@@ -1172,19 +1172,19 @@ export const tiuQuestions: SeedQuestion[] = [
       {
         "label": "E",
         "optionText": "/assets/soal/figural-odd-03-opt-e.svg",
-        "isCorrect": false,
+        "isCorrect": true,
         "scoreWeight": 0
       }
     ]
   },
   {
     "category": "TIU",
-    "topic": "Figural – Ketidaksamaan / Odd One Out (Konsistensi Sudut)",
+    "topic": "Figural – Matriks 3×3 (Bentuk dan Gaya Isian)",
     "difficulty": "SEDANG",
-    "questionText": "Di antara 5 kelompok bentuk geometris berikut, manakah gambar yang **paling berbeda** polanya dari keempat gambar lainnya?",
+    "questionText": "Perhatikan matriks gambar di atas. Gambar manakah yang tepat mengisi kotak bertanda tanya?",
     "imageUrl": "/assets/soal/figural-matrix-04.svg",
-    "imageAlt": "Matriks 3x3 pola bentuk geometris dan arsir",
-    "explanation": "Pilihan A, B, C, dan E adalah poligon beraturan di mana jumlah sumbu simetri lipatnya sama persis dengan jumlah sisinya ($n$ sisi $= n$ sumbu simetri). Jajar genjang (pilihan D) adalah bangun tidak beraturan yang sama sekali **tidak memiliki** sumbu simetri lipat (sumbu simetri lipat = 0), sehingga merupakan gambar yang paling menyimpang/berbeda.",
+    "imageAlt": "Matriks 3×3 berisi bangun geometris; kotak kanan bawah berisi tanda tanya",
+    "explanation": "Setiap baris memuat lingkaran, segitiga, dan persegi masing-masing satu kali, dan semua bangun dalam satu baris memakai gaya yang sama: baris pertama bergaris tepi biru, baris kedua berisi biru penuh, baris ketiga bergaris tepi kuning dengan tanda silang. Baris ketiga sudah berisi segitiga dan persegi, sehingga yang kurang adalah lingkaran bergaris tepi kuning dengan tanda silang, yaitu opsi D. Opsi A dan E memakai gaya baris lain, opsi B hanya memiliki satu garis diagonal, dan opsi C berupa segitiga kuning penuh.",
     "reference": "Silabus Resmi TIU BKN — Figural – Ketidaksamaan / Odd One Out (Konsistensi Sudut).",
     "options": [
       {
@@ -1221,12 +1221,12 @@ export const tiuQuestions: SeedQuestion[] = [
   },
   {
     "category": "TIU",
-    "topic": "Figural – Ketidaksamaan (Keseimbangan Gerak Jarum Jam)",
+    "topic": "Figural – Analogi (Pembesaran Bangun & Posisi Titik)",
     "difficulty": "SULIT",
-    "questionText": "Perhatikan orientasi tanda panah melengkung di dalam lingkaran:\n* Gambar (A): Panah berputar searah jarum jam, titik hitam di pangkal panah.\n* Gambar (B): Panah berputar searah jarum jam, titik hitam di pangkal panah (hanya dirotasi 90 derajat).\n* Gambar (C): Panah berputar berlawanan arah jarum jam, titik hitam di pangkal panah.\n* Gambar (D): Panah berputar searah jarum jam, titik hitam di pangkal panah (dirotasi 180 derajat).\n* Gambar (E): Panah berputar searah jarum jam, titik hitam di pangkal panah (dirotasi 270 derajat).\n\nGambar manakah yang tidak mengikuti pola kelompoknya?",
+    "questionText": "Hubungan antara gambar pertama dan gambar kedua juga berlaku antara gambar ketiga dan gambar yang dicari. Gambar manakah yang tepat menggantikan tanda tanya?",
     "imageUrl": "/assets/soal/figural-analogi-05.svg",
-    "imageAlt": "Diagram analogi pembesaran poligon dan posisi titik",
-    "explanation": "Gambar A, B, D, dan E seluruhnya merepresentasikan satu objek yang sama yang mengalami rotasi posisi searah jarum jam (arah kurva panah konsisten). Sementara Gambar C merupakan hasil refleksi (cermin) di mana arah pusaran panah berbalik menjadi berlawanan arah jarum jam.",
+    "imageAlt": "Pasangan analogi bangun bertitik; pasangan kedua belum lengkap",
+    "explanation": "Dari gambar pertama ke gambar kedua terjadi dua perubahan: bangun diperbesar dan titik berpindah dari tengah bangun ke sudut kanan atas. Aturan yang sama pada segitiga merah menghasilkan segitiga merah yang lebih besar dengan titik di kanan atas, yaitu opsi C. Opsi A tidak berubah, opsi B mengganti bentuk bangun, opsi D menambahkan lingkaran, dan opsi E memiliki dua titik.",
     "reference": "Silabus Resmi TIU BKN — Figural – Ketidaksamaan (Keseimbangan Gerak Jarum Jam).",
     "options": [
       {
@@ -1263,12 +1263,12 @@ export const tiuQuestions: SeedQuestion[] = [
   },
   {
     "category": "TIU",
-    "topic": "Figural – Ketidaksamaan (Hubungan Jumlah Garis Luar dan Titik Dalam)",
+    "topic": "Figural – Ketidaksamaan (Bangun dan Titik di Dalamnya)",
     "difficulty": "SEDANG",
-    "questionText": "Manakah opsi yang memiliki karakteristik berlawanan dari anggota kelompok lainnya?",
+    "questionText": "Empat dari lima gambar berikut mengikuti aturan yang sama. Gambar manakah yang tidak mengikuti aturan tersebut?",
     "imageUrl": null,
-    "imageAlt": "Ketidaksamaan hubungan sudut poligon dan titik penanda",
-    "explanation": "Pada opsi A, B, C, dan E jumlah titik di dalam bangun selalu sama dengan jumlah sisi pembentuk bangun luar ($n$ titik $= n$ sisi). Opsi D menyimpang karena bangun memiliki 6 sisi namun memuat 7 titik di dalamnya ($n \\neq n$).",
+    "imageAlt": null,
+    "explanation": "Pada opsi A, B, C, dan E, banyak titik di dalam bangun sama dengan banyak sisi bangun: persegi berisi 4 titik, segi lima 5 titik, segi enam 6 titik, dan segi lima terbalik 5 titik. Opsi D adalah segitiga (3 sisi) yang berisi 4 titik. Jawaban: D. Warna garis tepi tidak menentukan jawaban karena setiap gambar memakai warna berbeda.",
     "reference": "Silabus Resmi TIU BKN — Figural – Ketidaksamaan (Hubungan Jumlah Garis Luar dan Titik Dalam).",
     "options": [
       {
@@ -1305,24 +1305,24 @@ export const tiuQuestions: SeedQuestion[] = [
   },
   {
     "category": "TIU",
-    "topic": "Figural – Serial Gambar (Pergeseran Jarum Jam 45 Derajat)",
+    "topic": "Figural – Serial (Putaran Panah 45°)",
     "difficulty": "SEDANG",
-    "questionText": "*Rangkaian Pola Berurutan:*  \nKotak 1: Jarum menunjuk ke arah jam 12.  \nKotak 2: Jarum menunjuk ke arah jam 01.30 (rotasi $45^\\circ$ searah jarum jam).  \nKotak 3: Jarum menunjuk ke arah jam 03.00 (rotasi $45^\\circ$ searah jarum jam).  \nKotak 4: Jarum menunjuk ke arah jam 04.30 (rotasi $45^\\circ$ searah jarum jam).  \nKotak 5: Pola berikutnya yang benar adalah...",
+    "questionText": "Perhatikan deret gambar di atas. Gambar manakah yang tepat menggantikan tanda tanya?",
     "imageUrl": "/assets/soal/figural-serial-07.svg",
-    "imageAlt": "Deret serial perputaran sudut jarum jam tahap dua",
-    "explanation": "Pola konsisten rotasi $+45^\\circ$ searah jarum jam pada setiap langkah transisi:  \n$12.00 \\rightarrow 01.30 (+45^\\circ) \\rightarrow 03.00 (+45^\\circ) \\rightarrow 04.30 (+45^\\circ) \\rightarrow \\mathbf{06.00} (+45^\\circ)$.",
+    "imageAlt": "Deret empat lingkaran berisi panah dengan arah berbeda dan satu kotak tanda tanya",
+    "explanation": "Panah berputar 45° searah jarum jam pada setiap langkah: ke atas, kanan atas, kanan, lalu kanan bawah. Langkah berikutnya menunjuk lurus ke bawah, yaitu opsi A. Opsi B (kiri bawah) melompati satu langkah, opsi C kembali ke atas, opsi D menunjuk ke kiri, dan opsi E tidak memuat panah bergaris yang sama.",
     "reference": "Silabus Resmi TIU BKN — Figural – Serial Gambar (Pergeseran Jarum Jam 45 Derajat).",
     "options": [
       {
         "label": "A",
         "optionText": "/assets/soal/figural-serial-07-opt-a.svg",
-        "isCorrect": false,
+        "isCorrect": true,
         "scoreWeight": 0
       },
       {
         "label": "B",
         "optionText": "/assets/soal/figural-serial-07-opt-b.svg",
-        "isCorrect": true,
+        "isCorrect": false,
         "scoreWeight": 0
       },
       {
@@ -1347,12 +1347,12 @@ export const tiuQuestions: SeedQuestion[] = [
   },
   {
     "category": "TIU",
-    "topic": "Figural – Serial Gambar (Pergantian Arsiran Selang-Seling)",
+    "topic": "Figural – Serial (Pertambahan Jumlah Bulatan)",
     "difficulty": "SEDANG",
-    "questionText": "Sebuah lingkaran dibagi menjadi 8 juring bernomor 1 sampai 8 melingkar searah jarum jam:  \nLangkah 1: Juring 1 diarsir hitam.  \nLangkah 2: Juring 3 diarsir hitam (melompati 1 juring).  \nLangkah 3: Juring 6 diarsir hitam (melompati 2 juring).  \nLangkah 4: Juring 2 diarsir hitam (melompati 3 juring; $6+4=10 \\equiv 2$).  \nLangkah 5: Berdasarkan penambahan lompatan bertingkat, juring manakah yang akan diarsir hitam berikutnya?",
+    "questionText": "Perhatikan deret gambar di atas. Gambar manakah yang tepat menggantikan tanda tanya?",
     "imageUrl": "/assets/soal/figural-serial-08.svg",
-    "imageAlt": "Deret serial penambahan jumlah bola pola poligon",
-    "explanation": "Pola perpindahan juring bertingkat $+2, +3, +4, +5$ pada modulo 8:  \n* Langkah 1 = 1  \n* Langkah 2 = $1 + 2 = 3$  \n* Langkah 3 = $3 + 3 = 6$  \n* Langkah 4 = $6 + 4 = 10 \\equiv 2$ ($10 - 8 = 2$)  \n* Langkah 5 = $2 + 5 = \\mathbf{7}$.  \nJadi juring yang diarsir pada langkah ke-5 adalah juring nomor **7**.",
+    "imageAlt": "Deret empat kotak berisi bulatan biru dan satu kotak tanda tanya",
+    "explanation": "Jumlah bulatan bertambah satu pada setiap langkah: 1, 2, 3, lalu 4. Gambar berikutnya harus berisi 5 bulatan, yaitu opsi D. Opsi A berisi 4 bulatan, opsi B berisi 6, opsi C hanya satu bulatan besar, dan opsi E berisi 2 bulatan.",
     "reference": "Silabus Resmi TIU BKN — Figural – Serial Gambar (Pergantian Arsiran Selang-Seling).",
     "options": [
       {
@@ -1370,13 +1370,13 @@ export const tiuQuestions: SeedQuestion[] = [
       {
         "label": "C",
         "optionText": "/assets/soal/figural-serial-08-opt-c.svg",
-        "isCorrect": true,
+        "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "D",
         "optionText": "/assets/soal/figural-serial-08-opt-d.svg",
-        "isCorrect": false,
+        "isCorrect": true,
         "scoreWeight": 0
       },
       {
@@ -1389,18 +1389,18 @@ export const tiuQuestions: SeedQuestion[] = [
   },
   {
     "category": "TIU",
-    "topic": "Figural – Serial Gambar (Pengurangan Garis Bertahap)",
+    "topic": "Figural – Ketidaksamaan (Rotasi dan Pencerminan)",
     "difficulty": "SEDANG",
-    "questionText": "*Urutan Pola:*  \nGambar 1: Heksagon (6 sisi) dengan 3 garis diagonal silang di dalamnya.  \nGambar 2: Pentagon (5 sisi) dengan 2 garis diagonal silang di dalamnya.  \nGambar 3: Persegi (4 sisi) dengan 1 garis diagonal silang di dalamnya.  \nGambar 4: Bentuk serial berikutnya adalah...",
+    "questionText": "Empat dari lima gambar berikut adalah bentuk yang sama yang hanya diputar. Gambar manakah yang merupakan hasil pencerminan sehingga tidak dapat diperoleh hanya dengan memutar gambar lainnya?",
     "imageUrl": null,
-    "imageAlt": "Ketidaksamaan arah simetri kurva L cermin",
-    "explanation": "Terdapat 2 perubahan simultan:\n1. Sisi poligon luar berkurang 1: $6 \\rightarrow 5 \\rightarrow 4 \\rightarrow \\mathbf{3}$ (Segitiga).\n2. Jumlah garis diagonal dalam berkurang 1: $3 \\rightarrow 2 \\rightarrow 1 \\rightarrow \\mathbf{0}$ (tanpa diagonal).  \nMaka gambar serial ke-4 adalah sebuah segitiga bersih tanpa garis diagonal di dalamnya.",
+    "imageAlt": null,
+    "explanation": "Setiap gambar berupa huruf L dengan titik di ujung salah satu lengannya. Telusuri garis dari ujung tanpa titik, lewati sudut, menuju ujung bertitik. Pada opsi A, B, D, dan E, penelusuran itu selalu berbelok ke kiri, sehingga keempatnya adalah bentuk yang sama dalam posisi putar berbeda. Pada opsi C, penelusuran berbelok ke kanan, sehingga C adalah hasil pencerminan. Jawaban: C.",
     "reference": "Silabus Resmi TIU BKN — Figural – Serial Gambar (Pengurangan Garis Bertahap).",
     "options": [
       {
         "label": "A",
         "optionText": "/assets/soal/figural-odd-09-opt-a.svg",
-        "isCorrect": true,
+        "isCorrect": false,
         "scoreWeight": 0
       },
       {
@@ -1412,7 +1412,7 @@ export const tiuQuestions: SeedQuestion[] = [
       {
         "label": "C",
         "optionText": "/assets/soal/figural-odd-09-opt-c.svg",
-        "isCorrect": false,
+        "isCorrect": true,
         "scoreWeight": 0
       },
       {
@@ -1431,12 +1431,12 @@ export const tiuQuestions: SeedQuestion[] = [
   },
   {
     "category": "TIU",
-    "topic": "Figural – Serial Matriks 3x3 (Operasi Logika Irisan XOR Geometri)",
+    "topic": "Figural – Matriks 3×3 (Bentuk dan Warna)",
     "difficulty": "SULIT",
-    "questionText": "Dalam sebuah baris matriks 3 sel gambar:  \nSel 1: Lingkaran besar memuat garis horizontal dan garis vertikal (tanda plus $+$).  \nSel 2: Lingkaran besar memuat garis vertikal dan garis diagonal miring.  \nSel 3: Lingkaran besar memuat garis horizontal dan garis diagonal miring (garis vertikal yang sama-sama muncul di Sel 1 dan Sel 2 menghilang).  \n\nKaidah operasi matriks gambar tersebut adalah...",
+    "questionText": "Perhatikan matriks gambar di atas. Gambar manakah yang tepat mengisi kotak bertanda tanya?",
     "imageUrl": "/assets/soal/figural-matrix-10.svg",
-    "imageAlt": "Matriks 3x3 logika pola bentuk dan warna bangun",
-    "explanation": "Soal figural matriks HOTS tingkat lanjut sering menerapkan logika boolean grafis XOR (*Exclusive OR*). Garis vertikal ada di Sel 1 dan Sel 2 sehingga saling meniadakan di Sel 3. Garis horizontal (hanya ada di Sel 1) dan garis diagonal (hanya ada di Sel 2) dipertahankan pada Sel 3.",
+    "imageAlt": "Matriks 3×3 berisi bangun berwarna; kotak kanan bawah berisi tanda tanya",
+    "explanation": "Setiap baris memuat satu jenis bentuk (baris pertama segitiga, baris kedua persegi, baris ketiga lingkaran), dan setiap kolom memuat satu warna (kolom pertama biru, kolom kedua kuning, kolom ketiga merah). Kotak kanan bawah berada di baris lingkaran dan kolom merah, sehingga jawabannya lingkaran merah, yaitu opsi E. Opsi A (segitiga merah) dan D (bintang merah) bentuknya salah, opsi C (lingkaran kuning) warnanya salah, dan opsi B (persegi biru) salah bentuk dan warna.",
     "reference": "Silabus Resmi TIU BKN — Figural – Serial Matriks 3x3 (Operasi Logika Irisan XOR Geometri).",
     "options": [
       {
@@ -1448,7 +1448,7 @@ export const tiuQuestions: SeedQuestion[] = [
       {
         "label": "B",
         "optionText": "/assets/soal/figural-matrix-10-opt-b.svg",
-        "isCorrect": true,
+        "isCorrect": false,
         "scoreWeight": 0
       },
       {
@@ -1466,7 +1466,7 @@ export const tiuQuestions: SeedQuestion[] = [
       {
         "label": "E",
         "optionText": "/assets/soal/figural-matrix-10-opt-e.svg",
-        "isCorrect": false,
+        "isCorrect": true,
         "scoreWeight": 0
       }
     ]
