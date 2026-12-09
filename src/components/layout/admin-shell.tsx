@@ -19,21 +19,21 @@ export function AdminShell({ admin, children }: AdminShellProps) {
   const isLoginPage = pathname === "/admin/login";
 
   if (isLoginPage) {
-    return <div className="min-h-screen bg-slate-950 text-slate-100">{children}</div>;
+    return <div className="min-h-screen bg-kertas-gelap-latar text-kertas-gelap-teks">{children}</div>;
   }
 
   if (!admin) {
-    return <div className="min-h-screen bg-slate-950 text-slate-100">{children}</div>;
+    return <div className="min-h-screen bg-kertas-gelap-latar text-kertas-gelap-teks">{children}</div>;
   }
 
   return (
-    <div className="flex min-h-screen bg-slate-900 text-slate-100">
+    <div className="flex min-h-screen flex-col bg-kertas-gelap-latar text-kertas-gelap-teks md:flex-row">
       {/* 1. Sidebar Navigasi Admin */}
       <AdminSidebar adminName={admin.name} adminEmail={admin.email} />
 
       {/* 2. Area Konten Utama Admin */}
       <div className="flex-1 flex flex-col min-w-0 overflow-y-auto">
-        <main className="flex-1 p-5 sm:p-7 lg:p-9 max-w-7xl w-full mx-auto">
+        <main className="flex-1 p-6 lg:p-8 max-w-7xl w-full mx-auto">
           {children}
         </main>
       </div>

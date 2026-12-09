@@ -37,6 +37,10 @@ const config: Config = {
           "gelap-teks": "#efe9de",
           "gelap-teks-2": "#aaa398",
           "gelap-redup": "#8a847a",
+          // Panel admin (tema gelap): lapisan permukaan dari paling dalam ke paling naik.
+          "gelap-dasar": "#12110f",
+          "gelap-latar": "#161513",
+          "gelap-kartu": "#1c1a18",
         },
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",

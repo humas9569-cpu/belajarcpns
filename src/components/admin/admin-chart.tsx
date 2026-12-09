@@ -1,59 +1,90 @@
-"use client";
-
-import * as React from "react";
-import {
-  BarChart,
-  Bar,
-  XAxis,
-  YAxis,
-  CartesianGrid,
-  Tooltip,
-  ResponsiveContainer,
-  Cell,
-} from "recharts";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-
-interface AdminChartProps {
-  distribution: {
-    category: string;
-    count: number;
-    color: string;
-  }[];
+interface CategoryDistribution {
+  category: "TWK" | "TIU" | "TKP";
+  count: number;
 }
 
+interface AdminChartProps {
+  distribution: CategoryDistribution[];
+}
+
+const categoryMeta: Record<
+  CategoryDistribution["category"],
+  { name: string; swatch: string }
+> = {
+  TWK: { name: "Tes Wawasan Kebangsaan", swatch: "bg-kertas-twk" },
+  TIU: { name: "Tes Intelegensia Umum", swatch: "bg-kertas-tiu" },
+  TKP: { name: "Tes Karakteristik Pribadi", swatch: "bg-kertas-tkp" },
+};
+
+const numberFormat = new Intl.NumberFormat("id-ID");
+
 export function AdminCategoryChart({ distribution }: AdminChartProps) {
+  const total = distribution.reduce((sum, item) => sum + item.count, 0);
+  const percentOf = (count: number) => (total === 0 ? 0 : (count / total) * 100);
+  const summary = distribution
+    .map((item) => `${item.category} ${numberFormat.format(item.count)}`)
+    .join(", ");
+
   return (
-    <Card className="bg-slate-950 border-slate-800 text-slate-100 shadow-xs">
-      <CardHeader className="pb-2">
-        <CardTitle className="text-sm font-semibold text-slate-300">
-          Komposisi Bank Soal Menurut Rumpun
-        </CardTitle>
-      </CardHeader>
-      <CardContent>
-        <div className="h-64 w-full">
-          <ResponsiveContainer width="100%" height="100%">
-            <BarChart data={distribution} margin={{ top: 10, right: 10, left: -20, bottom: 0 }}>
-              <CartesianGrid strokeDasharray="3 3" stroke="#334155" opacity={0.5} />
-              <XAxis dataKey="category" stroke="#94a3b8" fontSize={12} tickLine={false} />
-              <YAxis stroke="#94a3b8" fontSize={12} tickLine={false} allowDecimals={false} />
-              <Tooltip
-                contentStyle={{
-                  backgroundColor: "#0f172a",
-                  borderColor: "#334155",
-                  borderRadius: "8px",
-                  fontSize: "12px",
-                  color: "#f8fafc",
-                }}
-              />
-              <Bar dataKey="count" name="Jumlah Soal" radius={[4, 4, 0, 0]}>
-                {distribution.map((entry, index) => (
-                  <Cell key={`cell-${index}`} fill={entry.color} />
-                ))}
-              </Bar>
-            </BarChart>
-          </ResponsiveContainer>
-        </div>
-      </CardContent>
-    </Card>
+    <section
+      aria-labelledby="komposisi-bank-soal"
+      className="rounded-2xl border border-white/10 bg-kertas-gelap-kartu p-5 sm:p-6"
+    >
+      <h2
+        id="komposisi-bank-soal"
+        className="text-base font-medium text-kertas-gelap-teks"
+      >
+        Komposisi bank soal
+      </h2>
+      <p className="mt-1 text-sm text-kertas-gelap-redup">
+        <span className="font-mono tabular-nums">{numberFormat.format(total)}</span> butir soal per rumpun
+      </p>
+
+      {total === 0 ? (
+        <p className="mt-6 text-sm text-kertas-gelap-redup">Belum ada soal</p>
+      ) : (
+        <>
+          <div
+            role="img"
+            aria-label={`Komposisi bank soal: ${summary}`}
+            className="mt-6 flex h-3 w-full gap-0.5 overflow-hidden rounded-full"
+          >
+            {distribution
+              .filter((item) => item.count > 0)
+              .map((item) => (
+                <div
+                  key={item.category}
+                  className={categoryMeta[item.category].swatch}
+                  style={{ width: `${percentOf(item.count)}%` }}
+                />
+              ))}
+          </div>
+
+          <ul className="mt-5 divide-y divide-white/[0.06]">
+            {distribution.map((item) => (
+              <li
+                key={item.category}
+                className="flex items-center gap-3 py-2.5 text-sm first:pt-0 last:pb-0"
+              >
+                <span
+                  aria-hidden="true"
+                  className={`size-2 shrink-0 rounded-[2px] ${categoryMeta[item.category].swatch}`}
+                />
+                <span className="font-mono text-kertas-gelap-teks">{item.category}</span>
+                <span className="min-w-0 flex-1 truncate text-kertas-gelap-teks-2">
+                  {categoryMeta[item.category].name}
+                </span>
+                <span className="font-mono tabular-nums text-kertas-gelap-teks">
+                  {numberFormat.format(item.count)}
+                </span>
+                <span className="w-12 text-right font-mono tabular-nums text-kertas-gelap-redup">
+                  {Math.round(percentOf(item.count))}%
+                </span>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+    </section>
   );
 }

@@ -4,10 +4,10 @@ import * as React from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { loginAction } from "@/lib/actions/auth";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from "@/components/ui/card";
 import { Shield, AlertCircle, Loader2 } from "lucide-react";
+
+const FOCUS_RING =
+  "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-kertas-gelap-teks-2";
 
 export default function AdminLoginPage() {
   const router = useRouter();
@@ -44,44 +44,39 @@ export default function AdminLoginPage() {
   };
 
   return (
-    <div className="flex min-h-screen flex-col items-center justify-center bg-slate-900 px-4 py-12 sm:px-6 lg:px-8">
+    <div className="flex min-h-screen flex-col items-center justify-center bg-kertas-gelap-latar px-4 py-12 text-kertas-gelap-teks sm:px-6 lg:px-8">
       <div className="w-full max-w-md">
-        <div className="mb-8 text-center">
-          <div className="inline-flex items-center gap-2 rounded-xl bg-slate-800 border border-slate-700 px-4 py-2 text-white shadow-xs">
-            <Shield className="h-5 w-5 text-amber-400" />
-            <span className="font-bold text-base tracking-tight">
-              Portal Administrasi CPNS
-            </span>
-          </div>
+        <div className="mb-8 flex flex-col items-center gap-1 text-center">
+          <Shield className="mb-2 h-5 w-5 text-kertas-gelap-teks-2" strokeWidth={1.5} aria-hidden="true" />
+          <p className="text-base font-medium text-kertas-gelap-teks">Simulasi CPNS</p>
+          <p className="text-sm text-kertas-gelap-redup">Portal administrasi</p>
         </div>
 
-        <Card className="border border-slate-700 bg-slate-800 text-white shadow-2xl">
-          <CardHeader className="space-y-1 text-center">
-            <CardTitle className="text-xl font-bold tracking-tight text-white">
-              Otorisasi Administrator
-            </CardTitle>
-            <CardDescription className="text-slate-400">
+        <div className="rounded-2xl border border-white/10 bg-kertas-gelap-kartu">
+          <div className="space-y-1 p-6 pb-4 text-center">
+            <h1 className="text-xl font-medium text-kertas-gelap-teks">Otorisasi administrator</h1>
+            <p className="text-sm text-kertas-gelap-redup">
               Pintu masuk khusus pengelola bank soal dan paket ujian
-            </CardDescription>
-          </CardHeader>
+            </p>
+          </div>
 
-          <form onSubmit={handleSubmit}>
-            <CardContent className="space-y-4">
-              {error && (
-                <div className="flex items-center gap-2 rounded-lg border border-red-500/50 bg-red-950/50 p-3 text-sm text-red-300">
-                  <AlertCircle className="h-4 w-4 shrink-0 text-red-400" />
-                  <span>{error}</span>
-                </div>
-              )}
+          <form onSubmit={handleSubmit} className="space-y-6 px-6 pb-6">
+            {error && (
+              <div
+                role="alert"
+                className="flex items-start gap-2 rounded-[10px] border border-white/10 bg-white/[0.03] p-3 text-sm text-[#e0a090]"
+              >
+                <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" strokeWidth={1.5} aria-hidden="true" />
+                <span>{error}</span>
+              </div>
+            )}
 
+            <div className="space-y-4">
               <div className="space-y-1.5">
-                <label
-                  htmlFor="admin-email"
-                  className="text-xs font-semibold uppercase tracking-wider text-slate-300"
-                >
-                  Email Administrator
+                <label htmlFor="admin-email" className="text-sm text-kertas-gelap-teks-2">
+                  Email administrator
                 </label>
-                <Input
+                <input
                   id="admin-email"
                   type="email"
                   placeholder="admin@simulasicpns.id"
@@ -90,18 +85,15 @@ export default function AdminLoginPage() {
                   required
                   disabled={loading}
                   autoComplete="email"
-                  className="bg-slate-900 border-slate-700 text-white placeholder:text-slate-500 focus-visible:ring-amber-400"
+                  className={`h-11 w-full rounded-[10px] border border-white/10 bg-kertas-gelap-naik px-3 text-sm text-kertas-gelap-teks placeholder:text-kertas-gelap-redup transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-60 ${FOCUS_RING}`}
                 />
               </div>
 
               <div className="space-y-1.5">
-                <label
-                  htmlFor="admin-password"
-                  className="text-xs font-semibold uppercase tracking-wider text-slate-300"
-                >
-                  Kata Sandi
+                <label htmlFor="admin-password" className="text-sm text-kertas-gelap-teks-2">
+                  Kata sandi
                 </label>
-                <Input
+                <input
                   id="admin-password"
                   type="password"
                   placeholder="••••••••"
@@ -110,39 +102,39 @@ export default function AdminLoginPage() {
                   required
                   disabled={loading}
                   autoComplete="current-password"
-                  className="bg-slate-900 border-slate-700 text-white placeholder:text-slate-500 focus-visible:ring-amber-400"
+                  className={`h-11 w-full rounded-[10px] border border-white/10 bg-kertas-gelap-naik px-3 text-sm text-kertas-gelap-teks placeholder:text-kertas-gelap-redup transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-60 ${FOCUS_RING}`}
                 />
               </div>
-            </CardContent>
+            </div>
 
-            <CardFooter className="flex flex-col space-y-4">
-              <Button
+            <div className="space-y-4">
+              <button
                 type="submit"
-                className="w-full bg-amber-500 text-slate-950 hover:bg-amber-400 font-semibold"
                 disabled={loading}
+                className={`flex h-11 w-full items-center justify-center gap-2 rounded-[10px] bg-kertas-gelap-teks text-sm font-medium text-kertas-gelap transition-colors duration-150 hover:bg-white disabled:cursor-not-allowed disabled:opacity-60 ${FOCUS_RING}`}
               >
                 {loading ? (
                   <>
-                    <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-                    Mengotentikasi...
+                    <Loader2 className="h-4 w-4 animate-spin" strokeWidth={1.5} aria-hidden="true" />
+                    Mengotentikasi
                   </>
                 ) : (
-                  "Masuk sebagai Admin"
+                  "Masuk sebagai administrator"
                 )}
-              </Button>
+              </button>
 
-              <p className="text-center text-xs text-slate-400">
+              <p className="text-center text-sm text-kertas-gelap-redup">
                 Bukan pengelola platform?{" "}
                 <Link
                   href="/login"
-                  className="font-medium text-amber-400 underline underline-offset-4 hover:text-amber-300"
+                  className={`rounded-sm text-kertas-gelap-teks underline underline-offset-4 transition-colors duration-150 hover:text-white ${FOCUS_RING}`}
                 >
                   Kembali ke portal peserta
                 </Link>
               </p>
-            </CardFooter>
+            </div>
           </form>
-        </Card>
+        </div>
       </div>
     </div>
   );
