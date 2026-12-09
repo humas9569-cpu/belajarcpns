@@ -2,6 +2,7 @@ import { redirect } from "next/navigation";
 import { getCurrentUser } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
 import { UserTable, UserRowItem } from "@/components/admin/user-table";
+import { adminPageSubtitle, adminPageTitle } from "@/components/admin/admin-styles";
 
 export const dynamic = "force-dynamic";
 
@@ -39,12 +40,10 @@ export default async function AdminPenggunaPage() {
   return (
     <div className="space-y-6">
       {/* Header Halaman */}
-      <div className="pb-4 border-b border-slate-800">
-        <h1 className="text-2xl font-bold tracking-tight text-white sm:text-3xl">
-          Manajemen Pengguna
-        </h1>
-        <p className="text-sm text-slate-400 mt-1">
-          Daftar akun peserta dan administrator terdaftar beserta status akses dan riwayat aktivitas
+      <div>
+        <h1 className={adminPageTitle}>Manajemen pengguna</h1>
+        <p className={adminPageSubtitle}>
+          Daftar akun peserta dan administrator, status aksesnya, dan jumlah sesi ujian yang selesai
         </p>
       </div>
 

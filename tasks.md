@@ -151,7 +151,7 @@ Dokumen ini memuat roadmap implementasi terstruktur per irisan vertikal (*vertic
 - [x] **T-089**: Unslop landing page: palet `kertas` (kertas krem, tinta, warna rumpun TWK/TIU/TKP) di semua bagian, salinan bahasa Indonesia sentence case, dan penghapusan klaim tak terverifikasi ("< 300 ms", "SERVER BKN", "standar resmi BKN").
 - [x] **T-090**: Unslop dashboard peserta: sidebar tinta gelap hangat (tetap sidebar-only, KS-002), statistik angka dalam satu panel, grafik tren skor dengan warna rumpun dan garis ambang batas sebagai momen utama, riwayat berstatus teks dengan daftar ringkas di layar sempit, tampilan kosong tanpa sapaan dan klaim BKN.
 - [x] **T-091**: Unslop panel admin tahap 1: shell dan sidebar tinta gelap hangat (tanpa amber), navigasi ponsel lewat laci dan sidebar menempel di desktop, halaman Ringkasan (statistik satu panel, komposisi bank soal sebagai batang bertumpuk warna rumpun, sesi dan audit log tanpa pill), dan halaman login admin.
-- [ ] **T-092**: Unslop panel admin tahap 2: Bank soal, Paket ujian (termasuk dialog impor dan kurator), Pengguna, Materi, Audit log, dan dialog edit soal.
+- [x] **T-092**: Unslop panel admin tahap 2: Bank soal, Paket ujian (termasuk dialog impor dan kurator), Pengguna, Materi, Audit log, dan dialog edit soal.
 
 ---
 

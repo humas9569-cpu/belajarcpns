@@ -1,8 +1,6 @@
 "use client";
 
 import * as React from "react";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import {
   Dialog,
@@ -17,7 +15,23 @@ import {
   deleteMaterialAction,
   CreateMaterialInput,
 } from "@/lib/actions/admin";
-import { Plus, Trash2, Clock, Loader2 } from "lucide-react";
+import { Plus, Trash2, Loader2 } from "lucide-react";
+import { cn } from "@/lib/utils";
+import {
+  adminButtonDanger,
+  adminButtonPrimary,
+  adminButtonSecondary,
+  adminCard,
+  adminDialog,
+  adminInput,
+  adminLabel,
+  adminSectionTitle,
+  adminTable,
+  adminTd,
+  adminTh,
+  adminTr,
+  familySwatch,
+} from "@/components/admin/admin-styles";
 
 export interface AdminMaterialRowItem {
   id: string;
@@ -33,10 +47,14 @@ interface MaterialManagerProps {
   materials: AdminMaterialRowItem[];
 }
 
+const statusLabel = (status: AdminMaterialRowItem["status"]) =>
+  status === "PUBLISHED" ? "Diterbitkan" : "Draf";
+
 export function MaterialManager({ materials }: MaterialManagerProps) {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
   const [loading, setLoading] = React.useState(false);
   const [deletingId, setDeletingId] = React.useState<string | null>(null);
+  const fieldId = React.useId();
 
   // Form State
   const [title, setTitle] = React.useState("");
@@ -90,139 +108,130 @@ export function MaterialManager({ materials }: MaterialManagerProps) {
     setDeletingId(null);
   };
 
-  const getCategoryClass = (cat: string) => {
-    switch (cat) {
-      case "TWK":
-        return "border-indigo-500/40 text-indigo-400 bg-indigo-500/10";
-      case "TIU":
-        return "border-cyan-500/40 text-cyan-400 bg-cyan-500/10";
-      case "TKP":
-        return "border-teal-500/40 text-teal-400 bg-teal-500/10";
-      default:
-        return "border-slate-700 text-slate-400";
-    }
-  };
+  const renderDelete = (m: AdminMaterialRowItem) => (
+    <button
+      type="button"
+      disabled={deletingId === m.id}
+      onClick={() => handleDelete(m.id)}
+      aria-label={`Hapus modul ${m.title}`}
+      className={adminButtonDanger}
+    >
+      {deletingId === m.id ? (
+        <Loader2 className="h-4 w-4 animate-spin" />
+      ) : (
+        <Trash2 className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />
+      )}
+    </button>
+  );
+
+  const renderFamily = (category: AdminMaterialRowItem["category"]) => (
+    <span className="inline-flex items-center gap-2 font-mono text-xs text-kertas-gelap-teks-2">
+      <span aria-hidden="true" className={cn("size-2 rounded-[2px]", familySwatch[category])} />
+      {category}
+    </span>
+  );
 
   return (
     <div className="space-y-6">
       {/* Tombol Aksi */}
       <div className="flex justify-end">
-        <Button
-          onClick={() => setIsModalOpen(true)}
-          className="bg-amber-600 hover:bg-amber-500 text-slate-950 font-bold text-xs h-9"
-        >
-          <Plus className="mr-1.5 h-4 w-4" />
-          Tambah Modul Materi
-        </Button>
+        <button type="button" onClick={() => setIsModalOpen(true)} className={adminButtonPrimary}>
+          <Plus className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />
+          Tambah modul materi
+        </button>
       </div>
 
-      {/* Tabel Modul Materi */}
-      <div className="rounded-xl border border-slate-800 bg-slate-950 overflow-hidden shadow-xs">
-        <div className="overflow-x-auto">
-          <table className="w-full text-left text-xs text-slate-300">
-            <thead className="bg-slate-900 border-b border-slate-800 text-slate-400 font-semibold uppercase text-[10px] tracking-wider">
-              <tr>
-                <th className="py-3 px-4">Rumpun</th>
-                <th className="py-3 px-4">Judul Modul</th>
-                <th className="py-3 px-4">Slug URL</th>
-                <th className="py-3 px-4">Estimasi Baca</th>
-                <th className="py-3 px-4">Status</th>
-                <th className="py-3 px-4 text-right">Aksi</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-slate-800/80">
-              {materials.length === 0 ? (
-                <tr>
-                  <td colSpan={6} className="py-8 text-center text-slate-500">
-                    Belum ada modul materi belajar yang dibuat.
-                  </td>
+      {/* Daftar Modul Materi */}
+      <div className={cn(adminCard, "overflow-hidden")}>
+        {materials.length === 0 ? (
+          <p className="px-4 py-8 text-center text-sm text-kertas-gelap-teks-2">
+            Belum ada modul materi belajar. Tambahkan modul pertama agar peserta dapat membacanya.
+          </p>
+        ) : (
+          <>
+            <table className={cn(adminTable, "hidden md:table")}>
+              <thead>
+                <tr className="border-b border-white/10">
+                  <th scope="col" className={adminTh}>Rumpun</th>
+                  <th scope="col" className={adminTh}>Judul modul</th>
+                  <th scope="col" className={adminTh}>Slug URL</th>
+                  <th scope="col" className={adminTh}>Estimasi baca</th>
+                  <th scope="col" className={adminTh}>Status</th>
+                  <th scope="col" className={cn(adminTh, "text-right")}>Aksi</th>
                 </tr>
-              ) : (
-                materials.map((m) => (
-                  <tr key={m.id} className="hover:bg-slate-900/40 transition-colors">
-                    <td className="py-3.5 px-4">
-                      <Badge variant="outline" className={`text-[10px] ${getCategoryClass(m.category)}`}>
-                        {m.category}
-                      </Badge>
-                    </td>
-                    <td className="py-3.5 px-4 font-medium text-white max-w-xs truncate">
+              </thead>
+              <tbody>
+                {materials.map((m) => (
+                  <tr key={m.id} className={adminTr}>
+                    <td className={adminTd}>{renderFamily(m.category)}</td>
+                    <td className={cn(adminTd, "max-w-xs truncate font-medium text-kertas-gelap-teks")}>
                       {m.title}
                     </td>
-                    <td className="py-3.5 px-4 font-mono text-slate-400 text-[11px]">
-                      /{m.slug}
+                    <td className={cn(adminTd, "font-mono text-xs text-kertas-gelap-teks-2")}>/{m.slug}</td>
+                    <td className={cn(adminTd, "whitespace-nowrap font-mono tabular-nums text-kertas-gelap-teks-2")}>
+                      {m.readingTimeMinutes} menit
                     </td>
-                    <td className="py-3.5 px-4 text-slate-400">
-                      <span className="flex items-center gap-1">
-                        <Clock className="h-3 w-3" />
-                        {m.readingTimeMinutes} mnt
-                      </span>
-                    </td>
-                    <td className="py-3.5 px-4">
-                      <Badge
-                        className={`text-[10px] ${
-                          m.status === "PUBLISHED"
-                            ? "bg-emerald-950 text-emerald-400 border-emerald-800"
-                            : "bg-amber-950 text-amber-400 border-amber-800"
-                        }`}
-                      >
-                        {m.status}
-                      </Badge>
-                    </td>
-                    <td className="py-3.5 px-4 text-right">
-                      <Button
-                        size="sm"
-                        variant="ghost"
-                        disabled={deletingId === m.id}
-                        onClick={() => handleDelete(m.id)}
-                        className="h-8 px-2 text-rose-400 hover:text-rose-300 hover:bg-rose-950/40"
-                      >
-                        {deletingId === m.id ? (
-                          <Loader2 className="h-3.5 w-3.5 animate-spin" />
-                        ) : (
-                          <Trash2 className="h-3.5 w-3.5" />
-                        )}
-                      </Button>
-                    </td>
+                    <td className={cn(adminTd, "text-kertas-gelap-teks-2")}>{statusLabel(m.status)}</td>
+                    <td className={cn(adminTd, "text-right")}>{renderDelete(m)}</td>
                   </tr>
-                ))
-              )}
-            </tbody>
-          </table>
-        </div>
+                ))}
+              </tbody>
+            </table>
+
+            <ul className="divide-y divide-white/[0.06] md:hidden">
+              {materials.map((m) => (
+                <li key={m.id} className="space-y-3 p-4">
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="min-w-0">
+                      <p className="break-words font-medium text-kertas-gelap-teks">{m.title}</p>
+                      <p className="mt-0.5 break-all font-mono text-xs text-kertas-gelap-teks-2">/{m.slug}</p>
+                    </div>
+                    {renderDelete(m)}
+                  </div>
+                  <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-kertas-gelap-teks-2">
+                    {renderFamily(m.category)}
+                    <span className="font-mono tabular-nums">{m.readingTimeMinutes} menit</span>
+                    <span>{statusLabel(m.status)}</span>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
       </div>
 
       {/* Modal Dialog Tambah Materi */}
       <Dialog open={isModalOpen} onOpenChange={(open) => !loading && setIsModalOpen(open)}>
-        <DialogContent className="sm:max-w-lg bg-slate-950 border-slate-800 text-slate-100">
+        <DialogContent className={cn(adminDialog, "sm:max-w-lg")}>
           <form onSubmit={handleCreate}>
             <DialogHeader>
-              <DialogTitle className="text-base font-bold text-white">
-                Tambah Modul Belajar Baru
-              </DialogTitle>
-              <DialogDescription className="text-xs text-slate-400">
+              <DialogTitle className={adminSectionTitle}>Tambah modul belajar baru</DialogTitle>
+              <DialogDescription className="text-sm text-kertas-gelap-teks-2">
                 Tulis artikel materi konsep, rumus ringkas, atau strategi menjawab untuk peserta
               </DialogDescription>
             </DialogHeader>
 
-            <div className="space-y-4 py-4 text-xs">
-              <div className="space-y-1">
-                <label className="font-semibold text-slate-300">Judul Modul</label>
+            <div className="space-y-4 py-4">
+              <div className="space-y-1.5">
+                <label htmlFor={`${fieldId}-judul`} className={adminLabel}>Judul modul</label>
                 <Input
+                  id={`${fieldId}-judul`}
                   value={title}
                   onChange={(e) => handleTitleChange(e.target.value)}
                   placeholder="Contoh: Logika Posisi & Silogisme Praktis"
                   required
-                  className="h-9 bg-slate-900 border-slate-800 text-slate-100 placeholder:text-slate-500"
+                  className={cn(adminInput, "h-9")}
                 />
               </div>
 
               <div className="grid grid-cols-2 gap-3">
-                <div className="space-y-1">
-                  <label className="font-semibold text-slate-300">Rumpun</label>
+                <div className="space-y-1.5">
+                  <label htmlFor={`${fieldId}-rumpun`} className={adminLabel}>Rumpun</label>
                   <select
+                    id={`${fieldId}-rumpun`}
                     value={category}
                     onChange={(e) => setCategory(e.target.value as "TWK" | "TIU" | "TKP")}
-                    className="w-full h-9 rounded-md bg-slate-900 border border-slate-800 px-3 text-xs text-slate-200"
+                    className={cn(adminInput, "h-9 w-full px-3")}
                   >
                     <option value="TWK">TWK</option>
                     <option value="TIU">TIU</option>
@@ -230,70 +239,69 @@ export function MaterialManager({ materials }: MaterialManagerProps) {
                   </select>
                 </div>
 
-                <div className="space-y-1">
-                  <label className="font-semibold text-slate-300">Estimasi Baca (Menit)</label>
+                <div className="space-y-1.5">
+                  <label htmlFor={`${fieldId}-menit`} className={adminLabel}>Estimasi baca (menit)</label>
                   <Input
+                    id={`${fieldId}-menit`}
                     type="number"
                     value={readingTimeMinutes}
                     onChange={(e) => setReadingTimeMinutes(Number(e.target.value))}
                     min={1}
-                    className="h-9 bg-slate-900 border-slate-800 text-slate-100"
+                    className={cn(adminInput, "h-9")}
                   />
                 </div>
               </div>
 
-              <div className="space-y-1">
-                <label className="font-semibold text-slate-300">Slug URL</label>
+              <div className="space-y-1.5">
+                <label htmlFor={`${fieldId}-slug`} className={adminLabel}>Slug URL</label>
                 <Input
+                  id={`${fieldId}-slug`}
                   value={slug}
                   onChange={(e) => setSlug(e.target.value)}
                   required
-                  className="h-9 bg-slate-900 border-slate-800 text-slate-100 font-mono"
+                  className={cn(adminInput, "h-9 font-mono")}
                 />
               </div>
 
-              <div className="space-y-1">
-                <label className="font-semibold text-slate-300">Status</label>
+              <div className="space-y-1.5">
+                <label htmlFor={`${fieldId}-status`} className={adminLabel}>Status</label>
                 <select
+                  id={`${fieldId}-status`}
                   value={status}
                   onChange={(e) => setStatus(e.target.value as "DRAFT" | "PUBLISHED")}
-                  className="w-full h-9 rounded-md bg-slate-900 border border-slate-800 px-3 text-xs text-slate-200"
+                  className={cn(adminInput, "h-9 w-full px-3")}
                 >
-                  <option value="PUBLISHED">Dipublikasikan</option>
-                  <option value="DRAFT">Draf</option>
+                  <option value="PUBLISHED">Diterbitkan (langsung aktif)</option>
+                  <option value="DRAFT">Draf (disembunyikan)</option>
                 </select>
               </div>
 
-              <div className="space-y-1">
-                <label className="font-semibold text-slate-300">Konten Pembelajaran</label>
+              <div className="space-y-1.5">
+                <label htmlFor={`${fieldId}-konten`} className={adminLabel}>Konten pembelajaran</label>
                 <textarea
+                  id={`${fieldId}-konten`}
                   value={content}
                   onChange={(e) => setContent(e.target.value)}
                   rows={6}
                   required
-                  placeholder="Tulis materi penjelasan, ringkasan, atau tips trik di sini..."
-                  className="w-full rounded-md bg-slate-900 border border-slate-800 p-3 text-xs text-slate-100 placeholder:text-slate-500 focus:outline-none focus:ring-1 focus:ring-amber-500 leading-relaxed"
+                  placeholder="Tulis penjelasan, ringkasan, atau tips di sini"
+                  className={cn(adminInput, "w-full p-3 leading-relaxed")}
                 />
               </div>
             </div>
 
             <DialogFooter>
-              <Button
+              <button
                 type="button"
-                variant="outline"
                 disabled={loading}
                 onClick={() => setIsModalOpen(false)}
-                className="border-slate-800 bg-slate-900 text-slate-300 text-xs"
+                className={adminButtonSecondary}
               >
                 Batal
-              </Button>
-              <Button
-                type="submit"
-                disabled={loading}
-                className="bg-amber-600 hover:bg-amber-500 text-slate-950 font-bold text-xs"
-              >
-                {loading ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : "Simpan Modul"}
-              </Button>
+              </button>
+              <button type="submit" disabled={loading} className={adminButtonPrimary}>
+                {loading ? <Loader2 className="h-4 w-4 animate-spin" /> : "Simpan modul"}
+              </button>
             </DialogFooter>
           </form>
         </DialogContent>

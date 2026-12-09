@@ -1,9 +1,29 @@
 import { redirect } from "next/navigation";
 import { getCurrentUser } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
-import { Badge } from "@/components/ui/badge";
+import { cn } from "@/lib/utils";
+import {
+  adminCard,
+  adminMeta,
+  adminPageSubtitle,
+  adminPageTitle,
+  adminTable,
+  adminTd,
+  adminTh,
+  adminTr,
+} from "@/components/admin/admin-styles";
 
 export const dynamic = "force-dynamic";
+
+const formatWaktu = (value: Date) =>
+  value.toLocaleDateString("id-ID", {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+    hour: "2-digit",
+    minute: "2-digit",
+    timeZone: "Asia/Jakarta",
+  });
 
 export default async function AdminAuditPage() {
   const admin = await getCurrentUser();
@@ -28,67 +48,72 @@ export default async function AdminAuditPage() {
 
   return (
     <div className="space-y-6">
-      <div className="pb-4 border-b border-slate-800">
-        <h1 className="text-2xl font-bold tracking-tight text-white sm:text-3xl">
-          Log Audit Keamanan Sistem
-        </h1>
-        <p className="text-sm text-slate-400 mt-1">
+      <div>
+        <h1 className={adminPageTitle}>Log audit keamanan sistem</h1>
+        <p className={adminPageSubtitle}>
           Catatan riwayat seluruh tindakan administratif sensitif untuk audit kepatuhan dan integritas data
         </p>
       </div>
 
-      <div className="rounded-xl border border-slate-800 bg-slate-950 overflow-hidden shadow-xs">
-        <div className="overflow-x-auto">
-          <table className="w-full text-left text-xs text-slate-300">
-            <thead className="bg-slate-900 border-b border-slate-800 text-slate-400 font-semibold uppercase text-[10px] tracking-wider">
-              <tr>
-                <th className="py-3 px-4">Waktu (WIB)</th>
-                <th className="py-3 px-4">Administrator</th>
-                <th className="py-3 px-4">Jenis Tindakan</th>
-                <th className="py-3 px-4">Entitas Target</th>
-                <th className="py-3 px-4">Keterangan Aktivitas</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-slate-800/80">
-              {logs.length === 0 ? (
-                <tr>
-                  <td colSpan={5} className="py-8 text-center text-slate-500">
-                    Belum ada catatan aktivitas admin.
-                  </td>
+      <div className={cn(adminCard, "overflow-hidden")}>
+        {logs.length === 0 ? (
+          <p className="px-4 py-8 text-center text-sm text-kertas-gelap-teks-2">
+            Belum ada aktivitas admin yang tercatat. Catatan akan muncul setelah ada tindakan administratif.
+          </p>
+        ) : (
+          <>
+            <table className={cn(adminTable, "hidden md:table")}>
+              <thead>
+                <tr className="border-b border-white/10">
+                  <th scope="col" className={adminTh}>Waktu (WIB)</th>
+                  <th scope="col" className={adminTh}>Admin</th>
+                  <th scope="col" className={adminTh}>Aksi</th>
+                  <th scope="col" className={adminTh}>Target</th>
+                  <th scope="col" className={adminTh}>Detail</th>
                 </tr>
-              ) : (
-                logs.map((log) => (
-                  <tr key={log.id} className="hover:bg-slate-900/40 transition-colors">
-                    <td className="py-3.5 px-4 text-slate-400 font-mono text-[11px] whitespace-nowrap">
-                      {new Date(log.createdAt).toLocaleDateString("id-ID", {
-                        day: "numeric",
-                        month: "short",
-                        year: "numeric",
-                        hour: "2-digit",
-                        minute: "2-digit",
-                      })}
+              </thead>
+              <tbody>
+                {logs.map((log) => (
+                  <tr key={log.id} className={adminTr}>
+                    <td className={cn(adminTd, "whitespace-nowrap font-mono tabular-nums text-kertas-gelap-teks-2")}>
+                      {formatWaktu(log.createdAt)}
                     </td>
-                    <td className="py-3.5 px-4">
-                      <p className="font-semibold text-white">{log.admin.name}</p>
-                      <p className="text-[10px] text-slate-400">{log.admin.email}</p>
+                    <td className={adminTd}>
+                      <p className="font-medium text-kertas-gelap-teks">{log.admin.name}</p>
+                      <p className="text-xs text-kertas-gelap-redup">{log.admin.email}</p>
                     </td>
-                    <td className="py-3.5 px-4">
-                      <Badge variant="outline" className="border-amber-500/40 text-amber-400 bg-amber-500/10 text-[10px]">
-                        {log.action}
-                      </Badge>
+                    <td className={adminTd}>
+                      <span className={adminMeta}>{log.action}</span>
                     </td>
-                    <td className="py-3.5 px-4 font-mono text-[11px] text-slate-400">
+                    <td className={cn(adminTd, "font-mono text-xs text-kertas-gelap-teks-2")}>
                       {log.targetEntity}
                     </td>
-                    <td className="py-3.5 px-4 text-slate-300 max-w-md">
+                    <td className={cn(adminTd, "max-w-md text-kertas-gelap-teks-2")}>
                       {log.details || "-"}
                     </td>
                   </tr>
-                ))
-              )}
-            </tbody>
-          </table>
-        </div>
+                ))}
+              </tbody>
+            </table>
+
+            <ul className="divide-y divide-white/[0.06] md:hidden">
+              {logs.map((log) => (
+                <li key={log.id} className="space-y-2 p-4">
+                  <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
+                    <span className={adminMeta}>{formatWaktu(log.createdAt)}</span>
+                    <span className={adminMeta}>{log.action}</span>
+                  </div>
+                  <div>
+                    <p className="font-medium text-kertas-gelap-teks">{log.admin.name}</p>
+                    <p className="break-all text-xs text-kertas-gelap-redup">{log.admin.email}</p>
+                  </div>
+                  <p className="break-all font-mono text-xs text-kertas-gelap-teks-2">{log.targetEntity}</p>
+                  <p className="text-sm text-kertas-gelap-teks-2">{log.details || "-"}</p>
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
       </div>
     </div>
   );

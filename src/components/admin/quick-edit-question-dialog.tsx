@@ -1,9 +1,17 @@
 "use client";
 
 import * as React from "react";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { cn } from "@/lib/utils";
+import {
+  adminButtonPrimary,
+  adminButtonSecondary,
+  adminDialog,
+  adminInput,
+  adminLabel,
+  adminMeta,
+  familySwatch,
+} from "@/components/admin/admin-styles";
 import {
   Dialog,
   DialogContent,
@@ -13,7 +21,7 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog";
 import { updateQuestionAction, UpdateQuestionInput } from "@/lib/actions/admin";
-import { Loader2, Save, Image as ImageIcon, CheckCircle } from "lucide-react";
+import { Loader2, CheckCircle } from "lucide-react";
 
 export interface EditableQuestion {
   id: string;
@@ -137,100 +145,100 @@ export function QuickEditQuestionDialog({
     setLoading(false);
   };
 
+  const textareaClass = cn(adminInput, "w-full p-3 leading-relaxed");
+
   return (
     <Dialog open={isOpen} onOpenChange={(open) => !loading && !open && onClose()}>
-      <DialogContent className="sm:max-w-3xl max-h-[90vh] overflow-y-auto bg-slate-950 border-slate-800 text-slate-100 p-6">
+      <DialogContent className={cn(adminDialog, "max-h-[90vh] overflow-y-auto p-6 sm:max-w-3xl")}>
         <form onSubmit={handleSubmit} className="space-y-5">
-          <DialogHeader className="border-b border-slate-850 pb-3">
-            <div className="flex items-center justify-between gap-3">
-              <div className="flex items-center gap-2">
-                <Badge className="bg-amber-500/10 text-amber-400 border-amber-500/30 text-xs">
-                  No. {question.orderIndex}
-                </Badge>
-                <Badge variant="outline" className="border-slate-700 text-slate-300 text-xs">
-                  {question.category}
-                </Badge>
-                <DialogTitle className="text-base font-bold text-white">
-                  Edit Butir Soal #{question.orderIndex}
-                </DialogTitle>
-              </div>
+          <DialogHeader className="border-b border-white/[0.06] pb-3">
+            <div className="flex flex-wrap items-center gap-3">
+              <span className="inline-flex items-center gap-2">
+                <span
+                  className={cn("size-2 rounded-[2px]", familySwatch[question.category])}
+                  aria-hidden="true"
+                />
+                <span className={adminMeta}>{question.category}</span>
+              </span>
+              <DialogTitle className="text-base font-medium text-kertas-gelap-teks">
+                Edit butir soal <span className="font-mono tabular-nums">#{question.orderIndex}</span>
+              </DialogTitle>
             </div>
-            <DialogDescription className="text-xs text-slate-400 mt-1">
-              Perbarui narasi soal, aset visual gambar, opsi jawaban, dan kunci pembahasan langsung di paket ini.
+            <DialogDescription className="mt-1 text-sm text-kertas-gelap-teks-2">
+              Perbarui teks soal, gambar, opsi jawaban, dan pembahasan langsung di paket ini.
             </DialogDescription>
           </DialogHeader>
 
-          {/* Form Header: Topik & Kesulitan */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
-            <div className="sm:col-span-2 space-y-1">
-              <label className="font-semibold text-slate-300">Topik / Sub-Kompetensi</label>
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+            <div className="space-y-1.5 sm:col-span-2">
+              <label htmlFor="edit-topik" className={adminLabel}>Topik atau subkompetensi</label>
               <Input
+                id="edit-topik"
                 value={topic}
                 onChange={(e) => setTopic(e.target.value)}
-                placeholder="Misal: Nasionalisme Ekonomi, Silogisme, Pelayanan Publik"
+                placeholder="Misalnya: Nasionalisme ekonomi, silogisme, pelayanan publik"
                 required
-                className="h-8 bg-slate-900 border-slate-800 text-slate-100 text-xs"
+                className={cn(adminInput, "h-10")}
               />
             </div>
 
-            <div className="space-y-1">
-              <label className="font-semibold text-slate-300">Tingkat Kesulitan</label>
+            <div className="space-y-1.5">
+              <label htmlFor="edit-kesulitan" className={adminLabel}>Tingkat kesulitan</label>
               <select
+                id="edit-kesulitan"
                 value={difficulty}
                 onChange={(e) => setDifficulty(e.target.value as "MUDAH" | "SEDANG" | "SULIT")}
-                className="w-full h-8 px-2.5 rounded-md bg-slate-900 border border-slate-800 text-slate-100 text-xs focus:ring-1 focus:ring-amber-500"
+                className={cn(adminInput, "h-10 w-full px-3")}
               >
-                <option value="MUDAH">MUDAH</option>
-                <option value="SEDANG">SEDANG</option>
-                <option value="SULIT">SULIT</option>
+                <option value="MUDAH">Mudah</option>
+                <option value="SEDANG">Sedang</option>
+                <option value="SULIT">Sulit</option>
               </select>
             </div>
           </div>
 
-          {/* Narasi Soal */}
-          <div className="space-y-1 text-xs">
-            <label className="font-semibold text-slate-300">Pernyataan Soal / Kasus</label>
+          <div className="space-y-1.5">
+            <label htmlFor="edit-teks" className={adminLabel}>Pernyataan atau kasus soal</label>
             <textarea
+              id="edit-teks"
               value={questionText}
               onChange={(e) => setQuestionText(e.target.value)}
               rows={4}
               required
-              placeholder="Tuliskan stimulus teks narasi atau pertanyaan soal..."
-              className="w-full p-3 rounded-md bg-slate-900 border border-slate-800 text-slate-100 text-xs leading-relaxed focus:outline-hidden focus:ring-1 focus:ring-amber-500"
+              placeholder="Tuliskan teks stimulus atau pertanyaan soal"
+              className={textareaClass}
             />
           </div>
 
-          {/* Aset Gambar Diagram Soal (Opsional) */}
-          <div className="space-y-1 text-xs bg-slate-900/60 p-3 rounded-lg border border-slate-850">
-            <div className="flex items-center justify-between">
-              <label className="font-semibold text-slate-300 flex items-center gap-1.5">
-                <ImageIcon className="h-3.5 w-3.5 text-amber-400" />
-                URL Diagram Soal (Opsional untuk Figural TIU / Diagram TKP)
+          <div className="space-y-1.5 rounded-[10px] border border-white/[0.06] bg-white/[0.02] p-3">
+            <div className="flex flex-wrap items-center justify-between gap-1">
+              <label htmlFor="edit-gambar" className={adminLabel}>
+                URL diagram soal (opsional, untuk figural TIU atau diagram TKP)
               </label>
-              <span className="text-[10px] text-slate-500">Contoh: /assets/soal/figural-analogi-01.svg</span>
+              <span className={adminMeta}>/assets/soal/figural-analogi-01.svg</span>
             </div>
             <Input
+              id="edit-gambar"
               value={imageUrl}
               onChange={(e) => setImageUrl(e.target.value)}
-              placeholder="Kosongkan bila soal berbasis teks murni"
-              className="h-8 bg-slate-950 border-slate-800 text-slate-100 text-xs font-mono"
+              placeholder="Kosongkan bila soal berupa teks murni"
+              className={cn(adminInput, "h-10 font-mono")}
             />
             {imageUrl && (
-              <div className="mt-2 p-2 bg-slate-950 rounded border border-slate-800 flex items-center gap-3">
-                <img src={imageUrl} alt="Pratinjau Diagram" className="h-14 max-w-[200px] object-contain rounded" />
-                <span className="text-[11px] text-slate-400">Pratinjau Diagram Soal</span>
+              <div className="mt-2 flex items-center gap-3 rounded-lg border border-white/10 bg-kertas-gelap-naik p-2">
+                <img src={imageUrl} alt="Pratinjau diagram" className="h-14 max-w-[200px] rounded object-contain" />
+                <span className="text-xs text-kertas-gelap-redup">Pratinjau diagram soal</span>
               </div>
             )}
           </div>
 
-          {/* 5 Opsi Jawaban (A s.d. E) */}
-          <div className="space-y-2 text-xs">
-            <div className="flex items-center justify-between">
-              <label className="font-semibold text-slate-200">
-                Pilihan Jawaban (A – E) &amp; {isTKP ? "Pembobotan Skala 1–5 Poin" : "Kunci Jawaban Benar"}
-              </label>
-              <span className="text-[10px] text-slate-400">
-                {isTKP ? "Setiap opsi wajib memiliki bobot 1 sampai 5" : "Klik tombol 'Kunci Benar' pada opsi yang valid"}
+          <div className="space-y-2">
+            <div className="flex flex-wrap items-center justify-between gap-1">
+              <span className={adminLabel}>
+                Pilihan jawaban (A sampai E) dan {isTKP ? "bobot skala 1 sampai 5 poin" : "kunci jawaban benar"}
+              </span>
+              <span className="text-xs text-kertas-gelap-redup">
+                {isTKP ? "Setiap opsi wajib memiliki bobot 1 sampai 5" : "Pilih opsi yang menjadi kunci benar"}
               </span>
             </div>
 
@@ -241,48 +249,48 @@ export function QuickEditQuestionDialog({
                 return (
                   <div
                     key={opt.label}
-                    className={`p-2.5 rounded-lg border transition-colors flex flex-col sm:flex-row items-start sm:items-center gap-3 ${
+                    className={cn(
+                      "flex flex-col items-start gap-3 rounded-[10px] border p-2.5 sm:flex-row sm:items-center",
                       !isTKP && opt.isCorrect
-                        ? "bg-emerald-950/20 border-emerald-600/50"
-                        : "bg-slate-900 border-slate-800"
-                    }`}
+                        ? "border-kertas-gelap-lulus/40 bg-white/[0.03]"
+                        : "border-white/[0.06] bg-kertas-gelap-naik"
+                    )}
                   >
-                    {/* Badge Label */}
-                    <div className="flex items-center gap-2 shrink-0">
-                      <span className="h-6 w-6 rounded-md bg-slate-800 border border-slate-700 font-bold text-amber-400 flex items-center justify-center text-xs">
-                        {opt.label}
-                      </span>
-                    </div>
+                    <span className="flex size-7 shrink-0 items-center justify-center rounded-md border border-white/10 font-mono text-sm text-kertas-gelap-teks">
+                      {opt.label}
+                    </span>
 
-                    {/* Input Teks / URL Gambar Opsi */}
-                    <div className="flex-1 w-full flex items-center gap-2">
+                    <div className="flex w-full flex-1 items-center gap-2">
                       <Input
                         value={opt.optionText}
                         onChange={(e) => handleOptionTextChange(opt.label, e.target.value)}
                         placeholder={`Teks opsi ${opt.label} atau path gambar /assets/soal/...`}
+                        aria-label={`Teks opsi ${opt.label}`}
                         required
-                        className="h-8 bg-slate-950 border-slate-800 text-slate-100 text-xs"
+                        className={cn(adminInput, "h-10 bg-kertas-gelap-latar")}
                       />
                       {isImageOpt && (
-                        <div className="h-8 w-10 shrink-0 bg-slate-950 rounded border border-slate-800 p-0.5 flex items-center justify-center">
+                        <div className="flex h-10 w-12 shrink-0 items-center justify-center rounded border border-white/10 bg-kertas-gelap-latar p-0.5">
                           <img src={opt.optionText} alt={`Opsi ${opt.label}`} className="h-full object-contain" />
                         </div>
                       )}
                     </div>
 
-                    {/* Kontrol Kunci / Bobot */}
-                    <div className="shrink-0 flex items-center gap-2">
+                    <div className="flex shrink-0 items-center gap-2">
                       {isTKP ? (
-                        <div className="flex items-center gap-1.5 bg-slate-950 px-2 py-1 rounded border border-slate-800">
-                          <span className="text-[10px] text-slate-400 font-medium">Bobot:</span>
+                        <div className="flex items-center gap-2">
+                          <label htmlFor={`edit-bobot-${opt.label}`} className="text-sm text-kertas-gelap-teks-2">
+                            Bobot
+                          </label>
                           <select
+                            id={`edit-bobot-${opt.label}`}
                             value={opt.scoreWeight}
                             onChange={(e) => handleScoreWeightChange(opt.label, Number(e.target.value))}
-                            className="bg-transparent text-amber-400 font-bold text-xs focus:outline-hidden"
+                            className={cn(adminInput, "h-10 bg-kertas-gelap-latar px-2 font-mono tabular-nums")}
                           >
                             {[1, 2, 3, 4, 5].map((w) => (
-                              <option key={w} value={w} className="bg-slate-900 text-slate-100">
-                                {w} Poin
+                              <option key={w} value={w}>
+                                {w} poin
                               </option>
                             ))}
                           </select>
@@ -291,14 +299,15 @@ export function QuickEditQuestionDialog({
                         <button
                           type="button"
                           onClick={() => handleSetCorrect(opt.label)}
-                          className={`px-2.5 py-1 rounded text-[11px] font-semibold transition-colors cursor-pointer flex items-center gap-1 ${
-                            opt.isCorrect
-                              ? "bg-emerald-600 text-white"
-                              : "bg-slate-800 text-slate-400 hover:text-slate-200"
-                          }`}
+                          aria-pressed={opt.isCorrect}
+                          className={cn(
+                            adminButtonSecondary,
+                            "h-9",
+                            opt.isCorrect && "border-kertas-gelap-lulus/40 text-kertas-gelap-lulus"
+                          )}
                         >
-                          <CheckCircle className="h-3 w-3" />
-                          {opt.isCorrect ? "Kunci Benar (+5)" : "Jadikan Kunci"}
+                          <CheckCircle className="h-4 w-4" strokeWidth={1.5} />
+                          {opt.isCorrect ? "Kunci benar (+5)" : "Jadikan kunci"}
                         </button>
                       )}
                     </div>
@@ -308,59 +317,47 @@ export function QuickEditQuestionDialog({
             </div>
           </div>
 
-          {/* Pembahasan & Referensi */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
-            <div className="space-y-1">
-              <label className="font-semibold text-slate-300">Pembahasan Bernalar</label>
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+            <div className="space-y-1.5">
+              <label htmlFor="edit-pembahasan" className={adminLabel}>Pembahasan</label>
               <textarea
+                id="edit-pembahasan"
                 value={explanation}
                 onChange={(e) => setExplanation(e.target.value)}
                 rows={3}
                 required
-                placeholder="Uraikan penalaran kunci jawaban / rasionalisasi bobot nilai..."
-                className="w-full p-2.5 rounded-md bg-slate-900 border border-slate-800 text-slate-100 text-xs leading-relaxed focus:outline-hidden focus:ring-1 focus:ring-amber-500"
+                placeholder="Uraikan penalaran kunci jawaban atau alasan bobot nilai"
+                className={textareaClass}
               />
             </div>
 
-            <div className="space-y-1">
-              <label className="font-semibold text-slate-300">Sumber Referensi / Dasar Hukum</label>
+            <div className="space-y-1.5">
+              <label htmlFor="edit-rujukan" className={adminLabel}>Sumber rujukan atau dasar hukum</label>
               <textarea
+                id="edit-rujukan"
                 value={reference}
                 onChange={(e) => setReference(e.target.value)}
                 rows={3}
-                placeholder="Rujukan undang-undang, buku pedoman, atau PermenPAN-RB..."
-                className="w-full p-2.5 rounded-md bg-slate-900 border border-slate-800 text-slate-100 text-xs leading-relaxed focus:outline-hidden focus:ring-1 focus:ring-amber-500"
+                placeholder="Undang-undang, buku pedoman, atau PermenPAN-RB"
+                className={textareaClass}
               />
             </div>
           </div>
 
-          <DialogFooter className="border-t border-slate-850 pt-3">
-            <Button
-              type="button"
-              variant="outline"
-              disabled={loading}
-              onClick={onClose}
-              className="border-slate-800 text-slate-300 hover:bg-slate-900 text-xs h-9"
-            >
+          <DialogFooter className="border-t border-white/[0.06] pt-3">
+            <button type="button" disabled={loading} onClick={onClose} className={adminButtonSecondary}>
               Batal
-            </Button>
-            <Button
-              type="submit"
-              disabled={loading}
-              className="bg-amber-600 hover:bg-amber-500 text-slate-950 font-bold text-xs h-9"
-            >
+            </button>
+            <button type="submit" disabled={loading} className={adminButtonPrimary}>
               {loading ? (
                 <>
-                  <Loader2 className="mr-1.5 h-3.5 w-3.5 animate-spin" />
-                  Menyimpan...
+                  <Loader2 className="h-4 w-4 animate-spin" strokeWidth={1.5} />
+                  Menyimpan
                 </>
               ) : (
-                <>
-                  <Save className="mr-1.5 h-3.5 w-3.5" />
-                  Simpan Perubahan
-                </>
+                "Simpan perubahan"
               )}
-            </Button>
+            </button>
           </DialogFooter>
         </form>
       </DialogContent>

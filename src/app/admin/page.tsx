@@ -148,7 +148,7 @@ export default async function AdminDashboardPage() {
                     </p>
                     <p
                       className={`text-xs ${
-                        att.score?.isPassed ? "text-[#7fbf9a]" : "text-[#e0a090]"
+                        att.score?.isPassed ? "text-kertas-gelap-lulus" : "text-kertas-gelap-gagal"
                       }`}
                     >
                       {att.score?.isPassed ? "Lulus" : "Belum lulus"}
@@ -188,6 +188,8 @@ export default async function AdminDashboardPage() {
                         month: "short",
                         hour: "2-digit",
                         minute: "2-digit",
+                        // Server Vercel berjalan di UTC; samakan dengan log audit yang ditampilkan dalam WIB.
+                        timeZone: "Asia/Jakarta",
                       })}
                     </span>
                   </div>

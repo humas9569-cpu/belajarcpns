@@ -1,11 +1,19 @@
 "use client";
 
 import * as React from "react";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { toggleUserSuspendAction } from "@/lib/actions/admin";
 import { Search, UserX, UserCheck, Loader2 } from "lucide-react";
+import { cn } from "@/lib/utils";
+import {
+  adminButtonGhost,
+  adminCard,
+  adminInput,
+  adminTable,
+  adminTd,
+  adminTh,
+  adminTr,
+} from "@/components/admin/admin-styles";
 
 export interface UserRowItem {
   id: string;
@@ -21,6 +29,15 @@ interface UserTableProps {
   users: UserRowItem[];
   currentAdminId: string;
 }
+
+const roleLabel = (role: string) => (role === "ADMIN" ? "Admin" : "Peserta");
+
+const formatTanggal = (iso: string) =>
+  new Date(iso).toLocaleDateString("id-ID", {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+  });
 
 export function UserTable({ users, currentAdminId }: UserTableProps) {
   const [searchQuery, setSearchQuery] = React.useState("");
@@ -41,119 +58,118 @@ export function UserTable({ users, currentAdminId }: UserTableProps) {
     setLoadingId(null);
   };
 
+  const renderAction = (u: UserRowItem) => {
+    if (u.id === currentAdminId) {
+      return <span className="text-xs text-kertas-gelap-redup">Akun Anda</span>;
+    }
+
+    const isLoading = loadingId === u.id;
+    const Icon = u.isSuspended ? UserCheck : UserX;
+
+    return (
+      <button
+        type="button"
+        disabled={isLoading}
+        onClick={() => handleToggleSuspend(u.id, u.isSuspended)}
+        className={cn(
+          adminButtonGhost,
+          u.isSuspended ? "text-kertas-gelap-lulus" : "text-kertas-gelap-gagal",
+        )}
+      >
+        {isLoading ? (
+          <Loader2 className="h-4 w-4 animate-spin" />
+        ) : (
+          <>
+            <Icon className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />
+            {u.isSuspended ? "Pulihkan" : "Tangguhkan"}
+          </>
+        )}
+      </button>
+    );
+  };
+
+  const emptyMessage =
+    users.length === 0
+      ? "Belum ada pengguna terdaftar."
+      : "Tidak ada pengguna yang cocok dengan pencarian. Coba nama atau email lain.";
+
   return (
     <div className="space-y-4">
-      {/* Search Input */}
       <div className="relative max-w-sm">
-        <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-500" />
+        <Search
+          className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-kertas-gelap-redup"
+          strokeWidth={1.5}
+          aria-hidden="true"
+        />
         <Input
-          placeholder="Cari pengguna berdasarkan nama atau email..."
+          type="search"
+          aria-label="Cari pengguna"
+          placeholder="Cari nama atau email pengguna"
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
-          className="pl-9 h-9 text-xs bg-slate-950 border-slate-800 text-slate-100 placeholder:text-slate-500"
+          className={cn(adminInput, "h-9 pl-9")}
         />
       </div>
 
-      {/* Tabel Pengguna */}
-      <div className="rounded-xl border border-slate-800 bg-slate-950 overflow-hidden shadow-xs">
-        <div className="overflow-x-auto">
-          <table className="w-full text-left text-xs text-slate-300">
-            <thead className="bg-slate-900 border-b border-slate-800 text-slate-400 font-semibold uppercase text-[10px] tracking-wider">
-              <tr>
-                <th className="py-3 px-4">Nama Lengkap</th>
-                <th className="py-3 px-4">Email</th>
-                <th className="py-3 px-4">Peran</th>
-                <th className="py-3 px-4">Sesi Ujian</th>
-                <th className="py-3 px-4">Terdaftar Sejak</th>
-                <th className="py-3 px-4">Status</th>
-                <th className="py-3 px-4 text-right">Aksi</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-slate-800/80">
-              {filteredUsers.length === 0 ? (
-                <tr>
-                  <td colSpan={7} className="py-8 text-center text-slate-500">
-                    Tidak ada pengguna ditemukan.
-                  </td>
+      <div className={cn(adminCard, "overflow-hidden")}>
+        {filteredUsers.length === 0 ? (
+          <p className="px-4 py-8 text-center text-sm text-kertas-gelap-teks-2">{emptyMessage}</p>
+        ) : (
+          <>
+            <table className={cn(adminTable, "hidden md:table")}>
+              <thead>
+                <tr className="border-b border-white/10">
+                  <th scope="col" className={adminTh}>Nama lengkap</th>
+                  <th scope="col" className={adminTh}>Email</th>
+                  <th scope="col" className={adminTh}>Peran</th>
+                  <th scope="col" className={adminTh}>Sesi ujian</th>
+                  <th scope="col" className={adminTh}>Terdaftar sejak</th>
+                  <th scope="col" className={adminTh}>Status</th>
+                  <th scope="col" className={cn(adminTh, "text-right")}>Aksi</th>
                 </tr>
-              ) : (
-                filteredUsers.map((u) => {
-                  const isSelf = u.id === currentAdminId;
-                  const isLoading = loadingId === u.id;
+              </thead>
+              <tbody>
+                {filteredUsers.map((u) => (
+                  <tr key={u.id} className={adminTr}>
+                    <td className={cn(adminTd, "font-medium text-kertas-gelap-teks")}>{u.name}</td>
+                    <td className={cn(adminTd, "break-all text-kertas-gelap-teks-2")}>{u.email}</td>
+                    <td className={cn(adminTd, "text-kertas-gelap-teks-2")}>{roleLabel(u.role)}</td>
+                    <td className={cn(adminTd, "font-mono tabular-nums text-kertas-gelap-teks-2")}>
+                      {u.totalAttempts} sesi
+                    </td>
+                    <td className={cn(adminTd, "whitespace-nowrap font-mono tabular-nums text-kertas-gelap-teks-2")}>
+                      {formatTanggal(u.createdAt)}
+                    </td>
+                    <td className={cn(adminTd, "text-kertas-gelap-teks-2", u.isSuspended && "text-kertas-gelap-gagal")}>
+                      {u.isSuspended ? "Ditangguhkan" : "Aktif"}
+                    </td>
+                    <td className={cn(adminTd, "text-right")}>{renderAction(u)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
 
-                  return (
-                    <tr key={u.id} className="hover:bg-slate-900/40 transition-colors">
-                      <td className="py-3 px-4 font-medium text-white">{u.name}</td>
-                      <td className="py-3 px-4 text-slate-400">{u.email}</td>
-                      <td className="py-3 px-4">
-                        <Badge
-                          variant="outline"
-                          className={`text-[10px] ${
-                            u.role === "ADMIN"
-                              ? "border-amber-500/40 text-amber-400 bg-amber-500/10"
-                              : "border-slate-700 text-slate-400 bg-slate-900"
-                          }`}
-                        >
-                          {u.role}
-                        </Badge>
-                      </td>
-                      <td className="py-3 px-4 font-mono">{u.totalAttempts} Sesi</td>
-                      <td className="py-3 px-4 text-slate-400">
-                        {new Date(u.createdAt).toLocaleDateString("id-ID", {
-                          day: "numeric",
-                          month: "short",
-                          year: "numeric",
-                        })}
-                      </td>
-                      <td className="py-3 px-4">
-                        {u.isSuspended ? (
-                          <Badge className="bg-rose-950 text-rose-400 border border-rose-800 text-[10px]">
-                            Ditangguhkan
-                          </Badge>
-                        ) : (
-                          <Badge className="bg-emerald-950 text-emerald-400 border border-emerald-800 text-[10px]">
-                            Aktif
-                          </Badge>
-                        )}
-                      </td>
-                      <td className="py-3 px-4 text-right">
-                        {isSelf ? (
-                          <span className="text-[11px] text-slate-500 italic">Akun Anda</span>
-                        ) : (
-                          <Button
-                            size="sm"
-                            variant="outline"
-                            disabled={isLoading}
-                            onClick={() => handleToggleSuspend(u.id, u.isSuspended)}
-                            className={`h-7 px-2.5 text-[11px] font-medium border ${
-                              u.isSuspended
-                                ? "border-emerald-600/40 text-emerald-400 hover:bg-emerald-950/40"
-                                : "border-rose-600/40 text-rose-400 hover:bg-rose-950/40"
-                            }`}
-                          >
-                            {isLoading ? (
-                              <Loader2 className="h-3 w-3 animate-spin" />
-                            ) : u.isSuspended ? (
-                              <>
-                                <UserCheck className="mr-1 h-3 w-3" />
-                                Pulihkan
-                              </>
-                            ) : (
-                              <>
-                                <UserX className="mr-1 h-3 w-3" />
-                                Tangguhkan
-                              </>
-                            )}
-                          </Button>
-                        )}
-                      </td>
-                    </tr>
-                  );
-                })
-              )}
-            </tbody>
-          </table>
-        </div>
+            <ul className="divide-y divide-white/[0.06] md:hidden">
+              {filteredUsers.map((u) => (
+                <li key={u.id} className="space-y-3 p-4">
+                  <div className="min-w-0">
+                    <p className="break-words font-medium text-kertas-gelap-teks">{u.name}</p>
+                    <p className="mt-0.5 break-all text-xs text-kertas-gelap-teks-2">{u.email}</p>
+                  </div>
+                  <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-kertas-gelap-teks-2">
+                    <span>{roleLabel(u.role)}</span>
+                    <span className="font-mono tabular-nums">{u.totalAttempts} sesi</span>
+                    <span className="font-mono tabular-nums">Terdaftar {formatTanggal(u.createdAt)}</span>
+                    <span className={cn(u.isSuspended && "text-kertas-gelap-gagal")}>
+                      {u.isSuspended ? "Ditangguhkan" : "Aktif"}
+                    </span>
+                  </div>
+                  <div className="flex justify-end">{renderAction(u)}</div>
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
       </div>
     </div>
   );

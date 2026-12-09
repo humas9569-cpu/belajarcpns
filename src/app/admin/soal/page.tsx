@@ -2,6 +2,7 @@ import { redirect } from "next/navigation";
 import { getCurrentUser } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
 import { QuestionList, QuestionRowItem } from "@/components/admin/question-list";
+import { adminPageSubtitle, adminPageTitle } from "@/components/admin/admin-styles";
 
 export const dynamic = "force-dynamic";
 
@@ -30,12 +31,10 @@ export default async function AdminBankSoalPage() {
 
   return (
     <div className="space-y-6">
-      <div className="pb-4 border-b border-slate-800">
-        <h1 className="text-2xl font-bold tracking-tight text-white sm:text-3xl">
-          Bank Soal Simulasi SKD
-        </h1>
-        <p className="text-sm text-slate-400 mt-1">
-          Kelola seluruh bank butir soal untuk rumpun TWK, TIU, dan TKP beserta kunci jawaban dan pembahasannya
+      <div>
+        <h1 className={adminPageTitle}>Bank soal</h1>
+        <p className={adminPageSubtitle}>
+          Kelola butir soal TWK, TIU, dan TKP beserta kunci jawaban dan pembahasannya
         </p>
       </div>
 

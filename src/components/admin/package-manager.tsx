@@ -3,8 +3,6 @@
 import * as React from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import {
   Dialog,
@@ -24,19 +22,33 @@ import {
 } from "@/lib/actions/admin";
 import { DEFAULT_PACKAGE_COMPOSITION, CATEGORY_ORDER } from "@/lib/exam-policy";
 import type { AuditIssue, AuditReport } from "@/lib/validations/package-import";
+import { cn } from "@/lib/utils";
+import {
+  adminButtonGhost,
+  adminButtonPrimary,
+  adminButtonSecondary,
+  adminCard,
+  adminDialog,
+  adminFocus,
+  adminInput,
+  adminLabel,
+  adminMeta,
+  adminSectionTitle,
+  adminTable,
+  adminTd,
+  adminTh,
+  adminTr,
+  familySwatch,
+} from "@/components/admin/admin-styles";
 import {
   AlertCircle,
   AlertTriangle,
   CheckCircle2,
   Download,
   Plus,
-  Clock,
-  BookCheck,
   Loader2,
   Copy,
   UploadCloud,
-  FileSpreadsheet,
-  Edit,
   ArrowRight,
 } from "lucide-react";
 
@@ -67,6 +79,15 @@ interface ImportPreviewState {
 }
 
 const MAX_THUMBNAILS = 48;
+
+// Total butir soal satu paket utuh (standar SKD).
+const TOTAL_QUESTIONS = 110;
+
+const STATUS_LABEL: Record<ExamPackageRowItem["status"], string> = {
+  PUBLISHED: "Diterbitkan",
+  DRAFT: "Draf",
+  ARCHIVED: "Diarsipkan",
+};
 
 // Contoh hanya memperlihatkan format; sengaja tidak lengkap sehingga ditolak pada pemeriksaan komposisi.
 const EXAMPLE_PACKAGE_FILE = {
@@ -170,17 +191,19 @@ function IssueList({
   return (
     <section
       aria-labelledby={headingId}
-      className={`rounded-md border p-2.5 ${
-        isError
-          ? "border-rose-800/60 bg-rose-950/40 text-rose-200"
-          : "border-amber-800/60 bg-amber-950/30 text-amber-200"
-      }`}
+      className="rounded-[10px] border border-white/10 bg-white/[0.03] p-3"
     >
-      <h4 id={headingId} className="mb-1.5 flex items-center gap-1.5 text-xs font-semibold">
-        <Icon className="h-3.5 w-3.5" aria-hidden="true" />
+      <h4
+        id={headingId}
+        className={cn(
+          "mb-1.5 flex items-center gap-1.5 text-sm font-medium",
+          isError ? "text-kertas-gelap-gagal" : "text-kertas-gelap-teks"
+        )}
+      >
+        <Icon className="size-4" strokeWidth={1.5} aria-hidden="true" />
         {heading} ({issues.length})
       </h4>
-      <ul className="max-h-40 space-y-1 overflow-y-auto pr-1 text-[11px] leading-relaxed">
+      <ul className="max-h-40 space-y-1 overflow-y-auto pr-1 text-xs leading-relaxed text-kertas-gelap-teks-2">
         {issues.map((issue, position) => (
           <li key={`${issue.code}-${issue.questionIndex ?? "paket"}-${position}`}>{issue.message}</li>
         ))}
@@ -376,322 +399,340 @@ export function PackageManager({ packages, availableQuestions }: PackageManagerP
     setFailedImages((prev) => new Set(prev).add(ref));
   };
 
+  const renderRowActions = (pkg: ExamPackageRowItem) => {
+    const isToggling = toggleLoadingId === pkg.id;
+    const isCloning = cloningId === pkg.id;
+
+    return (
+      <div className="flex flex-wrap items-center gap-1">
+        <Link href={`/admin/paket-ujian/${pkg.id}`} className={adminButtonSecondary}>
+          Kelola soal
+          <ArrowRight className="size-4" strokeWidth={1.5} aria-hidden="true" />
+        </Link>
+
+        <button
+          type="button"
+          disabled={isCloning}
+          onClick={() => handleClonePackage(pkg)}
+          className={adminButtonGhost}
+          title="Duplikasi seluruh butir soal paket ini menjadi paket draf baru"
+        >
+          {isCloning ? (
+            <Loader2 className="size-4 animate-spin" strokeWidth={1.5} aria-hidden="true" />
+          ) : (
+            <Copy className="size-4" strokeWidth={1.5} aria-hidden="true" />
+          )}
+          Kloning
+        </button>
+
+        {pkg.status === "PUBLISHED" ? (
+          <button
+            type="button"
+            disabled={isToggling}
+            onClick={() => handleToggleStatus(pkg.id, "DRAFT")}
+            className={adminButtonGhost}
+          >
+            {isToggling ? (
+              <Loader2 className="size-4 animate-spin" strokeWidth={1.5} aria-hidden="true" />
+            ) : (
+              "Jadikan draf"
+            )}
+          </button>
+        ) : (
+          <button
+            type="button"
+            disabled={isToggling}
+            onClick={() => handleToggleStatus(pkg.id, "PUBLISHED")}
+            className={adminButtonGhost}
+          >
+            {isToggling ? (
+              <Loader2 className="size-4 animate-spin" strokeWidth={1.5} aria-hidden="true" />
+            ) : (
+              "Terbitkan"
+            )}
+          </button>
+        )}
+      </div>
+    );
+  };
+
   return (
     <div className="space-y-6">
-      {/* Header Aksi: Buat Baru & Impor Massal */}
+      {/* Header aksi: buat baru dan impor */}
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h2 className="text-lg font-bold text-white">Daftar Paket Simulasi Ujian</h2>
-          <p className="text-xs text-slate-400">
-            Kelola paket tryout, kurasi komposisi 110 butir soal, dan gandakan paket untuk peserta
+          <h2 className={adminSectionTitle}>Daftar paket</h2>
+          <p className="mt-1 text-sm text-kertas-gelap-teks-2">
+            Kelola paket tryout dan kurasi {TOTAL_QUESTIONS} butir soal, atau gandakan paket untuk peserta
           </p>
         </div>
 
-        <div className="flex items-center gap-2">
-          <Button
-            onClick={() => setIsImportModalOpen(true)}
-            variant="outline"
-            className="border-slate-700 bg-slate-900 text-slate-200 hover:bg-slate-800 text-xs h-9 cursor-pointer"
-          >
-            <UploadCloud className="mr-1.5 h-4 w-4 text-amber-400" />
-            Impor Paket (JSON / Spreadsheet)
-          </Button>
+        <div className="flex flex-wrap items-center gap-2">
+          <button type="button" onClick={() => setIsImportModalOpen(true)} className={adminButtonSecondary}>
+            <UploadCloud className="size-4" strokeWidth={1.5} aria-hidden="true" />
+            Impor paket
+          </button>
 
-          <Button
-            onClick={() => setIsModalOpen(true)}
-            className="bg-amber-600 hover:bg-amber-500 text-slate-950 font-bold text-xs h-9 cursor-pointer"
-          >
-            <Plus className="mr-1.5 h-4 w-4" />
-            Buat Paket Ujian Baru
-          </Button>
+          <button type="button" onClick={() => setIsModalOpen(true)} className={adminButtonPrimary}>
+            <Plus className="size-4" strokeWidth={1.5} aria-hidden="true" />
+            Buat paket baru
+          </button>
         </div>
       </div>
 
-      {/* Grid Paket Ujian */}
+      {/* Daftar paket */}
       {packages.length === 0 ? (
-        <div className="rounded-xl border border-slate-800 bg-slate-950 p-12 text-center text-slate-400 text-xs">
-          Belum ada paket ujian yang dibuat. Klik tombol di atas untuk membuat paket perdana.
+        <div className={cn(adminCard, "p-10 text-center text-sm text-kertas-gelap-teks-2")}>
+          Belum ada paket ujian. Pilih Buat paket baru atau Impor paket untuk menambahkan yang pertama.
         </div>
       ) : (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-          {packages.map((pkg) => {
-            const isToggling = toggleLoadingId === pkg.id;
-            const isCloning = cloningId === pkg.id;
+        <>
+          {/* Tabel untuk layar md ke atas */}
+          <div className={cn(adminCard, "hidden overflow-hidden md:block")}>
+            <table className={adminTable}>
+              <thead>
+                <tr>
+                  <th scope="col" className={adminTh}>Paket</th>
+                  <th scope="col" className={adminTh}>Durasi</th>
+                  <th scope="col" className={adminTh}>Soal</th>
+                  <th scope="col" className={adminTh}>Ambang TWK / TIU / TKP</th>
+                  <th scope="col" className={adminTh}>Sesi</th>
+                  <th scope="col" className={adminTh}>Status</th>
+                  <th scope="col" className={adminTh}>Aksi</th>
+                </tr>
+              </thead>
+              <tbody>
+                {packages.map((pkg) => (
+                  <tr key={pkg.id} className={adminTr}>
+                    <td className={adminTd}>
+                      <p className="font-medium text-kertas-gelap-teks">{pkg.title}</p>
+                      <p className="mt-0.5 line-clamp-2 max-w-xs text-xs text-kertas-gelap-redup">
+                        {pkg.description || "Belum ada deskripsi"}
+                      </p>
+                    </td>
+                    <td className={cn(adminTd, "font-mono tabular-nums")}>{pkg.durationMinutes} menit</td>
+                    <td className={cn(adminTd, "font-mono tabular-nums")}>
+                      {pkg.questionCount}/{TOTAL_QUESTIONS}
+                    </td>
+                    <td className={cn(adminTd, "font-mono tabular-nums")}>
+                      {pkg.twkPassingGrade} / {pkg.tiuPassingGrade} / {pkg.tkpPassingGrade}
+                    </td>
+                    <td className={cn(adminTd, "font-mono tabular-nums")}>{pkg.attemptCount}</td>
+                    <td className={adminTd}>
+                      <span className={pkg.status === "PUBLISHED" ? "text-kertas-gelap-teks" : "text-kertas-gelap-redup"}>
+                        {STATUS_LABEL[pkg.status]}
+                      </span>
+                    </td>
+                    <td className={adminTd}>{renderRowActions(pkg)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
 
-            return (
-              <div
-                key={pkg.id}
-                className="rounded-xl border border-slate-800 bg-slate-950 p-5 flex flex-col justify-between gap-4 shadow-xs hover:border-slate-700/80 transition-all"
-              >
-                <div className="space-y-3">
-                  <div className="flex items-center justify-between gap-2">
-                    <Badge
-                      className={`text-[10px] ${
-                        pkg.status === "PUBLISHED"
-                          ? "bg-emerald-950 text-emerald-400 border-emerald-800"
-                          : pkg.status === "DRAFT"
-                          ? "bg-amber-950 text-amber-400 border-amber-800"
-                          : "bg-slate-900 text-slate-400 border-slate-700"
-                      }`}
+          {/* Daftar ringkas untuk layar kecil */}
+          <ul className="space-y-3 md:hidden">
+            {packages.map((pkg) => (
+              <li key={pkg.id} className={cn(adminCard, "space-y-3 p-4")}>
+                <div>
+                  <div className="flex items-start justify-between gap-3">
+                    <h3 className="font-medium leading-snug text-kertas-gelap-teks">{pkg.title}</h3>
+                    <span
+                      className={cn(
+                        "shrink-0 text-xs",
+                        pkg.status === "PUBLISHED" ? "text-kertas-gelap-teks" : "text-kertas-gelap-redup"
+                      )}
                     >
-                      {pkg.status}
-                    </Badge>
-
-                    <span className="text-[11px] text-slate-400 font-mono">
-                      {pkg.attemptCount} Sesi Dikerjakan
+                      {STATUS_LABEL[pkg.status]}
                     </span>
                   </div>
+                  <p className="mt-1 line-clamp-2 text-xs text-kertas-gelap-redup">
+                    {pkg.description || "Belum ada deskripsi"}
+                  </p>
+                </div>
 
+                <dl className="grid grid-cols-2 gap-x-3 gap-y-2 text-xs">
                   <div>
-                    <h3 className="font-bold text-base text-white leading-snug">
-                      {pkg.title}
-                    </h3>
-                    <p className="text-xs text-slate-400 line-clamp-2 mt-1">
-                      {pkg.description || "Simulasi resmi standar CAT BKN."}
-                    </p>
+                    <dt className="text-kertas-gelap-redup">Durasi</dt>
+                    <dd className="font-mono tabular-nums text-kertas-gelap-teks-2">{pkg.durationMinutes} menit</dd>
                   </div>
-
-                  <div className="grid grid-cols-2 gap-2 text-xs text-slate-300 bg-slate-900 p-2.5 rounded-lg border border-slate-850">
-                    <div className="flex items-center gap-1.5">
-                      <Clock className="h-3.5 w-3.5 text-slate-500" />
-                      <span>{pkg.durationMinutes} Menit</span>
-                    </div>
-                    <div className="flex items-center gap-1.5">
-                      <BookCheck className="h-3.5 w-3.5 text-slate-500" />
-                      <span className="font-semibold text-amber-400">{pkg.questionCount}/110 Soal</span>
-                    </div>
+                  <div>
+                    <dt className="text-kertas-gelap-redup">Soal</dt>
+                    <dd className="font-mono tabular-nums text-kertas-gelap-teks-2">
+                      {pkg.questionCount}/{TOTAL_QUESTIONS}
+                    </dd>
                   </div>
-
-                  <div className="text-[11px] text-slate-400 space-y-1 bg-slate-900/50 p-2.5 rounded border border-slate-850">
-                    <span className="block font-semibold text-slate-300">Passing Grade:</span>
-                    <div className="flex justify-between font-mono">
-                      <span>TWK: {pkg.twkPassingGrade}</span>
-                      <span>TIU: {pkg.tiuPassingGrade}</span>
-                      <span>TKP: {pkg.tkpPassingGrade}</span>
-                    </div>
+                  <div>
+                    <dt className="text-kertas-gelap-redup">Ambang TWK / TIU / TKP</dt>
+                    <dd className="font-mono tabular-nums text-kertas-gelap-teks-2">
+                      {pkg.twkPassingGrade} / {pkg.tiuPassingGrade} / {pkg.tkpPassingGrade}
+                    </dd>
                   </div>
-                </div>
-
-                {/* Footer Kartu: Navigasi Kurasi Soal, Kloning, & Status */}
-                <div className="pt-3 border-t border-slate-800 space-y-2">
-                  <Link href={`/admin/paket-ujian/${pkg.id}`} className="block w-full">
-                    <Button
-                      size="sm"
-                      className="w-full bg-slate-900 hover:bg-slate-800 text-amber-400 border border-slate-700/80 text-xs font-semibold h-8.5 justify-between"
-                    >
-                      <span className="flex items-center gap-1.5">
-                        <Edit className="h-3.5 w-3.5" />
-                        Kelola &amp; Kurasi Soal
-                      </span>
-                      <ArrowRight className="h-3.5 w-3.5" />
-                    </Button>
-                  </Link>
-
-                  <div className="grid grid-cols-2 gap-2">
-                    <Button
-                      size="sm"
-                      variant="outline"
-                      disabled={isCloning}
-                      onClick={() => handleClonePackage(pkg)}
-                      className="text-[11px] h-8 border-slate-800 text-slate-300 hover:bg-slate-900"
-                      title="Duplikasi seluruh butir soal paket ini menjadi paket draf baru"
-                    >
-                      {isCloning ? (
-                        <Loader2 className="h-3 w-3 animate-spin mr-1" />
-                      ) : (
-                        <Copy className="h-3 w-3 mr-1 text-slate-400" />
-                      )}
-                      Kloning
-                    </Button>
-
-                    {pkg.status === "PUBLISHED" ? (
-                      <Button
-                        size="sm"
-                        variant="outline"
-                        disabled={isToggling}
-                        onClick={() => handleToggleStatus(pkg.id, "DRAFT")}
-                        className="text-[11px] h-8 border-slate-800 text-slate-400 hover:text-slate-200 hover:bg-slate-900"
-                      >
-                        {isToggling ? <Loader2 className="h-3 w-3 animate-spin" /> : "Tarik Draf"}
-                      </Button>
-                    ) : (
-                      <Button
-                        size="sm"
-                        disabled={isToggling}
-                        onClick={() => handleToggleStatus(pkg.id, "PUBLISHED")}
-                        className="text-[11px] h-8 bg-emerald-700 hover:bg-emerald-600 text-white font-semibold"
-                      >
-                        {isToggling ? <Loader2 className="h-3 w-3 animate-spin" /> : "Publikasikan"}
-                      </Button>
-                    )}
+                  <div>
+                    <dt className="text-kertas-gelap-redup">Sesi</dt>
+                    <dd className="font-mono tabular-nums text-kertas-gelap-teks-2">{pkg.attemptCount}</dd>
                   </div>
-                </div>
-              </div>
-            );
-          })}
-        </div>
+                </dl>
+
+                <div className="border-t border-white/[0.06] pt-3">{renderRowActions(pkg)}</div>
+              </li>
+            ))}
+          </ul>
+        </>
       )}
 
-      {/* Modal Dialog Buat Paket Baru Manual */}
+      {/* Dialog buat paket baru */}
       <Dialog open={isModalOpen} onOpenChange={(open) => !loading && setIsModalOpen(open)}>
-        <DialogContent className="sm:max-w-md bg-slate-950 border-slate-800 text-slate-100">
+        <DialogContent className={cn(adminDialog, "sm:max-w-md")}>
           <form onSubmit={handleCreatePackage}>
             <DialogHeader>
-              <DialogTitle className="text-base font-bold text-white">
-                Buat Paket Ujian Baru
-              </DialogTitle>
-              <DialogDescription className="text-xs text-slate-400">
-                Atur judul, durasi waktu, passing grade, dan sambungkan butir soal yang aktif
+              <DialogTitle className="text-base font-medium text-kertas-gelap-teks">Buat paket baru</DialogTitle>
+              <DialogDescription className="text-sm text-kertas-gelap-teks-2">
+                Atur judul, durasi, ambang kelulusan, dan hubungkan butir soal yang aktif
               </DialogDescription>
             </DialogHeader>
 
-            <div className="space-y-4 py-4 text-xs">
-              <div className="space-y-1">
-                <label className="font-semibold text-slate-300">Judul Paket Ujian</label>
+            <div className="space-y-4 py-4 text-sm">
+              <div className="space-y-1.5">
+                <label htmlFor="package-title" className={adminLabel}>Judul paket</label>
                 <Input
+                  id="package-title"
                   value={title}
                   onChange={(e) => setTitle(e.target.value)}
-                  placeholder="Contoh: Paket Simulasi SKD CPNS 2026 — Batch 02"
+                  placeholder="Contoh: Paket simulasi SKD CPNS 2026, batch 02"
                   required
-                  className="h-9 bg-slate-900 border-slate-800 text-slate-100 placeholder:text-slate-500"
+                  className={cn(adminInput, "h-10")}
                 />
               </div>
 
-              <div className="space-y-1">
-                <label className="font-semibold text-slate-300">Deskripsi Ringkas</label>
+              <div className="space-y-1.5">
+                <label htmlFor="package-description" className={adminLabel}>Deskripsi singkat</label>
                 <textarea
+                  id="package-description"
                   value={description}
                   onChange={(e) => setDescription(e.target.value)}
-                  placeholder="Informasi tambahan peruntukan paket simulasi..."
+                  placeholder="Informasi tambahan tentang peruntukan paket"
                   rows={2}
-                  className="w-full rounded-md border border-slate-800 bg-slate-900 p-2.5 text-xs text-slate-100 placeholder:text-slate-500 focus:outline-hidden focus:ring-1 focus:ring-amber-500"
+                  className={cn(adminInput, "w-full p-2.5")}
                 />
               </div>
 
               <div className="grid grid-cols-2 gap-3">
-                <div className="space-y-1">
-                  <label className="font-semibold text-slate-300">Durasi (Menit)</label>
+                <div className="space-y-1.5">
+                  <label htmlFor="package-duration" className={adminLabel}>Durasi (menit)</label>
                   <Input
+                    id="package-duration"
                     type="number"
                     min={30}
                     max={180}
                     value={durationMinutes}
                     onChange={(e) => setDurationMinutes(Number(e.target.value))}
                     required
-                    className="h-9 bg-slate-900 border-slate-800 text-slate-100"
+                    className={cn(adminInput, "h-10 font-mono tabular-nums")}
                   />
                 </div>
 
-                <div className="space-y-1">
-                  <label className="font-semibold text-slate-300">Status Awal</label>
+                <div className="space-y-1.5">
+                  <label htmlFor="package-status" className={adminLabel}>Status awal</label>
                   <select
+                    id="package-status"
                     value={status}
                     onChange={(e) => setStatus(e.target.value as "DRAFT" | "PUBLISHED")}
-                    className="w-full h-9 rounded-md border border-slate-800 bg-slate-900 px-3 text-xs text-slate-100"
+                    className={cn(adminInput, "h-10 w-full px-3")}
                   >
-                    <option value="PUBLISHED">PUBLISHED (Aktif Langsung)</option>
-                    <option value="DRAFT">DRAFT (Disembunyikan)</option>
+                    <option value="PUBLISHED">Diterbitkan (langsung aktif)</option>
+                    <option value="DRAFT">Draf (disembunyikan)</option>
                   </select>
                 </div>
               </div>
 
-              <div className="space-y-2 pt-2 border-t border-slate-800">
-                <span className="block font-semibold text-slate-300">Ambang Batas Nilai (Passing Grade):</span>
-                <div className="grid grid-cols-3 gap-2">
-                  <div className="space-y-1">
-                    <label className="text-[11px] text-slate-400">TWK</label>
+              <fieldset className="space-y-2 border-t border-white/[0.06] pt-4">
+                <legend className={cn(adminLabel, "float-left mb-2 w-full")}>Ambang kelulusan</legend>
+                <div className="clear-both grid grid-cols-3 gap-2">
+                  <div className="space-y-1.5">
+                    <label htmlFor="package-twk" className={adminMeta}>TWK</label>
                     <Input
+                      id="package-twk"
                       type="number"
                       value={twkPassingGrade}
                       onChange={(e) => setTwkPassingGrade(Number(e.target.value))}
-                      className="h-8 bg-slate-900 border-slate-800 text-slate-100 font-mono"
+                      className={cn(adminInput, "h-10 font-mono tabular-nums")}
                     />
                   </div>
-                  <div className="space-y-1">
-                    <label className="text-[11px] text-slate-400">TIU</label>
+                  <div className="space-y-1.5">
+                    <label htmlFor="package-tiu" className={adminMeta}>TIU</label>
                     <Input
+                      id="package-tiu"
                       type="number"
                       value={tiuPassingGrade}
                       onChange={(e) => setTiuPassingGrade(Number(e.target.value))}
-                      className="h-8 bg-slate-900 border-slate-800 text-slate-100 font-mono"
+                      className={cn(adminInput, "h-10 font-mono tabular-nums")}
                     />
                   </div>
-                  <div className="space-y-1">
-                    <label className="text-[11px] text-slate-400">TKP</label>
+                  <div className="space-y-1.5">
+                    <label htmlFor="package-tkp" className={adminMeta}>TKP</label>
                     <Input
+                      id="package-tkp"
                       type="number"
                       value={tkpPassingGrade}
                       onChange={(e) => setTkpPassingGrade(Number(e.target.value))}
-                      className="h-8 bg-slate-900 border-slate-800 text-slate-100 font-mono"
+                      className={cn(adminInput, "h-10 font-mono tabular-nums")}
                     />
                   </div>
                 </div>
-              </div>
+              </fieldset>
 
-              <div className="pt-2">
-                <label className="flex items-center gap-2 cursor-pointer">
+              <div className="pt-1">
+                <label className="flex cursor-pointer items-center gap-2">
                   <input
                     type="checkbox"
                     checked={autoIncludeAllQuestions}
                     onChange={(e) => setAutoIncludeAllQuestions(e.target.checked)}
-                    className="rounded border-slate-700 bg-slate-900 text-amber-500 focus:ring-amber-500"
+                    className={cn("size-4 rounded border-white/20 bg-kertas-gelap-naik accent-kertas-gelap-teks", adminFocus)}
                   />
-                  <span className="text-slate-300">
-                    Otomatis hubungkan {availableQuestions.length} butir bank soal aktif ke paket ini
+                  <span className="text-kertas-gelap-teks-2">
+                    Hubungkan otomatis {availableQuestions.length} butir bank soal ke paket ini
                   </span>
                 </label>
               </div>
             </div>
 
-            <DialogFooter className="border-t border-slate-800 pt-3">
-              <Button
-                type="button"
-                variant="outline"
-                disabled={loading}
-                onClick={() => setIsModalOpen(false)}
-                className="border-slate-800 text-slate-300 hover:bg-slate-900 text-xs h-9"
-              >
+            <DialogFooter className="border-t border-white/[0.06] pt-3">
+              <button type="button" disabled={loading} onClick={() => setIsModalOpen(false)} className={adminButtonSecondary}>
                 Batal
-              </Button>
-              <Button
-                type="submit"
-                disabled={loading}
-                className="bg-amber-600 hover:bg-amber-500 text-slate-950 font-bold text-xs h-9"
-              >
+              </button>
+              <button type="submit" disabled={loading} className={adminButtonPrimary}>
                 {loading ? (
                   <>
-                    <Loader2 className="mr-1.5 h-3.5 w-3.5 animate-spin" />
-                    Menyimpan...
+                    <Loader2 className="size-4 animate-spin" strokeWidth={1.5} aria-hidden="true" />
+                    Menyimpan
                   </>
                 ) : (
-                  "Simpan Paket"
+                  "Simpan paket"
                 )}
-              </Button>
+              </button>
             </DialogFooter>
           </form>
         </DialogContent>
       </Dialog>
 
-      {/* Modal Dialog Impor Massal JSON: periksa dahulu, baru simpan */}
+      {/* Dialog impor paket: periksa dahulu, baru simpan */}
       <Dialog open={isImportModalOpen} onOpenChange={(open) => !importLoading && setIsImportModalOpen(open)}>
-        <DialogContent className="max-h-svh overflow-y-auto sm:max-w-2xl bg-slate-950 border-slate-800 text-slate-100">
+        <DialogContent className={cn(adminDialog, "max-h-svh overflow-y-auto sm:max-w-2xl")}>
           <form onSubmit={handleImportSubmit}>
             <DialogHeader>
-              <DialogTitle className="text-base font-bold text-white flex items-center gap-2">
-                <FileSpreadsheet className="h-5 w-5 text-amber-400" aria-hidden="true" />
-                Impor Naskah Paket Soal
-              </DialogTitle>
-              <DialogDescription className="text-xs text-slate-400">
+              <DialogTitle className="text-base font-medium text-kertas-gelap-teks">Impor naskah paket soal</DialogTitle>
+              <DialogDescription className="text-sm text-kertas-gelap-teks-2">
                 Satu berkas JSON membentuk satu paket utuh berisi {DEFAULT_PACKAGE_COMPOSITION.TWK} soal TWK,{" "}
                 {DEFAULT_PACKAGE_COMPOSITION.TIU} soal TIU, dan {DEFAULT_PACKAGE_COMPOSITION.TKP} soal TKP.
                 Periksa berkas lebih dahulu; paket baru dapat disimpan setelah tidak ada kesalahan.
               </DialogDescription>
             </DialogHeader>
 
-            <div className="space-y-4 py-4 text-xs">
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <div className="space-y-1">
-                  <label htmlFor="import-title" className="font-semibold text-slate-300">
+            <div className="space-y-4 py-4 text-sm">
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                <div className="space-y-1.5">
+                  <label htmlFor="import-title" className={adminLabel}>
                     Judul paket
                   </label>
                   <Input
@@ -699,11 +740,11 @@ export function PackageManager({ packages, availableQuestions }: PackageManagerP
                     value={importTitle}
                     onChange={(e) => setImportTitle(e.target.value)}
                     placeholder="Kosongkan bila judul sudah ada di berkas"
-                    className="h-8 bg-slate-900 border-slate-800 text-slate-100"
+                    className={cn(adminInput, "h-10")}
                   />
                 </div>
-                <div className="space-y-1">
-                  <label htmlFor="import-description" className="font-semibold text-slate-300">
+                <div className="space-y-1.5">
+                  <label htmlFor="import-description" className={adminLabel}>
                     Deskripsi singkat
                   </label>
                   <Input
@@ -711,26 +752,20 @@ export function PackageManager({ packages, availableQuestions }: PackageManagerP
                     value={importDescription}
                     onChange={(e) => setImportDescription(e.target.value)}
                     placeholder="Keterangan paket atau sumber naskah"
-                    className="h-8 bg-slate-900 border-slate-800 text-slate-100"
+                    className={cn(adminInput, "h-10")}
                   />
                 </div>
               </div>
 
               <div className="space-y-1.5">
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <label htmlFor="import-json" className="font-semibold text-slate-300">
+                  <label htmlFor="import-json" className={adminLabel}>
                     Isi berkas paket (JSON)
                   </label>
-                  <Button
-                    type="button"
-                    variant="outline"
-                    size="sm"
-                    onClick={handleDownloadExample}
-                    className="border-slate-700 bg-slate-900 text-slate-200 hover:bg-slate-800 hover:text-slate-100 text-[11px]"
-                  >
-                    <Download className="mr-1.5 h-3.5 w-3.5" aria-hidden="true" />
+                  <button type="button" onClick={handleDownloadExample} className={adminButtonGhost}>
+                    <Download className="size-4" strokeWidth={1.5} aria-hidden="true" />
                     Unduh contoh JSON
-                  </Button>
+                  </button>
                 </div>
                 <textarea
                   id="import-json"
@@ -739,9 +774,9 @@ export function PackageManager({ packages, availableQuestions }: PackageManagerP
                   aria-describedby="import-json-hint"
                   placeholder={'Tempelkan isi berkas, misalnya { "title": "...", "questions": [ ... ] }'}
                   rows={8}
-                  className="w-full rounded-md border border-slate-800 bg-slate-900 p-2.5 font-mono text-[11px] text-slate-200 placeholder:text-slate-500 focus:outline-hidden focus:ring-1 focus:ring-amber-500 focus-visible:ring-2 focus-visible:ring-amber-500"
+                  className={cn(adminInput, "w-full p-2.5 font-mono text-xs")}
                 />
-                <p id="import-json-hint" className="text-[11px] text-slate-400">
+                <p id="import-json-hint" className="text-xs text-kertas-gelap-redup">
                   Berkas contoh hanya memperlihatkan format dan sengaja belum lengkap. Berkas yang sebenarnya harus
                   memuat seluruh komposisi soal; jika tidak, pemeriksaan akan menolaknya.
                 </p>
@@ -750,9 +785,9 @@ export function PackageManager({ packages, availableQuestions }: PackageManagerP
               {importError && (
                 <div
                   role="alert"
-                  className="flex items-start gap-2 p-2.5 rounded bg-rose-950/40 border border-rose-800/60 text-rose-300 text-xs"
+                  className="flex items-start gap-2 rounded-[10px] border border-white/10 bg-white/[0.03] p-3 text-kertas-gelap-gagal"
                 >
-                  <AlertCircle className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                  <AlertCircle className="mt-0.5 size-4 shrink-0" strokeWidth={1.5} aria-hidden="true" />
                   <span>{importError}</span>
                 </div>
               )}
@@ -761,35 +796,39 @@ export function PackageManager({ packages, availableQuestions }: PackageManagerP
                 {preview && (
                   <>
                     {!isPreviewCurrent && (
-                      <p className="flex items-center gap-1.5 rounded border border-slate-700 bg-slate-900 p-2.5 text-slate-300">
-                        <AlertTriangle className="h-3.5 w-3.5 shrink-0 text-amber-400" aria-hidden="true" />
+                      <p className="flex items-center gap-2 rounded-[10px] border border-white/10 bg-white/[0.03] p-3 text-kertas-gelap-teks-2">
+                        <AlertTriangle className="size-4 shrink-0" strokeWidth={1.5} aria-hidden="true" />
                         Isi formulir berubah sejak pemeriksaan terakhir. Periksa ulang sebelum menyimpan.
                       </p>
                     )}
 
-                    <div className={`space-y-3 ${isPreviewCurrent ? "" : "opacity-60"}`}>
-                      <div className="rounded-md border border-slate-800 bg-slate-900 p-2.5">
-                        <h4 className="mb-2 font-semibold text-slate-200">Ringkasan pemeriksaan</h4>
+                    <div className={cn("space-y-3", !isPreviewCurrent && "opacity-60")}>
+                      <div className="rounded-[10px] border border-white/10 bg-white/[0.03] p-3">
+                        <h4 className="mb-2 font-medium text-kertas-gelap-teks">Ringkasan pemeriksaan</h4>
                         <dl className="grid grid-cols-3 gap-2">
                           {CATEGORY_ORDER.map((category) => {
                             const actual = preview.report.counts[category];
                             const expected = DEFAULT_PACKAGE_COMPOSITION[category];
                             const matches = actual === expected;
                             return (
-                              <div key={category} className="rounded border border-slate-800 p-2">
-                                <dt className="text-[11px] text-slate-400">{category}</dt>
-                                <dd className="font-mono text-sm text-slate-100">
+                              <div key={category} className="rounded-lg border border-white/[0.06] p-2">
+                                <dt className="flex items-center gap-1.5 font-mono text-xs text-kertas-gelap-redup">
+                                  <span className={cn("size-2 rounded-[2px]", familySwatch[category])} aria-hidden="true" />
+                                  {category}
+                                </dt>
+                                <dd className="font-mono text-sm tabular-nums text-kertas-gelap-teks">
                                   {actual} dari {expected}
                                 </dd>
                                 <dd
-                                  className={`flex items-center gap-1 text-[11px] ${
-                                    matches ? "text-emerald-400" : "text-rose-300"
-                                  }`}
+                                  className={cn(
+                                    "flex items-center gap-1 text-xs",
+                                    matches ? "text-kertas-gelap-lulus" : "text-kertas-gelap-gagal"
+                                  )}
                                 >
                                   {matches ? (
-                                    <CheckCircle2 className="h-3 w-3" aria-hidden="true" />
+                                    <CheckCircle2 className="size-4" strokeWidth={1.5} aria-hidden="true" />
                                   ) : (
-                                    <AlertCircle className="h-3 w-3" aria-hidden="true" />
+                                    <AlertCircle className="size-4" strokeWidth={1.5} aria-hidden="true" />
                                   )}
                                   {matches ? "Sesuai" : "Tidak sesuai"}
                                 </dd>
@@ -797,7 +836,7 @@ export function PackageManager({ packages, availableQuestions }: PackageManagerP
                             );
                           })}
                         </dl>
-                        <p className="mt-2 text-slate-300">
+                        <p className="mt-2 text-kertas-gelap-teks-2">
                           Total {preview.report.total} soal, {preview.report.errors.length} kesalahan,{" "}
                           {preview.report.warnings.length} peringatan.
                           {preview.report.errors.length === 0
@@ -812,12 +851,12 @@ export function PackageManager({ packages, availableQuestions }: PackageManagerP
                       {preview.imageRefs.length > 0 && (
                         <section
                           aria-labelledby="import-images-heading"
-                          className="rounded-md border border-slate-800 bg-slate-900 p-2.5"
+                          className="rounded-[10px] border border-white/10 bg-white/[0.03] p-3"
                         >
-                          <h4 id="import-images-heading" className="mb-2 font-semibold text-slate-200">
+                          <h4 id="import-images-heading" className="mb-2 font-medium text-kertas-gelap-teks">
                             Gambar yang dirujuk ({preview.imageRefs.length})
                             {failedImages.size > 0 && (
-                              <span className="ml-2 font-normal text-rose-300">
+                              <span className="ml-2 font-normal text-kertas-gelap-gagal">
                                 {failedImages.size} gagal dimuat
                               </span>
                             )}
@@ -828,13 +867,14 @@ export function PackageManager({ packages, availableQuestions }: PackageManagerP
                               return (
                                 <li
                                   key={ref}
-                                  className={`flex h-16 flex-col items-center justify-center overflow-hidden rounded border bg-white p-1 ${
-                                    failed ? "border-rose-600" : "border-slate-700"
-                                  }`}
+                                  className={cn(
+                                    "flex h-16 flex-col items-center justify-center overflow-hidden rounded-lg border bg-kertas-gelap-naik p-1",
+                                    failed ? "border-kertas-gelap-gagal" : "border-white/10"
+                                  )}
                                 >
                                   {failed ? (
-                                    <span className="flex flex-col items-center gap-0.5 text-center text-[10px] text-rose-700">
-                                      <AlertTriangle className="h-3.5 w-3.5" aria-hidden="true" />
+                                    <span className="flex flex-col items-center gap-0.5 text-center text-xs text-kertas-gelap-gagal">
+                                      <AlertTriangle className="size-4" strokeWidth={1.5} aria-hidden="true" />
                                       Gagal dimuat
                                     </span>
                                   ) : (
@@ -846,7 +886,7 @@ export function PackageManager({ packages, availableQuestions }: PackageManagerP
                                       height={56}
                                       loading="lazy"
                                       onError={() => markImageFailed(ref)}
-                                      className="h-14 w-14 object-contain"
+                                      className="h-14 w-14 rounded-sm bg-white object-contain"
                                     />
                                   )}
                                 </li>
@@ -854,7 +894,7 @@ export function PackageManager({ packages, availableQuestions }: PackageManagerP
                             })}
                           </ul>
                           {preview.imageRefs.length > MAX_THUMBNAILS && (
-                            <p className="mt-2 text-[11px] text-slate-400">
+                            <p className="mt-2 text-xs text-kertas-gelap-redup">
                               dan {preview.imageRefs.length - MAX_THUMBNAILS} gambar lainnya tidak ditampilkan.
                             </p>
                           )}
@@ -866,49 +906,35 @@ export function PackageManager({ packages, availableQuestions }: PackageManagerP
               </div>
             </div>
 
-            <DialogFooter className="border-t border-slate-800 pt-3">
-              <Button
-                type="button"
-                variant="outline"
-                disabled={importLoading}
-                onClick={() => setIsImportModalOpen(false)}
-                className="border-slate-800 text-slate-300 hover:bg-slate-900 text-xs h-9"
-              >
+            <DialogFooter className="border-t border-white/[0.06] pt-3">
+              <button type="button" disabled={importLoading} onClick={() => setIsImportModalOpen(false)} className={adminButtonGhost}>
                 Batal
-              </Button>
-              <Button
+              </button>
+              <button
                 type="button"
-                variant="outline"
                 disabled={importLoading || previewLoading || importJsonText.trim() === ""}
                 onClick={handlePreviewImport}
-                className="border-slate-700 bg-slate-900 text-slate-200 hover:bg-slate-800 hover:text-slate-100 text-xs h-9"
+                className={adminButtonSecondary}
               >
                 {previewLoading ? (
                   <>
-                    <Loader2 className="mr-1.5 h-3.5 w-3.5 animate-spin" aria-hidden="true" />
-                    Memeriksa...
+                    <Loader2 className="size-4 animate-spin" strokeWidth={1.5} aria-hidden="true" />
+                    Memeriksa
                   </>
                 ) : (
                   "Periksa berkas"
                 )}
-              </Button>
-              <Button
-                type="submit"
-                disabled={!canSaveImport}
-                className="bg-amber-600 hover:bg-amber-500 text-slate-950 font-bold text-xs h-9"
-              >
+              </button>
+              <button type="submit" disabled={!canSaveImport} className={adminButtonPrimary}>
                 {importLoading ? (
                   <>
-                    <Loader2 className="mr-1.5 h-3.5 w-3.5 animate-spin" aria-hidden="true" />
-                    Menyimpan...
+                    <Loader2 className="size-4 animate-spin" strokeWidth={1.5} aria-hidden="true" />
+                    Menyimpan
                   </>
                 ) : (
-                  <>
-                    <UploadCloud className="mr-1.5 h-3.5 w-3.5" aria-hidden="true" />
-                    Simpan paket
-                  </>
+                  "Simpan paket"
                 )}
-              </Button>
+              </button>
             </DialogFooter>
           </form>
         </DialogContent>

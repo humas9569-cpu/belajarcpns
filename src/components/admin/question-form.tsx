@@ -2,10 +2,18 @@
 
 import * as React from "react";
 import { useRouter } from "next/navigation";
-import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { cn } from "@/lib/utils";
+import {
+  adminButtonPrimary,
+  adminButtonSecondary,
+  adminCard,
+  adminInput,
+  adminLabel,
+  adminSectionTitle,
+} from "@/components/admin/admin-styles";
 import { createQuestionAction, CreateQuestionInput } from "@/lib/actions/admin";
-import { Loader2, Image as ImageIcon, CheckCircle2, AlertCircle } from "lucide-react";
+import { Loader2, CheckCircle2 } from "lucide-react";
 
 export function QuestionForm() {
   const router = useRouter();
@@ -90,23 +98,30 @@ export function QuestionForm() {
     }
   };
 
+  const selectClass = cn(adminInput, "h-10 w-full px-3");
+  const textareaClass = cn(adminInput, "w-full p-3 leading-relaxed");
+  const panel = cn(adminCard, "p-4");
+
   return (
-    <form onSubmit={handleSubmit} className="space-y-6 max-w-4xl text-slate-100">
+    <form onSubmit={handleSubmit} className="max-w-4xl space-y-6 text-kertas-gelap-teks">
       {errorMsg && (
-        <div className="p-3.5 rounded-lg bg-rose-950/80 border border-rose-800 text-rose-300 text-xs flex items-center gap-2">
-          <AlertCircle className="h-4 w-4 shrink-0" />
-          <span>{errorMsg}</span>
+        <div
+          role="alert"
+          className="rounded-[10px] border border-white/10 bg-white/[0.03] p-3 text-sm text-kertas-gelap-gagal"
+        >
+          {errorMsg}
         </div>
       )}
 
-      {/* 1. Kategori, Topik & Kesulitan */}
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 bg-slate-950 p-4 rounded-xl border border-slate-800">
+      {/* 1. Rumpun, topik, dan kesulitan */}
+      <div className={cn(panel, "grid grid-cols-1 gap-4 sm:grid-cols-3")}>
         <div className="space-y-1.5">
-          <label className="text-xs font-semibold text-slate-300">Rumpun Soal</label>
+          <label htmlFor="soal-rumpun" className={adminLabel}>Rumpun soal</label>
           <select
+            id="soal-rumpun"
             value={category}
             onChange={(e) => setCategory(e.target.value as "TWK" | "TIU" | "TKP")}
-            className="w-full h-9 rounded-md bg-slate-900 border border-slate-800 px-3 text-xs text-slate-200"
+            className={selectClass}
           >
             <option value="TWK">TWK (Wawasan Kebangsaan)</option>
             <option value="TIU">TIU (Inteligensia Umum)</option>
@@ -115,22 +130,24 @@ export function QuestionForm() {
         </div>
 
         <div className="space-y-1.5">
-          <label className="text-xs font-semibold text-slate-300">Topik / Sub-Materi</label>
+          <label htmlFor="soal-topik" className={adminLabel}>Topik atau submateri</label>
           <Input
+            id="soal-topik"
             value={topic}
             onChange={(e) => setTopic(e.target.value)}
-            placeholder="Contoh: Silogisme / Nasionalisme"
+            placeholder="Contoh: Silogisme atau Nasionalisme"
             required
-            className="h-9 text-xs bg-slate-900 border-slate-800 text-slate-100 placeholder:text-slate-500"
+            className={cn(adminInput, "h-10")}
           />
         </div>
 
         <div className="space-y-1.5">
-          <label className="text-xs font-semibold text-slate-300">Tingkat Kesulitan</label>
+          <label htmlFor="soal-kesulitan" className={adminLabel}>Tingkat kesulitan</label>
           <select
+            id="soal-kesulitan"
             value={difficulty}
             onChange={(e) => setDifficulty(e.target.value as "MUDAH" | "SEDANG" | "SULIT")}
-            className="w-full h-9 rounded-md bg-slate-900 border border-slate-800 px-3 text-xs text-slate-200"
+            className={selectClass}
           >
             <option value="MUDAH">Mudah</option>
             <option value="SEDANG">Sedang</option>
@@ -139,62 +156,60 @@ export function QuestionForm() {
         </div>
       </div>
 
-      {/* 2. Teks Pertanyaan */}
-      <div className="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-1.5">
-        <label className="text-xs font-semibold text-slate-300">
-          Teks Pernyataan / Kasus Soal
-        </label>
+      {/* 2. Teks pertanyaan */}
+      <div className={cn(panel, "space-y-1.5")}>
+        <label htmlFor="soal-teks" className={adminLabel}>Teks pernyataan atau kasus soal</label>
         <textarea
+          id="soal-teks"
           value={questionText}
           onChange={(e) => setQuestionText(e.target.value)}
           required
           rows={5}
-          placeholder="Tuliskan butir soal lengkap di sini..."
-          className="w-full rounded-md bg-slate-900 border border-slate-800 p-3 text-xs text-slate-100 placeholder:text-slate-500 focus:outline-none focus:ring-1 focus:ring-amber-500 leading-relaxed"
+          placeholder="Tuliskan butir soal lengkap di sini"
+          className={textareaClass}
         />
       </div>
 
-      {/* 3. Dukungan Gambar Soal (Figural / Diagram) & Live Preview */}
-      <div className="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-3">
-        <div className="flex items-center gap-2">
-          <ImageIcon className="h-4 w-4 text-amber-400" />
-          <span className="text-xs font-semibold text-slate-300">
-            Aset Gambar Soal (Opsional — untuk Soal Figural TIU / Diagram TKP)
-          </span>
+      {/* 3. Gambar soal (figural atau diagram) dan pratinjau */}
+      <div className={cn(panel, "space-y-3")}>
+        <div>
+          <h2 className={adminSectionTitle}>Gambar soal</h2>
+          <p className="mt-0.5 text-sm text-kertas-gelap-teks-2">
+            Opsional, untuk soal figural TIU atau diagram TKP
+          </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <div className="space-y-1">
-            <label className="text-[11px] text-slate-400">URL Gambar (Lokal / CDN eksternal)</label>
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+          <div className="space-y-1.5">
+            <label htmlFor="soal-gambar-url" className={adminLabel}>URL gambar (lokal atau CDN eksternal)</label>
             <Input
+              id="soal-gambar-url"
               value={imageUrl}
               onChange={(e) => setImageUrl(e.target.value)}
               placeholder="https://... atau /assets/soal/figural-01.png"
-              className="h-9 text-xs bg-slate-900 border-slate-800 text-slate-100 placeholder:text-slate-500"
+              className={cn(adminInput, "h-10")}
             />
           </div>
-          <div className="space-y-1">
-            <label className="text-[11px] text-slate-400">Keterangan Gambar (Alt Text)</label>
+          <div className="space-y-1.5">
+            <label htmlFor="soal-gambar-alt" className={adminLabel}>Keterangan gambar (teks alternatif)</label>
             <Input
+              id="soal-gambar-alt"
               value={imageAlt}
               onChange={(e) => setImageAlt(e.target.value)}
               placeholder="Contoh: Diagram pola 3 kubus berputar"
-              className="h-9 text-xs bg-slate-900 border-slate-800 text-slate-100 placeholder:text-slate-500"
+              className={cn(adminInput, "h-10")}
             />
           </div>
         </div>
 
-        {/* Live Preview Gambar */}
         {imageUrl.trim() && (
-          <div className="mt-2 p-3 rounded-lg border border-slate-800 bg-slate-900 flex flex-col items-center">
-            <span className="text-[10px] text-slate-500 uppercase tracking-wider mb-2">
-              Pratinjau Langsung Gambar
-            </span>
+          <div className="mt-2 flex flex-col items-center rounded-[10px] border border-white/10 bg-kertas-gelap-naik p-3">
+            <span className="mb-2 text-xs text-kertas-gelap-redup">Pratinjau gambar</span>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={imageUrl}
               alt={imageAlt || "Pratinjau soal"}
-              className="max-h-48 w-auto rounded border border-slate-700 object-contain"
+              className="max-h-48 w-auto rounded border border-white/10 object-contain"
               onError={(e) => {
                 (e.target as HTMLElement).style.display = "none";
               }}
@@ -203,16 +218,14 @@ export function QuestionForm() {
         )}
       </div>
 
-      {/* 4. Opsi Pilihan Jawaban (A, B, C, D, E) */}
-      <div className="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-4">
+      {/* 4. Opsi jawaban A sampai E */}
+      <div className={cn(panel, "space-y-4")}>
         <div>
-          <h3 className="text-xs font-bold text-white uppercase tracking-wider">
-            Opsi Pilihan Jawaban (A - E)
-          </h3>
-          <p className="text-[11px] text-slate-400 mt-0.5">
+          <h2 className={adminSectionTitle}>Opsi jawaban (A sampai E)</h2>
+          <p className="mt-0.5 text-sm text-kertas-gelap-teks-2">
             {category === "TKP"
-              ? "Untuk soal TKP, tentukan bobot nilai integer antara 1 sampai 5 poin untuk setiap opsi."
-              : "Untuk TWK/TIU, pilih radio button pada opsi yang menjadi kunci jawaban benar (+5 poin)."}
+              ? "Untuk soal TKP, tentukan bobot nilai bulat 1 sampai 5 poin pada setiap opsi."
+              : "Untuk TWK dan TIU, pilih opsi yang menjadi kunci jawaban benar (+5 poin)."}
           </p>
         </div>
 
@@ -220,34 +233,35 @@ export function QuestionForm() {
           {options.map((opt, idx) => (
             <div
               key={opt.label}
-              className="flex items-center gap-3 p-3 rounded-lg bg-slate-900 border border-slate-800"
+              className="flex flex-col gap-3 rounded-[10px] border border-white/[0.06] bg-kertas-gelap-naik p-3 sm:flex-row sm:items-center"
             >
-              {/* Label A-E */}
-              <span className="h-7 w-7 rounded-md bg-slate-800 text-amber-400 font-bold text-xs flex items-center justify-center shrink-0">
+              <span className="flex size-7 shrink-0 items-center justify-center rounded-md border border-white/10 font-mono text-sm text-kertas-gelap-teks">
                 {opt.label}
               </span>
 
-              {/* Teks Opsi */}
               <Input
                 value={opt.optionText}
                 onChange={(e) => handleOptionTextChange(idx, e.target.value)}
-                placeholder={`Teks pilihan jawaban opsi ${opt.label}...`}
+                placeholder={`Teks pilihan jawaban opsi ${opt.label}`}
+                aria-label={`Teks opsi ${opt.label}`}
                 required
-                className="h-9 text-xs bg-slate-950 border-slate-800 text-slate-100 placeholder:text-slate-500 flex-1"
+                className={cn(adminInput, "h-10 flex-1 bg-kertas-gelap-latar")}
               />
 
-              {/* Penentu Kunci Jawaban / Bobot Nilai */}
               {category === "TKP" ? (
-                <div className="flex items-center gap-1.5 shrink-0">
-                  <span className="text-[11px] text-slate-400">Bobot:</span>
+                <div className="flex shrink-0 items-center gap-2">
+                  <label htmlFor={`soal-bobot-${opt.label}`} className="text-sm text-kertas-gelap-teks-2">
+                    Bobot
+                  </label>
                   <select
+                    id={`soal-bobot-${opt.label}`}
                     value={opt.scoreWeight}
                     onChange={(e) => handleScoreWeightChange(idx, Number(e.target.value))}
-                    className="h-8 rounded bg-slate-950 border border-slate-800 text-xs px-2 text-amber-400 font-semibold"
+                    className={cn(adminInput, "h-10 bg-kertas-gelap-latar px-2 font-mono tabular-nums")}
                   >
                     {[1, 2, 3, 4, 5].map((w) => (
                       <option key={w} value={w}>
-                        {w} Poin
+                        {w} poin
                       </option>
                     ))}
                   </select>
@@ -256,14 +270,15 @@ export function QuestionForm() {
                 <button
                   type="button"
                   onClick={() => handleSetCorrect(idx)}
-                  className={`h-8 px-3 rounded text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer shrink-0 ${
-                    opt.isCorrect
-                      ? "bg-emerald-600 text-white"
-                      : "bg-slate-800 text-slate-400 hover:text-white"
-                  }`}
+                  aria-pressed={opt.isCorrect}
+                  className={cn(
+                    adminButtonSecondary,
+                    "shrink-0",
+                    opt.isCorrect && "border-kertas-gelap-lulus/40 text-kertas-gelap-lulus"
+                  )}
                 >
-                  <CheckCircle2 className="h-3.5 w-3.5" />
-                  {opt.isCorrect ? "Kunci Benar (+5)" : "Pilih Kunci"}
+                  <CheckCircle2 className="h-4 w-4" strokeWidth={1.5} />
+                  {opt.isCorrect ? "Kunci benar (+5)" : "Pilih kunci"}
                 </button>
               )}
             </div>
@@ -271,59 +286,47 @@ export function QuestionForm() {
         </div>
       </div>
 
-      {/* 5. Teks Pembahasan & Rujukan */}
-      <div className="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-3">
+      {/* 5. Pembahasan dan rujukan */}
+      <div className={cn(panel, "space-y-4")}>
         <div className="space-y-1.5">
-          <label className="text-xs font-semibold text-slate-300">
-            Teks Pembahasan Mendalam (Explanation)
-          </label>
+          <label htmlFor="soal-pembahasan" className={adminLabel}>Pembahasan</label>
           <textarea
+            id="soal-pembahasan"
             value={explanation}
             onChange={(e) => setExplanation(e.target.value)}
             required
             rows={4}
-            placeholder="Jelaskan rasionalisasi kunci benar atau alasan bobot tiap opsi..."
-            className="w-full rounded-md bg-slate-900 border border-slate-800 p-3 text-xs text-slate-100 placeholder:text-slate-500 focus:outline-none focus:ring-1 focus:ring-amber-500 leading-relaxed"
+            placeholder="Jelaskan alasan kunci jawaban atau bobot tiap opsi"
+            className={textareaClass}
           />
         </div>
 
         <div className="space-y-1.5">
-          <label className="text-xs font-semibold text-slate-300">
-            Dasar Hukum / Sumber Rujukan (Opsional)
-          </label>
+          <label htmlFor="soal-rujukan" className={adminLabel}>Dasar hukum atau sumber rujukan (opsional)</label>
           <Input
+            id="soal-rujukan"
             value={reference}
             onChange={(e) => setReference(e.target.value)}
             placeholder="Contoh: UU No. 20 Tahun 2023 tentang ASN"
-            className="h-9 text-xs bg-slate-900 border-slate-800 text-slate-100 placeholder:text-slate-500"
+            className={cn(adminInput, "h-10")}
           />
         </div>
       </div>
 
-      {/* Tombol Simpan */}
       <div className="flex items-center justify-end gap-3 pt-2">
-        <Button
-          type="button"
-          variant="outline"
-          onClick={() => router.back()}
-          className="border-slate-800 bg-slate-900 text-slate-300 text-xs h-9"
-        >
+        <button type="button" onClick={() => router.back()} className={adminButtonSecondary}>
           Batal
-        </Button>
-        <Button
-          type="submit"
-          disabled={loading}
-          className="bg-amber-600 hover:bg-amber-500 text-slate-950 font-bold text-xs h-9 px-6"
-        >
+        </button>
+        <button type="submit" disabled={loading} className={cn(adminButtonPrimary, "px-6")}>
           {loading ? (
             <>
-              <Loader2 className="mr-1.5 h-3.5 w-3.5 animate-spin" />
-              Menyimpan Butir Soal...
+              <Loader2 className="h-4 w-4 animate-spin" strokeWidth={1.5} />
+              Menyimpan
             </>
           ) : (
-            "Simpan Butir Soal"
+            "Simpan butir soal"
           )}
-        </Button>
+        </button>
       </div>
     </form>
   );

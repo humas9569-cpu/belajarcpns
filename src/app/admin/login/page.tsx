@@ -64,7 +64,7 @@ export default function AdminLoginPage() {
             {error && (
               <div
                 role="alert"
-                className="flex items-start gap-2 rounded-[10px] border border-white/10 bg-white/[0.03] p-3 text-sm text-[#e0a090]"
+                className="flex items-start gap-2 rounded-[10px] border border-white/10 bg-white/[0.03] p-3 text-sm text-kertas-gelap-gagal"
               >
                 <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" strokeWidth={1.5} aria-hidden="true" />
                 <span>{error}</span>

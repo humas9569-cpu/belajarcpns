@@ -5,6 +5,7 @@ import {
   MaterialManager,
   AdminMaterialRowItem,
 } from "@/components/admin/material-manager";
+import { adminPageSubtitle, adminPageTitle } from "@/components/admin/admin-styles";
 
 export const dynamic = "force-dynamic";
 
@@ -34,11 +35,9 @@ export default async function AdminMateriPage() {
 
   return (
     <div className="space-y-6">
-      <div className="pb-4 border-b border-slate-800">
-        <h1 className="text-2xl font-bold tracking-tight text-white sm:text-3xl">
-          Editor Modul Materi Belajar
-        </h1>
-        <p className="text-sm text-slate-400 mt-1">
+      <div>
+        <h1 className={adminPageTitle}>Editor modul materi belajar</h1>
+        <p className={adminPageSubtitle}>
           Kelola artikel bahan ajar mandiri untuk peserta pada rumpun TWK, TIU, dan TKP
         </p>
       </div>

@@ -41,6 +41,9 @@ const config: Config = {
           "gelap-dasar": "#12110f",
           "gelap-latar": "#161513",
           "gelap-kartu": "#1c1a18",
+          // Status semantik yang diredam agar tetap terbaca di permukaan gelap admin.
+          "gelap-lulus": "#7fbf9a",
+          "gelap-gagal": "#e0a090",
         },
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",

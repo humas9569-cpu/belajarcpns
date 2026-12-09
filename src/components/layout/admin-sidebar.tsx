@@ -104,7 +104,7 @@ function AdminNavContent({
           <button
             type="submit"
             className={cn(
-              "flex h-9 w-full items-center gap-3 rounded-lg px-3 text-sm text-kertas-gelap-redup transition-colors duration-150 hover:bg-white/[0.04] hover:text-[#e0a090]",
+              "flex h-9 w-full items-center gap-3 rounded-lg px-3 text-sm text-kertas-gelap-redup transition-colors duration-150 hover:bg-white/[0.04] hover:text-kertas-gelap-gagal",
               focusRing
             )}
           >

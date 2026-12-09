@@ -3,22 +3,23 @@
 import * as React from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { cn } from "@/lib/utils";
+import {
+  adminButtonSecondary,
+  adminCard,
+  adminFocus,
+  adminInput,
+  adminMeta,
+  adminPageSubtitle,
+  adminPageTitle,
+  familySwatch,
+} from "@/components/admin/admin-styles";
 import {
   QuickEditQuestionDialog,
   EditableQuestion,
 } from "@/components/admin/quick-edit-question-dialog";
-import {
-  ArrowLeft,
-  Search,
-  Edit3,
-  Clock,
-  BookCheck,
-  CheckCircle2,
-  Image as ImageIcon,
-} from "lucide-react";
+import { ArrowLeft, Search, CheckCircle2 } from "lucide-react";
 import { MathRenderer } from "@/components/common/math-renderer";
 import { DEFAULT_PACKAGE_COMPOSITION } from "@/lib/exam-policy";
 
@@ -56,6 +57,18 @@ interface PackageQuestionCuratorProps {
   };
 }
 
+const STATUS_LABEL: Record<string, string> = {
+  PUBLISHED: "Diterbitkan",
+  DRAFT: "Draf",
+  ARCHIVED: "Diarsipkan",
+};
+
+const DIFFICULTY_LABEL: Record<PackageDetailQuestion["difficulty"], string> = {
+  MUDAH: "Mudah",
+  SEDANG: "Sedang",
+  SULIT: "Sulit",
+};
+
 export function PackageQuestionCurator({ packageData }: PackageQuestionCuratorProps) {
   const router = useRouter();
   const [searchQuery, setSearchQuery] = React.useState("");
@@ -83,151 +96,110 @@ export function PackageQuestionCurator({ packageData }: PackageQuestionCuratorPr
     return true;
   });
 
-  const getCategoryTheme = (cat: string) => {
-    switch (cat) {
-      case "TWK":
-        return {
-          badge: "border-indigo-500/40 text-indigo-300 bg-indigo-500/10",
-          border: "border-indigo-900/40",
-        };
-      case "TIU":
-        return {
-          badge: "border-cyan-500/40 text-cyan-300 bg-cyan-500/10",
-          border: "border-cyan-900/40",
-        };
-      case "TKP":
-        return {
-          badge: "border-teal-500/40 text-teal-300 bg-teal-500/10",
-          border: "border-teal-900/40",
-        };
-      default:
-        return {
-          badge: "border-slate-700 text-slate-400 bg-slate-800",
-          border: "border-slate-800",
-        };
-    }
-  };
+  const quotas = [
+    { key: "TWK" as const, count: twkCount, target: DEFAULT_PACKAGE_COMPOSITION.TWK, passing: 65 },
+    { key: "TIU" as const, count: tiuCount, target: DEFAULT_PACKAGE_COMPOSITION.TIU, passing: 80 },
+    { key: "TKP" as const, count: tkpCount, target: DEFAULT_PACKAGE_COMPOSITION.TKP, passing: 166 },
+  ];
 
   return (
     <div className="space-y-6">
-      {/* Header Navigasi Breadcrumb & Judul Paket */}
+      {/* Header: tautan kembali dan judul paket */}
       <div className="space-y-3">
         <Link
           href="/admin/paket-ujian"
-          className="inline-flex items-center gap-1.5 text-xs text-slate-400 hover:text-amber-400 transition-colors"
+          className={cn(
+            "inline-flex items-center gap-1.5 rounded-lg text-sm text-kertas-gelap-teks-2 transition-colors duration-150 hover:text-kertas-gelap-teks",
+            adminFocus
+          )}
         >
-          <ArrowLeft className="h-3.5 w-3.5" />
-          Kembali ke Daftar Paket Ujian
+          <ArrowLeft className="size-4" strokeWidth={1.5} aria-hidden="true" />
+          Kembali ke daftar paket
         </Link>
 
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-800">
+        <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-start">
           <div>
-            <div className="flex items-center gap-2">
-              <h1 className="text-xl sm:text-2xl font-bold tracking-tight text-white">
-                {packageData.title}
-              </h1>
-              <Badge
-                className={`text-[10px] ${
-                  packageData.status === "PUBLISHED"
-                    ? "bg-emerald-950 text-emerald-400 border-emerald-800"
-                    : "bg-amber-950 text-amber-400 border-amber-800"
-                }`}
-              >
-                {packageData.status}
-              </Badge>
-            </div>
-            <p className="text-xs text-slate-400 mt-1 max-w-2xl">
-              {packageData.description || "Lembar kerja kurasi dan pengeditan butir soal spesifik paket ujian ini."}
+            <h1 className={adminPageTitle}>{packageData.title}</h1>
+            <p className={cn(adminPageSubtitle, "max-w-2xl")}>
+              {packageData.description || "Lembar kerja kurasi dan pengeditan butir soal paket ini"}
             </p>
           </div>
 
-          <div className="flex items-center gap-3 shrink-0">
-            <div className="flex items-center gap-2 text-xs text-slate-300 bg-slate-900 px-3 py-1.5 rounded-lg border border-slate-800">
-              <Clock className="h-3.5 w-3.5 text-slate-400" />
-              <span>{packageData.durationMinutes} Menit</span>
+          <dl className="flex shrink-0 flex-wrap items-center gap-x-5 gap-y-1 text-sm">
+            <div className="flex items-baseline gap-1.5">
+              <dt className="text-kertas-gelap-redup">Status</dt>
+              <dd className="text-kertas-gelap-teks-2">{STATUS_LABEL[packageData.status] ?? packageData.status}</dd>
             </div>
-            <div className="flex items-center gap-2 text-xs text-slate-300 bg-slate-900 px-3 py-1.5 rounded-lg border border-slate-800">
-              <BookCheck className="h-3.5 w-3.5 text-slate-400" />
-              <span>{totalCount}/110 Butir Soal</span>
+            <div className="flex items-baseline gap-1.5">
+              <dt className="text-kertas-gelap-redup">Durasi</dt>
+              <dd className="font-mono tabular-nums text-kertas-gelap-teks-2">{packageData.durationMinutes} menit</dd>
             </div>
-          </div>
+            <div className="flex items-baseline gap-1.5">
+              <dt className="text-kertas-gelap-redup">Butir soal</dt>
+              <dd className="font-mono tabular-nums text-kertas-gelap-teks-2">{totalCount}/110</dd>
+            </div>
+          </dl>
         </div>
       </div>
 
-      {/* Komposisi Kuota Rumpun Materi Standar BKN */}
-      <div className="grid grid-cols-1 sm:grid-cols-4 gap-3">
-        <div className="p-3.5 rounded-xl border border-slate-800 bg-slate-950 space-y-1">
-          <div className="flex items-center justify-between text-xs">
-            <span className="text-slate-400">Total Butir Soal</span>
-            <span className="font-bold text-white font-mono">{totalCount}/110</span>
+      {/* Komposisi kuota rumpun materi */}
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-4">
+        <div className={cn(adminCard, "space-y-2 p-4")}>
+          <div className="flex items-center justify-between text-sm">
+            <span className="text-kertas-gelap-teks-2">Total butir soal</span>
+            <span className="font-mono tabular-nums text-kertas-gelap-teks">{totalCount}/110</span>
           </div>
-          <div className="h-1.5 w-full bg-slate-800 rounded-full overflow-hidden">
+          <div className="h-1.5 w-full overflow-hidden rounded-full bg-white/[0.06]">
             <div
-              className="h-full bg-amber-500 rounded-full transition-all"
+              className="h-full rounded-full bg-kertas-gelap-teks-2"
               style={{ width: `${Math.min(100, (totalCount / 110) * 100)}%` }}
             />
           </div>
         </div>
 
-        <div className="p-3.5 rounded-xl border border-slate-800 bg-slate-950 space-y-1">
-          <div className="flex items-center justify-between text-xs">
-            <span className="text-indigo-400 font-medium">TWK (Ambang 65)</span>
-            <span className={`font-bold font-mono ${twkCount === DEFAULT_PACKAGE_COMPOSITION.TWK ? "text-emerald-400" : "text-amber-400"}`}>
-              {twkCount}/{DEFAULT_PACKAGE_COMPOSITION.TWK}
-            </span>
+        {quotas.map((quota) => (
+          <div key={quota.key} className={cn(adminCard, "space-y-2 p-4")}>
+            <div className="flex items-center justify-between text-sm">
+              <span className="flex items-center gap-2 text-kertas-gelap-teks-2">
+                <span className={cn("size-2 rounded-[2px]", familySwatch[quota.key])} aria-hidden="true" />
+                <span className="font-mono">{quota.key}</span>
+                <span className="text-kertas-gelap-redup">ambang {quota.passing}</span>
+              </span>
+              <span
+                className={cn(
+                  "font-mono tabular-nums",
+                  quota.count === quota.target ? "text-kertas-gelap-lulus" : "text-kertas-gelap-teks"
+                )}
+              >
+                {quota.count}/{quota.target}
+              </span>
+            </div>
+            <div className="h-1.5 w-full overflow-hidden rounded-full bg-white/[0.06]">
+              <div
+                className={cn("h-full rounded-full", familySwatch[quota.key])}
+                style={{ width: `${Math.min(100, (quota.count / quota.target) * 100)}%` }}
+              />
+            </div>
           </div>
-          <div className="h-1.5 w-full bg-slate-800 rounded-full overflow-hidden">
-            <div
-              className="h-full bg-indigo-500 rounded-full transition-all"
-              style={{ width: `${Math.min(100, (twkCount / DEFAULT_PACKAGE_COMPOSITION.TWK) * 100)}%` }}
-            />
-          </div>
-        </div>
-
-        <div className="p-3.5 rounded-xl border border-slate-800 bg-slate-950 space-y-1">
-          <div className="flex items-center justify-between text-xs">
-            <span className="text-cyan-400 font-medium">TIU (Ambang 80)</span>
-            <span className={`font-bold font-mono ${tiuCount === DEFAULT_PACKAGE_COMPOSITION.TIU ? "text-emerald-400" : "text-amber-400"}`}>
-              {tiuCount}/{DEFAULT_PACKAGE_COMPOSITION.TIU}
-            </span>
-          </div>
-          <div className="h-1.5 w-full bg-slate-800 rounded-full overflow-hidden">
-            <div
-              className="h-full bg-cyan-500 rounded-full transition-all"
-              style={{ width: `${Math.min(100, (tiuCount / DEFAULT_PACKAGE_COMPOSITION.TIU) * 100)}%` }}
-            />
-          </div>
-        </div>
-
-        <div className="p-3.5 rounded-xl border border-slate-800 bg-slate-950 space-y-1">
-          <div className="flex items-center justify-between text-xs">
-            <span className="text-teal-400 font-medium">TKP (Ambang 166)</span>
-            <span className={`font-bold font-mono ${tkpCount === DEFAULT_PACKAGE_COMPOSITION.TKP ? "text-emerald-400" : "text-amber-400"}`}>
-              {tkpCount}/{DEFAULT_PACKAGE_COMPOSITION.TKP}
-            </span>
-          </div>
-          <div className="h-1.5 w-full bg-slate-800 rounded-full overflow-hidden">
-            <div
-              className="h-full bg-teal-500 rounded-full transition-all"
-              style={{ width: `${Math.min(100, (tkpCount / DEFAULT_PACKAGE_COMPOSITION.TKP) * 100)}%` }}
-            />
-          </div>
-        </div>
+        ))}
       </div>
 
-      {/* Kontrol Filter & Pencarian Soal di Paket */}
-      <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
-        <div className="flex items-center gap-1 bg-slate-950 p-1 rounded-lg border border-slate-800 text-xs">
+      {/* Filter rumpun dan pencarian */}
+      <div className="flex flex-col items-stretch justify-between gap-3 sm:flex-row sm:items-center">
+        <div role="group" aria-label="Saring menurut rumpun" className="flex flex-wrap items-center gap-1">
           {(["ALL", "TWK", "TIU", "TKP"] as const).map((cat) => (
             <button
               key={cat}
               type="button"
+              aria-pressed={selectedCategory === cat}
               onClick={() => setSelectedCategory(cat)}
-              className={`px-3 py-1 rounded font-medium transition-colors cursor-pointer ${
+              className={cn(
+                "inline-flex h-9 items-center rounded-lg px-3 text-sm transition-colors duration-150",
+                adminFocus,
                 selectedCategory === cat
-                  ? "bg-slate-800 text-amber-400 font-semibold shadow-xs"
-                  : "text-slate-400 hover:text-slate-200"
-              }`}
+                  ? "bg-white/[0.08] text-kertas-gelap-teks"
+                  : "text-kertas-gelap-teks-2 hover:bg-white/[0.04] hover:text-kertas-gelap-teks"
+              )}
             >
               {cat === "ALL" ? `Semua (${totalCount})` : `${cat} (${cat === "TWK" ? twkCount : cat === "TIU" ? tiuCount : tkpCount})`}
             </button>
@@ -235,116 +207,106 @@ export function PackageQuestionCurator({ packageData }: PackageQuestionCuratorPr
         </div>
 
         <div className="relative w-full sm:w-72">
-          <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-3.5 w-3.5 text-slate-500" />
+          <Search
+            className="absolute left-3 top-1/2 size-4 -translate-y-1/2 text-kertas-gelap-redup"
+            strokeWidth={1.5}
+            aria-hidden="true"
+          />
           <Input
-            placeholder="Cari nomor, narasi, atau topik..."
+            aria-label="Cari butir soal"
+            placeholder="Cari nomor, narasi, atau topik"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            className="pl-9 h-8 text-xs bg-slate-950 border-slate-800 text-slate-100 placeholder:text-slate-500"
+            className={cn(adminInput, "h-10 pl-9")}
           />
         </div>
       </div>
 
-      {/* Daftar Kartu Butir Soal */}
+      {/* Daftar butir soal */}
       <div className="space-y-3">
         {filteredQuestions.length === 0 ? (
-          <div className="rounded-xl border border-slate-800 bg-slate-950 p-12 text-center text-slate-500 text-xs">
-            Tidak ada butir soal yang sesuai dengan kriteria penyaringan.
+          <div className={cn(adminCard, "p-10 text-center text-sm text-kertas-gelap-teks-2")}>
+            Tidak ada butir soal yang sesuai dengan penyaringan. Ubah kata kunci atau pilih rumpun lain.
           </div>
         ) : (
           filteredQuestions.map((q) => {
-            const theme = getCategoryTheme(q.category);
             const isTKP = q.category === "TKP";
 
             return (
-              <div
-                key={q.id}
-                className="rounded-xl border border-slate-800 bg-slate-950 p-4 sm:p-5 transition-colors hover:border-slate-700/80 space-y-3 shadow-xs"
-              >
-                {/* Header Kartu: Nomor, Rumpun, Topik, Media, Kesulitan, Tombol Edit */}
-                <div className="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b border-slate-850">
-                  <div className="flex items-center gap-2">
-                    <span className="h-6 px-2 rounded-md bg-amber-500/10 border border-amber-500/30 text-amber-400 font-bold font-mono text-xs flex items-center justify-center">
-                      #{q.orderIndex}
-                    </span>
-                    <Badge variant="outline" className={`text-[10px] ${theme.badge}`}>
+              <div key={q.id} className={cn(adminCard, "space-y-3 p-4 sm:p-5")}>
+                {/* Header kartu: nomor, rumpun, topik, kesulitan, tombol ubah */}
+                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/[0.06] pb-3">
+                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                    <span className="font-mono text-sm tabular-nums text-kertas-gelap-teks">#{q.orderIndex}</span>
+                    <span className="flex items-center gap-1.5 font-mono text-xs text-kertas-gelap-teks-2">
+                      <span className={cn("size-2 rounded-[2px]", familySwatch[q.category])} aria-hidden="true" />
                       {q.category}
-                    </Badge>
-                    <span className="font-semibold text-white text-xs">{q.topic}</span>
+                    </span>
+                    <span className="text-sm font-medium text-kertas-gelap-teks">{q.topic}</span>
                   </div>
 
-                  <div className="flex items-center gap-2">
-                    {q.imageUrl && (
-                      <Badge variant="outline" className="border-amber-500/30 text-amber-400 bg-amber-500/10 text-[10px] flex items-center gap-1">
-                        <ImageIcon className="h-3 w-3" />
-                        Diagram Soal
-                      </Badge>
-                    )}
-                    <span className="text-[11px] text-slate-400 px-2 py-0.5 rounded bg-slate-900 border border-slate-800">
-                      {q.difficulty}
-                    </span>
-                    <Button
-                      size="sm"
+                  <div className="flex flex-wrap items-center gap-3">
+                    {q.imageUrl && <span className="text-xs text-kertas-gelap-redup">Bergambar</span>}
+                    <span className="text-xs text-kertas-gelap-redup">{DIFFICULTY_LABEL[q.difficulty]}</span>
+                    <button
+                      type="button"
                       onClick={() => setActiveEditingQuestion(q)}
-                      className="h-7 px-3 bg-slate-800 hover:bg-amber-600 hover:text-slate-950 text-slate-200 text-xs font-semibold cursor-pointer transition-colors"
+                      className={cn(adminButtonSecondary, "h-9")}
                     >
-                      <Edit3 className="mr-1 h-3 w-3" />
-                      Edit Soal
-                    </Button>
+                      Ubah soal
+                    </button>
                   </div>
                 </div>
 
-                {/* Pratinjau Diagram Soal jika ada */}
+                {/* Pratinjau diagram soal */}
                 {q.imageUrl && (
-                  <div className="p-2.5 bg-slate-900 rounded-lg border border-slate-850 w-fit max-w-full">
+                  <div className="w-fit max-w-full rounded-[10px] border border-white/10 bg-kertas-gelap-naik p-2.5">
                     <img
                       src={q.imageUrl}
-                      alt={q.imageAlt || "Diagram Soal"}
-                      className="h-20 max-w-full object-contain rounded"
+                      alt={q.imageAlt || "Diagram soal"}
+                      className="h-20 max-w-full rounded-sm bg-white object-contain"
                     />
                   </div>
                 )}
 
-                {/* Narasi Teks Soal */}
-                <div className="text-xs text-slate-200 leading-relaxed font-normal">
+                {/* Narasi soal */}
+                <div className="text-sm leading-relaxed text-kertas-gelap-teks">
                   <MathRenderer text={q.questionText} />
                 </div>
 
-                {/* Pratinjau Opsi A-E */}
-                <div className="grid grid-cols-1 sm:grid-cols-5 gap-2 pt-1">
+                {/* Pratinjau opsi A-E */}
+                <div className="grid grid-cols-1 gap-2 pt-1 sm:grid-cols-5">
                   {["A", "B", "C", "D", "E"].map((lbl) => {
                     const opt = q.options.find((o) => o.label === lbl);
                     if (!opt) return null;
                     const isImg = opt.optionText.startsWith("/") || opt.optionText.match(/\.(svg|png|jpg|webp)$/i);
+                    const isKey = !isTKP && opt.isCorrect;
 
                     return (
                       <div
                         key={lbl}
-                        className={`p-2 rounded-lg border text-[11px] transition-colors flex flex-col justify-between gap-1.5 ${
-                          !isTKP && opt.isCorrect
-                            ? "bg-emerald-950/25 border-emerald-600/50 text-emerald-200"
-                            : "bg-slate-900/60 border-slate-850 text-slate-300"
-                        }`}
+                        className={cn(
+                          "flex flex-col justify-between gap-1.5 rounded-lg border p-2 text-xs",
+                          isKey ? "border-kertas-gelap-lulus/50 bg-white/[0.03]" : "border-white/[0.06] bg-white/[0.02]"
+                        )}
                       >
                         <div className="flex items-center justify-between">
-                          <span className="font-bold text-amber-400">{lbl}.</span>
+                          <span className="font-mono text-kertas-gelap-teks">{lbl}.</span>
                           {isTKP ? (
-                            <span className="text-[10px] font-mono font-bold px-1.5 py-0.5 rounded bg-slate-950 text-teal-400 border border-slate-800">
-                              {opt.scoreWeight} pt
-                            </span>
+                            <span className={adminMeta}>{opt.scoreWeight} poin</span>
                           ) : opt.isCorrect ? (
-                            <span className="text-[9px] font-semibold px-1 py-0.2 rounded bg-emerald-600 text-white flex items-center gap-0.5">
-                              <CheckCircle2 className="h-2.5 w-2.5" /> Kunci
+                            <span className="flex items-center gap-1 text-xs text-kertas-gelap-lulus">
+                              <CheckCircle2 className="size-4" strokeWidth={1.5} aria-hidden="true" /> Kunci
                             </span>
                           ) : null}
                         </div>
 
                         {isImg ? (
-                          <div className="h-10 bg-slate-950 rounded border border-slate-800 p-0.5 flex items-center justify-center">
+                          <div className="flex h-10 items-center justify-center rounded-sm border border-white/10 bg-white p-0.5">
                             <img src={opt.optionText} alt={`Opsi ${lbl}`} className="h-full object-contain" />
                           </div>
                         ) : (
-                          <div className="line-clamp-2 text-[10px] text-slate-400 leading-normal">
+                          <div className="line-clamp-2 leading-normal text-kertas-gelap-teks-2">
                             <MathRenderer text={opt.optionText} inline />
                           </div>
                         )}
@@ -353,10 +315,10 @@ export function PackageQuestionCurator({ packageData }: PackageQuestionCuratorPr
                   })}
                 </div>
 
-                {/* Pembahasan Ringkas */}
-                <div className="pt-2 border-t border-slate-850/80 text-[11px] text-slate-400 flex items-start gap-1.5">
-                  <span className="font-semibold text-slate-300 shrink-0">Pembahasan:</span>
-                  <div className="line-clamp-1 italic text-slate-400">
+                {/* Pembahasan ringkas */}
+                <div className="flex items-start gap-1.5 border-t border-white/[0.06] pt-3 text-xs text-kertas-gelap-teks-2">
+                  <span className="shrink-0 text-kertas-gelap-redup">Pembahasan</span>
+                  <div className="line-clamp-1">
                     <MathRenderer text={q.explanation} inline />
                   </div>
                 </div>
@@ -366,7 +328,7 @@ export function PackageQuestionCurator({ packageData }: PackageQuestionCuratorPr
         )}
       </div>
 
-      {/* Modal Dialog Edit Cepat Butir Soal */}
+      {/* Dialog ubah cepat butir soal */}
       <QuickEditQuestionDialog
         question={activeEditingQuestion}
         isOpen={!!activeEditingQuestion}

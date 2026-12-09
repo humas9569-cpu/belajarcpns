@@ -6,6 +6,7 @@ import {
   ExamPackageRowItem,
   AvailableQuestionOption,
 } from "@/components/admin/package-manager";
+import { adminPageSubtitle, adminPageTitle } from "@/components/admin/admin-styles";
 
 export const dynamic = "force-dynamic";
 
@@ -62,12 +63,10 @@ export default async function AdminPaketUjianPage() {
 
   return (
     <div className="space-y-6">
-      <div className="pb-4 border-b border-slate-800">
-        <h1 className="text-2xl font-bold tracking-tight text-white sm:text-3xl">
-          Manajemen Paket Ujian SKD
-        </h1>
-        <p className="text-sm text-slate-400 mt-1">
-          Konfigurasi paket simulasi CAT, passing grade sektoral, durasi waktu, dan status publikasi
+      <div>
+        <h1 className={adminPageTitle}>Paket ujian</h1>
+        <p className={adminPageSubtitle}>
+          Atur paket simulasi CAT, ambang kelulusan tiap rumpun, durasi, dan status terbit
         </p>
       </div>
 
