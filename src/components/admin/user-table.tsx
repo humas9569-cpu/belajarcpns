@@ -5,7 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { toggleUserSuspendAction } from "@/lib/actions/admin";
-import { Search, ShieldAlert, ShieldCheck, UserX, UserCheck, Loader2 } from "lucide-react";
+import { Search, UserX, UserCheck, Loader2 } from "lucide-react";
 
 export interface UserRowItem {
   id: string;

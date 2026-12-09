@@ -1,4 +1,4 @@
-import { registerSchema, loginSchema, forgotPasswordSchema, resetPasswordSchema } from "../../src/lib/validations/auth";
+import { registerSchema, loginSchema } from "../../src/lib/validations/auth";
 
 console.log("=== UNIT TEST: AUTH ZOD SCHEMAS ===");
 

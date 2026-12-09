@@ -2,11 +2,8 @@
 
 import * as React from "react";
 import { motion, AnimatePresence } from "motion/react";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
 import {
   ChevronDown,
-  ChevronUp,
   CheckCircle2,
   XCircle,
   BookOpen,

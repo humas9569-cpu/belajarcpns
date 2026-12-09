@@ -7,7 +7,6 @@ import {
   ReviewQuestionItem,
 } from "@/components/review/collapsible-question-card";
 import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import {
   CheckCircle2,
@@ -18,7 +17,6 @@ import {
   ArrowLeft,
   RotateCcw,
   BookOpen,
-  Award,
 } from "lucide-react";
 
 interface ExamScoreData {
@@ -74,9 +72,7 @@ function useCountUp(target: number, duration = 800): number {
 export function ExamResultView({
   packageTitle,
   packageId,
-  startedAt,
   completedAt,
-  durationMinutes,
   twkPassingGrade,
   tiuPassingGrade,
   tkpPassingGrade,

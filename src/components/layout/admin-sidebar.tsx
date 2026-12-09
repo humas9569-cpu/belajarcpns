@@ -12,7 +12,6 @@ import {
   BookOpen,
   ShieldAlert,
   LogOut,
-  ShieldCheck,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { handleLogoutForm } from "@/lib/actions/auth";

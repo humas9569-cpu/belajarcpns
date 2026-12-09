@@ -76,10 +76,8 @@ export function ParticipantSidebar({ user }: ParticipantSidebarProps) {
   const pathname = usePathname();
   const [collapsed, setCollapsed] = React.useState<boolean>(false);
   const [mobileOpen, setMobileOpen] = React.useState<boolean>(false);
-  const [mounted, setMounted] = React.useState(false);
 
   React.useEffect(() => {
-    setMounted(true);
     const saved = localStorage.getItem("cpns_sidebar_collapsed");
     if (saved !== null) {
       setCollapsed(saved === "true");

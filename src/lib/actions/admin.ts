@@ -3,7 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { getCurrentUser } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
-import { QuestionCategory, PackageStatus, ContentStatus } from "@/types";
+import { PackageStatus, ContentStatus } from "@/types";
 import { z, type ZodError, type ZodIssue } from "zod";
 import { DEFAULT_PACKAGE_COMPOSITION } from "@/lib/exam-policy";
 import {

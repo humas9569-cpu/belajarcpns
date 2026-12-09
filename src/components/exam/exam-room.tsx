@@ -20,7 +20,6 @@ interface ExamRoomProps {
 
 export function ExamRoom({
   attemptId,
-  packageId,
   packageTitle,
   userName,
   expiresAt,
@@ -63,6 +62,7 @@ export function ExamRoom({
     }, 1000);
 
     return () => clearInterval(timer);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- menambahkan handleAutoSubmit (tidak stabil) akan mereset interval timer tiap render
   }, [calculateRemaining]);
 
   // 4. Autosave Progresif Idempoten
@@ -102,6 +102,7 @@ export function ExamRoom({
         }
       }
     },
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- handleAutoSubmit tidak stabil; menambahkannya membuat persistAnswer berubah tiap render
     [attemptId]
   );
 
@@ -192,6 +193,7 @@ export function ExamRoom({
 
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
+  // eslint-disable-next-line react-hooks/exhaustive-deps -- menambah handler ke dependensi akan memasang ulang listener tiap render
   }, [currentIndex, isSubmitDialogOpen, isSubmitting, questions, answers]);
 
   // 9. Finalisasi Ujian (Manual & Auto-Submit)

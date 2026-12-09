@@ -5,7 +5,7 @@ import { prisma } from "@/lib/prisma";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
-import { Clock, BookCheck, AlertCircle, ArrowRight, CheckCircle2, ShieldCheck } from "lucide-react";
+import { Clock, BookCheck, AlertCircle, ArrowRight, ShieldCheck } from "lucide-react";
 
 export const dynamic = "force-dynamic";
 

@@ -1,8 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { Clock, CheckCircle2, AlertTriangle, Cloud, CloudOff, RefreshCw } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
+import { Clock, CheckCircle2, Cloud, CloudOff, RefreshCw } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 interface ExamHeaderProps {

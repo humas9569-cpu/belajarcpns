@@ -1,8 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { Badge } from "@/components/ui/badge";
-import { CheckCircle2, Bookmark, CircleDot, Grid } from "lucide-react";
+import { Grid } from "lucide-react";
 
 export interface QuestionSummaryItem {
   id: string;

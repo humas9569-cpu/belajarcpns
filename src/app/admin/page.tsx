@@ -11,7 +11,6 @@ import {
   FileQuestion,
   Layers,
   GraduationCap,
-  ArrowRight,
   ShieldAlert,
   Clock,
 } from "lucide-react";

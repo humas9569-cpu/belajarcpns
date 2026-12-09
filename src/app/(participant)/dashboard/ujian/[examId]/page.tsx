@@ -7,9 +7,6 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { StartExamButton } from "@/components/exam/start-exam-button";
 import {
-  Clock,
-  BookOpen,
-  ShieldCheck,
   AlertTriangle,
   ArrowLeft,
   Info,

@@ -1,5 +1,4 @@
 import { Shield, Brain, HeartHandshake, Check } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
 
 export function LandingCompetencies() {
   return (

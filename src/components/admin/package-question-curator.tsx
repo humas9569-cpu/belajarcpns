@@ -18,8 +18,6 @@ import {
   BookCheck,
   CheckCircle2,
   Image as ImageIcon,
-  Sparkles,
-  Layers,
 } from "lucide-react";
 import { MathRenderer } from "@/components/common/math-renderer";
 import { DEFAULT_PACKAGE_COMPOSITION } from "@/lib/exam-policy";
@@ -257,7 +255,6 @@ export function PackageQuestionCurator({ packageData }: PackageQuestionCuratorPr
           filteredQuestions.map((q) => {
             const theme = getCategoryTheme(q.category);
             const isTKP = q.category === "TKP";
-            const correctOpt = q.options.find((o) => o.isCorrect);
 
             return (
               <div

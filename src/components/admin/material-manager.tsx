@@ -17,7 +17,7 @@ import {
   deleteMaterialAction,
   CreateMaterialInput,
 } from "@/lib/actions/admin";
-import { Plus, Trash2, Clock, BookOpen, Loader2 } from "lucide-react";
+import { Plus, Trash2, Clock, Loader2 } from "lucide-react";
 
 export interface AdminMaterialRowItem {
   id: string;

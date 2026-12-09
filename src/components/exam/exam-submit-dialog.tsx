@@ -10,7 +10,7 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
-import { AlertTriangle, CheckCircle2, Bookmark, HelpCircle, Loader2 } from "lucide-react";
+import { AlertTriangle, CheckCircle2, Loader2 } from "lucide-react";
 
 interface ExamSubmitDialogProps {
   isOpen: boolean;
@@ -29,7 +29,6 @@ export function ExamSubmitDialog({
   onClose,
   onConfirmSubmit,
   isSubmitting,
-  totalQuestions,
   answeredCount,
   flaggedCount,
   unansweredCount,

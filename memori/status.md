@@ -55,6 +55,14 @@
 
 ---
 
+## 🧹 ESLint & GitHub (2026-12-09)
+
+* Repo tersambung ke GitHub privat `humas9569-cpu/belajarcpns` (branch `main`, format objek SHA-1; repo GitHub sempat dibuat SHA-256 dan harus dibuat ulang).
+* ESLint aktif (T-087): `npm run lint` = `eslint .`, 0 error/0 warning. Tiga `eslint-disable` untuk `react-hooks/exhaustive-deps` di `exam-room.tsx` disengaja (handler tidak stabil; menambahkannya akan mereset timer/listener).
+* CI (`.github/workflows/ci.yml`) menjalankan `npm test`, yang memuat test integrasi/e2e; perlu basis data sehingga langkah test di CI kemungkinan masih gagal.
+
+---
+
 ## 📊 Indikator Kesehatan Sistem (System Health)
 
 * **TypeScript Compilation**: `Strict Mode` 100% Lulus (0 Tipe `any`, 0 Error)

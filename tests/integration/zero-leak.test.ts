@@ -58,7 +58,7 @@ if ("reference" in projected) {
 }
 
 // Assertion 3: isCorrect tidak boleh bocor di opsi apapun
-projected.options.forEach((opt: any) => {
+projected.options.forEach((opt) => {
   if ("isCorrect" in opt) {
     throw new Error(`VIOLATION: isCorrect bocor pada opsi ${opt.label}!`);
   }

@@ -13,7 +13,7 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog";
 import { updateQuestionAction, UpdateQuestionInput } from "@/lib/actions/admin";
-import { Loader2, Save, Image as ImageIcon, CheckCircle, Info } from "lucide-react";
+import { Loader2, Save, Image as ImageIcon, CheckCircle } from "lucide-react";
 
 export interface EditableQuestion {
   id: string;

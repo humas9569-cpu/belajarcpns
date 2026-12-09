@@ -25,7 +25,7 @@ interface MaterialCatalogProps {
 export function MaterialCatalog({ materials }: MaterialCatalogProps) {
   const [searchQuery, setSearchQuery] = React.useState("");
   const [selectedCategory, setSelectedCategory] = React.useState<"ALL" | "TWK" | "TIU" | "TKP">("ALL");
-  const [statusFilter, setStatusFilter] = React.useState<"ALL" | "COMPLETED" | "UNREAD">("ALL");
+  const [statusFilter] = React.useState<"ALL" | "COMPLETED" | "UNREAD">("ALL");
 
   const filteredMaterials = materials.filter((item) => {
     // 1. Search Query
