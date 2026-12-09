@@ -3,9 +3,9 @@ import "./globals.css";
 import "katex/dist/katex.min.css";
 
 export const metadata: Metadata = {
-  title: "Simulasi CAT CPNS SKD — Platform Latihan Resmi & Terukur",
+  title: "Simulasi SKD CPNS — latihan CAT 110 soal dengan timer di server",
   description:
-    "Platform persiapan ujian Seleksi Kompetensi Dasar (SKD) CPNS berbasis Computer Assisted Test (CAT) dengan penilaian resmi TWK, TIU, dan TKP.",
+    "Latihan Seleksi Kompetensi Dasar (SKD) CPNS berbasis CAT: 30 TWK, 35 TIU, dan 45 TKP dalam 100 menit, TKP berbobot 1 sampai 5, kunci jawaban tetap di server.",
   icons: {
     icon: "/icon.png",
     shortcut: "/icon.png",

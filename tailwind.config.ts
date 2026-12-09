@@ -17,6 +17,19 @@ const config: Config = {
     },
     extend: {
       colors: {
+        // Palet landing page "kertas ujian": krem kertas, tinta hangat, dan tiga warna rumpun SKD.
+        kertas: {
+          DEFAULT: "#f6f0e4",
+          kartu: "#fffdf7",
+          naik: "#efe7d6",
+          garis: "#e3dac8",
+          tinta: "#1c1b18",
+          "tinta-2": "#4a453b",
+          redup: "#6b655a",
+          twk: "#c2452d",
+          tiu: "#235e9c",
+          tkp: "#2f7d5b",
+        },
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",

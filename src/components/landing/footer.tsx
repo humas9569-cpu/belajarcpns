@@ -4,13 +4,13 @@ import { ShieldAlert } from "lucide-react";
 
 export function LandingFooter() {
   return (
-    <footer className="border-t border-slate-200 bg-slate-900 text-slate-400 py-16">
-      <div className="container mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="grid gap-10 md:grid-cols-4 pb-12 border-b border-slate-800">
+    <footer className="bg-kertas-tinta py-16 text-[#aaa398]">
+      <div className="mx-auto max-w-6xl px-5 sm:px-6">
+        <div className="grid gap-10 border-b border-white/10 pb-12 md:grid-cols-4">
           {/* Brand & Value */}
           <div className="md:col-span-2 space-y-4">
             <div className="flex items-center gap-2.5">
-              <div className="relative flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-lg shadow-xs">
+              <div className="relative flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-lg">
                 <Image
                   src="/logo.png"
                   alt="Logo Simulasi CPNS SKD"
@@ -20,39 +20,39 @@ export function LandingFooter() {
                   className="max-h-8 max-w-8 object-contain"
                 />
               </div>
-              <span className="font-bold text-lg tracking-tight text-white">
+              <span className="text-[17px] font-medium text-[#efe9de]">
                 Simulasi CPNS SKD
               </span>
             </div>
-            <p className="text-sm text-slate-400 max-w-sm leading-relaxed">
-              Platform latihan mandiri berbasis web untuk persiapan Seleksi Kompetensi Dasar (SKD) Calon Pegawai Negeri Sipil dengan sistem CAT berstandar resmi.
+            <p className="max-w-sm text-sm leading-relaxed text-[#aaa398]">
+              Latihan mandiri berbasis web untuk persiapan Seleksi Kompetensi Dasar (SKD) CPNS dengan sistem CAT: 110 soal, 100 menit, timer di server.
             </p>
           </div>
 
           {/* Navigasi Cepat */}
           <div className="space-y-3">
-            <h4 className="text-xs font-semibold uppercase tracking-wider text-slate-200">
-              Navigasi Halaman
+            <h4 className="text-sm font-medium text-[#efe9de]">
+              Halaman ini
             </h4>
             <ul className="space-y-2 text-sm">
               <li>
-                <a href="#kompetensi" className="hover:text-white transition-colors">
+                <a href="#kompetensi" className="transition-colors hover:text-[#efe9de]">
                   Materi TWK, TIU, TKP
                 </a>
               </li>
               <li>
-                <a href="#pratinjau" className="hover:text-white transition-colors">
-                  Tampilan Antarmuka CAT
+                <a href="#pratinjau" className="transition-colors hover:text-[#efe9de]">
+                  Tampilan CAT
                 </a>
               </li>
               <li>
-                <a href="#alur" className="hover:text-white transition-colors">
-                  Alur Pengerjaan Ujian
+                <a href="#alur" className="transition-colors hover:text-[#efe9de]">
+                  Alur simulasi
                 </a>
               </li>
               <li>
-                <a href="#faq" className="hover:text-white transition-colors">
-                  Tanya Jawab (FAQ)
+                <a href="#faq" className="transition-colors hover:text-[#efe9de]">
+                  Tanya jawab
                 </a>
               </li>
             </ul>
@@ -60,23 +60,23 @@ export function LandingFooter() {
 
           {/* Akses Masuk */}
           <div className="space-y-3">
-            <h4 className="text-xs font-semibold uppercase tracking-wider text-slate-200">
-              Akses Pengguna
+            <h4 className="text-sm font-medium text-[#efe9de]">
+              Akun
             </h4>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link href="/login" className="hover:text-white transition-colors">
-                  Masuk Akun Peserta
+                <Link href="/login" className="transition-colors hover:text-[#efe9de]">
+                  Masuk
                 </Link>
               </li>
               <li>
-                <Link href="/register" className="hover:text-white transition-colors">
-                  Pendaftaran Akun Baru
+                <Link href="/register" className="transition-colors hover:text-[#efe9de]">
+                  Daftar akun
                 </Link>
               </li>
               <li>
-                <Link href="/admin/login" className="text-amber-400 hover:text-amber-300 transition-colors">
-                  Portal Administrator
+                <Link href="/admin/login" className="text-[#8a847a] transition-colors hover:text-[#efe9de]">
+                  Masuk sebagai admin
                 </Link>
               </li>
             </ul>
@@ -84,15 +84,15 @@ export function LandingFooter() {
         </div>
 
         {/* Disclaimer Hukum Penting (FR-LANDING-002) */}
-        <div className="pt-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-xs text-slate-500">
+        <div className="flex flex-col items-start justify-between gap-4 pt-8 text-xs text-[#8a847a] md:flex-row md:items-center">
           <div className="flex items-start gap-2 max-w-2xl">
-            <ShieldAlert className="h-4 w-4 shrink-0 text-slate-400 mt-0.5" />
+            <ShieldAlert className="mt-0.5 size-4 shrink-0" strokeWidth={1.5} />
             <p className="leading-relaxed">
-              <strong>Penafian Resmi (Disclaimer):</strong> Platform ini merupakan sarana simulasi edukatif independen untuk kebutuhan latihan mandiri calon peserta seleksi. Platform ini sama sekali tidak berafiliasi dengan Badan Kepegawaian Negara (BKN), Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (KemenPANRB), maupun instansi pemerintah Republik Indonesia. Tidak ada jaminan kelulusan resmi seleksi CPNS yang dijanjikan.
+              <span className="text-[#aaa398]">Penafian:</span> Platform ini merupakan sarana simulasi edukatif independen untuk kebutuhan latihan mandiri calon peserta seleksi. Platform ini sama sekali tidak berafiliasi dengan Badan Kepegawaian Negara (BKN), Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (KemenPANRB), maupun instansi pemerintah Republik Indonesia. Tidak ada jaminan kelulusan resmi seleksi CPNS yang dijanjikan.
             </p>
           </div>
-          <p className="shrink-0 text-slate-500">
-            © {new Date().getFullYear()} Simulasi CPNS SKD.
+          <p className="shrink-0 font-mono tabular-nums">
+            © {new Date().getFullYear()} Simulasi CPNS SKD
           </p>
         </div>
       </div>

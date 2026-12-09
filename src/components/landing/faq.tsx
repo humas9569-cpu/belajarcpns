@@ -8,55 +8,55 @@ import {
 export function LandingFaq() {
   const faqs = [
     {
-      question: "Apakah komposisi butir soal dan durasi waktu sesuai standar resmi CAT BKN?",
+      question: "Apakah komposisi soal dan durasinya sama dengan SKD?",
       answer:
-        "Ya, template standar simulasi kami memuat tepat 110 butir soal yang terdiri dari 30 TWK, 35 TIU, dan 45 TKP dengan durasi pengerjaan 100 menit. Batas waktu dihitung secara otoritatif oleh server.",
+        "Ya. Setiap paket memuat 110 soal, yaitu 30 TWK, 35 TIU, dan 45 TKP, dengan waktu pengerjaan 100 menit. Sisa waktu dihitung oleh server, bukan oleh jam di perangkat Anda.",
     },
     {
       question: "Bagaimana cara kerja penilaian pada kategori TKP?",
       answer:
-        "Berbeda dengan TWK dan TIU yang dinilai benar/salah (+5 atau 0), setiap opsi jawaban A–E pada TKP memiliki bobot nilai integer bertingkat antara 1 sampai 5 poin. Menjawab opsi paling optimal memberikan 5 poin, dan tidak menjawab memberikan 0 poin.",
+        "TWK dan TIU dinilai benar atau salah: 5 poin atau 0. Pada TKP, setiap opsi A sampai E punya bobot 1 sampai 5 poin. Opsi terbaik bernilai 5, dan soal yang tidak dijawab bernilai 0.",
     },
     {
-      question: "Mengapa kartu pembahasan berstatus tertutup (collapsible) saat hasil ujian pertama kali dimuat?",
+      question: "Mengapa kartu pembahasan tertutup saat hasil ujian pertama kali dibuka?",
       answer:
-        "Ini adalah fitur pedagogis khusus kami. Tujuannya adalah mencegah spoiler kunci jawaban agar peserta dapat melihat ringkasan nilai terlebih dahulu dan secara sengaja memilih nomor soal mana yang ingin dikaji pembahasannya secara mandiri.",
+        "Agar Anda melihat ringkasan nilai lebih dulu tanpa langsung terpapar kunci jawaban, lalu memilih sendiri soal mana yang ingin dikaji pembahasannya.",
     },
     {
       question: "Apakah progres jawaban tetap aman jika koneksi internet terputus di tengah pengerjaan?",
       answer:
-        "Ya. Setiap kali Anda memilih atau mengubah opsi jawaban, sistem melakukan autosave progresif ke server dalam waktu < 300 ms. Jika koneksi terputus sesaat, jawaban dicatat sementara di penyimpanan peramban lokal dan disinkronkan kembali saat koneksi pulih.",
+        "Ya. Setiap kali Anda memilih atau mengubah opsi, jawaban langsung dikirim ke server. Jika koneksi terputus sesaat, jawaban dicatat sementara di peramban dan dikirim ulang saat koneksi pulih.",
     },
     {
       question: "Apakah platform ini menjamin kelulusan peserta dalam seleksi CPNS?",
       answer:
-        "Tidak. Platform ini adalah sarana belajar dan simulasi mandiri independen untuk mengukur kesiapan fisik dan mental menghadapi ujian CAT. Kelulusan resmi sepenuhnya ditentukan oleh kemampuan masing-masing peserta dan mekanisme seleksi resmi dari BKN/KemenPANRB.",
+        "Tidak. Platform ini adalah sarana latihan mandiri untuk mengukur kesiapan menghadapi ujian CAT. Kelulusan sepenuhnya ditentukan oleh kemampuan peserta dan mekanisme seleksi resmi BKN dan KemenPANRB.",
     },
   ];
 
   return (
-    <section id="faq" className="py-20 sm:py-24 bg-white">
-      <div className="container mx-auto max-w-4xl px-4 sm:px-6">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
-            Pertanyaan yang Sering Diajukan
+    <section id="faq" className="border-t border-kertas-garis bg-kertas py-20 sm:py-24">
+      <div className="mx-auto max-w-3xl px-5 sm:px-6">
+        <div className="mb-10">
+          <h2 className="font-serif text-3xl font-medium leading-[1.15] text-kertas-tinta sm:text-4xl">
+            Tanya jawab
           </h2>
-          <p className="mt-4 text-slate-600 leading-relaxed text-base">
-            Informasi lengkap seputar mekanisme simulasi, penilaian bobot, dan teknis pelaksanaan latihan.
+          <p className="mt-4 text-base leading-relaxed text-kertas-tinta-2">
+            Soal komposisi paket, cara penilaian, dan apa yang terjadi bila koneksi terputus
           </p>
         </div>
 
-        <Accordion type="single" collapsible className="w-full space-y-3.5">
+        <Accordion type="single" collapsible className="w-full border-t border-kertas-garis">
           {faqs.map((faq, idx) => (
             <AccordionItem
               key={idx}
               value={`item-${idx}`}
-              className="rounded-2xl border border-slate-200/90 bg-white px-5 sm:px-6 shadow-subtle hover:border-slate-300 transition-colors"
+              className="border-b border-kertas-garis"
             >
-              <AccordionTrigger className="text-sm sm:text-base font-semibold text-slate-900 hover:no-underline py-4">
+              <AccordionTrigger className="py-5 text-left text-base font-medium text-kertas-tinta hover:no-underline">
                 {faq.question}
               </AccordionTrigger>
-              <AccordionContent className="text-xs sm:text-sm text-slate-600 leading-relaxed pb-4 pt-1">
+              <AccordionContent className="pb-5 text-sm leading-relaxed text-kertas-tinta-2">
                 {faq.answer}
               </AccordionContent>
             </AccordionItem>

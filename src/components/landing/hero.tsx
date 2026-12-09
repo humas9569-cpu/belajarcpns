@@ -14,7 +14,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { AnimatePresence, MotionConfig, motion, useInView, useReducedMotion } from "motion/react";
-import { ArrowRight } from "lucide-react";
+import { AlertTriangle, ArrowRight, ShieldCheck } from "lucide-react";
 
 const C = {
   ink: "#1c1b18",
@@ -23,21 +23,20 @@ const C = {
   twk: "#c2452d",
   tiu: "#235e9c",
   tkp: "#2f7d5b",
-  ragu: "#e9a21b",
 };
 
 const SCENES = [
-  { ms: 3800, line: "Simulasi lain membocorkan kunci jawabannya.", tone: "text-[#c2452d]" },
-  { ms: 3800, line: "Di sini, kunci tidak pernah meninggalkan server.", tone: "text-[#2f7d5b]" },
-  { ms: 5400, line: "Rasa ujian CAT, bukan kuis statis.", tone: "text-[#1c1b18]" },
-  { ms: 4600, line: "Masuk ruang ujian dengan percaya diri.", tone: "text-[#1c1b18]" },
+  { ms: 3800, line: "Simulasi lain membocorkan kunci jawabannya", tone: "text-kertas-twk" },
+  { ms: 3800, line: "Di sini, kunci tidak pernah meninggalkan server", tone: "text-kertas-tkp" },
+  { ms: 5400, line: "Rasa ujian CAT, bukan kuis statis", tone: "text-kertas-tinta" },
+  { ms: 4600, line: "Masuk ruang ujian dengan percaya diri", tone: "text-kertas-tinta" },
 ];
 
 const q = (s: string) => `"${s}"`;
 
 function Kicker({ text, tone }: { text: string; tone: string }) {
   return (
-    <p className={`font-serif text-[1.65rem] font-bold leading-[1.15] tracking-tight sm:text-[2rem] ${tone}`}>
+    <p className={`font-serif text-[1.75rem] font-medium leading-[1.15] tracking-[-0.01em] sm:text-[2rem] ${tone}`}>
       {text.split(" ").map((w, k) => (
         <motion.span
           key={k}
@@ -87,8 +86,7 @@ function LeakCard({ fixed }: { fixed: boolean }) {
               <motion.div
                 key="leak"
                 initial={{ opacity: 0, x: -12 }}
-                animate={{ opacity: [1, 0.55, 1], x: 0 }}
-                transition={{ opacity: { repeat: Infinity, duration: 1.2 } }}
+                animate={{ opacity: 1, x: 0 }}
                 exit={{ opacity: 0, x: 40 }}
                 className="-ml-1 inline-block rounded bg-[#c2452d]/35 px-1.5 text-[#ffb4a6]"
               >
@@ -103,14 +101,15 @@ function LeakCard({ fixed }: { fixed: boolean }) {
         <AnimatePresence mode="wait" initial={false}>
           <motion.span
             key={fixed ? "ok" : "bad"}
-            initial={{ scale: 0.8, opacity: 0 }}
-            animate={{ scale: 1, opacity: 1 }}
-            exit={{ scale: 0.8, opacity: 0 }}
-            className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1 font-sans text-xs sm:text-sm font-semibold ${
+            initial={{ opacity: 0, y: 4 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0 }}
+            className={`inline-flex items-center gap-2 rounded-md px-3 py-1 font-sans text-xs font-medium sm:text-sm ${
               fixed ? "bg-[#e5f1e9] text-[#1f5a40]" : "bg-[#fde3dc] text-[#9b2c18]"
             }`}
           >
-            {fixed ? "✓ Aman: Tidak ada yang bisa diintip di DevTools" : "⚠ Kunci bocor di Network tab browser"}
+            {fixed ? <ShieldCheck className="size-4" strokeWidth={1.5} /> : <AlertTriangle className="size-4" strokeWidth={1.5} />}
+            {fixed ? "Tidak ada kunci yang bisa diintip di DevTools" : "Kunci terlihat di tab Network browser"}
           </motion.span>
         </AnimatePresence>
       </div>
@@ -124,11 +123,11 @@ function Tile({ title, sub, delay, children }: { title: string; sub: string; del
       initial={{ opacity: 0, y: 24 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ delay, duration: 0.45, ease: "easeOut" }}
-      className="flex flex-col rounded-2xl border border-[#e3dac8] bg-white p-3 shadow-2xs"
+      className="flex flex-col rounded-xl border border-kertas-garis bg-white p-3"
     >
       <div className="grid h-20 place-items-center">{children}</div>
-      <p className="mt-2 text-[12.5px] font-semibold leading-tight text-[#1c1b18]">{title}</p>
-      <p className="mt-1 text-[11px] leading-snug text-[#6b655a]">{sub}</p>
+      <p className="mt-2 text-[13px] font-medium leading-tight text-kertas-tinta">{title}</p>
+      <p className="mt-1 text-xs leading-snug text-kertas-redup">{sub}</p>
     </motion.div>
   );
 }
@@ -142,7 +141,7 @@ function Features() {
   return (
     <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0, y: -16 }} className="space-y-4">
       <div>
-        <p className="mb-2 text-[12.5px] font-semibold text-[#1c1b18]">110 soal sesuai komposisi resmi BKN</p>
+        <p className="mb-2 text-[13px] font-medium text-kertas-tinta">110 soal: 30 TWK, 35 TIU, 45 TKP</p>
         <div className="flex h-3 gap-1">
           {seg.map((s, k) => (
             <motion.div
@@ -181,7 +180,7 @@ function Features() {
                 transition={{ delay: 0.7, duration: 1.8, ease: "easeInOut" }}
               />
             </svg>
-            <span className="absolute inset-0 grid place-items-center font-mono text-[12px] font-bold tabular-nums text-[#1c1b18]">
+            <span className="absolute inset-0 grid place-items-center font-mono text-xs font-medium tabular-nums text-kertas-tinta">
               100:00
             </span>
           </div>
@@ -197,7 +196,7 @@ function Features() {
                   animate={{ height: `${n * 18}%` }}
                   transition={{ delay: 1 + n * 0.1, duration: 0.45, ease: "easeOut" }}
                 />
-                <span className="text-[10px] font-semibold text-[#6b655a]">{n}</span>
+                <span className="font-mono text-[11px] text-kertas-redup">{n}</span>
               </div>
             ))}
           </div>
@@ -233,7 +232,6 @@ function Features() {
 }
 
 function Result() {
-  const dots = Array.from({ length: 12 }, (_, k) => (k * 30 * Math.PI) / 180);
   const bars = [
     { n: "TWK", v: 0.78, t: 62, c: C.twk, score: "105 / 150" },
     { n: "TIU", v: 0.88, t: 70, c: C.tiu, score: "140 / 175" },
@@ -271,33 +269,23 @@ function Result() {
               transition={{ delay: 1.2, duration: 0.5 }}
             />
           </svg>
-          {dots.map((a, k) => (
-            <motion.i
-              key={k}
-              className="absolute left-1/2 top-1/2 -ml-1 -mt-1 size-2 rounded-full"
-              style={{ background: [C.twk, C.tiu, C.tkp, C.ragu][k % 4] }}
-              initial={{ x: 0, y: 0, opacity: 0 }}
-              animate={{ x: Math.cos(a) * 80, y: Math.sin(a) * 80, opacity: [0, 1, 0] }}
-              transition={{ delay: 1.5, duration: 0.9, ease: "easeOut" }}
-            />
-          ))}
         </div>
         <div className="min-w-0">
-          <p className="font-serif text-2xl font-bold leading-tight text-[#1c1b18]">Siap passing grade</p>
-          <p className="mt-1 text-[13px] text-[#6b655a]">TWK, TIU, dan TKP melewati ambang batas resmi BKN.</p>
+          <p className="font-serif text-2xl font-medium leading-tight text-kertas-tinta">Siap passing grade</p>
+          <p className="mt-1 text-[13px] text-kertas-redup">TWK, TIU, dan TKP di atas ambang batas</p>
           <motion.div
-            className="mt-2.5 inline-flex items-center gap-1.5 rounded-full bg-[#1c1b18] px-3.5 py-1 text-[12px] font-semibold text-[#f6f0e4]"
-            initial={{ scale: 0 }}
-            animate={{ scale: 1 }}
-            transition={{ delay: 2.2, type: "spring", stiffness: 300, damping: 14 }}
+            className="mt-3 inline-flex items-center rounded-md bg-kertas-tinta px-3 py-1 font-mono text-xs tabular-nums text-kertas"
+            initial={{ opacity: 0, y: 4 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 1.6, duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
           >
-            Total Skor: 440 (Lolos SKD)
+            Total skor 440
           </motion.div>
         </div>
       </div>
       <div className="space-y-2">
         {bars.map((b, k) => (
-          <div key={b.n} className="flex items-center gap-3 text-[12px] font-semibold text-[#1c1b18]">
+          <div key={b.n} className="flex items-center gap-3 text-xs font-medium text-kertas-tinta">
             <span className="w-9 font-mono">{b.n}</span>
             <div className="relative h-2.5 flex-1 rounded-full bg-[#e3dac8]">
               <motion.div
@@ -309,15 +297,12 @@ function Result() {
               />
               <i className="absolute -bottom-1 -top-1 w-0.5 bg-[#1c1b18]" style={{ left: `${b.t}%` }} title="Ambang Batas" />
             </div>
-            <span className="w-16 text-right font-mono text-[11px] text-[#6b655a]">{b.score}</span>
+            <span className="w-16 text-right font-mono text-[11px] tabular-nums text-kertas-redup">{b.score}</span>
           </div>
         ))}
       </div>
       <div>
-        <div className="mb-1 flex justify-between text-[11px] text-[#6b655a]">
-          <span>Progres Latihan Antar-Simulasi</span>
-          <span>Analisis Akurat</span>
-        </div>
+        <p className="mb-1 text-[11px] text-kertas-redup">Progres antar-simulasi</p>
         <svg viewBox="0 0 240 56" className="h-12 w-full" preserveAspectRatio="none">
           <motion.path
             d="M2 50C30 46 44 38 74 38S118 26 148 22S200 12 238 6"
@@ -351,9 +336,9 @@ export function LandingHero() {
   const scene = reduce ? 2 : i;
   const group = scene < 2 ? 0 : scene;
   const facts = [
-    "110 soal, 100 menit, komposisi resmi BKN",
+    "110 soal dalam 100 menit: 30 TWK, 35 TIU, 45 TKP",
     "Skor TKP berjenjang 1 sampai 5 poin",
-    "Zero-Leak: Kunci jawaban aman di server",
+    "Kunci jawaban tetap di server selama ujian",
   ];
 
   return (
@@ -361,10 +346,10 @@ export function LandingHero() {
       <section
         id="mulai"
         aria-labelledby="hero-skd-title"
-        className="relative overflow-hidden bg-[#f6f0e4] border-b border-[#e3dac8] px-5 py-12 text-[#1c1b18] sm:px-10 lg:px-16"
+        className="relative overflow-hidden border-b border-kertas-garis bg-kertas px-5 py-16 text-kertas-tinta sm:px-10 lg:px-16 lg:py-24"
       >
         <div className="mx-auto grid w-full max-w-7xl items-center gap-10 lg:grid-cols-[5fr_7fr] lg:gap-16">
-          {/* Kolom Kiri: Pesan Otoritatif & Value Proposition */}
+          {/* Kolom kiri: pesan utama */}
           <motion.div
             initial="h"
             animate="s"
@@ -372,25 +357,22 @@ export function LandingHero() {
           >
             <motion.p
               variants={{ h: { opacity: 0, y: 16 }, s: { opacity: 1, y: 0 } }}
-              className="mb-4 font-semibold text-sm tracking-wide text-slate-800"
+              className="mb-4 text-sm font-medium text-kertas-redup"
             >
-              Simulasi SKD CPNS 2026{" "}
-              <span className="block text-xs font-medium text-[#6b655a] uppercase tracking-wider">
-                Latihan dengan standar otentik ujian CAT BKN
-              </span>
+              Simulasi SKD CPNS 2026
             </motion.p>
 
             <motion.h1
               variants={{ h: { opacity: 0, y: 16 }, s: { opacity: 1, y: 0 } }}
               id="hero-skd-title"
-              className="mb-5 font-serif text-[2.2rem] font-bold leading-[1.08] tracking-tight [text-wrap:balance] sm:text-5xl lg:text-6xl text-[#1c1b18]"
+              className="mb-6 font-serif text-[2.5rem] font-medium leading-[1.06] tracking-[-0.02em] text-kertas-tinta [text-wrap:balance] sm:text-5xl lg:text-[4rem] lg:tracking-[-0.03em]"
             >
-              Latihan SKD yang tidak membohongi Anda.
+              Latihan SKD yang tidak membohongi Anda
             </motion.h1>
 
             <motion.p
               variants={{ h: { opacity: 0, y: 16 }, s: { opacity: 1, y: 0 } }}
-              className="mb-8 max-w-xl text-base sm:text-lg leading-relaxed text-[#4a453b]"
+              className="mb-8 max-w-[36rem] text-base leading-relaxed text-kertas-tinta-2 sm:text-lg"
             >
               Kunci jawaban tak pernah sampai ke browser. Timer dijaga server. TKP dinilai berjenjang. Anda tahu persis di mana posisi Anda sebelum hari ujian.
             </motion.p>
@@ -398,18 +380,18 @@ export function LandingHero() {
             {/* CTA Buttons Terintegrasi */}
             <motion.div
               variants={{ h: { opacity: 0, y: 16 }, s: { opacity: 1, y: 0 } }}
-              className="mb-9 flex flex-wrap items-center gap-x-6 gap-y-4"
+              className="mb-10 flex flex-wrap items-center gap-x-6 gap-y-4"
             >
               <Link
                 href="/register"
-                className="inline-flex min-h-13 items-center justify-center rounded-xl bg-[#1c1b18] px-7 text-base font-semibold text-[#f6f0e4] transition hover:bg-[#34322c] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-[#235e9c] shadow-md"
+                className="inline-flex h-12 items-center justify-center rounded-[10px] bg-kertas-tinta px-6 text-base font-medium text-kertas transition-[background-color,transform] duration-150 ease-[cubic-bezier(0.22,1,0.36,1)] hover:bg-[#34322c] active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-kertas-tiu"
               >
-                Mulai Simulasi Gratis
-                <ArrowRight className="ml-2.5 h-4 w-4" />
+                Mulai simulasi gratis
+                <ArrowRight className="ml-2 size-4" strokeWidth={1.5} />
               </Link>
               <a
                 href="#kompetensi"
-                className="text-sm font-medium text-[#1c1b18] underline decoration-1 underline-offset-4 hover:text-[#235e9c] transition-colors"
+                className="text-sm font-medium text-kertas-tinta underline decoration-1 underline-offset-4 transition-colors hover:text-kertas-tiu"
               >
                 Lihat materi TWK, TIU, dan TKP
               </a>
@@ -418,12 +400,12 @@ export function LandingHero() {
             {/* Fakta Standar Resmi */}
             <motion.ul
               variants={{ h: { opacity: 0, y: 16 }, s: { opacity: 1, y: 0 } }}
-              className="grid gap-2.5 text-[14px] text-[#6b655a]"
+              className="grid gap-3 text-sm text-kertas-redup"
             >
               {facts.map((f, k) => (
-                <li key={f} className="relative pl-5 font-medium">
+                <li key={f} className="relative pl-5">
                   <i
-                    className="absolute left-0 top-[.5em] size-2.5 rounded-[3px]"
+                    className="absolute left-0 top-[0.4em] size-2.5 rounded-[3px]"
                     style={{ background: [C.twk, C.tiu, C.tkp][k] }}
                   />
                   {f}
@@ -439,7 +421,7 @@ export function LandingHero() {
             </p>
             <div
               aria-hidden="true"
-              className="flex h-[29rem] flex-col gap-5 overflow-hidden rounded-3xl border border-[#e3dac8] bg-[#fffdf7] p-5 shadow-[0_30px_60px_-32px_rgba(60,40,10,.3)] sm:h-[31rem] sm:p-7"
+              className="flex h-[29rem] flex-col gap-5 overflow-hidden rounded-[20px] border border-kertas-garis bg-kertas-kartu p-5 shadow-[0_8px_24px_rgba(60,40,10,0.06)] sm:h-[31rem] sm:p-7"
             >
               {/* Scene Kicker Heading */}
               <div className="min-h-[4.4rem]">
@@ -468,10 +450,10 @@ export function LandingHero() {
             {/* Scene Progression Indicators */}
             <ol aria-hidden="true" className="mt-4 grid grid-cols-4 gap-2">
               {SCENES.map((s, k) => (
-                <li key={k} className="h-1.5 overflow-hidden rounded-full bg-[#e3dac8]">
+                <li key={k} className="h-1 overflow-hidden rounded-full bg-kertas-garis">
                   <motion.div
                     key={k === scene ? `a${scene}` : k < scene ? "d" : "w"}
-                    className="h-full origin-left bg-[#1c1b18]"
+                    className="h-full origin-left bg-kertas-tinta"
                     initial={{ scaleX: k < scene ? 1 : 0 }}
                     animate={{ scaleX: k <= scene ? 1 : 0 }}
                     transition={
