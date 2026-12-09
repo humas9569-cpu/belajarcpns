@@ -2,9 +2,10 @@ import { SeedQuestion } from "./twk-questions";
 
 // Isi Paket 02 diekspor dari basis data produksi (2026-12-09) karena sebelumnya
 // hanya tersimpan di basis data tanpa berkas sumber. Urutan larik = urutan soal di paket.
+// Direvisi 2026-12-09: sebaran kunci TWK, posisi dan bobot TKP, serta pembahasan.
 export const paket02Meta = {
-  "title": "Simulasi CAT SKD CPNS 2026 — Paket Latihan 02 (Standar HOTS)",
-  "description": "Paket simulasi ujian SKD tingkat pendalaman (Higher Order Thinking Skills / HOTS) dengan analisis dilema kebijakan publik, penalaran komprehensif, dan figural berstandar resmi PermenPAN-RB.",
+  "title": "Simulasi CAT SKD CPNS 2026 — Paket Latihan 02 (HOTS, Revisi)",
+  "description": "Paket simulasi SKD tingkat pendalaman (Higher Order Thinking Skills/HOTS) dengan analisis dilema kebijakan publik, penalaran komprehensif, dan soal figural. Revisi Desember 2026: sebaran kunci jawaban, bobot TKP 1–5, dan pembahasan diperbaiki.",
   "durationMinutes": 100,
   "twkPassingGrade": 65,
   "tiuPassingGrade": 80,
@@ -19,31 +20,31 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Pesatnya pertumbuhan platform perdagangan digital lintas batas (*cross-border e-commerce*) memudahkan masuknya komoditas fesyen dan kerajinan impor dengan harga yang jauh lebih murah akibat subsidi negara asal. Fenomena ini menyebabkan puluhan sentra kerajinan batik dan tenun tradisional di berbagai daerah mengalami penurunan omzet drastis hingga terancam gulung tikar. Pemerintah kemudian menerbitkan regulasi pengetatan arus impor barang konsumsi di bawah nilai tertentu dan mewajibkan platform digital memprioritaskan etalase produk UMKM lokal. Ditinjau dari perspektif nasionalisme ekonomi Indonesia, substansi kebijakan pengetatan tersebut mencerminkan prinsip...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Nasionalisme ekonomi Indonesia berakar pada Pasal 33 UUD 1945, di mana perekonomian disusun sebagai usaha bersama berdasar atas asas kekeluargaan dan kedaulatan rakyat. Kebijakan pemerintah membatasi serbuan produk impor bersubsidi dan melindungi UMKM bukan berarti menolak globalisasi (bukan proteksionisme mutlak/chauvinisme), melainkan wujud afirmasi negara dalam menjaga daya saing ekonomi kerakyatan serta merawat kelestarian warisan budaya bangsa (seperti tenun dan batik) agar tidak punah tergerus arus perdagangan bebas yang timpang. Opsi C adalah esensi nasionalisme ekonomi yang adaptif dan berdaulat.",
+    "explanation": "Nasionalisme ekonomi Indonesia berakar pada Pasal 33 UUD 1945: perekonomian disusun sebagai usaha bersama berdasar atas asas kekeluargaan dan kedaulatan rakyat. Pembatasan impor bersubsidi dan pemberian ruang bagi UMKM bukan penolakan terhadap globalisasi, melainkan afirmasi negara untuk menjaga daya saing ekonomi kerakyatan dan kelestarian warisan budaya seperti batik dan tenun. Opsi D adalah jawaban yang benar. Opsi A keliru karena kebijakan itu tidak menolak perdagangan internasional secara mutlak; opsi B keliru karena tujuannya bukan membatasi konsumen; opsi C tidak sesuai karena yang diatur adalah arus barang dan etalase, bukan akses teknologi; opsi E keliru karena tidak ada upaya memonopoli pasar bagi korporasi negara.",
     "reference": "Pasal 33 UUD NRI 1945; UU No. 7 Tahun 2014 tentang Perdagangan; Permendag tentang E-Commerce.",
     "options": [
       {
         "label": "A",
-        "optionText": "Proteksionisme mutlak yang menolak perdagangan internasional demi menjaga kemurnian budaya lokal",
+        "optionText": "Proteksionisme mutlak yang menolak seluruh perdagangan internasional demi menjaga kemurnian budaya dan produk lokal",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "Bentuk chauvinisme modern yang membatasi hak konsumen memilih produk berkualitas dengan harga murah",
+        "optionText": "Bentuk chauvinisme modern yang membatasi hak konsumen memilih produk berkualitas dengan harga lebih murah di pasar",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "C",
-        "optionText": "Keberpihakan negara dalam merawat kedaulatan ekonomi rakyat dan keberlanjutan warisan budaya bangsa di tengah kompetisi global",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Pembatasan akses teknologi informasi agar masyarakat tidak terlalu terpengaruh oleh gaya hidup konsumtif negara maju dan nilai-nilai global",
+        "isCorrect": false,
+        "scoreWeight": 0
       },
       {
         "label": "D",
-        "optionText": "Pembatasan akses teknologi informasi agar masyarakat tidak terlalu terpengaruh oleh gaya hidup konsumtif negara maju",
-        "isCorrect": false,
+        "optionText": "Keberpihakan negara merawat kedaulatan ekonomi rakyat dan keberlanjutan warisan budaya bangsa di tengah kompetisi global",
+        "isCorrect": true,
         "scoreWeight": 0
       },
       {
@@ -61,36 +62,36 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Di perairan Laut Natuna Utara, kapal-kapal patroli penjaga pantai (*coast guard*) asing berulang kali mengawal kapal nelayan negara mereka yang menerobos masuk ke Zona Ekonomi Eksklusif (ZEE) Indonesia sambil mengklaim wilayah tersebut berdasarkan garis batas historis sepihak yang tidak diakui UNCLOS 1982. Menghadapi situasi ketegangan tersebut, sikap nasionalisme yang paling tepat, rasional, dan berwibawa bagi aparatur serta bangsa Indonesia adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Nasionalisme yang sejati bukan didasari oleh emosionalisme sempit (chauvinisme destruktif seperti opsi A atau E) dan bukan pula sikap kompromistis/tunduk (opsi B atau C). Berdasarkan hukum laut internasional (UNCLOS 1982) dan doktrin diplomasi Indonesia yang bebas-aktif, kedaulatan dan hak berdaulat di ZEE dipertahankan melalui kombinasi *effective occupation/presence* (patroli Bakamla/TNI AL dan pemberdayaan nelayan nasional) serta ketegasan diplomasi hukum multilateral. Opsi D mencerminkan nasionalisme cerdas, berprinsip, dan berwibawa.",
+    "explanation": "Nasionalisme yang sejati tidak didasari emosionalisme sempit (opsi B dan E) dan bukan pula sikap kompromistis atau tunduk (opsi C dan D). Berdasarkan UNCLOS 1982 dan politik luar negeri bebas-aktif, kedaulatan dan hak berdaulat di ZEE dipertahankan melalui kehadiran efektif (patroli Bakamla/TNI AL dan pemberdayaan nelayan) serta ketegasan diplomasi hukum. Opsi A adalah jawaban yang benar karena mencerminkan nasionalisme yang cerdas, berprinsip, dan berwibawa.",
     "reference": "UNCLOS 1982; UU No. 5 Tahun 1983 tentang ZEE Indonesia; UU No. 37 Tahun 1999 tentang Hubungan Luar Negeri.",
     "options": [
       {
         "label": "A",
-        "optionText": "Mengumumkan pemutusan hubungan diplomatik dan menyiapkan armada militer untuk melancarkan serangan balasan terbuka",
-        "isCorrect": false,
+        "optionText": "Menegakkan hukum di wilayah yurisdiksi secara tegas, memperkuat patroli maritim dan kehadiran nelayan lokal, serta menempuh diplomasi hukum berbasis UNCLOS 1982",
+        "isCorrect": true,
         "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "Mengabaikan insiden tersebut demi menjaga hubungan kerja sama ekonomi dan investasi bilateral yang sedang berjalan",
+        "optionText": "Mengumumkan pemutusan hubungan diplomatik dan menyiapkan armada militer untuk melancarkan serangan balasan terbuka terhadap seluruh kapal asing yang beroperasi di sekitar kawasan itu",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "C",
-        "optionText": "Menyerahkan sengketa perairan sepenuhnya kepada negara sekutu barat agar mereka menempatkan pangkalan militernya di Natuna",
+        "optionText": "Mengabaikan insiden tersebut demi menjaga hubungan kerja sama ekonomi dan investasi bilateral yang sedang berjalan dengan negara asal kapal itu",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "D",
-        "optionText": "Menegakkan hukum di wilayah yurisdiksi secara tegas, memperkuat kehadiran nelayan lokal dan patroli maritim, serta mengedepankan diplomasi hukum internasional berbasis UNCLOS 1982",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Menyerahkan penyelesaian sengketa perairan sepenuhnya kepada negara sekutu barat agar mereka menempatkan pangkalan militernya di wilayah Natuna",
+        "isCorrect": false,
+        "scoreWeight": 0
       },
       {
         "label": "E",
-        "optionText": "Mengajak seluruh rakyat berdemonstrasi di depan kedutaan besar asing dan memboikot seluruh barang impor dari negara tersebut",
+        "optionText": "Mengajak seluruh rakyat berdemonstrasi di depan kedutaan besar asing dan memboikot seluruh barang impor dari negara tersebut tanpa kecuali",
         "isCorrect": false,
         "scoreWeight": 0
       }
@@ -103,37 +104,37 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Sekelompok pemuda musisi asal Yogyakarta memadukan instrumen gamelan tradisional Jawa dan instrumen sasando Nusa Tenggara Timur dengan aransemen musik orkestra elektronik modern. Karya kolaborasi mereka berhasil menembus tangga lagu internasional dan ditonton ratusan juta kali di berbagai platform video dunia. Namun, sebagian pemerhati budaya lokal mengkritik karya tersebut karena dinilai telah 'merusak pakem adiluhung' musik tradisi nenek moyang. Ditinjau dari konsep nasionalisme kebudayaan yang dinamis (*progressive nationalism*), tindakan kelompok pemuda tersebut merupakan...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Kebudayaan nasional menurut penjelasan Pasal 32 UUD 1945 adalah \"puncak-puncak kebudayaan di daerah-daerah di seluruh Indonesia\" yang terus berkembang menuju ke arah kemajuan adab, budaya, dan persatuan. Nasionalisme kebudayaan tidak bersifat statis atau memenjarakan seni dalam museum masa lalu. Kolaborasi gamelan dan musik modern yang mendunia justru memperpanjang usia budaya nusantara, memperkuat diplomasi budaya (*soft power*), dan menumbuhkan rasa bangga bangsa di pentas dunia. Opsi C adalah jawaban yang paling tepat dan analitis.",
+    "explanation": "Menurut penjelasan Pasal 32 UUD 1945, kebudayaan nasional adalah puncak-puncak kebudayaan daerah yang terus berkembang. Nasionalisme kebudayaan tidak bersifat statis. Kolaborasi gamelan dengan musik modern yang mendunia memperpanjang usia budaya nusantara dan memperkuat diplomasi budaya (soft power). Opsi E adalah jawaban yang benar. Opsi A dan D memandang budaya sebagai sesuatu yang harus dibekukan atau pasti kalah; opsi B menyimpulkan hilangnya cinta tanah air tanpa dasar; opsi C mengecilkan tindakan itu menjadi motif uang semata.",
     "reference": "Pasal 32 UUD NRI 1945; UU No. 5 Tahun 2017 tentang Pemajuan Kebudayaan.",
     "options": [
       {
         "label": "A",
-        "optionText": "Tindakan desakralisasi budaya lokal yang mencederai jati diri kebangsaan dan nilai-nilai luhur leluhur",
+        "optionText": "Tindakan desakralisasi budaya lokal yang mencederai jati diri kebangsaan dan nilai-nilai luhur yang diwariskan oleh para leluhur",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "Bukti nyata hilangnya rasa cinta tanah air karena generasi muda lebih menyukai instrumen musik elektronik barat",
+        "optionText": "Bukti hilangnya rasa cinta tanah air karena generasi muda lebih menyukai instrumen musik elektronik dari dunia barat",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "C",
-        "optionText": "Wujud revitalisasi dan diplomasi budaya yang adaptif, memperkenalkan kekayaan seni nusantara kepada khalayak global tanpa meninggalkan akar kearifan lokal",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Upaya komersialisasi budaya yang hanya berorientasi pada jumlah penonton dan keuntungan finansial pribadi para pelakunya",
+        "isCorrect": false,
+        "scoreWeight": 0
       },
       {
         "label": "D",
-        "optionText": "Upaya komersialisasi budaya semata yang hanya berorientasi pada jumlah penonton dan keuntungan finansial pribadi",
+        "optionText": "Bentuk asimilasi pasif di mana budaya nusantara akhirnya tersubordinasi di bawah dominasi industri musik modern global yang pada akhirnya melemahkan identitas bangsa",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "E",
-        "optionText": "Bentuk asimilasi pasif di mana budaya nusantara akhirnya tersubordinasi di bawah dominasi industri musik modern",
-        "isCorrect": false,
+        "optionText": "Wujud revitalisasi dan diplomasi budaya yang adaptif, memperkenalkan seni nusantara kepada dunia tanpa meninggalkan akar kearifan lokal",
+        "isCorrect": true,
         "scoreWeight": 0
       }
     ]
@@ -145,36 +146,36 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Ketika gempa bumi dahsyat melanda salah satu provinsi di Indonesia Timur dan menghancurkan infrastruktur publik, ribuan relawan dari berbagai organisasi kepemudaan, komunitas lintas agama, serta asosiasi profesi dari berbagai penjuru tanah air secara spontan berangkat ke lokasi bencana. Mereka mengumpulkan donasi ratusan miliar rupiah dan membangun hunian sementara serta dapur umum bagi warga terdampak tanpa mempermasalahkan perbedaan suku maupun keyakinan. Berdasarkan teori kebangsaan Ernest Renan, fenomena tersebut merupakan manifestasi dari...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Ernest Renan dalam pidato klasiknya *\"Qu'est-ce qu'une nation?\"* (Apakah Bangsa Itu?) menegaskan bahwa bangsa tidak dibentuk oleh kesamaan ras, bahasa, agama, atau batas geografis semata, melainkan oleh jiwa dan asas spiritual (*un principe spirituel*), yaitu kepemilikan bersama atas warisan kenangan masa lalu dan kesepakatan di masa kini untuk terus hidup bersama (*le désir d'être ensemble*) yang diwujudkan lewat pengorbanan bersama (*avoir fait de grandes choses ensemble, vouloir en faire encore*). Solidaritas spontan lintas suku dan agama saat bencana adalah wujud konkret dari konsep kebangsaan ini.",
+    "explanation": "Dalam pidato Qu'est-ce qu'une nation?, Ernest Renan menegaskan bahwa bangsa tidak dibentuk oleh ras, bahasa, agama, atau geografi semata, melainkan oleh asas spiritual: kenangan bersama masa lalu dan kesepakatan masa kini untuk terus hidup bersama (le désir d'être ensemble), yang diwujudkan lewat pengorbanan bersama. Solidaritas spontan lintas suku dan agama saat bencana adalah wujud konkretnya. Opsi C adalah jawaban yang benar. Opsi A keliru karena bangsa bukan soal ras; opsi B keliru karena solidaritas itu sukarela, bukan karena sanksi; opsi D dan E mereduksinya menjadi reaksi sesaat atau rekayasa pemerintah.",
     "reference": "Teori Kebangsaan Ernest Renan (1882); Modul Wawasan Kebangsaan LAN RI.",
     "options": [
       {
         "label": "A",
-        "optionText": "Kesamaan latar belakang ras dan garis keturunan biologis antarwarga negara",
+        "optionText": "Kesamaan latar belakang ras dan garis keturunan biologis antarwarga negara yang tinggal dalam satu wilayah",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "Keinginan luhur untuk hidup bersama (*le désir d'être ensemble*) yang diwujudkan melalui pengorbanan dan solidaritas nyata dalam suka maupun duka",
-        "isCorrect": true,
-        "scoreWeight": 5
-      },
-      {
-        "label": "C",
-        "optionText": "Kepatuhan mutlak warga negara terhadap sanksi hukum formal yang diatur dalam undang-undang penanggulangan bencana",
+        "optionText": "Kepatuhan mutlak warga negara terhadap sanksi hukum formal yang diatur dalam undang-undang penanggulangan bencana tanpa memandang kesediaan warga untuk membantu",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
+        "label": "C",
+        "optionText": "Keinginan luhur untuk hidup bersama (le désir d'être ensemble) yang diwujudkan lewat pengorbanan dan solidaritas nyata dalam suka maupun duka",
+        "isCorrect": true,
+        "scoreWeight": 0
+      },
+      {
         "label": "D",
-        "optionText": "Keterikatan emosional primordial sempit yang hanya muncul ketika terdesak oleh ancaman bencana alam",
+        "optionText": "Keterikatan emosional primordial yang sempit dan hanya muncul ketika masyarakat terdesak oleh ancaman bencana alam",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "E",
-        "optionText": "Hasil propaganda ideologi pemerintah untuk meredam potensi gejolak perpecahan daerah",
+        "optionText": "Hasil propaganda ideologi pemerintah untuk meredam potensi gejolak perpecahan antardaerah yang mungkin terjadi",
         "isCorrect": false,
         "scoreWeight": 0
       }
@@ -187,36 +188,36 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Pasca-penyelenggaraan Pemilihan Umum serentak yang berlangsung ketat, polarisasi opini di kalangan masyarakat dan media sosial masih terasa tajam, bahkan mulai merembes ke ruang kerja sebuah kantor dinas pelayanan publik. Sejumlah pegawai terlibat dalam perdebatan partisan sengit hingga menyebabkan suasana kerja menjadi canggung dan pelayanan kepada warga yang berbeda afiliasi politik sempat diabaikan. Sebagai seorang Aparatur Sipil Negara (ASN), sikap yang paling mencerminkan fungsi perekat dan pemersatu bangsa adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Berdasarkan UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara, salah satu fungsi utama ASN adalah sebagai pelayan publik dan **perekat serta pemersatu bangsa**. ASN wajib netral dari kepentingan politik praktis dan bebas dari intervensi golongan mana pun. Menghadapi gesekan pasca-pemilu di tempat kerja, ASN sejati tidak boleh apatis (opsi A), partisan (opsi B), atau reaktif tanpa pembinaan (opsi D), melainkan menjadi penengah yang mengingatkan etika birokrasi, menjaga integritas pelayanan, dan merajut kembali kohesi sosial di tempat tugasnya (opsi C).",
+    "explanation": "UU No. 20 Tahun 2023 tentang ASN menetapkan bahwa ASN berfungsi sebagai pelayan publik serta perekat dan pemersatu bangsa, dan wajib netral dari kepentingan politik praktis. Opsi B adalah jawaban yang benar: ASN menengahi dengan mengingatkan etika birokrasi, menjaga pelayanan, dan merajut kembali kohesi. Opsi A apatis, opsi C partisan, opsi D berlebihan dan reaktif tanpa pembinaan, sedangkan opsi E menghindar dari tanggung jawab.",
     "reference": "Pasal 10, 11, dan 12 UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara.",
     "options": [
       {
         "label": "A",
-        "optionText": "Bersikap pasif dan membiarkan konflik mereda dengan sendirinya agar tidak dimusuhi rekan kerja",
+        "optionText": "Bersikap pasif dan membiarkan konflik mereda dengan sendirinya agar tidak dimusuhi oleh rekan kerja yang sedang berselisih dan menunda pekerjaan pelayanan kepada masyarakat",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "Memilih memihak kubu pemenang pemilu secara terbuka agar tercipta kejelasan arah komando di instansi",
-        "isCorrect": false,
+        "optionText": "Mengingatkan rekan kerja akan sumpah janji ASN, menjaga netralitas, dan menginisiasi dialog kerja profesional yang melayani publik tanpa diskriminasi",
+        "isCorrect": true,
         "scoreWeight": 0
       },
       {
         "label": "C",
-        "optionText": "Mengingatkan rekan kerja akan sumpah janji ASN, menjaga netralitas, serta menginisiasi dialog kerja profesional yang memprioritaskan pelayanan publik tanpa diskriminasi",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Memilih memihak kubu pemenang pemilu secara terbuka agar tercipta kejelasan arah komando di dalam lingkungan instansi",
+        "isCorrect": false,
+        "scoreWeight": 0
       },
       {
         "label": "D",
-        "optionText": "Melaporkan seluruh rekan kerja yang berdebat ke aparat kepolisian atas tuduhan makar terhadap ideologi negara",
+        "optionText": "Melaporkan seluruh rekan kerja yang berdebat ke aparat kepolisian atas tuduhan makar terhadap ideologi negara kesatuan",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "E",
-        "optionText": "Mengajukan mutasi kerja ke daerah lain agar terbebas dari dinamika politik internal kantor",
+        "optionText": "Mengajukan mutasi kerja ke daerah lain agar terbebas sepenuhnya dari dinamika politik internal di kantor tersebut",
         "isCorrect": false,
         "scoreWeight": 0
       }
@@ -229,37 +230,37 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Seorang ilmuwan muda Indonesia yang bekerja di lembaga riset ternama di luar negeri berhasil mematenkan teknologi pengolahan limbah nikel ramah lingkungan. Meski ditawari gaji puluhan kali lipat dan status kewarganegaraan kehormatan di negara tempatnya bekerja, ia memilih pulang ke tanah air untuk mendirikan laboratorium riset di universitas daerah dan mentransfer teknologinya bagi hilirisasi industri mineral nasional. Motivasi utama yang melandasi tindakan ilmuwan tersebut merupakan perwujudan dari...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Bentuk nasionalisme di era modern diwujudkan melalui karya nyata, inovasi, dan prestasi (*performance nationalism*). Pilihan ilmuwan untuk kembali ke tanah air dan mendedikasikan keahlian langkanya bagi kemajuan riset dan kemakmuran rakyat Indonesia—meski mengorbankan kenyamanan materiil di luar negeri—adalah contoh nyata patriotisme dan nasionalisme sejati, yaitu meletakkan kepentingan kemandirian bangsa di atas keuntungan materialistik pribadi. Opsi B tepat dan objektif.",
+    "explanation": "Nasionalisme modern diwujudkan melalui karya nyata, inovasi, dan prestasi. Ilmuwan yang pulang untuk membangun laboratorium riset dan mentransfer teknologi bagi hilirisasi mineral meletakkan kemandirian bangsa di atas keuntungan pribadi. Opsi E adalah jawaban yang benar. Opsi A keliru karena ia justru membawa ilmu dari luar negeri; opsi B, C, dan D menuduh motif negatif yang tidak didukung oleh fakta dalam soal.",
     "reference": "Naskah Akademik Wawasan Kebangsaan; UU No. 11 Tahun 2019 tentang Sistem Nasional Iptek.",
     "options": [
       {
         "label": "A",
-        "optionText": "Sikap etnosentrisme yang memandang ilmu pengetahuan luar negeri tidak bermanfaat",
+        "optionText": "Sikap etnosentrisme yang memandang ilmu pengetahuan dari luar negeri sebagai hal yang tidak bermanfaat sama sekali",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "Nasionalisme berbasis kontribusi keilmuan dan dedikasi mengabdi demi kemakmuran dan martabat bangsa sendiri",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Ketidakmampuan beradaptasi dengan budaya kerja yang berlaku di lingkungan lembaga riset negara maju",
+        "isCorrect": false,
+        "scoreWeight": 0
       },
       {
         "label": "C",
-        "optionText": "Ketidakmampuan beradaptasi dengan budaya kerja di negara maju",
+        "optionText": "Tindakan emosional tanpa memperhitungkan prospek karier dan masa depan finansial keluarga di kemudian hari",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "D",
-        "optionText": "Tindakan emosional tanpa memperhitungkan prospek karier dan masa depan finansial keluarga",
+        "optionText": "Upaya mencari popularitas dan jabatan birokrasi di kementerian setelah kembali ke dalam negeri",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "E",
-        "optionText": "Upaya mencari popularitas dan jabatan birokrasi di kementerian dalam negeri",
-        "isCorrect": false,
+        "optionText": "Nasionalisme berbasis kontribusi keilmuan dan dedikasi mengabdi demi kemakmuran dan martabat bangsa sendiri",
+        "isCorrect": true,
         "scoreWeight": 0
       }
     ]
@@ -271,36 +272,36 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Rian adalah seorang Pejabat Pembuat Komitmen (PPK) di sebuah dinas perhubungan kota yang sedang mengawasi pelaksanaan proyek peremajaan rambu jalan bernilai miliaran rupiah. Menjelang hari raya keagamaan, direktur dari perusahaan vendor pemenang tender mengirimkan tiket pesawat liburan kelas bisnis beserta voucher hotel bintang lima ke alamat rumah pribadi Rian dengan amplop bertuliskan 'Tanda Ucapan Selamat Hari Raya dan Terima Kasih atas Kerja Sama Profesional'. Tindakan yang paling berintegritas dan sesuai dengan regulasi KPK yang wajib diambil oleh Rian adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Berdasarkan Pasal 12B UU No. 20 Tahun 2001 tentang Pemberantasan Tindak Pidana Korupsi, setiap gratifikasi kepada pegawai negeri atau penyelenggara negara dianggap suap apabila berhubungan dengan jabatannya dan berlawanan dengan kewajiban atau tugasnya. Tiket perjalanan dan voucher hotel dari mitra kerja jelas merupakan gratifikasi yang berpotensi menimbulkan benturan kepentingan. Sikap integritas tertinggi adalah menolak pemberian sejak awal. Jika pemberian terlanjur diterima keluarga/kurir saat pejabat tidak ada di rumah, wajib dilaporkan ke UPG atau KPK maksimal 30 hari kerja. Opsi C adalah prosedur hukum dan etis yang tepat.",
+    "explanation": "Menurut Pasal 12B UU No. 20 Tahun 2001, gratifikasi kepada pegawai negeri atau penyelenggara negara dianggap suap bila berhubungan dengan jabatan dan berlawanan dengan kewajiban atau tugasnya. Tiket perjalanan dan voucher hotel dari mitra kerja berpotensi menimbulkan benturan kepentingan. Opsi D adalah prosedur yang tepat: menolak sejak awal, atau melaporkan ke UPG/KPK paling lambat 30 hari kerja bila terlanjur diterima. Opsi A dan C tetap menerima gratifikasi; opsi B mendistribusikan pemberian yang terlarang; opsi E bahkan bernuansa suap.",
     "reference": "Pasal 12B dan 12C UU No. 31/1999 jo. UU No. 20/2001; Peraturan KPK No. 2 Tahun 2019 tentang Pelaporan Gratifikasi.",
     "options": [
       {
         "label": "A",
-        "optionText": "Menerima hadiah tersebut karena dikirim ke rumah pribadi di luar jam kerja kedinasan",
+        "optionText": "Menerima hadiah tersebut karena dikirim ke rumah pribadi di luar jam kerja kedinasan dan tidak berkaitan dengan proyek",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "Membagikan tiket dan voucher tersebut kepada staf honorer di kantor agar bermanfaat bagi yang membutuhkan",
+        "optionText": "Membagikan tiket dan voucher tersebut kepada staf honorer di kantor agar bermanfaat bagi pihak yang membutuhkan",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "C",
-        "optionText": "Menolak pemberian tersebut secara santun dan tegas, atau jika barang terlanjur diterima pihak keluarga, segera melaporkannya ke Unit Pengendalian Gratifikasi (UPG) / KPK dalam batas waktu maksimal 30 hari kerja",
-        "isCorrect": true,
-        "scoreWeight": 5
-      },
-      {
-        "label": "D",
-        "optionText": "Menerima voucher hotel namun menolak tiket pesawat agar tidak menimbulkan kecurigaan rekan kantor",
+        "optionText": "Menerima voucher hotel namun menolak tiket pesawat agar tidak menimbulkan kecurigaan di antara rekan kantor",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
+        "label": "D",
+        "optionText": "Menolak pemberian secara santun dan tegas, atau bila terlanjur diterima keluarga, melaporkannya ke UPG atau KPK maksimal 30 hari kerja",
+        "isCorrect": true,
+        "scoreWeight": 0
+      },
+      {
         "label": "E",
-        "optionText": "Menyimpan hadiah tersebut dan berjanji akan memberikan kompensasi pengurangan spesifikasi rambu jalan pada proyek berikutnya",
+        "optionText": "Menyimpan hadiah tersebut dan berjanji memberikan kompensasi berupa pengurangan spesifikasi rambu jalan pada proyek berikutnya",
         "isCorrect": false,
         "scoreWeight": 0
       }
@@ -313,26 +314,26 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Dewi, auditor pemula pada Inspektorat Daerah, menemukan bukti penggelembungan (*mark-up*) volume material proyek pembangunan gedung puskesmas yang mengakibatkan potensi kerugian keuangan daerah hingga ratusan juta rupiah. Ketika Dewi memasukkan temuan tersebut ke dalam Draf Laporan Hasil Pemeriksaan (LHP), atasannya yang merupakan pengendali teknis meminta Dewi menghapus catatan temuan tersebut dengan alasan 'menjaga nama baik bupati dan menghindari kegaduhan politik menjelang tahun anggaran baru'. Langkah yang mencerminkan integritas profesional tertinggi bagi Dewi adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Integritas seorang auditor pemerintah menuntut objektivitas, independensi, dan kepatuhan pada standar audit internal pemerintah Indonesia (SAIPI). Tunduk pada perintah atasan yang melanggar hukum (opsi A) adalah pelanggaran kode etik berat dan pidana pembiaran. Menyebarkan data rahasia audit ke media sosial secara liar (opsi B) melanggar kerahasiaan jabatan dan UU ITE. Sikap berintegritas dan profesional adalah mempertahankan bukti audit yang objektif, menempuh mekanisme supervisi hierarki resmi ke pimpinan lembaga pengawas tertinggi (Inspektur Utama), dan menggunakan saluran WBS yang terlindungi hukum (opsi C).",
+    "explanation": "Integritas auditor pemerintah menuntut objektivitas, independensi, dan kepatuhan pada standar audit. Opsi A adalah jawaban yang benar: mempertahankan bukti audit yang sahih, menempuh supervisi berjenjang, lalu memakai saluran Whistleblowing System yang dilindungi hukum bila diabaikan. Opsi B tunduk pada perintah yang melanggar hukum; opsi C membocorkan data rahasia audit dan melanggar kerahasiaan jabatan; opsi D meminta imbalan sehingga menjadi korupsi; opsi E lari dari masalah tanpa menuntaskan temuan.",
     "reference": "Standar Audit Asosiasi Auditor Intern Pemerintah Indonesia (AAIPI); PermenPAN-RB No. 52/2014 tentang Pedoman Pembangunan ZI WBK/WBBM.",
     "options": [
       {
         "label": "A",
+        "optionText": "Mempertahankan temuan berbasis kertas kerja audit yang sahih, mendiskusikannya secara berjenjang dengan Inspektur Utama, dan memakai WBS resmi bila diabaikan",
+        "isCorrect": true,
+        "scoreWeight": 0
+      },
+      {
+        "label": "B",
         "optionText": "Menuruti instruksi atasan sepenuhnya demi menjaga stabilitas hubungan kerja dan keselamatan karier kepegawaiannya",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
-        "label": "B",
-        "optionText": "Membocorkan dokumen draf temuan audit secara anonim ke akun gosip media sosial agar viral di publik",
+        "label": "C",
+        "optionText": "Membocorkan dokumen draf temuan audit secara anonim ke akun gosip media sosial agar menjadi viral di tengah publik",
         "isCorrect": false,
         "scoreWeight": 0
-      },
-      {
-        "label": "C",
-        "optionText": "Mempertahankan temuan berbasis kertas kerja audit yang sahih, mendiskusikannya secara berjenjang kepada Inspektur Utama, dan jika diabaikan, memanfaatkan saluran Whistleblowing System (WBS) resmi",
-        "isCorrect": true,
-        "scoreWeight": 5
       },
       {
         "label": "D",
@@ -342,7 +343,7 @@ export const paket02Questions: SeedQuestion[] = [
       },
       {
         "label": "E",
-        "optionText": "Langsung mengundurkan diri sebagai ASN karena kecewa terhadap sistem birokrasi pemerintahan daerah",
+        "optionText": "Langsung mengundurkan diri sebagai ASN karena kecewa terhadap sistem birokrasi pemerintahan daerah tempatnya bekerja dan berharap mendapat pekerjaan yang lebih baik di tempat lain",
         "isCorrect": false,
         "scoreWeight": 0
       }
@@ -355,30 +356,30 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Menjelang libur cuti bersama Idulfitri, seorang Kepala Bagian Umum di salah satu kementerian berencana membawa mobil dinas operasional dinas untuk mudik ke kampung halamannya bersama keluarga besar dengan alasan 'mobil dinas tersebut dirawat sendiri dan plat nomor dinas akan diganti sementara dengan plat hitam pribadi agar tidak mencolok'. Dari sudut pandang etika integritas aparatur sipil negara, tindakan pejabat tersebut dinilai...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Berdasarkan Surat Edaran Menteri PAN-RB dan PP No. 94 Tahun 2021 tentang Disiplin PNS, Barang Milik Negara (BMN) berupa kendaraan dinas operasional dilarang keras digunakan untuk kepentingan pribadi, termasuk perjalanan mudik hari raya. Mengganti plat merah menjadi plat hitam secara ilegal juga merupakan pelanggaran hukum lalu lintas dan manipulasi identitas aset negara. Integritas menuntut pemisahan tegas antara urusan dinas dan urusan pribadi. Opsi B tepat mendefinisikan esensi integritas aset negara.",
+    "explanation": "Berdasarkan PP No. 94 Tahun 2021 tentang Disiplin PNS dan ketentuan pengelolaan Barang Milik Negara, kendaraan dinas dilarang dipakai untuk kepentingan pribadi, termasuk mudik. Mengganti plat dinas dengan plat hitam juga manipulasi identitas aset negara. Opsi B adalah jawaban yang benar. Opsi A keliru karena hak jabatan tidak meliputi keperluan pribadi; opsi C keliru karena membayar bahan bakar tidak menghapus pelanggaran; opsi D keliru karena penghematan pribadi tidak membenarkan pemakaian aset negara; opsi E keliru karena izin lisan rekan sejawat tidak berwenang.",
     "reference": "PP No. 94 Tahun 2021 tentang Disiplin Pegawai Negeri Sipil; SE MenPAN-RB tentang Larangan Penggunaan Randis untuk Mudik.",
     "options": [
       {
         "label": "A",
-        "optionText": "Wajar dan lumrah karena pejabat eselon memiliki hak menggunakan fasilitas kedinasan kapan saja",
+        "optionText": "Wajar dan lumrah karena pejabat eselon memiliki hak menggunakan fasilitas kedinasan kapan saja sesuai kebutuhannya tanpa perlu meminta persetujuan atasan langsung terlebih dahulu",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "Pelanggaran disiplin berat terhadap pengelolaan Barang Milik Negara (BMN) dan penyalahgunaan wewenang karena fasilitas dinas hanya diperuntukkan bagi kepentingan kedinasan negara",
+        "optionText": "Pelanggaran disiplin berat terhadap pengelolaan Barang Milik Negara dan penyalahgunaan wewenang, karena fasilitas dinas hanya untuk kepentingan kedinasan",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "C",
-        "optionText": "Boleh dilakukan asalkan seluruh biaya bahan bakar dan tol selama perjalanan ditanggung dari dompet pribadi",
+        "optionText": "Boleh dilakukan asalkan seluruh biaya bahan bakar dan tol selama perjalanan ditanggung dari dompet pribadi pejabat",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "D",
-        "optionText": "Tindakan kreatif untuk menghemat anggaran sewa kendaraan pribadi selama masa liburan keagamaan",
+        "optionText": "Tindakan kreatif untuk menghemat anggaran sewa kendaraan pribadi selama masa libur hari raya keagamaan",
         "isCorrect": false,
         "scoreWeight": 0
       },
@@ -397,36 +398,36 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Bayu bertugas sebagai operator basis data kependudukan di Dinas Kependudukan dan Pencatatan Sipil. Suatu hari, pamannya yang berprofesi sebagai penagih utang mendatangi Bayu dan meminta tolong untuk mencarikan alamat domisili terbaru dan nomor telepon seseorang yang meminjam uang padanya dan melarikan diri. Pamannya menjanjikan imbalan sejumlah uang dan mengatakan bahwa ini adalah urusan keadilan bagi keluarganya. Sikap berintegritas yang wajib ditunjukkan oleh Bayu adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Undang-Undang No. 27 Tahun 2022 tentang Perlindungan Data Pribadi (UU PDP) dan UU Administrasi Kependudukan melarang keras setiap orang atau pengelola data membuka, menyebarluaskan, atau membocorkan data pribadi spesifik dan umum tanpa hak atau persetujuan subjek data. Mengakses data publik untuk urusan utang piutang pribadi keluarga merupakan penyalahgunaan akses kedinasan dan pelanggaran pidana data pribadi. Integritas aparatur menuntut ketegasan menolak intervensi keluarga/nepotisme di atas aturan hukum yang berlaku. Opsi B adalah satu-satunya tindakan yang benar.",
+    "explanation": "UU No. 27 Tahun 2022 tentang Perlindungan Data Pribadi dan UU Administrasi Kependudukan melarang pembukaan data pribadi tanpa hak atau persetujuan subjek data. Menggunakan akses kedinasan untuk urusan utang piutang keluarga adalah penyalahgunaan wewenang. Opsi C adalah jawaban yang benar karena menolak intervensi keluarga demi hukum. Opsi A memenuhi nepotisme; opsi B tetap membocorkan sebagian data; opsi D menjadikannya transaksi suap; opsi E membuka akses sistem kepada pihak tak berwenang.",
     "reference": "UU No. 27 Tahun 2022 tentang Perlindungan Data Pribadi; UU No. 24 Tahun 2013 tentang Administrasi Kependudukan.",
     "options": [
       {
         "label": "A",
-        "optionText": "Membantu mencari data tersebut karena yang meminta adalah paman kandung sendiri dan demi membantu keluarga",
+        "optionText": "Membantu mencari data tersebut karena yang meminta adalah paman kandungnya sendiri dan demi membantu keluarga besar serta mengharapkan balasan budi dari pamannya di kemudian hari",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "Menolak permintaan pamannya secara tegas dan menjelaskan bahwa data kependudukan bersifat rahasia serta dilindungi oleh undang-undang perlindungan data pribadi",
-        "isCorrect": true,
-        "scoreWeight": 5
-      },
-      {
-        "label": "C",
-        "optionText": "Memberikan informasi nomor telepon saja tanpa memberikan alamat domisili agar pamannya tidak kecewa",
+        "optionText": "Memberikan informasi nomor telepon saja tanpa memberikan alamat domisili agar pamannya tidak merasa kecewa",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
+        "label": "C",
+        "optionText": "Menolak permintaan pamannya secara tegas dan menjelaskan bahwa data kependudukan bersifat rahasia serta dilindungi undang-undang perlindungan data pribadi",
+        "isCorrect": true,
+        "scoreWeight": 0
+      },
+      {
         "label": "D",
-        "optionText": "Meminta pamannya membayar imbalan dua kali lipat sebelum data kependudukan dibocorkan",
+        "optionText": "Meminta pamannya membayar imbalan dua kali lipat sebelum data kependudukan tersebut diberikan kepadanya",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "E",
-        "optionText": "Membiarkan pamannya menggunakan komputer kerjanya sendiri agar Bayu tidak disalahkan bila terjadi kebocoran",
+        "optionText": "Membiarkan pamannya menggunakan komputer kerjanya sendiri agar dirinya tidak disalahkan bila terjadi kebocoran",
         "isCorrect": false,
         "scoreWeight": 0
       }
@@ -439,36 +440,36 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Semenjak diberlakukannya sistem kerja fleksibel (*Work from Anywhere/WFA*), setiap pegawai diwajibkan mengisi capaian kinerja harian pada aplikasi presensi digital dan mengunggah bukti luaran (*output*) pekerjaan. Fajar melihat bahwa beberapa rekan timnya memanfaatkan celah sistem dengan cara menyalin luaran pekerjaan rekan lain atau mengunggah dokumen lama yang diubah tanggalnya demi mendapatkan poin kinerja harian tanpa benar-benar bekerja. Menghadapi kondisi ini, cerminan integritas pribadi Fajar adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Nilai integritas mencakup dimensi kejujuran, konsistensi, dan ketulusan moral bahkan saat tidak ada orang lain atau pimpinan yang mengawasi secara langsung (*doing the right thing when no one is watching*). Integritas bukan ditentukan oleh lingkungan yang permisif, melainkan oleh prinsip moral pribadi yang teguh. Fajar harus tetap jujur, akuntabel, dan menyelesaikan pekerjaannya secara nyata tanpa terpengaruh oleh penyimpangan rekan kerjanya. Opsi C adalah wujud integritas sejati.",
+    "explanation": "Integritas mencakup kejujuran, konsistensi, dan ketulusan moral, bahkan saat tidak ada yang mengawasi. Integritas tidak ditentukan oleh lingkungan yang permisif, tetapi oleh prinsip pribadi yang teguh. Opsi A adalah jawaban yang benar. Opsi B dan C ikut memanipulasi laporan; opsi D menyalahgunakan jam dinas; opsi E mendelegasikan laporan secara tidak jujur dengan imbalan.",
     "reference": "Peraturan Menteri PAN-RB tentang Pengelolaan Kinerja Pegawai ASN; Core Values ASN BerAKHLAK (Akuntabel).",
     "options": [
       {
         "label": "A",
-        "optionText": "Ikut melakukan hal yang sama karena merasa beban kerjanya tidak sebanding dengan gaji yang diterima",
-        "isCorrect": false,
+        "optionText": "Tetap bekerja sungguh-sungguh, melaporkan luaran kinerjanya secara jujur dan faktual, serta menjadi teladan kerja yang akuntabel",
+        "isCorrect": true,
         "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "Melakukan manipulasi yang sama hanya saat sedang merasa lelah atau malas mengerjakan tugas",
+        "optionText": "Ikut melakukan hal yang sama karena merasa beban kerjanya tidak sebanding dengan gaji yang diterimanya setiap bulan dan rekan-rekan lain di unit kerja yang sama",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "C",
-        "optionText": "Tetap bekerja dengan sungguh-sungguh, melaporkan luaran kinerjanya secara jujur dan faktual, serta menjadi teladan kerja yang akuntabel bagi lingkungan kerjanya",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Melakukan manipulasi yang sama hanya pada saat sedang merasa lelah atau malas mengerjakan tugas harian",
+        "isCorrect": false,
+        "scoreWeight": 0
       },
       {
         "label": "D",
-        "optionText": "Berhenti bekerja dan menghabiskan jam dinas untuk membuka usaha sampingan online",
+        "optionText": "Berhenti bekerja dan menghabiskan jam dinas untuk mengelola usaha sampingan secara daring di kantor",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "E",
-        "optionText": "Meminta rekan kerja lain membuatkan laporan kinerjanya dengan memberikan imbalan pulsa",
+        "optionText": "Meminta rekan kerja lain membuatkan laporan kinerjanya dengan memberikan imbalan berupa pulsa sebagai balasan",
         "isCorrect": false,
         "scoreWeight": 0
       }
@@ -481,36 +482,36 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Hendro diangkat menjadi anggota Panitia Seleksi Terbuka Jabatan Pimpinan Tinggi Pratama (Eselon II) di lingkungan pemerintah provinsi. Salah satu peserta seleksi yang masuk tiga besar adalah rekan satu angkatannya semasa kuliah yang dahulu sangat berjasa membantunya saat mengalami kesulitan ekonomi. Rekan tersebut memohon agar Hendro memberikan penilaian wawancara tertinggi agar ia bisa terpilih. Nilai integritas yang harus ditegakkan oleh Hendro dalam forum penilaian adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Prinsip meritokrasi dalam birokrasi mewajibkan seleksi jabatan didasarkan pada kualifikasi, kompetensi, dan kinerja secara adil dan wajar tanpa diskriminasi. Dalam situasi potensi konflik kepentingan personal (*conflict of interest*), langkah berintegritas tertinggi adalah bersikap profesional dengan mendeklarasikan secara transparan hubungan kedekatan kepada pimpinan komite (*declare interest*) dan tetap menilai secara objektif sesuai rubrik asesmen yang sahih tanpa manipulasi (baik menaikkan maupun menurunkan nilai secara sengaja). Opsi B mencerminkan tata kelola yang profesional dan berintegritas.",
+    "explanation": "Meritokrasi menuntut seleksi jabatan berdasarkan kualifikasi, kompetensi, dan kinerja. Dalam situasi potensi konflik kepentingan, langkah berintegritas adalah mendeklarasikan kedekatan kepada pimpinan komite dan tetap menilai objektif sesuai rubrik. Opsi C adalah jawaban yang benar. Opsi A menaikkan nilai karena balas budi; opsi D menurunkan nilai secara sengaja sehingga sama-sama tidak objektif; opsi B menghindar tanpa deklarasi; opsi E membocorkan bahan seleksi.",
     "reference": "UU No. 20 Tahun 2023 tentang ASN (Sistem Merit); PermenPAN-RB No. 15 Tahun 2019 tentang Pengisian JPT Terbuka.",
     "options": [
       {
         "label": "A",
-        "optionText": "Memberikan nilai tertinggi sebagai bentuk balas budi atas kebaikan masa lalu rekan tersebut",
+        "optionText": "Memberikan nilai tertinggi sebagai bentuk balas budi atas kebaikan masa lalu rekan tersebut kepada keluarganya serta menjamin ia lolos seleksi tahap akhir tanpa perlu diuji ulang",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "Menilai seluruh kandidat secara objektif dan transparan berdasarkan indikator kompetensi yang terukur, serta mendeklarasikan potensi benturan kepentingan kepada ketua pansel",
-        "isCorrect": true,
-        "scoreWeight": 5
-      },
-      {
-        "label": "C",
-        "optionText": "Mengundurkan diri dari kepanitiaan tanpa memberikan alasan yang jelas agar tidak pusing",
+        "optionText": "Mengundurkan diri dari kepanitiaan tanpa memberikan alasan yang jelas agar tidak merasa pusing menghadapinya",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
+        "label": "C",
+        "optionText": "Menilai seluruh kandidat secara objektif dan transparan berdasarkan indikator kompetensi terukur, serta mendeklarasikan potensi benturan kepentingan kepada ketua pansel",
+        "isCorrect": true,
+        "scoreWeight": 0
+      },
+      {
         "label": "D",
-        "optionText": "Sengaja memberikan nilai terendah kepada rekannya tersebut agar tidak dituduh melakukan nepotisme",
+        "optionText": "Sengaja memberikan nilai terendah kepada rekannya tersebut agar dirinya tidak dituduh melakukan tindakan nepotisme",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "E",
-        "optionText": "Membocorkan kisi-kisi pertanyaan wawancara kandidat lain kepada rekannya tersebut",
+        "optionText": "Membocorkan kisi-kisi pertanyaan wawancara kandidat lain kepada rekannya tersebut agar lebih siap menjawab",
         "isCorrect": false,
         "scoreWeight": 0
       }
@@ -523,37 +524,37 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Sebuah serangan siber terkoordinasi berupa *ransomware* melumpuhkan sistem komputerisasi di berbagai rumah sakit umum daerah dan instalasi pelayanan air bersih di beberapa kota besar. Serangan ini mengancam nyawa pasien gawat darurat dan memutus pasokan air bagi jutaan penduduk. Sekelompok ahli teknologi informasi muda dari berbagai perusahaan rintisan (*startup*) swasta secara sukarela membentuk gugus tugas darurat bersama Badan Siber dan Sandi Negara (BSSN) untuk memulihkan enkripsi sistem dan memperkuat enkripsi firewall nasional tanpa meminta imbalan finansial. Tindakan kelompok profesional muda tersebut merupakan wujud nyata bela negara dalam bentuk...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Berdasarkan UU No. 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara, keikutsertaan warga negara dalam usaha bela negara salah satunya diselenggarakan melalui **pengabdian sesuai profesi**. Ancaman terhadap bangsa di abad ke-21 tidak hanya berupa agresi militer bersenjata, melainkan ancaman hibrida dan non-militer seperti kejahatan siber yang mengancam keselamatan publik (*human security*). Kolaborasi ahli IT sipil membentengi infrastruktur kritis negara adalah perwujudan bela negara modern yang sah dan mulia. Opsi B tepat.",
+    "explanation": "Menurut UU No. 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara, bela negara dapat diselenggarakan melalui pengabdian sesuai profesi. Ancaman abad ke-21 mencakup ancaman non-militer seperti kejahatan siber, sehingga kolaborasi ahli TI sipil melindungi infrastruktur kritis adalah bela negara modern. Opsi E adalah jawaban yang benar. Opsi A keliru karena tindakan itu sukarela; opsi B keliru karena dilakukan tanpa imbalan finansial; opsi C dan D keliru karena sistem pertahanan semesta melibatkan seluruh warga.",
     "reference": "UU No. 23 Tahun 2019 tentang PSDN; Buku Putih Pertahanan Indonesia (Kemhan RI).",
     "options": [
       {
         "label": "A",
-        "optionText": "Kewajiban militer wajib yang dipaksakan oleh undang-undang darurat perang",
+        "optionText": "Kewajiban militer wajib yang dipaksakan oleh undang-undang darurat perang kepada seluruh warga sipil",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "Pengabdian sesuai profesi untuk menangkal ancaman non-militer terhadap kedaulatan informasi dan keselamatan segenap bangsa",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Partisipasi warga negara dalam mencari keuntungan dari tender pengadaan perangkat lunak milik negara",
+        "isCorrect": false,
+        "scoreWeight": 0
       },
       {
         "label": "C",
-        "optionText": "Partisipasi warga negara dalam mencari keuntungan tender pengadaan perangkat lunak negara",
+        "optionText": "Pelanggaran batas kewenangan swasta yang seharusnya menjadi tugas eksklusif aparat kepolisian dan intelijen",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "D",
-        "optionText": "Pelanggaran batas kewenangan swasta yang seharusnya menjadi tugas eksklusif aparat kepolisian dan intelijen semata",
+        "optionText": "Sikap kepahlawanan semu yang tidak diakui dalam doktrin pertahanan negara semesta Indonesia",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "E",
-        "optionText": "Sikap kepahlawanan semu yang tidak diakui dalam doktrin pertahanan negara semesta",
-        "isCorrect": false,
+        "optionText": "Pengabdian sesuai profesi untuk menangkal ancaman non-militer terhadap kedaulatan informasi dan keselamatan segenap bangsa",
+        "isCorrect": true,
         "scoreWeight": 0
       }
     ]
@@ -565,36 +566,36 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Terganggunya rantai pasok global akibat konflik geopolitik antarnegara penghasil pupuk dan gandum dunia menyebabkan lonjakan harga pangan pokok impor. Di tengah ancaman krisis pangan ini, sekelompok penyuluh pertanian dan petani muda di Nusa Tenggara Timur mengembangkan budidaya sorgum dan jagung varietas lokal tahan kekeringan, serta mengolahnya menjadi bahan pangan substitusi beras dan tepung bernilai gizi tinggi. Ditinjau dari konsep Bela Negara, upaya pengembangan pangan lokal ini memiliki nilai strategis karena...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Ketahanan pangan (*food security*) adalah pilar fundamental pertahanan non-militer. Suatu negara yang rentan terhadap pasokan pangan impor akan mudah didikte secara geopolitik dan rentan mengalami kekacauan sosial. Upaya melestarikan dan mengoptimalkan pangan lokal alternatif tahan iklim (seperti sorgum) merupakan wujud cinta tanah air dan kerelaan berkorban untuk menjamin kemandirian bangsa dari kerentanan krisis global. Opsi B mencerminkan pemikiran strategis bela negara.",
+    "explanation": "Ketahanan pangan adalah pilar pertahanan non-militer. Negara yang bergantung pada pangan impor mudah didikte secara geopolitik dan rentan kekacauan sosial. Mengembangkan pangan lokal tahan iklim seperti sorgum menjamin kemandirian bangsa dari krisis global. Opsi D adalah jawaban yang benar. Opsi A berlebihan karena tidak ada tujuan menutup diri total; opsi B menyimpulkan hal yang tidak berkaitan dengan nilai strategis bela negara; opsi C bersifat pemaksaan yang tidak ada dalam soal; opsi E meremehkan dampak strategisnya.",
     "reference": "UU No. 18 Tahun 2012 tentang Pangan; Modul Pembinaan Kesadaran Bela Negara (Kemhan RI).",
     "options": [
       {
         "label": "A",
-        "optionText": "Membuktikan bahwa Indonesia mampu menutup diri secara total dari perdagangan pangan internasional",
+        "optionText": "Membuktikan bahwa Indonesia mampu menutup diri secara total dari perdagangan pangan internasional kapan saja dan tidak lagi membutuhkan kerja sama dengan negara lain",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "Memperkuat ketahanan dan kedaulatan pangan nasional dari ketergantungan pasokan luar negeri sebagai pilar stabilitas pertahanan semesta",
-        "isCorrect": true,
-        "scoreWeight": 5
-      },
-      {
-        "label": "C",
-        "optionText": "Mengurangi pengeluaran belanja negara untuk gaji para importir pangan",
+        "optionText": "Mengurangi pengeluaran belanja negara untuk gaji para importir pangan yang selama ini dibayarkan pemerintah",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
-        "label": "D",
+        "label": "C",
         "optionText": "Memaksa masyarakat meninggalkan kebiasaan mengonsumsi beras agar anggaran subsidi pertanian dialihkan ke industri senjata",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
+        "label": "D",
+        "optionText": "Memperkuat ketahanan dan kedaulatan pangan nasional dari ketergantungan pasokan luar negeri sebagai pilar stabilitas pertahanan semesta",
+        "isCorrect": true,
+        "scoreWeight": 0
+      },
+      {
         "label": "E",
-        "optionText": "Merupakan proyek uji coba jangka pendek yang tidak memiliki dampak terhadap ketahanan nasional",
+        "optionText": "Merupakan proyek uji coba jangka pendek yang tidak memiliki dampak terhadap ketahanan nasional secara luas",
         "isCorrect": false,
         "scoreWeight": 0
       }
@@ -607,12 +608,12 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Menjelang pemilihan kepala daerah, beredar video hasil rekayasa kecerdasan buatan (*deepfake*) di media sosial yang menggambarkan seorang tokoh agama lokal menyerukan pengusiran kelompok etnis tertentu dari daerah tersebut. Video tersebut telah memicu kemarahan ratusan ribu netizen dan memicu konsentrasi massa di lapangan. Sinta, seorang guru sekolah dasar yang memahami verifikasi konten digital, segera melakukan penelusuran fakta (*fact-checking*), menemukan sumber rekaman asli yang dimanipulasi, dan mempublikasikan infografis penjelas di grup komunitas warga serta melaporkannya ke portal anti-hoaks pemerintah. Tindakan Sinta mencerminkan nilai dasar bela negara...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Salah satu nilai dasar bela negara adalah **memiliki kemampuan awal bela negara**, baik secara fisik maupun psikis/intelektual. Dalam konteks perang informasi (*asymmetric warfare*) yang mengeksploitasi emosi SARA, kecakapan literasi digital untuk memverifikasi kebenaran dan membendung narasi perpecahan adalah wujud pertahanan kedaulatan bangsa di ranah kognitif publik. Tindakan Sinta secara langsung menyelamatkan integrasi sosial dari bahaya konflik horizontal. Opsi B tepat.",
+    "explanation": "Salah satu nilai dasar bela negara adalah memiliki kemampuan awal bela negara, baik fisik maupun psikis dan intelektual. Dalam perang informasi yang mengeksploitasi isu SARA, literasi digital untuk memverifikasi kebenaran dan membendung narasi perpecahan adalah wujud pertahanan di ranah kognitif publik. Opsi B adalah jawaban yang benar. Opsi A keliru karena Sinta bertindak untuk kepentingan umum; opsi C menuduh motif pamer; opsi D keliru karena ia melapor ke portal resmi, bukan mengambil alih penyelidikan; opsi E keliru karena tindakannya membantu meredam hoaks.",
     "reference": "Indikator Nilai Dasar Bela Negara (Dewan Ketahanan Nasional / Wantannas).",
     "options": [
       {
         "label": "A",
-        "optionText": "Mengutamakan kepentingan kelompok tertentu agar terhindar dari sanksi hukum",
+        "optionText": "Mengutamakan kepentingan kelompok tertentu agar terhindar dari sanksi hukum yang mungkin dijatuhkan kepadanya serta menghindarkan dirinya dari pengawasan lembaga pemerintah",
         "isCorrect": false,
         "scoreWeight": 0
       },
@@ -620,23 +621,23 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "B",
         "optionText": "Kemampuan awal bela negara secara psikis dan intelektual dalam menjaga persatuan serta menangkal perang asimetris berwujud disinformasi",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "C",
-        "optionText": "Sikap ingin pamer keahlian teknologi informasi di hadapan masyarakat sekitar",
+        "optionText": "Sikap ingin memamerkan keahlian teknologi informasi di hadapan masyarakat yang tinggal di sekitarnya",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "D",
-        "optionText": "Mengambil alih kewenangan kepolisian dalam penyelidikan tindak pidana siber",
+        "optionText": "Mengambil alih kewenangan kepolisian dalam penyelidikan dan penindakan tindak pidana siber secara mandiri",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "E",
-        "optionText": "Tindakan reaktif yang tidak memberikan pengaruh terhadap situasi kerusuhan massa",
+        "optionText": "Tindakan reaktif yang tidak memberikan pengaruh terhadap situasi kerusuhan massa yang sedang berlangsung",
         "isCorrect": false,
         "scoreWeight": 0
       }
@@ -649,36 +650,36 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Dokter Arif baru saja menyelesaikan pendidikan spesialisnya di kota metropolitan. Saat pemerintah membuka formasi penugasan khusus ke kepulauan terdepan di perbatasan Indonesia-Filipina dengan fasilitas minim, listrik terbatas, dan akses transportasi laut mingguan, ia secara sukarela mendaftar dan meninggalkan tawaran kerja bergaji tinggi di rumah sakit swasta terakreditasi internasional. Ia berkomitmen mengabdikan ilmunya untuk menurunkan angka kematian ibu dan bayi di pulau perbatasan tersebut. Perilaku Dokter Arif mencerminkan nilai dasar bela negara...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Nilai **Rela Berkorban untuk Bangsa dan Negara** diwujudkan dengan kesediaan menyumbangkan waktu, tenaga, keahlian, dan pikiran demi kemajuan bangsa tanpa mengutamakan kepentingan individu/kelompok. Bertugas di daerah terpencil, tertinggal, dan terdepan (3T) demi melayani warga negara di batas tanah air merupakan bukti nyata patriotisme sipil yang luhur. Opsi A secara tepat memotret esensi nilai tersebut.",
+    "explanation": "Nilai rela berkorban untuk bangsa dan negara diwujudkan dengan menyumbangkan waktu, tenaga, dan keahlian demi kemajuan bangsa tanpa mengutamakan kepentingan pribadi. Bertugas di daerah 3T demi melayani warga di batas tanah air adalah bukti patriotisme sipil. Opsi C adalah jawaban yang benar. Opsi A menuduh kepasrahan yang tidak didukung soal; opsi B keliru karena bukan wajib militer; opsi D dan E menuduh motif yang tidak disebutkan dalam soal.",
     "reference": "UU No. 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara.",
     "options": [
       {
         "label": "A",
-        "optionText": "Rela berkorban untuk bangsa dan negara dengan mendahulukan kepentingan masyarakat di atas kepentingan pribadi",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Kepasrahan nasib karena persaingan profesi kedokteran di kota besar yang terlalu ketat bagi dokter muda",
+        "isCorrect": false,
+        "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "Kepasrahan nasib karena persaingan profesi kedokteran di kota besar yang terlalu ketat",
+        "optionText": "Kepatuhan mekanis terhadap instruksi penugasan wajib militer yang diberikan oleh negara kepadanya",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "C",
-        "optionText": "Kepatuhan mekanis terhadap instruksi penugasan wajib militer",
-        "isCorrect": false,
+        "optionText": "Rela berkorban untuk bangsa dan negara dengan mendahulukan kepentingan masyarakat di atas kepentingan pribadi",
+        "isCorrect": true,
         "scoreWeight": 0
       },
       {
         "label": "D",
-        "optionText": "Ambisi pribadi untuk mendapatkan piagam penghargaan tanda kehormatan dari presiden",
+        "optionText": "Ambisi pribadi untuk mendapatkan piagam penghargaan tanda kehormatan dari presiden pada kemudian hari",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "E",
-        "optionText": "Sikap emosional yang mengabaikan masa depan keluarga demi pujian rekan sejawat",
+        "optionText": "Sikap emosional yang mengabaikan masa depan keluarga demi mendapatkan pujian dari rekan sejawat",
         "isCorrect": false,
         "scoreWeight": 0
       }
@@ -691,37 +692,37 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Sebuah komunitas masyarakat adat di pedalaman Kalimantan selama berabad-abad menjaga kawasan hutan larangan dari perambahan liar perkebunan monokultur skala besar. Hutan tersebut tidak hanya menjadi sumber mata air dan pangan tradisional mereka, tetapi juga merupakan kawasan resapan karbon (*carbon sink*) penyangga iklim bumi. Ketika sebuah perusahaan tanpa izin AMDAL mencoba membabat kawasan tersebut, komunitas ini melakukan perlawanan hukum yang gigih didampingi aktivis lingkungan hingga memenangkan gugatan di tingkat pengadilan tinggi. Tindakan mempertahankan kelestarian hutan adat ini merupakan bentuk bela negara dalam aspek...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Cinta tanah air (*patriotism*) mencakup cinta terhadap tanah tumpah darah dan alam lingkungannya. Di abad ke-21, konsep bela negara meluas ke ranah *Green Patriotism* (patriotisme lingkungan), di mana mempertahankan keutuhan ekologis, hutan, dan keanekaragaman hayati nusantara dari kerusakan merupakan pertahanan nyata terhadap kedaulatan ruang hidup bangsa. Menjaga hutan adat berarti menjaga sumber daya strategis negara dan masa depan anak bangsa dari ancaman bencana ekologis. Opsi B tepat.",
+    "explanation": "Cinta tanah air mencakup cinta terhadap alam lingkungannya. Di abad ke-21, bela negara meluas ke patriotisme lingkungan: mempertahankan keutuhan ekologis, hutan, dan keanekaragaman hayati dari kerusakan adalah pertahanan terhadap ruang hidup bangsa. Opsi E adalah jawaban yang benar. Opsi A keliru karena perjuangannya ditempuh lewat jalur hukum, bukan senjata; opsi B dan C keliru karena yang diperjuangkan adalah kelestarian hutan melalui pengadilan nasional; opsi D keliru karena tujuannya pelestarian, bukan penjualan kayu.",
     "reference": "Pasal 33 ayat (3) dan (4) UUD NRI 1945; UU No. 32 Tahun 2009 tentang PPLH.",
     "options": [
       {
         "label": "A",
-        "optionText": "Pertahanan militer bersenjata melawan dominasi korporasi transnasional",
+        "optionText": "Pertahanan militer bersenjata untuk melawan dominasi korporasi transnasional di wilayah adat",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "Menjaga ruang hidup (*living space*) dan kedaulatan ekologis tanah air sebagai warisan bagi generasi masa depan bangsa",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Penolakan terhadap modernisasi ekonomi dan investasi industri di luar Pulau Jawa secara menyeluruh",
+        "isCorrect": false,
+        "scoreWeight": 0
       },
       {
         "label": "C",
-        "optionText": "Penolakan terhadap modernisasi ekonomi dan investasi industri di luar pulau Jawa",
+        "optionText": "Upaya mengisolasi diri dari sistem hukum nasional Negara Kesatuan Republik Indonesia yang berlaku",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "D",
-        "optionText": "Upaya mengisolasi diri dari sistem hukum nasional Negara Kesatuan Republik Indonesia",
+        "optionText": "Mempertahankan hak kepemilikan komersial agar kayu hutan dapat dijual sendiri oleh masyarakat adat",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "E",
-        "optionText": "Mempertahankan hak kepemilikan komersial agar kayu hutan dapat dijual sendiri oleh masyarakat adat",
-        "isCorrect": false,
+        "optionText": "Menjaga ruang hidup dan kedaulatan ekologis tanah air sebagai warisan bagi generasi masa depan bangsa",
+        "isCorrect": true,
         "scoreWeight": 0
       }
     ]
@@ -733,12 +734,12 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Sebagai negara kepulauan (*archipelagic state*) terbesar di dunia dengan alur laut kepulauan yang sangat strategis, Indonesia menghadapi tantangan pengawasan bawah laut yang luas. Menjawab tantangan tersebut, tim gabungan perekayasa Badan Riset dan Inovasi Nasional (BRIN) bersama galangan kapal nasional berhasil merancang dan memproduksi wahana bawah air nirawak (*Autonomous Underwater Vehicle/AUV*) berkemampuan sonar canggih untuk memetakan topografi dasar laut dan mendeteksi intrusi kapal selam asing. Pilihan mengembangkan teknologi maritim mandiri ini merupakan implementasi bela negara yang berlandaskan prinsip...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Salah satu pilar bela negara adalah **Yakin pada Pancasila sebagai Ideologi Negara dan Kemandirian Bangsa**. Ketergantungan alutsista dan teknologi pemantauan maritim pada negara asing dapat melemahkan kedaulatan jika terjadi embargo atau pembatasan politik luar negeri. Kemampuan merancang teknologi pertahanan bawah air secara mandiri mencerminkan keyakinan pada kapasitas intelektual bangsa sendiri dan memperkuat daya tangkal nasional dalam sistem pertahanan semesta (Sishankamrata). Opsi B tepat.",
+    "explanation": "Salah satu pilar bela negara adalah keyakinan pada kemandirian bangsa. Ketergantungan alutsista dan teknologi pemantauan maritim pada negara asing dapat melemahkan kedaulatan saat terjadi embargo atau tekanan politik. Merancang teknologi pertahanan bawah air secara mandiri memperkuat daya tangkal dalam sistem pertahanan semesta. Opsi B adalah jawaban yang benar. Opsi A, C, D, dan E menyimpulkan hal yang tidak dinyatakan dalam soal: pengurangan kerja sama, pengalihan seluruh anggaran, agresi, atau penolakan kapal niaga.",
     "reference": "Doktrin Pertahanan Semesta (Sishankamrata); UU No. 3 Tahun 2002 tentang Pertahanan Negara.",
     "options": [
       {
         "label": "A",
-        "optionText": "Mengurangi peran kerja sama pertahanan multilateral di kawasan regional ASEAN",
+        "optionText": "Mengurangi peran kerja sama pertahanan multilateral di kawasan regional ASEAN secara bertahap dan mengandalkan alutsista negara lain sepenuhnya",
         "isCorrect": false,
         "scoreWeight": 0
       },
@@ -746,23 +747,23 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "B",
         "optionText": "Keyakinan akan kekuatan sendiri dan kedaulatan teknologi sebagai pilar pertahanan semesta yang mandiri dan berdaya saing",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "C",
-        "optionText": "Mengalihkan seluruh anggaran negara dari pendidikan dasar menuju industri pertahanan maritim",
+        "optionText": "Mengalihkan seluruh anggaran negara dari pendidikan dasar menuju industri pertahanan maritim nasional",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "D",
-        "optionText": "Perlombaan persenjataan militer agresif untuk menguasai jalur pelayaran internasional",
+        "optionText": "Perlombaan persenjataan militer yang agresif untuk menguasai jalur pelayaran internasional di kawasan",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "E",
-        "optionText": "Tindakan proteksionis yang menolak masuknya kapal-kapal niaga dari negara tetangga",
+        "optionText": "Tindakan proteksionis yang menolak masuknya kapal-kapal niaga dari negara tetangga ke perairan kita",
         "isCorrect": false,
         "scoreWeight": 0
       }
@@ -775,20 +776,20 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Di sebuah kecamatan, sekelompok warga minoritas mengajukan permohonan izin pendirian rumah ibadah setelah memenuhi seluruh persyaratan administratif dan dukungan lingkungan sesuai regulasi bersama kementerian. Namun, sekelompok organisasi kemasyarakatan lokal melakukan penolakan keras dan mengancam aksi penutupan paksa dengan dalih bahwa wilayah tersebut adalah basis keagamaan mereka. Kepala daerah setempat kemudian memutuskan membatalkan izin tersebut demi menghindari potensi gesekan massa. Ditinjau dari nilai Ketuhanan Yang Maha Esa dan konstitusi UUD 1945, keputusan kepala daerah tersebut dinilai...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Pasal 29 ayat (2) UUD NRI 1945 secara tegas menyatakan: *\"Negara menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agamanya masing-masing dan untuk beribadat menurut agamanya dan kepercayaannya itu.\"* Sila Pertama Pancasila mengajarkan toleransi dan penghormatan hak asasi beragama. Negara, melalui aparatur pemerintah, tidak boleh tunduk pada tirani intoleransi (*veto massa*) dengan mengorbankan hak konstitusional warga negara yang telah memenuhi syarat hukum. Menyerah pada tekanan kelompok mencederai wibawa hukum dan pilar kebangsaan. Opsi B tepat.",
+    "explanation": "Pasal 29 ayat (2) UUD NRI 1945 menyatakan bahwa negara menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agamanya dan beribadat menurut agama dan kepercayaannya itu. Negara tidak boleh tunduk pada veto massa dengan mengorbankan hak konstitusional warga yang telah memenuhi syarat hukum. Opsi A adalah jawaban yang benar. Opsi B mengorbankan hak demi stabilitas jangka pendek; opsi C keliru karena demokrasi tidak membenarkan hak minoritas diabaikan; opsi D keliru karena hak konstitusional tidak digantungkan pada adat; opsi E keliru karena pembatalan izin tidak melindungi minoritas.",
     "reference": "Sila Ke-1 Pancasila; Pasal 28E ayat (1) dan Pasal 29 ayat (2) UUD NRI 1945; Putusan Mahkamah Konstitusi terkait Kebebasan Beragama.",
     "options": [
       {
         "label": "A",
-        "optionText": "Tepat karena mengutamakan stabilitas keamanan jangka pendek di atas urusan peribadatan warga",
-        "isCorrect": false,
+        "optionText": "Melanggar keadilan konstitusional karena negara wajib menjamin kemerdekaan tiap penduduk beribadat menurut agamanya, bukan tunduk pada tekanan intoleransi",
+        "isCorrect": true,
         "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "Melanggar prinsip keadilan konstitusional karena negara berkewajiban menjamin kemerdekaan tiap-tiap penduduk memeluk agama dan beribadat menurut agamanya, bukan tunduk pada tekanan intoleransi kelompok",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Tepat karena mengutamakan stabilitas keamanan jangka pendek di atas urusan peribadatan warga setempat",
+        "isCorrect": false,
+        "scoreWeight": 0
       },
       {
         "label": "C",
@@ -798,13 +799,13 @@ export const paket02Questions: SeedQuestion[] = [
       },
       {
         "label": "D",
-        "optionText": "Bijaksana karena hak beragama di ruang publik sepenuhnya diatur oleh kesepakatan adat setempat",
+        "optionText": "Bijaksana karena hak beragama di ruang publik sepenuhnya diatur oleh kesepakatan adat setempat saja",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "E",
-        "optionText": "Langkah netral yang melindungi kelompok minoritas dari ancaman kekerasan fisik",
+        "optionText": "Langkah netral yang melindungi kelompok minoritas dari ancaman kekerasan fisik yang mungkin muncul",
         "isCorrect": false,
         "scoreWeight": 0
       }
@@ -817,12 +818,12 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Pemerintah meluncurkan Program Kartu Indonesia Pintar (KIP) Kuliah yang memberikan alokasi beasiswa biaya hidup dan pembebasan biaya kuliah bagi mahasiswa berprestasi dari keluarga tidak mampu secara ekonomi, disertai kuota khusus bagi penyandang disabilitas dan anak-anak dari daerah kepulauan terluar (3T). Program afirmasi ini dirancang untuk memutus rantai kemiskinan antargenerasi dan memperkecil kesenjangan kesejahteraan antarwilayah di tanah air. Nilai Pancasila yang paling dominan tercermin dalam esensi kebijakan afirmasi tersebut adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Titik pembeda krusial antara Sila Ke-2 dan Sila Ke-5:\n- **Sila Ke-2** berfokus pada perlakuan adil dan beradab terhadap harkat dan martabat kemanusiaan antarindividu (seperti anti-penyiksaan, tolong-menolong personal, solidaritas korban kekerasan).\n- **Sila Ke-5** berfokus pada **keadilan sosial-ekonomi struktural (*distributive justice*)**, yaitu peran negara dalam mendistribusikan sumber daya publik, kesempatan pendidikan, dan jaminan sosial untuk mengatasi kesenjangan struktural kemiskinan dan ketertinggalan wilayah.\nProgram afirmasi beasiswa dan kuota disabilitas adalah wujud keadilan sosial distributif (Sila Ke-5). Opsi C adalah analisis yang tepat.",
+    "explanation": "Sila Ke-2 berfokus pada perlakuan adil dan beradab terhadap martabat kemanusiaan antarindividu, sedangkan Sila Ke-5 berfokus pada keadilan sosial-ekonomi struktural (distributive justice): peran negara mendistribusikan sumber daya, kesempatan pendidikan, dan jaminan sosial untuk mengatasi kesenjangan. Beasiswa afirmasi dan kuota disabilitas adalah wujud Sila Ke-5. Opsi D adalah jawaban yang benar. Opsi A menganggapnya belas kasihan, opsi B dan C menarik kesimpulan yang tidak berdasar, dan opsi E mereduksinya menjadi soal rasa syukur.",
     "reference": "Sila Ke-5 Pancasila; Butir-butir Pengamalan Pancasila; Pasal 31 dan 34 UUD NRI 1945.",
     "options": [
       {
         "label": "A",
-        "optionText": "Sila Ke-2, karena menunjukkan rasa kasihan dan kedermawanan pemerintah kepada warga yang menderita",
+        "optionText": "Sila Ke-2, karena menunjukkan rasa kasihan dan kedermawanan pemerintah kepada warga yang sedang menderita dan mewajibkan penerima beasiswa membalas jasa pemerintah",
         "isCorrect": false,
         "scoreWeight": 0
       },
@@ -834,14 +835,14 @@ export const paket02Questions: SeedQuestion[] = [
       },
       {
         "label": "C",
-        "optionText": "Sila Ke-5, karena merupakan wujud keadilan distributif negara dalam membuka akses kesempatan ekonomi yang setara dan meratakan kesejahteraan sosial bagi kelompok rentan",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Sila Ke-4, karena program beasiswa tersebut diputuskan melalui pemungutan suara di Dewan Perwakilan Rakyat",
+        "isCorrect": false,
+        "scoreWeight": 0
       },
       {
         "label": "D",
-        "optionText": "Sila Ke-4, karena program beasiswa tersebut diputuskan melalui pemungutan suara di DPR",
-        "isCorrect": false,
+        "optionText": "Sila Ke-5, karena merupakan keadilan distributif negara dalam membuka akses kesempatan yang setara dan meratakan kesejahteraan bagi kelompok rentan",
+        "isCorrect": true,
         "scoreWeight": 0
       },
       {
@@ -859,36 +860,36 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Sebuah proyek strategis nasional (PSN) pembangunan bendungan raksasa di daerah pedalaman membuka lowongan kerja untuk ratusan tenaga operator alat berat dan teknik sipil. Kelompok tokoh masyarakat lokal menuntut agar seluruh lowongan diisi 100% oleh 'putra daerah asli suku setempat' dan menolak pendaftar dari suku lain yang tinggal di kabupaten tetangga, meskipun para pendaftar tersebut memiliki sertifikasi kompetensi resmi yang dipersyaratkan. Sikap manajemen proyek yang paling selaras dengan prinsip Sila Ketiga Pancasila dan persatuan nasional adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Sila Ketiga Pancasila menekankan persatuan bangsa di atas paham kedaerahan atau kesukuan yang sempit (*primordialisme eksklusif*). Seluruh warga negara Indonesia memiliki hak yang sama untuk bekerja dan berkontribusi di seluruh penjuru tanah air tanpa diskriminasi suku/asal-usul. Di sisi lain, persatuan yang adil juga merangkul kearifan lokal melalui pemberdayaan nyata (pelatihan vokasi), bukan dengan menutup pintu bagi sesama anak bangsa atau mengorbankan keselamatan teknis. Opsi C adalah solusi yang integratif dan berkeadilan.",
+    "explanation": "Sila Ketiga menekankan persatuan di atas paham kedaerahan yang sempit. Seluruh warga negara berhak bekerja di seluruh penjuru tanah air tanpa diskriminasi asal-usul, dan persatuan yang adil juga merangkul warga lokal lewat pemberdayaan nyata berupa pelatihan vokasi. Opsi B adalah jawaban yang benar. Opsi A mengorbankan kompetensi dan keselamatan; opsi C menutup pintu bagi warga lokal; opsi D meninggalkan manfaat proyek; opsi E menyelesaikan masalah dengan intimidasi.",
     "reference": "Sila Ke-3 Pancasila; Pasal 27 ayat (2) UUD NRI 1945; UU No. 13 Tahun 2003 tentang Ketenagakerjaan.",
     "options": [
       {
         "label": "A",
-        "optionText": "Menyetujui tuntutan 100% putra daerah untuk meredam konflik tanpa memedulikan kompetensi dan keselamatan kerja",
+        "optionText": "Menyetujui tuntutan 100% putra daerah untuk meredam konflik tanpa memedulikan kompetensi dan keselamatan kerja di proyek dan mengesampingkan standar keselamatan kerja para pekerja",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "Menolak seluruh pelamar putra daerah dan hanya mempekerjakan tenaga kerja dari luar pulau",
-        "isCorrect": false,
+        "optionText": "Menerapkan seleksi berbasis meritokrasi terbuka bagi seluruh WNI, sambil menyelenggarakan pelatihan vokasi akselerasi agar warga lokal memenuhi standar kualifikasi",
+        "isCorrect": true,
         "scoreWeight": 0
       },
       {
         "label": "C",
-        "optionText": "Menerapkan seleksi berbasis meritokrasi dan kompetensi terbuka bagi seluruh warga negara Indonesia, sambil menyelenggarakan program pelatihan vokasi akselerasi bagi warga lokal agar memenuhi standar kualifikasi",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Menolak seluruh pelamar putra daerah dan hanya mempekerjakan tenaga kerja dari luar pulau yang sudah berpengalaman",
+        "isCorrect": false,
+        "scoreWeight": 0
       },
       {
         "label": "D",
-        "optionText": "Membatalkan proyek bendungan tersebut agar tidak menimbulkan kecemburuan sosial antarwarga",
+        "optionText": "Membatalkan proyek bendungan tersebut agar tidak menimbulkan kecemburuan sosial antarwarga di sekitar lokasi proyek",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "E",
-        "optionText": "Menyerahkan urusan rekrutmen kepada aparat militer agar tidak ada pihak yang berani memprotes",
+        "optionText": "Menyerahkan urusan rekrutmen kepada aparat militer agar tidak ada pihak yang berani memprotes keputusan manajemen",
         "isCorrect": false,
         "scoreWeight": 0
       }
@@ -901,36 +902,36 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Dalam Musyawarah Perencanaan Pembangunan Desa (Musrenbangdes), terdapat usulan alokasi anggaran dana desa. Sebagian besar warga pria (mayoritas) menginginkan dana desa digunakan untuk merenovasi lapangan sepak bola desa. Sementara itu, kelompok ibu-ibu dan kader posyandu yang jumlahnya lebih sedikit mengusulkan pengadaan fasilitas air bersih dan jamban komunal untuk mengatasi angka *stunting* balita yang tinggi di dusun terpencil. Kepala Desa langsung melakukan voting cepat (*pemungutan suara terbanyak*) tanpa pembahasan mendalam, sehingga usulan posyandu kalah telak. Ditinjau dari hakikat Sila Keempat Pancasila, proses pengambilan keputusan tersebut dinilai...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Sila Keempat Pancasila menganut prinsip **demokrasi deliberatif** yang dipimpin oleh *hikmat kebijaksanaan*, bukan demokrasi prosedural yang mekanis atau tirani mayoritas (*tyranny of the majority*). Musyawarah mufakat menuntut para pengambil kebijakan mengedepankan pertimbangan rasional, skala prioritas kebutuhan dasar manusia (kesehatan dan penanganan stunting menyangkut nyawa dan masa depan generasi), bukan sekadar memenangkan kehendak kelompok terbanyak secara angka voting. Voting adalah jalan terakhir ketika musyawarah dengan akal sehat dan hati nurani telah diupayakan secara maksimal. Opsi B tepat.",
+    "explanation": "Sila Keempat menganut demokrasi deliberatif yang dipimpin hikmat kebijaksanaan, bukan demokrasi prosedural yang mekanis atau tirani mayoritas. Musyawarah menuntut pertimbangan rasional dan skala prioritas kebutuhan dasar; kesehatan dan penanganan stunting menyangkut masa depan generasi. Voting adalah jalan terakhir setelah musyawarah ditempuh maksimal. Opsi D adalah jawaban yang benar. Opsi A menyamakan demokrasi dengan voting; opsi B mengandalkan keputusan kepala desa; opsi C hanya menilai manfaat lapangan; opsi E membuat klaim hukum yang tidak benar.",
     "reference": "Sila Ke-4 Pancasila; Penjelasan Sila Kerakyatan oleh Bung Hatta; UU No. 6 Tahun 2014 tentang Desa.",
     "options": [
       {
         "label": "A",
-        "optionText": "Sudah sangat demokratis karena telah menggunakan mekanisme pemungutan suara terbanyak (voting) secara terbuka",
+        "optionText": "Sudah sangat demokratis karena telah menggunakan mekanisme pemungutan suara terbanyak (voting) secara terbuka dan transparan serta mengurangi biaya rapat dan waktu pembahasan",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "Menyimpang dari esensi 'Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan', karena voting instan mengabaikan musyawarah deliberatif yang mengutamakan urgensi kemaslahatan bersama dan perlindungan kelompok rentan",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Merupakan cerminan kearifan lokal yang selalu menjunjung tinggi keputusan kepala desa dalam setiap persoalan",
+        "isCorrect": false,
+        "scoreWeight": 0
       },
       {
         "label": "C",
-        "optionText": "Merupakan cerminan kearifan lokal yang selalu menjunjung tinggi keputusan kepala desa",
+        "optionText": "Tepat karena lapangan sepak bola dapat digunakan oleh seluruh warga tanpa terkecuali sepanjang tahun",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "D",
-        "optionText": "Tepat karena lapangan sepak bola dapat digunakan oleh seluruh warga tanpa terkecuali",
-        "isCorrect": false,
+        "optionText": "Menyimpang dari esensi sila keempat karena voting instan mengabaikan musyawarah deliberatif yang mengutamakan kemaslahatan bersama dan perlindungan kelompok rentan",
+        "isCorrect": true,
         "scoreWeight": 0
       },
       {
         "label": "E",
-        "optionText": "Cacat hukum karena wanita dilarang memberikan suara dalam musyawarah desa",
+        "optionText": "Cacat hukum karena perempuan dilarang memberikan suara dalam musyawarah desa menurut aturan yang berlaku",
         "isCorrect": false,
         "scoreWeight": 0
       }
@@ -943,36 +944,36 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "DPR bersama Presiden mengesahkan sebuah undang-undang baru tentang ketenagakerjaan. Sejumlah serikat pekerja dan koalisi masyarakat sipil menilai pasal-pasal dalam undang-undang tersebut bertentangan dengan jaminan penghidupan yang layak dan hak berserikat yang diatur dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. Lembaga negara yang berwenang menurut UUD 1945 untuk menguji materiil norma undang-undang tersebut terhadap konstitusi, serta sifat putusannya adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Berdasarkan Pasal 24C ayat (1) UUD NRI 1945: *\"Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk menguji undang-undang terhadap Undang-Undang Dasar...\"*\nKewenangan *judicial review* terhadap undang-undang berada pada Mahkamah Konstitusi (MK), sedangkan Mahkamah Agung (MA) menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang (Pasal 24A ayat 1). Putusan MK bersifat *final and binding* (tidak ada upaya hukum banding/kasasi) dan berlaku mengikat secara umum bagi semua orang (*erga omnes*). Opsi C adalah jawaban yang tepat.",
+    "explanation": "Pasal 24C ayat (1) UUD NRI 1945 memberi Mahkamah Konstitusi kewenangan mengadili pada tingkat pertama dan terakhir, dengan putusan final, untuk menguji undang-undang terhadap UUD. Mahkamah Agung hanya menguji peraturan di bawah undang-undang (Pasal 24A ayat 1). Putusan MK final dan mengikat secara umum (erga omnes). Opsi A adalah jawaban yang benar. Opsi B keliru karena MA tidak berwenang menguji undang-undang terhadap UUD; opsi C keliru karena KY menjaga martabat hakim; opsi D dan E bukan lembaga peradilan.",
     "reference": "Pasal 24C ayat (1) UUD NRI 1945; UU No. 24 Tahun 2003 tentang Mahkamah Konstitusi.",
     "options": [
       {
         "label": "A",
-        "optionText": "Mahkamah Agung, dengan putusan yang bersifat rekomendasi kepada Presiden",
-        "isCorrect": false,
+        "optionText": "Mahkamah Konstitusi, dengan putusan final dan mengikat (final and binding) serta berlaku bagi seluruh warga negara (erga omnes)",
+        "isCorrect": true,
         "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "Komisi Yudisial, dengan putusan yang mengikat pejabat pengadilan",
+        "optionText": "Mahkamah Agung, dengan putusan yang bersifat rekomendasi kepada Presiden untuk ditindaklanjuti pemerintah",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "C",
-        "optionText": "Mahkamah Konstitusi, dengan putusan yang bersifat final dan mengikat (*final and binding*) serta berlaku bagi seluruh warga negara (*erga omnes*)",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Komisi Yudisial, dengan putusan yang mengikat seluruh pejabat pengadilan di setiap tingkat peradilan dan harus dipatuhi oleh seluruh lembaga negara di tingkat pusat",
+        "isCorrect": false,
+        "scoreWeight": 0
       },
       {
         "label": "D",
-        "optionText": "Majelis Permusyawaratan Rakyat, dengan putusan yang harus disetujui kembali oleh DPR",
+        "optionText": "Majelis Permusyawaratan Rakyat, dengan putusan yang harus disetujui kembali oleh Dewan Perwakilan Rakyat",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "E",
-        "optionText": "Dewan Perwakilan Daerah, dengan putusan yang bersifat yudikatif terbatas",
+        "optionText": "Dewan Perwakilan Daerah, dengan putusan yang bersifat yudikatif terbatas pada kepentingan daerah",
         "isCorrect": false,
         "scoreWeight": 0
       }
@@ -985,7 +986,7 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Seorang warga negara ditangkap aparat penegak hukum karena menyebarkan ujaran kebencian berbasis SARA dan hasutan kekerasan di media sosial. Di depan persidangan, terdakwa membela diri dengan mendalilkan bahwa tindakannya dilindungi oleh Pasal 28E ayat (3) UUD 1945 yang menjamin kebebasan berserikat, berkumpul, dan mengeluarkan pendapat. Berdasarkan konstruksi hukum hak asasi manusia dalam UUD NRI 1945, pembelaan terdakwa tersebut tidak berdasar karena...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Konstitusi Indonesia menganut prinsip hak asasi manusia yang berimbang antara hak (*rights*) dan kewajiban asasi (*duties*). Berdasarkan Pasal 28J ayat (2) UUD NRI 1945, hak kebebasan berekspresi (yang termasuk hak yang dapat dikurangi / *derogable rights*) dibatasi oleh undang-undang demi menjamin pengakuan atas hak orang lain serta ketertiban umum, moral, dan nilai agama. Ujaran kebencian dan hasutan diskriminasi melanggar hak orang lain untuk hidup aman dan damai, sehingga pembatasan dan penegakan hukum atasnya adalah konstitusional. Opsi B tepat.",
+    "explanation": "Konstitusi Indonesia menganut keseimbangan antara hak dan kewajiban asasi. Menurut Pasal 28J ayat (2) UUD NRI 1945, kebebasan berekspresi dapat dibatasi undang-undang demi menjamin hak orang lain serta ketertiban umum, moral, dan nilai agama. Ujaran kebencian dan hasutan melanggar hak orang lain untuk hidup aman, sehingga penegakan hukumnya konstitusional. Opsi E adalah jawaban yang benar. Opsi A, B, C, dan D keliru: HAM tidak bergantung pada KTP, tidak dapat dicabut sewenang-wenang oleh Presiden, tidak bersifat mutlak, dan berlaku bagi setiap orang.",
     "reference": "Pasal 28E ayat (3) dan Pasal 28J ayat (2) UUD NRI 1945; Kovenan Internasional Hak Sipil dan Politik (ICCPR).",
     "options": [
       {
@@ -996,26 +997,26 @@ export const paket02Questions: SeedQuestion[] = [
       },
       {
         "label": "B",
-        "optionText": "Pasal 28J ayat (2) UUD 1945 menegaskan bahwa dalam menjalankan hak dan kebebasannya, setiap orang wajib tunduk kepada pembatasan yang ditetapkan dengan undang-undang semata-mata untuk menghormati hak orang lain serta memenuhi tuntutan moral, nilai agama, keamanan, dan ketertiban umum",
-        "isCorrect": true,
-        "scoreWeight": 5
-      },
-      {
-        "label": "C",
         "optionText": "Presiden memiliki hak prerogatif untuk mencabut seluruh hak asasi warga negara kapan pun diinginkan",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
+        "label": "C",
+        "optionText": "Hak menyatakan pendapat diatur secara mutlak tanpa boleh dibatasi oleh norma atau undang-undang apa pun",
+        "isCorrect": false,
+        "scoreWeight": 0
+      },
+      {
         "label": "D",
-        "optionText": "Hak menyatakan pendapat diatur secara mutlak tanpa boleh dibatasi oleh norma atau undang-undang apa pun di dunia",
+        "optionText": "Kebebasan berekspresi hanya diperuntukkan bagi anggota parlemen dan pejabat negara yang menjabat",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "E",
-        "optionText": "Kebebasan berekspresi hanya diperuntukkan bagi anggota parlemen dan pejabat negara",
-        "isCorrect": false,
+        "optionText": "Pasal 28J ayat (2) UUD 1945 menegaskan bahwa hak dan kebebasan dibatasi undang-undang demi menghormati hak orang lain, moral, nilai agama, keamanan, dan ketertiban umum",
+        "isCorrect": true,
         "scoreWeight": 0
       }
     ]
@@ -1027,12 +1028,12 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Negara Kesatuan Republik Indonesia mengakui dan menghormati satuan-satuan pemerintahan daerah yang bersifat khusus atau bersifat istimewa (seperti Aceh, Daerah Istimewa Yogyakarta, DKI Jakarta, dan Provinsi di Papua) yang diatur dalam undang-undang tersendiri. Dilihat dari teori ketatanegaraan dan pilar NKRI, penerapan otonomi asimetris (*asymmetric decentralization*) tersebut bertujuan untuk...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Pasal 18B ayat (1) UUD NRI 1945 menyatakan: *\"Negara mengakui dan menghormati satuan-satuan pemerintahan daerah yang bersifat khusus atau bersifat istimewa yang diatur dengan undang-undang.\"* Penerapan otonomi asimetris di Indonesia bukanlah langkah menuju federalisme atau disintegrasi, melainkan strategi perekat kebangsaan yang cerdas untuk merajut keragaman sejarah (DIY dengan kasultanan, Aceh dengan syariat dan MoU Helsinki, Papua dengan perlindungan hak adat OAP) ke dalam bingkai NKRI. Pengakuan kekhususan ini justru memperkuat loyalitas kedaerahan kepada negara kesatuan. Opsi C tepat.",
+    "explanation": "Pasal 18B ayat (1) UUD NRI 1945 menyatakan negara mengakui dan menghormati satuan pemerintahan daerah yang bersifat khusus atau istimewa yang diatur dengan undang-undang. Otonomi asimetris bukan langkah menuju federalisme atau disintegrasi, melainkan strategi perekat kebangsaan yang mengakomodasi keragaman sejarah (DIY, Aceh, Papua) dalam bingkai NKRI. Opsi C adalah jawaban yang benar. Opsi A dan E bertentangan dengan negara kesatuan; opsi B keliru karena bukan diskriminasi; opsi D keliru karena tujuannya bukan mengurangi tanggung jawab pusat.",
     "reference": "Pasal 18B ayat (1) UUD NRI 1945; UU Pemerintahan Aceh; UU Keistimewaan DIY; UU Otonomi Khusus Papua.",
     "options": [
       {
         "label": "A",
-        "optionText": "Mempersiapkan daerah-daerah tersebut menjadi negara bagian yang terpisah dari NKRI",
+        "optionText": "Mempersiapkan daerah-daerah tersebut menjadi negara bagian yang terpisah dari Negara Kesatuan Republik Indonesia dan memiliki angkatan bersenjata sendiri",
         "isCorrect": false,
         "scoreWeight": 0
       },
@@ -1044,19 +1045,19 @@ export const paket02Questions: SeedQuestion[] = [
       },
       {
         "label": "C",
-        "optionText": "Mengakomodasi kekhususan sejarah, budaya, dan resolusi konflik lokal demi memperkokoh integrasi dan keutuhan Negara Kesatuan Republik Indonesia",
+        "optionText": "Mengakomodasi kekhususan sejarah, budaya, dan resolusi konflik lokal demi memperkokoh integrasi dan keutuhan NKRI",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "D",
-        "optionText": "Mengurangi tanggung jawab pemerintah pusat dalam mendanai pembangunan infrastruktur daerah",
+        "optionText": "Mengurangi tanggung jawab pemerintah pusat dalam mendanai pembangunan infrastruktur daerah khusus tersebut",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "E",
-        "optionText": "Menghapuskan berlakunya hukum nasional secara total di wilayah-wilayah khusus tersebut",
+        "optionText": "Menghapuskan berlakunya hukum nasional secara total di wilayah-wilayah khusus tersebut secara permanen",
         "isCorrect": false,
         "scoreWeight": 0
       }
@@ -1069,36 +1070,36 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Sebuah kantor pelayanan imigrasi memiliki komposisi pegawai yang sangat majemuk, terdiri atas berbagai suku, latar belakang daerah, dan agama. Dalam perayaan hari besar keagamaan salah satu kelompok, rekan-rekan pegawai dari latar belakang agama yang berbeda secara sukarela mengambil jadwal piket pelayanan loket darurat agar rekan mereka yang merayakan hari besar dapat beribadah dan berkumpul bersama keluarganya dengan tenang. Sikap saling bertoleransi ini mencerminkan esensi semboyan Bhinneka Tunggal Ika, yaitu...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Makna luhur *Bhinneka Tunggal Ika* (Berbeda-beda tetapi tetap satu jua) karya Mpu Tantular dalam Kitab Sutasoma mengajarkan bahwa keberagaman bukanlah pemisah, melainkan kekayaan yang dipertemukan dalam harmoni. Toleransi aktif (*active tolerance*) bukan berarti mencampuradukkan akidah ritual keagamaan (sinkretisme), melainkan kesediaan sosial untuk saling mendukung, menghormati kesempatan ibadah sesama warga negara, dan bekerja sama secara harmonis dalam pelayanan publik. Opsi B tepat.",
+    "explanation": "Bhinneka Tunggal Ika (Mpu Tantular, Kakawin Sutasoma) mengajarkan bahwa keberagaman adalah kekayaan yang dipertemukan dalam harmoni. Toleransi aktif bukan mencampuradukkan akidah, melainkan kesediaan saling mendukung dan menghormati kesempatan ibadah sesama warga sambil bekerja sama dalam pelayanan publik. Opsi A adalah jawaban yang benar. Opsi B menyeragamkan ajaran; opsi C menjadikan mayoritas selalu mengalah; opsi D menyebutnya sinkretisme; opsi E menuduh motif pencitraan.",
     "reference": "Semboyan Bhinneka Tunggal Ika; Modul Wawasan Kebangsaan BKN.",
     "options": [
       {
         "label": "A",
-        "optionText": "Menyamaratakan seluruh ajaran ritual keagamaan menjadi satu bentuk ajaran seragam",
-        "isCorrect": false,
+        "optionText": "Menghargai dan memfasilitasi keberagaman secara aktif (active tolerance) guna menciptakan kohesi sosial dan persatuan di ruang publik",
+        "isCorrect": true,
         "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "Menghargai dan memfasilitasi keberagaman secara aktif (*active tolerance*) guna menciptakan kohesi sosial dan persatuan fungsional di ruang publik",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Menyamaratakan seluruh ajaran ritual keagamaan menjadi satu bentuk ajaran yang seragam bagi seluruh warga tanpa mempertimbangkan kebutuhan pegawai lainnya",
+        "isCorrect": false,
+        "scoreWeight": 0
       },
       {
         "label": "C",
-        "optionText": "Keharusan bagi kelompok mayoritas untuk selalu mengalah dalam segala penugasan dinas",
+        "optionText": "Keharusan bagi kelompok mayoritas untuk selalu mengalah dalam segala penugasan dinas di kantor",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "D",
-        "optionText": "Bentuk pencampuran akidah yang bertentangan dengan ajaran agama masing-masing",
+        "optionText": "Bentuk pencampuran akidah yang bertentangan dengan ajaran agama masing-masing pemeluk di kantor itu",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "E",
-        "optionText": "Tindakan seremonial yang hanya bertujuan mendapatkan penilaian kinerja baik dari kepala kantor",
+        "optionText": "Tindakan seremonial yang hanya bertujuan mendapatkan penilaian kinerja baik dari kepala kantor setempat",
         "isCorrect": false,
         "scoreWeight": 0
       }
@@ -1111,37 +1112,37 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Pada tanggal 18 Agustus 1945, dalam sidang Panitia Persiapan Kemerdekaan Indonesia (PPKI), Mohammad Hatta menyampaikan aspirasi perwakilan tokoh dari wilayah Indonesia Timur yang keberatan terhadap rumusan sila pertama dalam Piagam Jakarta, yakni 'Ketuhanan dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya'. Demi menjaga keutuhan bangsa yang baru saja merdeka sehari sebelumnya, para tokoh Islam terkemuka seperti Ki Bagus Hadikusumo, Wahid Hasyim, Kasman Singodimedjo, dan Teuku Mohammad Hasan bersepakat mengganti rumusan tersebut menjadi 'Ketuhanan Yang Maha Esa'. Pelajaran terpenting (*moral value*) dari peristiwa bersejarah tersebut bagi generasi penerus bangsa adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Kesepakatan 18 Agustus 1945 adalah *the founding fathers' noble compromise* (kompromi luhur para pendiri bangsa). Kesediaan para tokoh Islam terkemuka untuk menghapus tujuh kata dalam Piagam Jakarta dan menyepakati \"Ketuhanan Yang Maha Esa\" mencerminkan kematangan bernegara, kearifan spiritual, dan kebesaran jiwa kenegarawanan tertinggi. Mereka mendahulukan integrasi segenap tumpah darah Indonesia dari Sabang sampai Merauke di atas ego primordial kelompok. Tanpa kenegarawanan ini, proklamasi Indonesia Timur terancam memisahkan diri. Opsi B adalah refleksi historis yang paling sahih dan bermakna.",
+    "explanation": "Kesepakatan 18 Agustus 1945 adalah kompromi luhur para pendiri bangsa. Kesediaan tokoh Islam menghapus tujuh kata dalam Piagam Jakarta dan menyepakati Ketuhanan Yang Maha Esa mencerminkan kematangan bernegara dan kebesaran jiwa. Mereka mendahulukan integrasi seluruh tumpah darah Indonesia di atas ego kelompok. Opsi E adalah refleksi historis yang paling sahih. Opsi A membingkainya sebagai kemenangan satu pihak; opsi B menuduh tanpa dasar; opsi C keliru karena itu hasil kesepakatan para tokoh, bukan desakan Jepang; opsi D keliru karena rumusan itu dimaksudkan sebagai dasar negara.",
     "reference": "Risalah Sidang BPUPKI dan PPKI; Notulen Sejarah Konstitusi (Prof. Jimly Asshiddiqie).",
     "options": [
       {
         "label": "A",
-        "optionText": "Kemenangan kelompok sekuler atas kelompok agamis dalam perdebatan politik",
+        "optionText": "Kemenangan kelompok sekuler atas kelompok agamis dalam perdebatan politik di tengah sidang panitia",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "Kebesaran jiwa dan kenegarawanan para tokoh bangsa yang rela melepaskan kepentingan eksklusif kelompok demi persatuan nasional dan keselamatan seluruh tanah air",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Bukti bahwa para pendiri bangsa tidak memiliki pendirian ideologis yang teguh dalam merumuskan dasar negara",
+        "isCorrect": false,
+        "scoreWeight": 0
       },
       {
         "label": "C",
-        "optionText": "Bukti bahwa para pendiri bangsa tidak memiliki pendirian ideologis yang teguh",
+        "optionText": "Desakan militer Jepang yang membatasi pengaruh tokoh Islam dalam pemerintahan pada masa itu",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "D",
-        "optionText": "Desakan militer Jepang yang membatasi pengaruh tokoh Islam dalam pemerintahan",
+        "optionText": "Keputusan darurat yang disepakati untuk sementara waktu dan harus diubah kembali di masa damai nanti",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "E",
-        "optionText": "Keputusan darurat yang disepakati untuk sementara waktu dan harus diubah kembali di masa damai",
-        "isCorrect": false,
+        "optionText": "Kebesaran jiwa dan kenegarawanan para tokoh bangsa yang rela melepaskan kepentingan eksklusif kelompok demi persatuan nasional dan keselamatan seluruh tanah air",
+        "isCorrect": true,
         "scoreWeight": 0
       }
     ]
@@ -1153,31 +1154,31 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Perhatikan kalimat dalam draf Surat Edaran Dinas berikut:\n*\"Berdasarkan hasil daripada evaluasi berkala mengenai pengoptimalisasian kinerja pegawai membuktikan bahwasanya pemberian insentif yang mana tidak berbasis capaian kinerja dapat menyebabkan penurunan daripada produktivitas kerja.\"*\n\nPerbaikan yang paling tepat agar kalimat di atas menjadi kalimat efektif, lugas, gramatikal, dan sesuai kaidah tata naskah dinas resmi adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Kalimat asli memiliki beberapa kelemahan fatal:\n1. **Kehilangan Subjek**: Diawali keterangan \"Berdasarkan...\" lalu langsung diikuti predikat \"membuktikan...\". Struktur preposisional di awal menghilangkan subjek kalimat.\n2. **Pleonasme dan Kata Mubazir**: Penggunaan kata \"daripada\" setelah nomina (\"hasil daripada...\", \"penurunan daripada...\"), kata arkais \"bahwasanya\", bentuk salah kaprah \"yang mana\", dan bentukan kata tidak baku \"pengoptimalisasian\" (seharusnya *optimalisasi*).\nOpsi B berhasil memperbaiki seluruh kerancuan tersebut:\n- Subjek jelas: *Evaluasi berkala mengenai optimalisasi kinerja pegawai*\n- Predikat: *membuktikan*\n- Objek/Klausa perluasan: *bahwa pemberian insentif yang tidak berbasis capaian kinerja dapat menurunkan produktivitas kerja.*\nKalimat pada Opsi B hemat kata, gramatikal, dan bertenaga.",
+    "explanation": "Kalimat asli kehilangan subjek karena diawali keterangan \"Berdasarkan...\" yang langsung diikuti predikat \"membuktikan\". Ia juga memuat pleonasme dan bentuk tidak baku: \"daripada\" setelah nomina, \"bahwasanya\", \"yang mana\", dan \"pengoptimalisasian\" (seharusnya optimalisasi). Opsi D memperbaiki semuanya: subjek jelas (Evaluasi berkala mengenai optimalisasi kinerja pegawai), predikat \"membuktikan\", lalu klausa perluasan yang hemat kata. Opsi A masih memakai \"hasil daripada\"; opsi B masih tanpa subjek dan memakai \"daripada\"; opsi C memuat \"bahwasanya\" dan \"yang mana\"; opsi E memuat \"pengoptimalisasian\" dan \"adalah membuktikan\" yang tidak gramatikal.",
     "reference": "Tata Bahasa Baku Bahasa Indonesia (TBBBI) Edisi IV; PermenPAN-RB tentang Pedoman Tata Naskah Dinas.",
     "options": [
       {
         "label": "A",
-        "optionText": "Hasil daripada evaluasi berkala mengenai optimalisasi kerja membuktikan bahwa insentif yang tidak berbasis kinerja menurunkan produktivitas.",
+        "optionText": "Hasil daripada evaluasi berkala mengenai optimalisasi kerja membuktikan bahwa insentif yang tidak berbasis kinerja menurunkan produktivitas pegawai dalam lingkungan kerja instansi.",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "Evaluasi berkala mengenai optimalisasi kinerja pegawai membuktikan bahwa pemberian insentif yang tidak berbasis capaian kinerja dapat menurunkan produktivitas kerja.",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Berdasarkan evaluasi berkala membuktikan bahwa pemberian insentif tanpa capaian kinerja menurunkan daripada produktivitas pegawai.",
+        "isCorrect": false,
+        "scoreWeight": 0
       },
       {
         "label": "C",
-        "optionText": "Berdasarkan evaluasi berkala membuktikan bahwa pemberian insentif tanpa capaian kinerja menurunkan daripada produktivitas.",
+        "optionText": "Evaluasi berkala daripada pegawai membuktikan bahwasanya insentif yang mana tanpa capaian kinerja dapat menimbulkan penurunan kerja.",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "D",
-        "optionText": "Evaluasi berkala daripada pegawai membuktikan bahwasanya insentif yang mana tanpa capaian kinerja dapat menimbulkan penurunan kerja.",
-        "isCorrect": false,
+        "optionText": "Evaluasi berkala mengenai optimalisasi kinerja pegawai membuktikan bahwa pemberian insentif yang tidak berbasis capaian kinerja dapat menurunkan produktivitas kerja.",
+        "isCorrect": true,
         "scoreWeight": 0
       },
       {
@@ -1195,36 +1196,36 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Bacalah kutipan teks kebijakan publik berikut:\n*\"Transformasi digital dalam tata kelola pemerintahan bukan semata-mata persoalan pengadaan perangkat keras komputer atau migrasi dokumen cetak ke format peladen digital. Sejumlah pemerintah daerah telah mengalokasikan miliaran rupiah untuk membangun puluhan aplikasi layanan warga, namun sebagian besar aplikasi tersebut terbengkalai dan tidak digunakan karena antarmukanya membingungkan, sering mengalami gangguan server, serta tidak terintegrasi satu sama lain. Keberhasilan digitalisasi birokrasi pada akhirnya sangat bertumpu pada kesiapan literasi digital aparatur, penyederhanaan proses bisnis tata kelola, dan interoperabilitas sistem yang berorientasi pada kemudahan pengalaman pengguna.\"*\n\nSimpulan logis yang paling tepat dan mencakup seluruh gagasan utama teks di atas adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Paragraf tersebut menggunakan pola penalaran induktif-deduktif campuran:\n- Membuka dengan premis bahwa digitalisasi bukan sekadar alat/migrasi fisik.\n- Menghadirkan fakta empiris kegagalan puluhan aplikasi yang terbengkalai akibat tidak terintegrasi dan membingungkan warga.\n- Menutup dengan sintesis/simpulan inti: digitalisasi bertumpu pada kesiapan literasi ASN, simplifikasi proses bisnis, interoperabilitas, dan *user experience*.\nOpsi B merangkum tesis utama dan solusi yang ditawarkan secara komprehensif dan objektif.",
+    "explanation": "Paragraf bernalar induktif-deduktif: membuka dengan premis bahwa digitalisasi bukan sekadar pengadaan alat atau migrasi dokumen, menghadirkan fakta bahwa banyak aplikasi terbengkalai karena membingungkan dan tidak terintegrasi, lalu menyimpulkan bahwa keberhasilan bertumpu pada literasi aparatur, penyederhanaan proses bisnis, dan interoperabilitas. Opsi C merangkum seluruh gagasan utama itu. Opsi A mengangkat gagasan pendukung saja dan menyimpulkan berlebihan; opsi B adalah solusi yang tidak disebut teks; opsi D menyoroti literasi masyarakat, padahal teks membahas literasi aparatur; opsi E bertentangan dengan fakta alokasi miliaran rupiah.",
     "reference": "Teori Koherensi Paragraf; Uji Kemahiran Berbahasa Indonesia (UKBI).",
     "options": [
       {
         "label": "A",
-        "optionText": "Pengadaan perangkat komputer modern di instansi pemerintah daerah memboroskan anggaran negara",
+        "optionText": "Pengadaan perangkat komputer modern di instansi pemerintah daerah hanya memboroskan anggaran negara yang terbatas serta perlu diaudit setiap tahun oleh lembaga pengawas independen di daerah",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "Keberhasilan transformasi digital birokrasi tidak ditentukan oleh banyaknya aplikasi, melainkan oleh kesiapan sumber daya aparatur, integrasi sistem, dan proses bisnis yang ramah pengguna",
-        "isCorrect": true,
-        "scoreWeight": 5
-      },
-      {
-        "label": "C",
-        "optionText": "Pemerintah daerah sebaiknya membatalkan seluruh proyek aplikasi layanan publik dan kembali ke dokumen fisik",
+        "optionText": "Pemerintah daerah sebaiknya membatalkan seluruh proyek aplikasi layanan publik dan kembali menggunakan dokumen fisik",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
+        "label": "C",
+        "optionText": "Keberhasilan transformasi digital birokrasi tidak ditentukan oleh banyaknya aplikasi, melainkan oleh kesiapan aparatur, integrasi sistem, dan proses bisnis yang ramah pengguna",
+        "isCorrect": true,
+        "scoreWeight": 0
+      },
+      {
         "label": "D",
-        "optionText": "Literasi digital masyarakat Indonesia masih sangat rendah sehingga aplikasi pemerintah tidak laku",
+        "optionText": "Literasi digital masyarakat Indonesia masih sangat rendah sehingga aplikasi layanan pemerintah tidak diminati warganya",
         "isCorrect": false,
         "scoreWeight": 0
       },
       {
         "label": "E",
-        "optionText": "Biaya pembangunan peladen digital pemerintah terlalu murah sehingga kualitas sistemnya rendah",
+        "optionText": "Biaya pembangunan peladen digital pemerintah terlalu murah sehingga kualitas sistem yang dihasilkan menjadi rendah",
         "isCorrect": false,
         "scoreWeight": 0
       }
@@ -1237,19 +1238,19 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Perhatikan penulisan kalimat dalam sebuah risalah rapat kedinasan berikut:\n*(1) Pemerintah provinsi menandatangani nota kesepahaman (memorandum of understanding) terkait kerja sama pascasarjana.*  \n*(2) Setiap sub-unsur organisasi diwajibkan menyusun standar operasional prosedur secara non aktif.*  \n*(3) Bantuan sosial tersebut dialokasikan kepada antar warga di wilayah perbatasan.*  \n*(4) Panitia seleksi melakukan re-akreditasi terhadap lembaga pelatihan kerja swasta.*  \n\nPenulisan kata berimbuhan, bentuk terikat, dan istilah serapan yang **benar** sesuai dengan Pedoman Umum Ejaan Bahasa Indonesia (EYD Edisi V) terdapat pada kalimat nomor...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Mari kita bedah berdasarkan kaidah EYD Edisi V:\n- **Kalimat (1) BENAR**:\n  - *pascasarjana*: Bentuk terikat *pasca-* ditulis serangkai dengan kata dasar yang mengikutinya (*pascasarjana*, *pascabencana*).\n  - *memorandum of understanding*: Istilah bahasa asing ditulis dengan huruf miring (*kursif*).\n- **Kalimat (2) SALAH**:\n  - *sub-unsur*: Bentuk terikat *sub-* ditulis serangkai tanpa tanda hubung jika bertemu huruf kecil (*subunsur*, *subsistem*).\n  - *non aktif*: Bentuk terikat *non-* ditulis serangkai (*nonaktif*).\n- **Kalimat (3) SALAH**:\n  - *antar warga*: Bentuk terikat *antar-* ditulis serangkai (*antarwarga*, *antardaerah*).\n- **Kalimat (4) SALAH**:\n  - *re-akreditasi*: Dalam bahasa Indonesia digunakan bentuk baku *reakreditasi* (serangkai) atau padanannya *akreditasi ulang*. Tanda hubung hanya dipakai jika bentuk terikat diikuti huruf kapital (misalnya *non-Indonesia*, *pan-Afrikanisme*).\nJadi, penulisan yang tepat seutuhnya hanya pada kalimat (1).",
+    "explanation": "Kaidah EYD Edisi V: kalimat (1) benar karena pascasarjana ditulis serangkai (pasca- sebagai bentuk terikat) dan istilah asing memorandum of understanding ditulis miring. Kalimat (2) salah: seharusnya subunsur dan nonaktif (sub- dan non- ditulis serangkai). Kalimat (3) salah: seharusnya antarwarga (antar- ditulis serangkai). Kalimat (4) salah: seharusnya reakreditasi atau akreditasi ulang; tanda hubung hanya dipakai bila bentuk terikat diikuti huruf kapital. Jadi Opsi B, yaitu kalimat (1), adalah jawaban yang benar. Opsi A, C, D, dan E memuat kalimat yang penulisannya keliru.",
     "reference": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V; Badan Pengembangan dan Pembinaan Bahasa Kemendikbudristek.",
     "options": [
       {
         "label": "A",
-        "optionText": "(1)",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "(2)",
+        "isCorrect": false,
+        "scoreWeight": 0
       },
       {
         "label": "B",
-        "optionText": "(2)",
-        "isCorrect": false,
+        "optionText": "(1)",
+        "isCorrect": true,
         "scoreWeight": 0
       },
       {
@@ -1304,7 +1305,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "D",
         "optionText": "Stetoskop : Denyut Jantung : Dokter",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "E",
@@ -1328,7 +1329,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "A",
         "optionText": "Tanggul : Proteksi : Banjir",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "B",
@@ -1370,7 +1371,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "A",
         "optionText": "Hangat : Panas : Membara",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "B",
@@ -1418,7 +1419,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "B",
         "optionText": "Susu : Bakteri : Yoghurt",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "C",
@@ -1460,7 +1461,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "B",
         "optionText": "Sebagian pegawai di Dinas Penanaman Modal tidak memiliki catatan pelanggaran disiplin berat",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "C",
@@ -1502,7 +1503,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "B",
         "optionText": "Target penerimaan pajak daerah tidak tercapai atau penyerapan anggaran tidak tepat waktu",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "C",
@@ -1544,7 +1545,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "B",
         "optionText": "Beberapa staf ahli perencanaan yang lulus pelatihan kepemimpinan dengan predikat sangat memuaskan dipromosikan menduduki jabatan struktural",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "C",
@@ -1580,7 +1581,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "A",
         "optionText": "Budi dan Eka",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "B",
@@ -1634,7 +1635,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "C",
         "optionText": "R",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "D",
@@ -1664,7 +1665,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "A",
         "optionText": "B, W, X, Z",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "B",
@@ -1706,7 +1707,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "A",
         "optionText": "129, 257",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "B",
@@ -1748,7 +1749,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "A",
         "optionText": "28, 48",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "B",
@@ -1796,7 +1797,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "B",
         "optionText": "90",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "C",
@@ -1838,7 +1839,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "B",
         "optionText": "$\\frac{255}{256}$",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "C",
@@ -1886,7 +1887,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "C",
         "optionText": "110",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "D",
@@ -1928,7 +1929,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "C",
         "optionText": "$x = y$",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "D",
@@ -1982,7 +1983,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "E",
         "optionText": "Hubungan antara $P$ dan $Q$ tidak dapat ditentukan",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       }
     ]
   },
@@ -2000,7 +2001,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "A",
         "optionText": "$1,067$",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "B",
@@ -2048,7 +2049,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "B",
         "optionText": "9,6 jam",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "C",
@@ -2096,7 +2097,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "C",
         "optionText": "Pukul 09.45",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "D",
@@ -2132,7 +2133,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "B",
         "optionText": "12 orang",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "C",
@@ -2186,7 +2187,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "D",
         "optionText": "26⅔ liter",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "E",
@@ -2216,7 +2217,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "B",
         "optionText": "Rp15.000.000",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "C",
@@ -2258,7 +2259,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "B",
         "optionText": "$\\frac{2}{3}$",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "C",
@@ -2300,7 +2301,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "B",
         "optionText": "54",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "C",
@@ -2342,7 +2343,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "B",
         "optionText": "/assets/soal/figural-opsi-02-056-B.svg",
         "isCorrect": false,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "C",
@@ -2390,7 +2391,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "C",
         "optionText": "/assets/soal/figural-opsi-02-057-C.svg",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "D",
@@ -2438,7 +2439,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "D",
         "optionText": "/assets/soal/figural-opsi-02-058-D.svg",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "E",
@@ -2462,7 +2463,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "A",
         "optionText": "/assets/soal/figural-opsi-02-059-A.svg",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "B",
@@ -2516,7 +2517,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "C",
         "optionText": "/assets/soal/figural-opsi-02-060-C.svg",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "D",
@@ -2570,7 +2571,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "E",
         "optionText": "/assets/soal/figural-opsi-02-061-E.svg",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       }
     ]
   },
@@ -2580,7 +2581,7 @@ export const paket02Questions: SeedQuestion[] = [
     "difficulty": "SULIT",
     "questionText": "Empat dari lima gambar berikut adalah bentuk yang sama yang hanya diputar. Gambar manakah yang tidak dapat diperoleh hanya dengan memutar gambar lainnya?",
     "imageUrl": null,
-    "imageAlt": null,
+    "imageAlt": "Lima bentuk huruf F dalam berbagai posisi",
     "explanation": "Opsi A, B, C, dan E adalah huruf F yang sama dalam posisi putar berbeda (0°, 90°, 180°, dan 270°). Opsi D adalah huruf F yang dicerminkan, sehingga tidak dapat diperoleh hanya dengan memutar bentuk aslinya di bidang datar tanpa membaliknya. Jawaban: D.",
     "reference": "Tes Ketidaksamaan Spasial Rotasi Kaku 2D.",
     "options": [
@@ -2606,7 +2607,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "D",
         "optionText": "/assets/soal/figural-opsi-02-062-D.svg",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "E",
@@ -2622,7 +2623,7 @@ export const paket02Questions: SeedQuestion[] = [
     "difficulty": "SEDANG",
     "questionText": "Empat dari lima gambar berikut mengikuti aturan yang sama. Gambar manakah yang tidak mengikuti aturan tersebut?",
     "imageUrl": null,
-    "imageAlt": null,
+    "imageAlt": "Lima bangun datar berisi garis tegak",
     "explanation": "Pada opsi A, C, D, dan E, banyak garis di dalam bangun sama dengan banyak sisi bangun dikurangi satu: persegi berisi 3 garis, segitiga 2 garis, segi enam 5 garis, dan segi lima 4 garis. Opsi B adalah segi lima yang berisi 5 garis, padahal seharusnya 4. Jawaban: B.",
     "reference": "Penalaran Topologis Ketidaksamaan Gambar.",
     "options": [
@@ -2636,7 +2637,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "B",
         "optionText": "/assets/soal/figural-opsi-02-063-B.svg",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "C",
@@ -2678,7 +2679,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "B",
         "optionText": "/assets/soal/figural-opsi-02-064-B.svg",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "C",
@@ -2714,7 +2715,7 @@ export const paket02Questions: SeedQuestion[] = [
         "label": "A",
         "optionText": "/assets/soal/figural-opsi-02-065-A.svg",
         "isCorrect": true,
-        "scoreWeight": 5
+        "scoreWeight": 0
       },
       {
         "label": "B",
@@ -2749,38 +2750,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Anda bertugas di loket pendaftaran rawat jalan sebuah rumah sakit umum daerah yang baru saja menerapkan pendaftaran wajib secara mandiri melalui aplikasi ponsel pintar. Seorang kakek tunanetra yang datang sendirian dari desa terpencil kebingungan dan mengantre berjam-jam karena tidak memiliki ponsel pintar, sementara nomor antrean poli mata untuk hari itu sudah habis terpesan di sistem aplikasi online. Sikap Anda adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Prinsip pelayanan publik modern menuntut adanya jalur afirmasi dan perlakuan khusus bagi kelompok rentan (lansia, penyandang disabilitas, masyarakat 3T) sebagaimana diamanatkan UU No. 25 Tahun 2009. Digitalisasi tidak boleh mendiskriminasi warga yang tidak memiliki akses teknologi. Opsi E meraih nilai 5 karena menunjukkan empati proaktif, pemanfaatan loket prioritas, serta koordinasi tuntas dengan dokter untuk memberikan solusi nyata (*customer-centric*).",
+    "explanation": "Prinsip pelayanan publik modern menuntut adanya jalur afirmasi dan perlakuan khusus bagi kelompok rentan (lansia, penyandang disabilitas, masyarakat 3T) sebagaimana diamanatkan UU No. 25 Tahun 2009. Digitalisasi tidak boleh mendiskriminasi warga yang tidak memiliki akses teknologi. Opsi C (5): mendampingi langsung, memakai jalur prioritas kelompok rentan, dan mengupayakan pemeriksaan hari itu juga. Opsi D (4): sudah membantu mendaftar, tetapi hanya menunggu pembatalan dan tidak mengupayakan slot pasti. Opsi A (3): mengalihkan masalah ke pihak lain alih-alih menyelesaikannya di tempat. Opsi E (2): tidak menolak terang-terangan, tetapi membiarkan kakek tanpa kejelasan. Opsi B (1): menolak melayani dan membebankan masalah sistem kepada warga rentan.",
     "reference": null,
     "options": [
       {
         "label": "A",
+        "optionText": "Menyarankan kakek tersebut berobat ke klinik swasta yang tidak memakai aplikasi, tanpa mencari solusi di rumah sakit ini",
+        "isCorrect": false,
+        "scoreWeight": 3
+      },
+      {
+        "label": "B",
         "optionText": "Menolak melayani dan menyuruh kakek tersebut pulang untuk meminta bantuan perangkat desa mendaftarkan lewat aplikasi besok pagi",
         "isCorrect": false,
         "scoreWeight": 1
       },
       {
-        "label": "B",
-        "optionText": "Membiarkan kakek tersebut menunggu di kursi roda tanpa kejelasan sambil menyelesaikan jam kerja loket",
-        "isCorrect": false,
-        "scoreWeight": 2
-      },
-      {
         "label": "C",
-        "optionText": "Menyarankan kakek tersebut pindah berobat ke klinik swasta yang tidak menggunakan aplikasi online",
+        "optionText": "Mendampingi kakek ke loket prioritas kelompok rentan dan berkoordinasi dengan dokter jaga agar mendapat slot pemeriksaan khusus hari ini",
         "isCorrect": false,
-        "scoreWeight": 3
+        "scoreWeight": 5
       },
       {
         "label": "D",
-        "optionText": "Membantu kakek mendaftar secara manual dan memintanya menunggu jika ada pasien yang membatalkan jadwal konsultasi",
+        "optionText": "Membantu kakek mendaftar secara manual, lalu memintanya menunggu sampai ada pasien yang membatalkan jadwal konsultasi, tanpa berkoordinasi dengan dokter",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
         "label": "E",
-        "optionText": "Mendampingi kakek secara langsung, mengarahkan ke loket prioritas kelompok rentan/afirmasi, dan segera berkoordinasi dengan dokter jaga spesialis agar kakek mendapatkan slot pemeriksaan diskresi khusus hari ini",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Membiarkan kakek tersebut menunggu di kursi tunggu tanpa kejelasan sambil menyelesaikan pekerjaan loket lainnya",
+        "isCorrect": false,
+        "scoreWeight": 2
       }
     ]
   },
@@ -2791,7 +2792,7 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Jam operasional loket penerbitan dokumen administrasi kependudukan di kantor Anda telah ditutup sepuluh menit yang lalu. Ketika Anda sedang merapikan berkas dan bersiap pulang, seorang ibu hamil datang menangis tersedu-sedu karena kartu keluarganya hilang, padahal dokumen tersebut sangat mendesak diperlukan malam ini sebagai syarat verifikasi jaminan persalinan darurat di rumah sakit. Apa yang Anda lakukan?",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Pelayanan publik yang berkarakter menempatkan keselamatan dan kedaruratan manusia di atas kekakuan administratif prosedur jam kerja. Karena dokumen menyangkut persalinan darurat malam itu juga, membuka kembali sistem untuk mencetak dokumen adalah tindakan integritas moral dan profesionalisme tertinggi aparatur negara (Opsi E: 5).",
+    "explanation": "Pelayanan publik yang berkarakter menempatkan keselamatan dan kedaruratan manusia di atas kekakuan administratif prosedur jam kerja. Karena dokumen menyangkut persalinan darurat malam itu juga, membuka kembali sistem untuk mencetak dokumen adalah tindakan integritas moral dan profesionalisme tertinggi aparatur negara. Opsi D (5): mengutamakan keselamatan dengan memverifikasi data dan mencetak dokumen saat itu juga. Opsi E (4): membantu dengan surat darurat, tetapi dokumen resmi yang dibutuhkan malam itu tetap tertunda. Opsi C (3): niatnya baik, tetapi tidak menyelesaikan kebutuhan dokumen dan menyimpang dari prosedur layanan. Opsi B (2): mengikuti jam kerja secara kaku sehingga masalah mendesak tertunda. Opsi A (1): menolak tanpa empati dan mengabaikan keselamatan warga yang sedang darurat.",
     "reference": null,
     "options": [
       {
@@ -2808,21 +2809,21 @@ export const paket02Questions: SeedQuestion[] = [
       },
       {
         "label": "C",
-        "optionText": "Memberikan sejumlah uang pribadi agar ibu tersebut bisa membayar biaya persalinan umum di klinik",
+        "optionText": "Memberikan sejumlah uang pribadi agar ibu tersebut dapat membayar biaya persalinan umum di klinik",
         "isCorrect": false,
         "scoreWeight": 3
       },
       {
         "label": "D",
-        "optionText": "Membuatkan surat keterangan darurat manual dan menyarankan keluarga segera mengurus cetak fisik besok pagi",
+        "optionText": "Membuka kembali sistem layanan, memverifikasi dokumen dengan cepat dan empatik, lalu mencetak kartu keluarga yang dibutuhkan",
         "isCorrect": false,
-        "scoreWeight": 4
+        "scoreWeight": 5
       },
       {
         "label": "E",
-        "optionText": "Membuka kembali sistem komputer layanan, memverifikasi dokumen secara cepat dengan penuh empati, mencetak kartu keluarga yang dibutuhkan, serta memastikan ibu tersebut segera menuju rumah sakit",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Membuatkan surat keterangan darurat secara manual sebagai bukti sementara dan meminta keluarga mengurus cetak fisik kartu keluarga besok pagi",
+        "isCorrect": false,
+        "scoreWeight": 4
       }
     ]
   },
@@ -2833,38 +2834,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Sebuah rekaman video yang menunjukkan antrean panjang dan panas di loket pelayanan perpanjangan SIM di kantor Anda viral di media sosial disertai narasi kritik pedas dari warga mengenai lambatnya kinerja petugas loket. Pimpinan kantor meminta masukan segera untuk menanggapi situasi tersebut. Masukan terbaik yang Anda sampaikan adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Pelayanan publik di era transparansi digital menuntut responsivitas yang solutif, bukan defensif. Menanggapi dengan santun disertai aksi korektif konkret (penambahan loket & perbaikan fasilitas) menunjukkan akuntabilitas nyata instansi pemerintah (Opsi E: 5).",
+    "explanation": "Pelayanan publik di era transparansi digital menuntut responsivitas yang solutif, bukan defensif. Menanggapi dengan santun disertai aksi korektif konkret (penambahan loket & perbaikan fasilitas) menunjukkan akuntabilitas nyata instansi pemerintah. Opsi B (5): responsif dan transparan, serta langsung diikuti perbaikan nyata di lapangan. Opsi D (4): sudah meminta maaf secara terbuka, tetapi janji tanpa langkah konkret belum menyelesaikan keluhan. Opsi A (3): memperlakukan kritik sebagai pelanggaran hukum alih-alih bahan perbaikan layanan. Opsi E (2): membantah secara tidak transparan lewat akun anonim sehingga merusak kepercayaan. Opsi C (1): mengabaikan kritik publik yang sah mengenai layanan.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Mengabaikan unggahan tersebut karena netizen media sosial biasanya hanya mencari sensasi",
-        "isCorrect": false,
-        "scoreWeight": 1
-      },
-      {
-        "label": "B",
-        "optionText": "Meminta tim humas membuat akun anonim untuk membantah tuduhan warga di kolom komentar",
-        "isCorrect": false,
-        "scoreWeight": 2
-      },
-      {
-        "label": "C",
-        "optionText": "Melaporkan pengunggah video ke pihak kepolisian atas dugaan pencemaran nama baik institusi",
+        "optionText": "Melaporkan pengunggah video ke kepolisian atas dugaan pencemaran nama baik institusi",
         "isCorrect": false,
         "scoreWeight": 3
       },
       {
+        "label": "B",
+        "optionText": "Menanggapi secara santun dan transparan di media sosial, meminta maaf, lalu segera menambah loket darurat, pendingin ruangan, dan sistem antrean terpadu",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "C",
+        "optionText": "Mengabaikan unggahan tersebut karena warganet biasanya hanya mencari sensasi",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
         "label": "D",
-        "optionText": "Meminta maaf secara terbuka di media sosial dan berjanji akan memperbaiki pelayanan di masa mendatang",
+        "optionText": "Meminta maaf secara terbuka di media sosial dan berjanji memperbaiki pelayanan pada masa mendatang, tanpa menyebutkan langkah perbaikan yang konkret",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
         "label": "E",
-        "optionText": "Menanggapi secara transparan dan santun di media sosial, menyampaikan permohonan maaf, serta mengimplementasikan perbaikan nyata hari itu juga berupa penambahan loket darurat, pendingin ruangan, dan sistem antrean terintegrasi",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Meminta tim humas membuat akun anonim untuk membantah tuduhan warga di kolom komentar",
+        "isCorrect": false,
+        "scoreWeight": 2
       }
     ]
   },
@@ -2875,38 +2876,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Seorang warga yang juga merupakan kenalan akrab dari kepala dinas Anda mendatangi meja kerja Anda sambil menyerahkan berkas permohonan izin mendirikan bangunan. Ia meminta agar berkasnya diproses dalam waktu satu hari tanpa melalui tahapan survei lapangan resmi, dengan mengatakan bahwa kepala dinas sudah mengetahui hal tersebut. Sikap Anda adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "ASN wajib menjaga integritas dan perlakuan setara (*equal treatment*) di loket layanan publik tanpa diskriminasi atau hak istimewa 'jalur belakang'. Opsi E (5 poin) memadukan ketegasan SOP, etika komunikasi santun, dan konfirmasi hierarkis yang berprinsip.",
+    "explanation": "ASN wajib menjaga integritas dan perlakuan setara (*equal treatment*) di loket layanan publik tanpa diskriminasi atau hak istimewa 'jalur belakang'. Opsi C (5): menolak jalan pintas dengan santun, berpegang pada SOP, dan transparan kepada atasan. Opsi B (4): tidak melanggar SOP, tetapi tidak terbuka kepada warga karena menunda secara diam-diam. Opsi D (3): menolak jalan pintas, tetapi caranya kasar dan tidak etis di depan umum. Opsi A (2): mengabaikan survei lapangan demi hubungan dengan atasan sehingga membahayakan keselamatan bangunan. Opsi E (1): meminta pungutan liar, pelanggaran integritas yang paling berat.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Langsung menerbitkan izin saat itu juga demi menjaga relasi baik dengan kepala dinas",
-        "isCorrect": false,
-        "scoreWeight": 1
-      },
-      {
-        "label": "B",
-        "optionText": "Meminta uang pelicin tambahan kepada warga tersebut sebelum memproses dokumennya",
+        "optionText": "Langsung menerbitkan izin saat itu juga demi menjaga hubungan baik dengan kepala dinas",
         "isCorrect": false,
         "scoreWeight": 2
       },
       {
-        "label": "C",
-        "optionText": "Menolak kasar dan memarahi warga tersebut di depan umum karena mencoba menyuap",
-        "isCorrect": false,
-        "scoreWeight": 3
-      },
-      {
-        "label": "D",
-        "optionText": "Menerima berkasnya tetapi menundanya diam-diam agar warga tersebut menunggu sesuai waktu normal",
+        "label": "B",
+        "optionText": "Menerima berkasnya, tetapi menundanya diam-diam agar diproses sesuai waktu normal tanpa menjelaskan alasan penundaan kepada warga yang menunggu",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
-        "label": "E",
-        "optionText": "Menjelaskan secara santun dan tegas bahwa seluruh permohonan izin wajib melalui survei lapangan sesuai SOP demi keselamatan bangunan, serta mengonfirmasikan hal tersebut kepada kepala dinas secara transparan",
-        "isCorrect": true,
+        "label": "C",
+        "optionText": "Menjelaskan dengan santun dan tegas bahwa izin wajib melalui survei lapangan sesuai SOP, lalu melapor secara transparan kepada kepala dinas",
+        "isCorrect": false,
         "scoreWeight": 5
+      },
+      {
+        "label": "D",
+        "optionText": "Menolak dengan kasar dan memarahi warga tersebut di depan umum karena dianggap mencoba menyuap",
+        "isCorrect": false,
+        "scoreWeight": 3
+      },
+      {
+        "label": "E",
+        "optionText": "Meminta uang pelicin tambahan kepada warga tersebut sebelum memproses dokumennya",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
@@ -2917,37 +2918,37 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Di wilayah kerja kantor Anda, banyak warga lansia dan petani miskin di desa perbukitan yang belum memiliki akta kelahiran dan KTP elektronik karena kendala jarak tempuh ke ibu kota kabupaten yang mencapai 4 jam perjalanan dengan ongkos mahal. Apa gagasan yang paling tepat Anda ajukan kepada pimpinan?",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Pelayanan publik yang proaktif berorientasi pada kepuasan masyarakat (*citizen-centric proactive service*). Layanan jemput bola (*mobile service*) adalah solusi terbaik untuk mengatasi hambatan geografis dan ekonomi warga pedalaman (Opsi E: 5).",
+    "explanation": "Pelayanan publik yang proaktif berorientasi pada kepuasan masyarakat (*citizen-centric proactive service*). Layanan jemput bola (*mobile service*) adalah solusi terbaik untuk mengatasi hambatan geografis dan ekonomi warga pedalaman. Opsi E (5): mendatangi warga sehingga hambatan jarak dan biaya teratasi secara langsung. Opsi B (4): memperluas waktu layanan, tetapi hambatan jarak dan ongkos warga belum teratasi. Opsi A (3): menghukum warga atas kendala yang bukan kesalahan mereka. Opsi C (2): memberi informasi, tetapi tidak membantu proses perekaman yang menjadi kebutuhan utama. Opsi D (1): bersikap pasif dan membebankan seluruh hambatan kepada warga.",
     "reference": null,
     "options": [
       {
         "label": "A",
+        "optionText": "Mengusulkan sanksi denda administratif bagi warga yang belum memiliki identitas kependudukan",
+        "isCorrect": false,
+        "scoreWeight": 3
+      },
+      {
+        "label": "B",
+        "optionText": "Membuka loket pada akhir pekan di kantor cabang terdekat agar warga lebih leluasa datang, meskipun jaraknya tetap jauh bagi warga desa",
+        "isCorrect": false,
+        "scoreWeight": 4
+      },
+      {
+        "label": "C",
+        "optionText": "Membagikan brosur persyaratan dokumen melalui kantor pos tanpa bantuan sarana lain",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
+        "label": "D",
         "optionText": "Menunggu sampai warga memiliki ongkos untuk datang sendiri ke kantor kabupaten",
         "isCorrect": false,
         "scoreWeight": 1
       },
       {
-        "label": "B",
-        "optionText": "Membagikan brosur informasi persyaratan dokumen melalui kantor pos tanpa bantuan sarana",
-        "isCorrect": false,
-        "scoreWeight": 2
-      },
-      {
-        "label": "C",
-        "optionText": "Mengusulkan agar warga yang belum memiliki identitas diberi sanksi denda administratif",
-        "isCorrect": false,
-        "scoreWeight": 3
-      },
-      {
-        "label": "D",
-        "optionText": "Mengadakan layanan buka loket di akhir pekan pada kantor cabang terdekat",
-        "isCorrect": false,
-        "scoreWeight": 4
-      },
-      {
         "label": "E",
-        "optionText": "Menginisiasi program pelayanan jemput bola terpadu (*mobile service*) secara berkala ke balai desa dengan membawa perangkat perekaman keliling bersama aparat desa setempat",
-        "isCorrect": true,
+        "optionText": "Menyelenggarakan layanan jemput bola berkala ke balai desa dengan perangkat perekaman keliling bersama aparat desa",
+        "isCorrect": false,
         "scoreWeight": 5
       }
     ]
@@ -2959,18 +2960,18 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Seorang pemohon izin lingkungan datang ke loket Anda sambil berteriak-teriak dan menggebrak meja kerja karena permohonan izinnya ditolak akibat dokumen kajian AMDAL yang dilampirkannya belum memenuhi syarat baku mutu lingkungan. Ia menuduh petugas sengaja mempersulit. Bagaimana respons Anda?",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Menghadapi pengguna layanan yang emosional memerlukan kontrol emosi (*emotional quotient*), komunikasi asertif, dan pemberian edukasi teknis yang jelas tanpa mengorbankan kepatuhan terhadap standar hukum lingkungan (Opsi E: 5).",
+    "explanation": "Menghadapi pengguna layanan yang emosional memerlukan kontrol emosi (*emotional quotient*), komunikasi asertif, dan pemberian edukasi teknis yang jelas tanpa mengorbankan kepatuhan terhadap standar hukum lingkungan. Opsi D (5): mengendalikan emosi, mendengarkan, dan memberi penjelasan serta panduan perbaikan tanpa mengorbankan standar. Opsi A (4): sabar mendengarkan, tetapi warga tidak mendapat penjelasan yang jelas tentang kekurangannya. Opsi C (3): melanggar standar hukum lingkungan demi menghindari keributan. Opsi B (2): menghindar dari tanggung jawab layanan saat dibutuhkan. Opsi E (1): membalas emosi dengan emosi dan memakai kekerasan terhadap warga.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Membalas membentak warga tersebut dan memanggil petugas keamanan untuk mengusirnya paksa",
+        "optionText": "Mendengarkan luapan emosinya dengan sabar, lalu memintanya datang kembali bersama konsultan lingkungan tanpa menjelaskan bagian yang belum terpenuhi",
         "isCorrect": false,
-        "scoreWeight": 1
+        "scoreWeight": 4
       },
       {
         "label": "B",
-        "optionText": "Meninggalkan meja kerja dan bersembunyi di ruang belakang sampai situasi tenang",
+        "optionText": "Meninggalkan meja kerja dan menghindar ke ruang belakang sampai situasi tenang",
         "isCorrect": false,
         "scoreWeight": 2
       },
@@ -2982,15 +2983,15 @@ export const paket02Questions: SeedQuestion[] = [
       },
       {
         "label": "D",
-        "optionText": "Mendengarkan luapan emosinya dengan sabar, lalu memintanya datang kembali bersama konsultan lingkungannya",
+        "optionText": "Tetap tenang, mempersilakan warga duduk di ruang konsultasi, mendengarkan keluhannya, lalu menjelaskan secara rinci butir baku mutu yang belum terpenuhi beserta panduan perbaikannya",
         "isCorrect": false,
-        "scoreWeight": 4
+        "scoreWeight": 5
       },
       {
         "label": "E",
-        "optionText": "Tetap tenang dan berkepala dingin, mempersilakan warga duduk di ruang konsultasi, mendengarkan keluhannya, lalu menjelaskan secara transparan dan detail butir-butir baku mutu yang belum terpenuhi serta memberikan panduan perbaikan yang jelas",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Membalas membentak warga tersebut dan memanggil petugas keamanan untuk mengusirnya secara paksa",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
@@ -3001,38 +3002,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Kantor Anda memasang perangkat Indeks Kepuasan Masyarakat (IKM) digital berupa tombol sentuh emotikon (Sangat Puas, Puas, Kurang Puas, Kecewa) di setiap loket. Setelah tiga bulan, loket Anda mendapatkan persentase 'Kurang Puas' tertinggi dibandingkan loket lainnya. Sikap Anda adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Budaya pelayanan prima berlandaskan pada perbaikan berkelanjutan (*continuous improvement*). Kemampuan menerima kritik objektif, mengevaluasi diri secara jujur, dan berinisiatif memperbaiki kelemahan adalah ciri ASN profesional (Opsi E: 5).",
+    "explanation": "Budaya pelayanan prima berlandaskan pada perbaikan berkelanjutan (*continuous improvement*). Kemampuan menerima kritik objektif, mengevaluasi diri secara jujur, dan berinisiatif memperbaiki kelemahan adalah ciri ASN profesional. Opsi B (5): menerima kritik, mengevaluasi diri secara jujur, dan mencari masukan untuk memperbaiki layanan. Opsi D (4): mau mengakui dan meminta maaf, tetapi tidak menelusuri akar masalahnya. Opsi E (3): tidak peduli terhadap keluhan pengguna layanan. Opsi C (2): memanipulasi hasil survei sehingga tidak jujur. Opsi A (1): menuduh tanpa bukti alih-alih menerima kritik.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Menuduh perangkat digital tersebut rusak atau dimanipulasi oleh rekan kerja yang iri",
+        "optionText": "Menuduh perangkat survei tersebut rusak atau dimanipulasi rekan kerja yang iri",
         "isCorrect": false,
         "scoreWeight": 1
       },
       {
         "label": "B",
-        "optionText": "Meminta rekan kerja atau kenalan untuk sengaja menekan tombol Sangat Puas setiap kali mampir ke meja Anda",
+        "optionText": "Menerima hasil survei dengan lapang dada, mengevaluasi alur kerja dan cara berkomunikasi, lalu meminta masukan rekan senior",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "C",
+        "optionText": "Meminta rekan atau kenalan menekan tombol Sangat Puas setiap kali mampir ke meja Anda agar nilai kepuasan layanan terlihat membaik",
         "isCorrect": false,
         "scoreWeight": 2
       },
       {
-        "label": "C",
-        "optionText": "Bersikap acuh tak acuh karena merasa sudah bekerja sesuai dengan jam kerja yang ditentukan",
-        "isCorrect": false,
-        "scoreWeight": 3
-      },
-      {
         "label": "D",
-        "optionText": "Meminta maaf kepada atasan dan berjanji akan bekerja lebih cepat tanpa melakukan analisis akar masalah",
+        "optionText": "Meminta maaf kepada atasan dan berjanji bekerja lebih cepat, tetapi tanpa menelaah penyebab keluhan pengguna layanan",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
         "label": "E",
-        "optionText": "Menerima hasil survei dengan lapang dada, melakukan evaluasi diri terhadap alur kerja dan gaya komunikasi pribadi, serta meminta masukan dari rekan senior untuk memperbaiki kelemahan layanan",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Bersikap acuh tak acuh karena merasa sudah bekerja sesuai jam kerja yang ditentukan",
+        "isCorrect": false,
+        "scoreWeight": 3
       }
     ]
   },
@@ -3043,37 +3044,37 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Seorang jurnalis investigasi mendatangi Anda dan meminta salinan berkas rincian penggunaan anggaran operasional penanganan stunting tahun lalu. Berkas tersebut sebenarnya sudah melalui audit BPK dan bukan merupakan informasi yang dikecualikan. Apa langkah Anda?",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Berdasarkan UU No. 14 Tahun 2008 tentang Keterbukaan Informasi Publik, informasi keuangan yang telah diaudit adalah informasi publik terbuka. Prosedur yang benar adalah melayaninya melalui saluran resmi PPID secara tertib, transparan, dan profesional (Opsi E: 5).",
+    "explanation": "Berdasarkan UU No. 14 Tahun 2008 tentang Keterbukaan Informasi Publik, informasi keuangan yang telah diaudit adalah informasi publik terbuka. Prosedur yang benar adalah melayaninya melalui saluran resmi PPID secara tertib, transparan, dan profesional. Opsi E (5): melayani lewat saluran resmi PPID secara transparan dan tertib sesuai undang-undang. Opsi D (4): memenuhi hak informasi, tetapi melewati saluran resmi PPID sehingga tidak tertib administrasi. Opsi A (3): memungut biaya tidak resmi atas informasi publik. Opsi B (2): menghambat hak atas informasi dengan sengaja mengulur waktu. Opsi C (1): menutup informasi publik dan menuduh pemohon tanpa dasar.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Menolak memberikan dokumen dan menuduh jurnalis tersebut mencari-cari kesalahan dinas",
+        "optionText": "Meminta uang tebusan dokumen dengan dalih biaya fotokopi pribadi",
         "isCorrect": false,
-        "scoreWeight": 1
+        "scoreWeight": 3
       },
       {
         "label": "B",
-        "optionText": "Mengulur-ulur waktu selama berbulan-bulan sampai jurnalis tersebut bosan dan menyerah",
+        "optionText": "Mengulur waktu selama berbulan-bulan sampai jurnalis tersebut bosan dan menyerah",
         "isCorrect": false,
         "scoreWeight": 2
       },
       {
         "label": "C",
-        "optionText": "Meminta uang tebusan dokumen dengan dalih biaya penggantian kertas fotokopi pribadi",
+        "optionText": "Menolak memberikan dokumen dan menuduh jurnalis tersebut mencari-cari kesalahan dinas",
         "isCorrect": false,
-        "scoreWeight": 3
+        "scoreWeight": 1
       },
       {
         "label": "D",
-        "optionText": "Memberikan dokumen secara diam-diam tanpa mencatatkannya dalam buku permohonan informasi resmi",
+        "optionText": "Memberikan dokumen publik tersebut secara langsung dan diam-diam, tanpa mencatat permohonannya dalam buku permohonan informasi resmi, dengan alasan agar prosesnya lebih cepat",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
         "label": "E",
-        "optionText": "Mengarahkan jurnalis mengisi formulir permohonan informasi publik melalui Pejabat Pengelola Informasi dan Dokumentasi (PPID) sesuai UU KIP dan memberikan dokumen publik tersebut secara transparan dan tertib",
-        "isCorrect": true,
+        "optionText": "Mengarahkan jurnalis mengajukan permohonan melalui PPID sesuai UU Keterbukaan Informasi Publik, lalu memberikan dokumen secara tertib",
+        "isCorrect": false,
         "scoreWeight": 5
       }
     ]
@@ -3085,12 +3086,12 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Kawasan simpang jalan protokol di kota Anda mengalami kemacetan parah setiap hari kerja akibat benturan antara alur bus Trans-Kota, pedagang kaki lima di trotoar, dan lampu lalu lintas yang usang. Anda ditunjuk menjadi ketua tim perumusan solusi terpadu yang melibatkan Dinas Perhubungan, Satpol PP, Dinas Koperasi/UMKM, dan Kepolisian Lalu Lintas. Langkah pertama yang paling efektif Anda lakukan adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Jejaring kerja (*networking & partnership*) membutuhkan kepemimpinan kolaboratif (*collaborative governance*). Opsi E (5 poin) memetakan kewenangan, menyelaraskan persepsi, dan membangun rasa kepemilikan bersama atas solusi sistemik.",
+    "explanation": "Jejaring kerja (*networking & partnership*) membutuhkan kepemimpinan kolaboratif (*collaborative governance*). Opsi C (5): memetakan kewenangan dan membagi tugas berbasis data sehingga solusi menjadi milik bersama. Opsi D (4): serius menyiapkan sumber daya, tetapi menempatkan anggaran sebelum kesepakatan peran sehingga koordinasi tertunda. Opsi E (3): berkoordinasi, tetapi rapat tanpa agenda tidak menghasilkan keputusan. Opsi B (2): melepaskan tanggung jawab instansi sendiri dalam penanganan bersama. Opsi A (1): bertindak sepihak dan melampaui kewenangan.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Membuat keputusan sepihak atas nama ketua tim dan memerintahkan instansi lain tunduk",
+        "optionText": "Membuat keputusan sepihak atas nama ketua tim dan memerintahkan instansi lain mengikutinya",
         "isCorrect": false,
         "scoreWeight": 1
       },
@@ -3102,21 +3103,21 @@ export const paket02Questions: SeedQuestion[] = [
       },
       {
         "label": "C",
-        "optionText": "Mengadakan rapat formal berkali-kali tanpa agenda kerja yang jelas",
+        "optionText": "Menyelenggarakan diskusi kelompok terfokus, memetakan kewenangan tiap instansi, dan menyepakati pembagian tugas berbasis data",
         "isCorrect": false,
-        "scoreWeight": 3
+        "scoreWeight": 5
       },
       {
         "label": "D",
-        "optionText": "Meminta anggaran tambahan yang besar sebelum mulai membicarakan masalah kemacetan",
+        "optionText": "Mengajukan kebutuhan anggaran tambahan untuk penanganan kemacetan sebelum membahas pembagian peran dengan instansi lain, karena menganggap tanpa dana koordinasi tidak bisa berjalan",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
         "label": "E",
-        "optionText": "Menyelenggarakan forum koordinasi terfokus (*Focus Group Discussion*), memetakan peran dan kewenangan masing-masing instansi, menyepakati pembagian tugas berbasis data lapangan, dan menyusun peta jalan solusi bersama",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Mengadakan rapat formal berkali-kali tanpa agenda kerja yang jelas dan tanpa pembagian tugas",
+        "isCorrect": false,
+        "scoreWeight": 3
       }
     ]
   },
@@ -3127,37 +3128,37 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Dalam sebuah gugus tugas reformasi birokrasi, terjadi perselisihan sengit antara kelompok analis kebijakan senior yang berorientasi pada aturan formal kaku dengan kelompok pengembang sistem muda yang berorientasi pada otomasi cepat. Proyek terhenti karena kedua belah pihak saling menolak menghadiri rapat evaluasi. Sebagai anggota tim, sikap Anda adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Anggota jejaring kerja yang matang bertindak sebagai jembatan perekat (*bridge builder*) di tengah friksi antargenerasi atau antardisiplin. Opsi E meraih 5 poin karena proaktif memulihkan keharmonisan tim melalui pendekatan dialogis yang solutif.",
+    "explanation": "Anggota jejaring kerja yang matang bertindak sebagai jembatan perekat (*bridge builder*) di tengah friksi antargenerasi atau antardisiplin. Opsi E (5): menjadi penjembatan melalui dialog dan menghasilkan aturan kerja yang disepakati bersama. Opsi D (4): mencari solusi melalui pimpinan, tetapi menyelesaikan konflik dengan mengganti orang, bukan lewat dialog. Opsi B (3): menghindari konflik dengan meninggalkan tanggung jawab tim. Opsi C (2): membiarkan konflik tanpa upaya menengahi. Opsi A (1): memihak berdasarkan kedekatan pribadi sehingga memperuncing konflik.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Memilih berpihak pada salah satu kubu yang paling dekat dengan Anda secara personal",
+        "optionText": "Memihak kubu yang paling dekat dengan Anda secara pribadi",
         "isCorrect": false,
         "scoreWeight": 1
       },
       {
         "label": "B",
-        "optionText": "Membiarkan perselisihan terus terjadi dan memilih pasif mengerjakan tugas sendiri",
-        "isCorrect": false,
-        "scoreWeight": 2
-      },
-      {
-        "label": "C",
-        "optionText": "Mengundurkan diri dari gugus tugas agar tidak terkena dampak buruk konflik",
+        "optionText": "Mengundurkan diri dari gugus tugas agar tidak terkena dampak konflik",
         "isCorrect": false,
         "scoreWeight": 3
       },
       {
+        "label": "C",
+        "optionText": "Membiarkan perselisihan berlanjut dan memilih pasif mengerjakan tugas sendiri",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
         "label": "D",
-        "optionText": "Mengusulkan kepada pimpinan untuk membubarkan gugus tugas dan mengganti seluruh anggota tim",
+        "optionText": "Mengusulkan kepada pimpinan agar komposisi gugus tugas ditinjau ulang dan anggota yang berselisih diganti, karena konflik berkepanjangan menghambat target",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
         "label": "E",
-        "optionText": "Menginisiasi sesi dialog informal santai untuk mencairkan suasana, mempertemukan titik temu kebutuhan regulasi dan kecepatan teknologi, serta merumuskan protokol kerja adaptif yang disepakati bersama",
-        "isCorrect": true,
+        "optionText": "Menginisiasi dialog informal untuk mempertemukan kebutuhan regulasi dan kecepatan teknologi, lalu menyepakati protokol kerja bersama",
+        "isCorrect": false,
         "scoreWeight": 5
       }
     ]
@@ -3169,7 +3170,7 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Program vaksinasi massal hewan ternak penangkal penyakit kuku dan mulut (PKM) di sebuah desa adat terancam gagal karena masyarakat menolak hewan mereka disuntik akibat beredarnya mitos adat bahwa vaksin dapat mencemari kesucian ternak. Upaya terbaik Anda bersama tim penyuluh adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Jejaring kerja di wilayah adat menuntut pemanfaatan modal sosial (*social capital*) dan pengaruh kepemimpinan informal. Melibatkan ketua adat sebagai mitra kunci adalah strategi terbukti paling efektif untuk mengatasi resistensi budaya (Opsi E: 5).",
+    "explanation": "Jejaring kerja di wilayah adat menuntut pemanfaatan modal sosial (*social capital*) dan pengaruh kepemimpinan informal. Melibatkan ketua adat sebagai mitra kunci adalah strategi terbukti paling efektif untuk mengatasi resistensi budaya. Opsi E (5): melibatkan tokoh adat sebagai mitra, menghormati tradisi, dan memberi teladan sehingga resistensi budaya teratasi. Opsi D (4): memberi edukasi berbasis ilmu, tetapi tidak menyentuh pengaruh tokoh adat yang menjadi kunci penerimaan. Opsi B (3): meninggalkan warga tanpa penjelasan sehingga menimbulkan ketidakpercayaan. Opsi C (2): menghentikan program dan membiarkan kerugian warga. Opsi A (1): memaksa warga dengan aparat sehingga melanggar pendekatan persuasif dan hak masyarakat adat.",
     "reference": null,
     "options": [
       {
@@ -3180,26 +3181,26 @@ export const paket02Questions: SeedQuestion[] = [
       },
       {
         "label": "B",
-        "optionText": "Membatalkan program dan membiarkan ternak warga mati agar mereka menyadari kesalahannya",
-        "isCorrect": false,
-        "scoreWeight": 2
-      },
-      {
-        "label": "C",
         "optionText": "Mengalihkan alokasi vaksin ke daerah lain tanpa memberikan penjelasan kepada warga desa",
         "isCorrect": false,
         "scoreWeight": 3
       },
       {
+        "label": "C",
+        "optionText": "Membatalkan program dan membiarkan ternak warga mati agar mereka menyadari kesalahannya",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
         "label": "D",
-        "optionText": "Membuat selebaran ilmiah medis dan membagikannya ke pintu-pintu rumah warga",
+        "optionText": "Menyusun selebaran ilmiah tentang manfaat vaksin dan membagikannya ke rumah-rumah warga tanpa melibatkan tokoh adat",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
         "label": "E",
-        "optionText": "Melakukan pendekatan kultural kepada ketua adat dan tetua desa, mendengarkan kekhawatiran mereka, memberikan edukasi persuasif berbasis penghormatan tradisi lokal, serta mengajak tokoh adat menjadi pihak pertama yang mendampingi vaksinasi",
-        "isCorrect": true,
+        "optionText": "Mendekati ketua adat dan tetua desa, mendengarkan kekhawatiran mereka, memberi edukasi yang menghormati tradisi, lalu mengajak mereka mendampingi vaksinasi pertama",
+        "isCorrect": false,
         "scoreWeight": 5
       }
     ]
@@ -3211,38 +3212,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Menjelang batas akhir penyampaian Laporan Keuangan Pemerintah Daerah (LKPD), unit kerja Anda telah menyelesaikan pembukuan lebih cepat dari jadwal. Di saat yang sama, unit akuntansi aset di sebelah ruangan Anda mengalami krisis tenaga kerja karena sebagian besar stafnya terserang flu berat dan tertinggal ribuan entri data. Tindakan Anda adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Jejaring kerja organisasi mengedepankan semangat sinergi (*corporate citizenship*) di mana keberhasilan instansi adalah keberhasilan kolektif. Menawarkan bantuan sumber daya secara tertib koordinatif adalah perilaku kerja berkarakter tinggi (Opsi E: 5).",
+    "explanation": "Jejaring kerja organisasi mengedepankan semangat sinergi (*corporate citizenship*) di mana keberhasilan instansi adalah keberhasilan kolektif. Menawarkan bantuan sumber daya secara tertib koordinatif adalah perilaku kerja berkarakter tinggi. Opsi B (5): mengorganisasi bantuan secara tertib melalui atasan demi keberhasilan bersama institusi. Opsi C (4): peduli secara moral, tetapi tidak menolong secara nyata. Opsi A (3): bersedia membantu, tetapi menjadikannya peluang keuntungan pribadi. Opsi D (2): mengutamakan kenyamanan pribadi dan tidak peduli keberhasilan instansi. Opsi E (1): merendahkan rekan kerja dan merusak kerja sama antarunit.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Menertawakan kelemahan unit kerja tersebut di grup percakapan dinas",
+        "optionText": "Menawarkan bantuan dengan syarat unit aset memberikan honorarium lembur pribadi kepada Anda",
         "isCorrect": false,
-        "scoreWeight": 1
+        "scoreWeight": 3
       },
       {
         "label": "B",
+        "optionText": "Berkonsultasi dengan atasan untuk mengorganisasi personel sukarela dari tim Anda membantu rekonsiliasi data unit aset",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "C",
+        "optionText": "Mendoakan agar staf unit aset segera menyelesaikan pekerjaannya, tanpa menawarkan bantuan tenaga maupun pikiran dan hanya fokus pada tugas unit sendiri",
+        "isCorrect": false,
+        "scoreWeight": 4
+      },
+      {
+        "label": "D",
         "optionText": "Segera pulang lebih awal dan bersantai karena tugas unit Anda sudah selesai",
         "isCorrect": false,
         "scoreWeight": 2
       },
       {
-        "label": "C",
-        "optionText": "Menawarkan bantuan dengan syarat unit aset harus memberikan imbalan honorarium lembur pribadi",
-        "isCorrect": false,
-        "scoreWeight": 3
-      },
-      {
-        "label": "D",
-        "optionText": "Mendoakan dari jauh agar staf unit aset segera sembuh tanpa memberikan bantuan fisik",
-        "isCorrect": false,
-        "scoreWeight": 4
-      },
-      {
         "label": "E",
-        "optionText": "Berkonsultasi dengan atasan Anda untuk mengorganisir bantuan personel sukarela dari tim Anda guna membantu rekonsiliasi data unit aset demi kesuksesan bersama institusi",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Menertawakan kelemahan unit kerja tersebut di grup percakapan dinas",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
@@ -3253,7 +3254,7 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Instansi Anda menjalin nota kesepahaman (MoU) dengan sebuah perguruan tinggi negeri untuk program magang riset mahasiswa. Namun, pejabat penanggung jawab lama di kantor Anda dimutasi, dan program magang tersebut menjadi terlantar tanpa pembimbing teknis. Sebagai pejabat pengganti, langkah Anda adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Keberlanjutan komitmen institusi dalam jejaring kerja publik mencerminkan kredibilitas dan wibawa negara. Menata kembali alur kemitraan riset secara bertanggung jawab adalah wujud integritas kemitraan (Opsi E: 5).",
+    "explanation": "Keberlanjutan komitmen institusi dalam jejaring kerja publik mencerminkan kredibilitas dan wibawa negara. Menata kembali alur kemitraan riset secara bertanggung jawab adalah wujud integritas kemitraan. Opsi C (5): memperbaiki kemitraan melalui komunikasi, penyelarasan kurikulum, dan pembimbingan oleh mentor. Opsi B (4): mengakui ketidakcocokan dan berkomunikasi dengan kampus, tetapi memindahkan masalah, bukan memperbaiki kemitraan. Opsi E (3): menyalahgunakan mahasiswa untuk kepentingan pribadi. Opsi D (2): menelantarkan mahasiswa tanpa penugasan. Opsi A (1): memutus kemitraan secara sepihak sehingga merusak kredibilitas institusi.",
     "reference": null,
     "options": [
       {
@@ -3264,27 +3265,27 @@ export const paket02Questions: SeedQuestion[] = [
       },
       {
         "label": "B",
-        "optionText": "Membiarkan para mahasiswa magang duduk seharian di lobi tanpa memberikan penugasan apa pun",
-        "isCorrect": false,
-        "scoreWeight": 2
-      },
-      {
-        "label": "C",
-        "optionText": "Meminta mahasiswa magang mengerjakan pekerjaan pribadi Anda seperti membelikan makan siang",
-        "isCorrect": false,
-        "scoreWeight": 3
-      },
-      {
-        "label": "D",
-        "optionText": "Meminta pihak kampus memindahkan mahasiswanya ke instansi lain secara mendadak",
+        "optionText": "Meminta pihak kampus memindahkan mahasiswa ke instansi lain karena kurikulum riset dianggap tidak sesuai dengan kebutuhan dan kapasitas dinas saat ini",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
-        "label": "E",
-        "optionText": "Segera menghubungi koordinator magang universitas, menyelaraskan kembali kurikulum riset dengan kebutuhan dinas, dan menugaskan mentor internal yang berdedikasi membimbing mahasiswa",
-        "isCorrect": true,
+        "label": "C",
+        "optionText": "Menghubungi koordinator magang universitas, menyelaraskan kurikulum riset dengan kebutuhan dinas, dan menugaskan mentor",
+        "isCorrect": false,
         "scoreWeight": 5
+      },
+      {
+        "label": "D",
+        "optionText": "Membiarkan mahasiswa magang duduk seharian di lobi tanpa penugasan apa pun",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
+        "label": "E",
+        "optionText": "Meminta mahasiswa magang mengerjakan urusan pribadi Anda seperti membelikan makan siang",
+        "isCorrect": false,
+        "scoreWeight": 3
       }
     ]
   },
@@ -3295,38 +3296,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Dalam sebuah kepanitiaan pekan pameran inovasi daerah, rekan kerja Anda yang berusia jauh lebih senior sering kesulitan mengoperasikan aplikasi manajemen proyek digital (*Trello/Slack*) sehingga sering tertinggal pembaruan tugas rapat. Apa yang Anda lakukan?",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Membangun jejaring internal yang inklusif menuntut saling menghargai antargenerasi (*cross-generational mentorship*). Memberikan bimbingan teknologi dengan santun memelihara keharmonisan dan efektivitas tim (Opsi E: 5).",
+    "explanation": "Membangun jejaring internal yang inklusif menuntut saling menghargai antargenerasi (*cross-generational mentorship*). Memberikan bimbingan teknologi dengan santun memelihara keharmonisan dan efektivitas tim. Opsi A (5): membimbing dengan santun dan menjaga keharmonisan serta efektivitas tim. Opsi E (4): masih melibatkan rekan senior, tetapi tidak membantunya beradaptasi dengan teknologi. Opsi C (3): mengambil alih pekerjaan tanpa komunikasi sehingga melukai harga diri rekan. Opsi D (2): mempermalukan rekan senior di depan orang lain. Opsi B (1): menyingkirkan rekan senior dari kepanitiaan.",
     "reference": null,
     "options": [
       {
         "label": "A",
+        "optionText": "Meluangkan waktu mendampingi rekan senior belajar menggunakan aplikasi dengan sabar dan menyediakan ringkasan pembaruan manual bila perlu",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "B",
         "optionText": "Mengabaikan keberadaan rekan senior tersebut dan mencoret namanya dari kepanitiaan",
         "isCorrect": false,
         "scoreWeight": 1
       },
       {
-        "label": "B",
-        "optionText": "Menyindir ketertinggalan teknologi rekan senior tersebut di hadapan anggota panitia lain",
-        "isCorrect": false,
-        "scoreWeight": 2
-      },
-      {
         "label": "C",
-        "optionText": "Mengambil alih seluruh pekerjaannya tanpa mengajak komunikasi",
+        "optionText": "Mengambil alih seluruh pekerjaannya tanpa mengajaknya berkomunikasi",
         "isCorrect": false,
         "scoreWeight": 3
       },
       {
         "label": "D",
-        "optionText": "Menyarankan rekan senior tersebut untuk mengajukan pensiun dini",
+        "optionText": "Menyindir ketertinggalan teknologi rekan senior tersebut di hadapan anggota panitia lain",
         "isCorrect": false,
-        "scoreWeight": 4
+        "scoreWeight": 2
       },
       {
         "label": "E",
-        "optionText": "Meluangkan waktu khusus dengan sabar untuk mendampingi rekan senior belajar menggunakan aplikasi, sekaligus membuatkan ringkasan pembaruan manual jika diperlukan demi kelancaran koordinasi bersama",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Membiarkan rekan senior hanya menangani tugas yang tidak memerlukan aplikasi, sementara anggota lain mengurus semua pekerjaan melalui aplikasi",
+        "isCorrect": false,
+        "scoreWeight": 4
       }
     ]
   },
@@ -3337,38 +3338,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Dalam pembahasan draf rencana anggaran operasional, dua subbagian di kantor Anda bersaing ketat memperebutkan alokasi anggaran sisa yang terbatas untuk program kerja masing-masing. Terjadi perdebatan yang mulai memanas dan berpotensi memecah persatuan kantor. Sebagai fasilitator forum, sikap Anda adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Jejaring kerja yang konstruktif menyelesaikan sengketa sumber daya melalui musyawarah berbasis data dan sasaran strategis instansi (*win-win solution*), bukan dengan keputusan kompromistis semata (Opsi E: 5).",
+    "explanation": "Jejaring kerja yang konstruktif menyelesaikan sengketa sumber daya melalui musyawarah berbasis data dan sasaran strategis instansi (*win-win solution*), bukan dengan keputusan kompromistis semata. Opsi A (5): memakai data dan sasaran strategis instansi untuk solusi yang saling menguntungkan. Opsi D (4): menghormati hierarki, tetapi tidak memberi kontribusi analisis dalam penyelesaian. Opsi C (3): merugikan kedua pihak dan menghilangkan manfaat anggaran bagi layanan publik. Opsi E (2): adil secara angka, tetapi mengabaikan urgensi dan dampak program. Opsi B (1): menyalahgunakan pengaruh jabatan dalam pembagian anggaran.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Menentukan alokasi anggaran berdasarkan siapa pejabat yang paling galak dan berkuasa",
+        "optionText": "Mengajak kedua pihak meninjau indikator kinerja utama instansi, membandingkan dampak layanan kedua usulan, lalu merumuskan program gabungan",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "B",
+        "optionText": "Menentukan alokasi anggaran berdasarkan pejabat yang paling berpengaruh dan berkuasa",
         "isCorrect": false,
         "scoreWeight": 1
       },
       {
-        "label": "B",
-        "optionText": "Membagi dua anggaran sama rata secara membabi buta tanpa melihat urgensi program",
-        "isCorrect": false,
-        "scoreWeight": 2
-      },
-      {
         "label": "C",
-        "optionText": "Membatalkan seluruh anggaran sisa tersebut agar kedua belah pihak sama-sama tidak dapat",
+        "optionText": "Membatalkan seluruh anggaran sisa tersebut agar kedua belah pihak sama-sama tidak mendapat",
         "isCorrect": false,
         "scoreWeight": 3
       },
       {
         "label": "D",
-        "optionText": "Melemparkan keputusan sepenuhnya kepada pimpinan puncak tanpa rekomendasi analisis",
+        "optionText": "Menyerahkan keputusan sepenuhnya kepada pimpinan tanpa menyertakan analisis atau rekomendasi atas kedua usulan, agar tidak dianggap memihak salah satu kubu",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
         "label": "E",
-        "optionText": "Mengajak kedua pihak meninjau kembali matriks indikator kinerja utama instansi, membedah skala prioritas dampak layanan publik dari kedua usulan, dan merumuskan skema penggabungan program yang saling melengkapi",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Membagi dua anggaran sama rata tanpa melihat urgensi program",
+        "isCorrect": false,
+        "scoreWeight": 2
       }
     ]
   },
@@ -3379,38 +3380,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Sebuah media massa lokal menulis berita kritis tentang keterlambatan penyelesaian proyek trotoar kota oleh dinas Anda. Kepala dinas menugaskan Anda untuk bertemu dengan redaksi media tersebut. Pendekatan yang Anda lakukan adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Membangun kemitraan dengan pers didasarkan pada transparansi informasi publik dan hak jawab yang beretika sesuai UU Pers. Keterbukaan data justru memperkuat kepercayaan publik terhadap instansi (Opsi E: 5).",
+    "explanation": "Membangun kemitraan dengan pers didasarkan pada transparansi informasi publik dan hak jawab yang beretika sesuai UU Pers. Keterbukaan data justru memperkuat kepercayaan publik terhadap instansi. Opsi C (5): transparan, menggunakan hak jawab, dan mengajak media melihat langsung kondisi lapangan. Opsi B (4): menyampaikan data secara terbuka, tetapi dengan menyerang media sehingga memperburuk hubungan. Opsi E (3): menutup komunikasi sehingga tidak menjawab kritik dengan data. Opsi A (2): menekan pers dengan ancaman sehingga melanggar kebebasan pers. Opsi D (1): menyuap wartawan, pelanggaran hukum dan etika yang paling berat.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Mengancam akan mencabut iklan pemerintah jika media tersebut tidak menghapus berita tersebut",
-        "isCorrect": false,
-        "scoreWeight": 1
-      },
-      {
-        "label": "B",
-        "optionText": "Mengabaikan undangan pertemuan dan memutus komunikasi dengan wartawan media terkait",
+        "optionText": "Mengancam akan mencabut iklan pemerintah jika media tersebut tidak menghapus berita itu",
         "isCorrect": false,
         "scoreWeight": 2
       },
       {
-        "label": "C",
-        "optionText": "Menyogok wartawan dengan amplop uang agar pemberitaan diubah menjadi pujian",
-        "isCorrect": false,
-        "scoreWeight": 3
-      },
-      {
-        "label": "D",
-        "optionText": "Membuat konferensi pers tandingan yang menyudutkan jurnalisme media tersebut",
+        "label": "B",
+        "optionText": "Membuat konferensi pers tandingan yang menjelaskan data proyek, tetapi juga menyudutkan profesionalisme media tersebut di hadapan publik",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
-        "label": "E",
-        "optionText": "Membuka ruang dialog profesional, menyampaikan hak jawab secara proporsional disertai data kendala utilitas bawah tanah di lapangan, dan mengundang media memantau langsung proses percepatan proyek",
-        "isCorrect": true,
+        "label": "C",
+        "optionText": "Membuka dialog profesional, menyampaikan hak jawab secara proporsional disertai data kendala utilitas bawah tanah, dan mengundang media memantau langsung percepatan proyek",
+        "isCorrect": false,
         "scoreWeight": 5
+      },
+      {
+        "label": "D",
+        "optionText": "Memberi amplop uang kepada wartawan agar pemberitaan diubah menjadi pujian",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
+        "label": "E",
+        "optionText": "Mengabaikan undangan pertemuan dan memutus komunikasi dengan wartawan media terkait",
+        "isCorrect": false,
+        "scoreWeight": 3
       }
     ]
   },
@@ -3421,38 +3422,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Anda adalah pegawai yang baru saja dimutasi dari kota besar di Jawa ke sebuah unit kerja di pedalaman Maluku. Pada hari pertama kedatangan Anda, para tetua desa menyelenggarakan upacara adat penyambutan dengan tradisi meminum ramuan sirih pinang bersama dan tarian adat. Beberapa rekan baru memperingatkan bahwa Anda harus menghormati tradisi tersebut. Sikap Anda adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Karakter sosial budaya ASN menuntut kemampuan adaptasi lintas budaya (*cultural agility*) dan kerendahan hati menghargai kearifan lokal. Sikap takzim membuka jalan keberhasilan penugasan di daerah penempatan baru (Opsi E: 5).",
+    "explanation": "Karakter sosial budaya ASN menuntut kemampuan adaptasi lintas budaya (*cultural agility*) dan kerendahan hati menghargai kearifan lokal. Sikap takzim membuka jalan keberhasilan penugasan di daerah penempatan baru. Opsi B (5): menghargai kearifan lokal dengan tulus sehingga mempermudah penugasan. Opsi D (4): hadir, tetapi sikapnya tidak menghormati dan menyinggung warga. Opsi A (3): memaksakan selera sendiri kepada warga yang menggelar tradisi. Opsi C (2): menghindari kewajiban sosial sehingga dianggap tidak menghargai tuan rumah. Opsi E (1): merendahkan tradisi setempat secara terbuka.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Menolak secara terang-terangan karena menganggap tradisi tersebut kuno dan tidak higienis",
+        "optionText": "Meminta warga desa mengganti upacara adat tersebut dengan jamuan bergaya modern",
         "isCorrect": false,
-        "scoreWeight": 1
+        "scoreWeight": 3
       },
       {
         "label": "B",
+        "optionText": "Mengikuti rangkaian penyambutan dengan tulus dan takzim, menghormati tetua adat, serta merajut keakraban dengan masyarakat",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "C",
         "optionText": "Menghindar dan bersembunyi di kamar penginapan sampai upacara penyambutan selesai",
         "isCorrect": false,
         "scoreWeight": 2
       },
       {
-        "label": "C",
-        "optionText": "Menyuruh warga desa mengganti upacara adat tersebut dengan jamuan bergaya modern",
-        "isCorrect": false,
-        "scoreWeight": 3
-      },
-      {
         "label": "D",
-        "optionText": "Menghadiri acara tetapi menunjukkan ekspresi jijik dan tidak senang sepanjang acara",
+        "optionText": "Menghadiri acara hingga selesai, tetapi tidak menyembunyikan ketidaknyamanan dan hanya mengikuti sebagian rangkaian tradisi",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
         "label": "E",
-        "optionText": "Mengikuti rangkaian tradisi penyambutan dengan tulus dan penuh takzim, menghormati para tetua adat, serta memanfaatkannya sebagai pintu awal merajut keakraban dengan masyarakat setempat",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Menolak secara terang-terangan karena menganggap tradisi tersebut kuno dan tidak higienis",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
@@ -3463,38 +3464,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Instansi Anda baru saja merekrut seorang pegawai baru penyandang disabilitas rungu wicara pada subbagian data dan informasi. Beberapa rekan di ruangan Anda merasa canggung dan sering kali enggan mengajaknya berkomunikasi atau tidak melibatkannya dalam diskusi santai saat jam istirahat. Sikap Anda adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Kompetensi sosial budaya mencakup perwujudan lingkungan kerja inklusif tanpa hambatan fisik maupun psikososial. Inisiatif membangun jembatan komunikasi membuktikan kecerdasan sosial aparatur (Opsi E: 5).",
+    "explanation": "Kompetensi sosial budaya mencakup perwujudan lingkungan kerja inklusif tanpa hambatan fisik maupun psikososial. Inisiatif membangun jembatan komunikasi membuktikan kecerdasan sosial aparatur. Opsi D (5): proaktif membangun komunikasi dan mengajaknya bergabung dalam tim. Opsi E (4): bersikap sopan, tetapi tidak berusaha membangun hubungan dan inklusi. Opsi A (3): berniat baik, tetapi merendahkan kemampuannya dan tidak memberi kesempatan berkontribusi. Opsi C (2): merendahkan pegawai baru dan merusak lingkungan kerja yang inklusif. Opsi B (1): ikut mengucilkan karena takut dipandang berbeda.",
     "reference": null,
     "options": [
       {
         "label": "A",
+        "optionText": "Merasa kasihan secara berlebihan dan mengerjakan seluruh tugas kerjanya agar pegawai baru tersebut tidak merasa terbebani dalam bekerja",
+        "isCorrect": false,
+        "scoreWeight": 3
+      },
+      {
+        "label": "B",
         "optionText": "Ikut menjauhi pegawai baru tersebut agar tidak terlihat aneh di hadapan rekan lain",
         "isCorrect": false,
         "scoreWeight": 1
       },
       {
-        "label": "B",
+        "label": "C",
         "optionText": "Membicarakan kekurangan fisik pegawai baru tersebut di belakangnya",
         "isCorrect": false,
         "scoreWeight": 2
       },
       {
-        "label": "C",
-        "optionText": "Merasa kasihan secara berlebihan dan mengerjakan seluruh tugas kerjanya",
-        "isCorrect": false,
-        "scoreWeight": 3
-      },
-      {
         "label": "D",
-        "optionText": "Berkomunikasi hanya seperlunya bila ada urusan pekerjaan kedinasan formal",
+        "optionText": "Proaktif menyapa, mempelajari bahasa isyarat dasar atau memakai catatan tulis, serta mengajaknya berbaur dalam tim",
         "isCorrect": false,
-        "scoreWeight": 4
+        "scoreWeight": 5
       },
       {
         "label": "E",
-        "optionText": "Proaktif menyapa, mempelajari bahasa isyarat dasar atau menggunakan media catatan tulisan/aplikasi pesan, serta mengajaknya berbaur dalam lingkaran diskusi dan istirahat tim",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Berkomunikasi dengan pegawai baru tersebut secara sopan, tetapi hanya seperlunya untuk urusan pekerjaan kedinasan",
+        "isCorrect": false,
+        "scoreWeight": 4
       }
     ]
   },
@@ -3505,38 +3506,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Di kompleks perumahan dinas tempat tinggal Anda, terdapat dua kelompok warga dari suku yang berbeda yang berselisih paham mengenai tata cara penggunaan balai pertemuan warga untuk acara tradisi pernikahan masing-masing. Ketegangan mulai merembes ke prasangka etnis antarkeluarga. Sebagai warga yang juga seorang ASN, peran yang Anda ambil adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "ASN berfungsi sebagai perekat sosial dan pemersatu bangsa di tengah masyarakat. Sikap solutif meredakan ketegangan etnis dan membangun konsensus musyawarah adalah wujud peran sosial budaya aparatur (Opsi E: 5).",
+    "explanation": "ASN berfungsi sebagai perekat sosial dan pemersatu bangsa di tengah masyarakat. Sikap solutif meredakan ketegangan etnis dan membangun konsensus musyawarah adalah wujud peran sosial budaya aparatur. Opsi A (5): menjadi mediator netral dan menyusun jadwal yang adil lewat musyawarah. Opsi C (4): mengidentifikasi sumber masalah, tetapi menyalahkan pihak lain di depan umum tanpa menawarkan solusi. Opsi E (3): membiarkan konflik membesar tanpa upaya menengahi. Opsi D (2): menghindari masalah dengan meninggalkan lingkungan. Opsi B (1): memprovokasi dan memperparah konflik antarsuku.",
     "reference": null,
     "options": [
       {
         "label": "A",
+        "optionText": "Mengajak ketua RT dan sesepuh kedua kelompok duduk bersama sebagai mediator netral, lalu menyusun jadwal fasilitas yang adil",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "B",
         "optionText": "Memprovokasi salah satu suku yang memiliki kesamaan daerah asal dengan Anda",
         "isCorrect": false,
         "scoreWeight": 1
       },
       {
-        "label": "B",
-        "optionText": "Pindah rumah dinas secepatnya agar tidak terlibat masalah lingkungan",
-        "isCorrect": false,
-        "scoreWeight": 2
-      },
-      {
         "label": "C",
-        "optionText": "Membiarkan mereka bertengkar sampai aparat kepolisian datang menangkap",
-        "isCorrect": false,
-        "scoreWeight": 3
-      },
-      {
-        "label": "D",
-        "optionText": "Menyalahkan pengurus RT karena tidak becus mengatur jadwal warga",
+        "optionText": "Menyalahkan pengurus RT di hadapan warga karena dianggap tidak becus mengatur jadwal pemakaian fasilitas, lalu menunggu pengurus memperbaikinya sendiri",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
+        "label": "D",
+        "optionText": "Pindah dari rumah dinas secepatnya agar tidak terlibat masalah lingkungan",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
         "label": "E",
-        "optionText": "Mengajak ketua RT dan perwakilan sesepuh dari kedua kelompok duduk bersama, menjadi mediator netral yang meredakan prasangka, dan menyusun musyawarah penjadwalan pemanfaatan fasilitas secara adil",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Membiarkan mereka bertengkar sampai aparat kepolisian datang menertibkan",
+        "isCorrect": false,
+        "scoreWeight": 3
       }
     ]
   },
@@ -3547,14 +3548,14 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Di unit kerja Anda yang memiliki tenggat laporan padat, beberapa rekan kerja muslim memerlukan waktu sekitar 15 menit untuk melaksanakan salat Asar berjemaah di musala kantor. Seorang rekan kerja non-muslim mengeluh karena merasa ditinggal sendirian menjaga telepon kantor saat rekan-rekan tersebut beribadah. Bagaimana Anda menyikapi situasi tersebut?",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Toleransi fungsional di lingkungan birokrasi dicapai melalui manajemen jadwal yang saling menghormati dan adil (*mutual respect & operational continuity*) (Opsi E: 5).",
+    "explanation": "Toleransi fungsional di lingkungan birokrasi dicapai melalui manajemen jadwal yang saling menghormati dan adil (*mutual respect & operational continuity*). Opsi D (5): menyeimbangkan layanan dan hak beribadah melalui jadwal bergilir yang adil. Opsi E (4): meredam konflik, tetapi memindahkan orang, bukan mengatur jadwal yang adil. Opsi A (3): menambah ketegangan dengan menuduh pihak yang mengeluh. Opsi B (2): membiarkan konflik merusak hubungan kerja. Opsi C (1): melanggar hak beribadah pegawai.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Melarang rekan muslim beribadah agar semua orang bekerja tanpa jeda",
+        "optionText": "Memarahi rekan non-muslim yang mengeluh dan menuduhnya tidak toleran",
         "isCorrect": false,
-        "scoreWeight": 1
+        "scoreWeight": 3
       },
       {
         "label": "B",
@@ -3564,21 +3565,21 @@ export const paket02Questions: SeedQuestion[] = [
       },
       {
         "label": "C",
-        "optionText": "Memarahi rekan non-muslim yang mengeluh dan menuduhnya tidak toleran",
+        "optionText": "Melarang rekan muslim beribadah agar semua orang bekerja tanpa jeda",
         "isCorrect": false,
-        "scoreWeight": 3
+        "scoreWeight": 1
       },
       {
         "label": "D",
-        "optionText": "Meminta salah satu pihak untuk pindah divisi kerja",
+        "optionText": "Menginisiasi jadwal piket jaga bergantian yang proporsional dan menghormati waktu ibadah setiap keyakinan, agar pelayanan kantor tetap terjaga",
         "isCorrect": false,
-        "scoreWeight": 4
+        "scoreWeight": 5
       },
       {
         "label": "E",
-        "optionText": "Menginisiasi pengaturan jadwal piket jaga bergantian secara proporsional dan saling menghormati waktu ibadah masing-masing keyakinan, sehingga pelayanan kantor tetap terjaga dan hak beribadah terfasilitasi",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Meminta salah satu pihak yang berselisih pindah ke divisi lain agar suasana kerja kembali tenang, tanpa menelaah penyebab perselisihan jadwal ibadah",
+        "isCorrect": false,
+        "scoreWeight": 4
       }
     ]
   },
@@ -3589,7 +3590,7 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Saat melakukan survei pemetaan program bansos ke komunitas suku pedalaman, Anda melihat ada pantangan adat setempat yang melarang memotret bangunan rumah suci mereka. Namun, salah seorang anggota tim Anda yang gemar bermedia sosial nekat mengambil swafoto di depan bangunan tersebut sehingga membuat warga setempat tersinggung dan marah. Sikap Anda adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Kepekaan budaya (*cultural sensitivity*) menuntut pertanggungjawaban etis segera saat terjadi pelanggaran norma adat oleh anggota tim. Meminta maaf dan memperbaiki kekeliruan memulihkan keharmonisan hubungan sosial (Opsi E: 5).",
+    "explanation": "Kepekaan budaya (*cultural sensitivity*) menuntut pertanggungjawaban etis segera saat terjadi pelanggaran norma adat oleh anggota tim. Meminta maaf dan memperbaiki kekeliruan memulihkan keharmonisan hubungan sosial. Opsi D (5): bertanggung jawab dengan meminta maaf, menegur rekan, dan memulihkan hubungan sosial. Opsi C (4): menghormati peran kepala desa, tetapi tidak ikut bertanggung jawab atas pelanggaran tim. Opsi E (3): mengejek rekan di depan warga sehingga tidak menunjukkan penyesalan. Opsi B (2): meninggalkan rekan dan masalah tanpa tanggung jawab. Opsi A (1): merendahkan adat setempat dan memperkeruh suasana.",
     "reference": null,
     "options": [
       {
@@ -3606,21 +3607,21 @@ export const paket02Questions: SeedQuestion[] = [
       },
       {
         "label": "C",
-        "optionText": "Menertawakan kecerobohan rekan Anda di depan warga setempat",
-        "isCorrect": false,
-        "scoreWeight": 3
-      },
-      {
-        "label": "D",
-        "optionText": "Membiarkan kepala desa yang menyelesaikan masalah tanpa Anda ikut campur",
+        "optionText": "Membiarkan kepala desa menyelesaikan masalah tanpa Anda ikut campur, meskipun rekan Anda anggota tim Anda sendiri dan Anda ikut hadir di lokasi",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
-        "label": "E",
-        "optionText": "Segera meminta maaf secara tulus kepada para tetua adat, menegur rekan tim secara santun untuk segera menghapus foto tersebut, dan menyampaikan penghormatan penuh terhadap pantangan adat komunitas",
-        "isCorrect": true,
+        "label": "D",
+        "optionText": "Meminta maaf dengan tulus kepada tetua adat, menegur rekan secara santun agar menghapus foto, dan menghormati pantangan adat",
+        "isCorrect": false,
         "scoreWeight": 5
+      },
+      {
+        "label": "E",
+        "optionText": "Menertawakan kecerobohan rekan Anda di depan warga setempat",
+        "isCorrect": false,
+        "scoreWeight": 3
       }
     ]
   },
@@ -3631,38 +3632,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Anda bekerja dalam tim yang anggotanya berasal dari berbagai suku di tanah air. Salah seorang rekan kerja berasal dari daerah yang memiliki intonasi suara keras dan lugas dalam berbicara, sementara beberapa rekan lain yang terbiasa dengan tutur kata lemah lembut merasa tersinggung dan menganggap rekan tersebut kasar dan pemarah. Apa yang Anda lakukan?",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Literasi lintas budaya memampukan aparatur membedakan antara gaya komunikasi kultural dan karakter kepribadian. Menumbuhkan keterbukaan perspektif memperkuat sinergi tim majemuk (Opsi E: 5).",
+    "explanation": "Literasi lintas budaya memampukan aparatur membedakan antara gaya komunikasi kultural dan karakter kepribadian. Menumbuhkan keterbukaan perspektif memperkuat sinergi tim majemuk. Opsi D (5): menjelaskan bahwa gaya bicara berbeda dari watak serta menekankan isi pesan. Opsi E (4): mencoba menghindari salah paham, tetapi menuntut keseragaman gaya bicara. Opsi A (3): menyerahkan persoalan ke atasan tanpa dialog langsung. Opsi B (2): menyebarkan gosip yang merusak nama baik rekan. Opsi C (1): mengucilkan rekan karena gaya bicaranya.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Mengucilkan rekan yang bersuara keras agar ia sadar diri",
-        "isCorrect": false,
-        "scoreWeight": 1
-      },
-      {
-        "label": "B",
-        "optionText": "Ikut menyebarkan gosip bahwa rekan tersebut memiliki temperamen buruk",
-        "isCorrect": false,
-        "scoreWeight": 2
-      },
-      {
-        "label": "C",
         "optionText": "Meminta atasan menegur keras rekan yang bersuara keras tersebut",
         "isCorrect": false,
         "scoreWeight": 3
       },
       {
-        "label": "D",
-        "optionText": "Menyuruh rekan tersebut meniru gaya bicara orang lain sepenuhnya",
+        "label": "B",
+        "optionText": "Ikut menyebarkan gosip bahwa rekan tersebut bertemperamen buruk",
         "isCorrect": false,
-        "scoreWeight": 4
+        "scoreWeight": 2
+      },
+      {
+        "label": "C",
+        "optionText": "Mengucilkan rekan yang bersuara keras agar ia sadar diri",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
+        "label": "D",
+        "optionText": "Menjembatani pemahaman tim bahwa perbedaan intonasi adalah bagian dari keragaman budaya, serta mendorong komunikasi asertif",
+        "isCorrect": false,
+        "scoreWeight": 5
       },
       {
         "label": "E",
-        "optionText": "Menjembatani pemahaman antar-anggota tim bahwa perbedaan intonasi adalah kekayaan latar belakang kultural nusantara, serta mendorong komunikasi asertif yang fokus pada substansi pesan bukan pada gaya bicara semata",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Meminta rekan tersebut menyesuaikan gaya bicaranya dengan gaya mayoritas anggota tim agar tidak menimbulkan salah paham dalam rapat dan koordinasi",
+        "isCorrect": false,
+        "scoreWeight": 4
       }
     ]
   },
@@ -3673,37 +3674,37 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Dalam proses pembentukan tim ekspedisi survei tapal batas hutan lindung yang medannya cukup berat, beberapa pejabat senior berpendapat bahwa pegawai wanita tidak perlu diikutsertakan karena dianggap akan menjadi beban fisik di hutan. Salah seorang staf wanita berprestasi yang berlatar belakang pendidikan kehutanan dan memiliki sertifikat navigasi rimba mengajukan diri ingin bergabung. Sikap Anda adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Kesetaraan gender (*gender equality & meritocracy*) adalah bagian integral dari modernitas sosial budaya ASN. Penugasan wajib berlandaskan kompetensi teruji, bukan prasangka berbasis gender (Opsi E: 5).",
+    "explanation": "Kesetaraan gender (*gender equality & meritocracy*) adalah bagian integral dari modernitas sosial budaya ASN. Penugasan wajib berlandaskan kompetensi teruji, bukan prasangka berbasis gender. Opsi E (5): memakai kompetensi dan sertifikasi sebagai dasar penugasan tanpa bias gender. Opsi A (4): tidak diskriminatif, tetapi menghindar dari sikap yang berpihak pada keadilan. Opsi D (3): memberi peran, tetapi tidak sesuai kompetensi dan tetap bias gender. Opsi C (2): membatasi staf wanita atas dasar gender, bukan kompetensi. Opsi B (1): menyingkirkan seluruh staf wanita karena stereotip gender.",
     "reference": null,
     "options": [
       {
         "label": "A",
+        "optionText": "Bersikap netral dan menunggu keputusan akhir kepala dinas tanpa menyampaikan penilaian apa pun mengenai kompetensi staf wanita tersebut",
+        "isCorrect": false,
+        "scoreWeight": 4
+      },
+      {
+        "label": "B",
         "optionText": "Menyetujui pendapat senior untuk mencoret seluruh staf wanita",
         "isCorrect": false,
         "scoreWeight": 1
       },
       {
-        "label": "B",
-        "optionText": "Melarang staf wanita tersebut demi keselamatan dirinya pribadi",
+        "label": "C",
+        "optionText": "Melarang staf wanita tersebut ikut demi keselamatan dirinya",
         "isCorrect": false,
         "scoreWeight": 2
       },
       {
-        "label": "C",
-        "optionText": "Menyuruh staf wanita tersebut mengurusi konsumsi tim ekspedisi saja",
+        "label": "D",
+        "optionText": "Menugaskan staf wanita tersebut mengurus konsumsi tim ekspedisi saja",
         "isCorrect": false,
         "scoreWeight": 3
       },
       {
-        "label": "D",
-        "optionText": "Bersikap netral dan menunggu keputusan akhir dari kepala dinas",
-        "isCorrect": false,
-        "scoreWeight": 4
-      },
-      {
         "label": "E",
-        "optionText": "Mendukung keikutsertaan staf wanita tersebut berdasarkan kualifikasi kompetensi dan sertifikasinya, serta mendorong penilaian objektif berbasis kemampuan nyata tanpa stereotip gender",
-        "isCorrect": true,
+        "optionText": "Mendukung keikutsertaan staf wanita berdasarkan kompetensi dan sertifikasinya, serta mendorong penilaian objektif tanpa bias gender",
+        "isCorrect": false,
         "scoreWeight": 5
       }
     ]
@@ -3715,38 +3716,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Seorang rekan kerja Anda di bagian seleksi penerima bantuan bedah rumah selalu memprioritaskan pemohon yang berasal dari suku atau marga yang sama dengannya, meskipun skor kelayakan ekonomi pemohon tersebut lebih sejahtera dibandingkan pemohon dari suku lain yang rumahnya hampir roboh. Sikap Anda adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Diskriminasi primordial merusak integritas keadilan sosial. Mengingatkan rekan kerja dan mengusulkan mekanisme verifikasi transparan berbasis data objektif menegakkan pilar kesetaraan warga negara (Opsi E: 5).",
+    "explanation": "Diskriminasi primordial merusak integritas keadilan sosial. Mengingatkan rekan kerja dan mengusulkan mekanisme verifikasi transparan berbasis data objektif menegakkan pilar kesetaraan warga negara. Opsi A (5): menegur dengan persuasif dan memperbaiki sistem agar adil dan bebas bias. Opsi C (4): tidak ikut berpihak, tetapi membiarkan ketidakadilan terus berlangsung. Opsi B (3): menyebarkan keburukan rekan tanpa memperbaiki sistem. Opsi E (2): membenarkan bias etnis sebagai hal wajar. Opsi D (1): ikut mempraktikkan diskriminasi etnis.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Mengikuti pola yang sama dengan memprioritaskan suku Anda sendiri",
+        "optionText": "Mengingatkan rekan secara tegas dan persuasif tentang pedoman verifikasi objektif berbasis data, serta mengusulkan penilaian yang transparan",
         "isCorrect": false,
-        "scoreWeight": 1
+        "scoreWeight": 5
       },
       {
         "label": "B",
-        "optionText": "Membiarkan hal tersebut karena menganggap wajar saling membantu sesama suku",
-        "isCorrect": false,
-        "scoreWeight": 2
-      },
-      {
-        "label": "C",
         "optionText": "Membicarakan keburukan rekan tersebut kepada para pemohon dari suku lain",
         "isCorrect": false,
         "scoreWeight": 3
       },
       {
-        "label": "D",
-        "optionText": "Mendiamkan masalah tersebut selama Anda tidak ditegur oleh atasan",
+        "label": "C",
+        "optionText": "Mendiamkan masalah tersebut selama Anda tidak ditegur atasan dan tidak ikut memihak",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
+        "label": "D",
+        "optionText": "Mengikuti pola yang sama dengan memprioritaskan suku Anda sendiri",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
         "label": "E",
-        "optionText": "Mengingatkan rekan kerja secara tegas dan persuasif tentang pedoman verifikasi objektif berbasis data kemiskinan, serta mengusulkan sistem penilaian berjenjang yang transparan guna mengeliminasi bias etnosentrisme",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Membiarkan hal tersebut karena menganggap wajar saling membantu sesama suku, selama pemohon yang dibantu memang berasal dari keluarga kurang mampu",
+        "isCorrect": false,
+        "scoreWeight": 2
       }
     ]
   },
@@ -3757,38 +3758,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Pimpinan instansi meminta Anda menyusun naskah ringkasan kebijakan (*policy brief*) mengenai strategi mitigasi inflasi daerah dalam waktu yang sangat singkat. Seorang rekan menyarankan agar Anda menggunakan aplikasi kecerdasan buatan (Generative AI) untuk membuat seluruh naskah secara instan tanpa perlu membaca data primer lapangan. Bagaimana Anda memanfaatkan teknologi AI tersebut secara bertanggung jawab?",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Etika pemanfaatan AI dalam birokrasi menuntut prinsip kehati-hatian (*responsible AI*), verifikasi faktual, dan pemikiran kritis manusia (*human-in-the-loop*). Menggunakan AI sebagai akselerator ide dengan analisis data orisinal meraih poin maksimal (Opsi E: 5).",
+    "explanation": "Etika pemanfaatan AI dalam birokrasi menuntut prinsip kehati-hatian (*responsible AI*), verifikasi faktual, dan pemikiran kritis manusia (*human-in-the-loop*). Menggunakan AI sebagai akselerator ide dengan analisis data orisinal meraih poin maksimal. Opsi A (5): memakai AI sebagai alat bantu dengan tetap memverifikasi data dan berpikir kritis. Opsi E (4): memakai AI secara tidak jujur dengan menyamarkan asal tulisan. Opsi D (3): menyalin tanpa verifikasi dan mengakui sebagai karya pribadi. Opsi C (2): menolak teknologi tanpa alasan yang mendukung kinerja. Opsi B (1): memalsukan data, pelanggaran integritas yang paling berat.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Menyalin mentah-mentah seluruh hasil ketikan AI dan langsung menyerahkannya ke pimpinan sebagai karya pribadi",
+        "optionText": "Memanfaatkan AI untuk menyusun kerangka gagasan, tetapi tetap memverifikasi data lapangan, memastikan regulasi daerah, dan menulis analisis kritis secara mandiri",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "B",
+        "optionText": "Meminta AI membuatkan data statistik palsu yang terlihat meyakinkan bagi pimpinan",
         "isCorrect": false,
         "scoreWeight": 1
       },
       {
-        "label": "B",
+        "label": "C",
         "optionText": "Menolak menggunakan komputer dan AI sama sekali karena menganggap teknologi merusak keaslian tulisan",
         "isCorrect": false,
         "scoreWeight": 2
       },
       {
-        "label": "C",
-        "optionText": "Meminta AI membuatkan data statistik palsu yang terlihat meyakinkan bagi pimpinan",
+        "label": "D",
+        "optionText": "Menyalin mentah-mentah seluruh hasil ketikan AI dan langsung menyerahkannya kepada pimpinan sebagai karya pribadi",
         "isCorrect": false,
         "scoreWeight": 3
       },
       {
-        "label": "D",
+        "label": "E",
         "optionText": "Menggunakan AI untuk menulis dokumen, lalu mengubah urutan kalimat sedikit agar tidak ketahuan",
         "isCorrect": false,
         "scoreWeight": 4
-      },
-      {
-        "label": "E",
-        "optionText": "Memanfaatkan AI sebagai alat bantu pemantik kerangka gagasan (*brainstorming*), namun tetap melakukan verifikasi ketat terhadap keabsahan data primer lapangan, mengonfirmasi regulasi lokal, dan menyusun analisis kritis orisinal secara mandiri",
-        "isCorrect": true,
-        "scoreWeight": 5
       }
     ]
   },
@@ -3799,7 +3800,7 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Anda menerima surat elektronik (email) yang mengatasnamakan Badan Kepegawaian Negara (BKN) dengan tautan yang meminta Anda memperbarui kata sandi akun sistem kepegawaian dalam waktu 24 jam dengan ancaman pemblokiran gaji jika tidak segera dilakukan. Alamat pengirim email menggunakan domain komersial gratisan yang mencurigakan. Tindakan Anda adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Kesadaran keamanan informasi (*cybersecurity hygiene*) adalah kompetensi dasar aparatur di era transformasi digital. Melaporkan percobaan phishing secara tertib melindungi keamanan infrastruktur data negara (Opsi E: 5).",
+    "explanation": "Kesadaran keamanan informasi (*cybersecurity hygiene*) adalah kompetensi dasar aparatur di era transformasi digital. Melaporkan percobaan phishing secara tertib melindungi keamanan infrastruktur data negara. Opsi C (5): menghindari tautan, melapor ke unit berwenang, dan memperingatkan rekan. Opsi E (4): waspada terhadap pengirim, tetapi berinteraksi dengan penipu dan tidak melapor. Opsi B (3): aman bagi diri sendiri, tetapi tidak melindungi rekan dan instansi. Opsi D (2): menyebarkan email berbahaya sehingga memperluas risiko. Opsi A (1): menyerahkan kata sandi dan data pribadi kepada penipu.",
     "reference": null,
     "options": [
       {
@@ -3810,27 +3811,27 @@ export const paket02Questions: SeedQuestion[] = [
       },
       {
         "label": "B",
-        "optionText": "Meneruskan email tersebut ke seluruh grup percakapan kantor dengan peringatan panik",
-        "isCorrect": false,
-        "scoreWeight": 2
-      },
-      {
-        "label": "C",
         "optionText": "Menghapus email dan mengabaikannya tanpa memberi tahu siapa pun di kantor",
         "isCorrect": false,
         "scoreWeight": 3
       },
       {
-        "label": "D",
-        "optionText": "Membalas email tersebut dengan kata-kata makian kepada pengirimnya",
+        "label": "C",
+        "optionText": "Tidak mengeklik tautan apa pun, melaporkan dugaan phishing kepada unit teknologi informasi, serta mengingatkan rekan agar waspada",
         "isCorrect": false,
-        "scoreWeight": 4
+        "scoreWeight": 5
+      },
+      {
+        "label": "D",
+        "optionText": "Meneruskan email tersebut ke seluruh grup percakapan kantor dengan peringatan panik",
+        "isCorrect": false,
+        "scoreWeight": 2
       },
       {
         "label": "E",
-        "optionText": "Menghindari mengeklik tautan apa pun, segera melaporkan insiden dugaan upaya phishing tersebut kepada unit pengelola teknologi informasi dan keamanan siber instansi, serta mengingatkan rekan kerja lain untuk waspada",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Membalas email untuk menegur pengirim dan menanyakan maksudnya, tanpa melaporkan kejadian itu kepada unit teknologi informasi maupun atasan Anda",
+        "isCorrect": false,
+        "scoreWeight": 4
       }
     ]
   },
@@ -3841,38 +3842,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Pemerintah kabupaten meluncurkan aplikasi e-Kinerja terpadu untuk menggantikan laporan kinerja manual berbasis kertas. Banyak pegawai senior mengeluh dan enggan mengisi aplikasi karena menganggap sistem baru tersebut rumit dan menambah beban kerja. Sebagai pegawai yang fasih teknologi informasi, peran Anda adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Transformasi digital birokrasi berhasil bukan karena kecanggihan kode program, melainkan kesiapan manusianya (*digital adoption*). Menjadi pendamping sebaya mempercepat adopsi teknologi secara konstruktif (Opsi E: 5).",
+    "explanation": "Transformasi digital birokrasi berhasil bukan karena kecanggihan kode program, melainkan kesiapan manusianya (*digital adoption*). Menjadi pendamping sebaya mempercepat adopsi teknologi secara konstruktif. Opsi D (5): mendampingi rekan sebaya dengan media mudah dipahami sehingga adopsi cepat. Opsi E (4): tidak merugikan, tetapi tidak membantu rekan yang kesulitan. Opsi A (3): menyalahgunakan akses akun untuk keuntungan pribadi. Opsi C (2): merendahkan rekan senior alih-alih membantu. Opsi B (1): menolak perubahan dan menghambat transformasi digital.",
     "reference": null,
     "options": [
       {
         "label": "A",
+        "optionText": "Menerima bayaran untuk mengisi akun e-Kinerja milik rekan senior setiap bulan",
+        "isCorrect": false,
+        "scoreWeight": 3
+      },
+      {
+        "label": "B",
         "optionText": "Ikut memboikot aplikasi tersebut agar pimpinan kembali menggunakan laporan kertas",
         "isCorrect": false,
         "scoreWeight": 1
       },
       {
-        "label": "B",
-        "optionText": "Menertawakan kelemahan rekan-rekan senior yang lambat beradaptasi",
+        "label": "C",
+        "optionText": "Menertawakan kelemahan rekan senior yang lambat beradaptasi",
         "isCorrect": false,
         "scoreWeight": 2
       },
       {
-        "label": "C",
-        "optionText": "Menerima bayaran untuk mengisi akun e-Kinerja milik rekan-rekan senior setiap bulan",
-        "isCorrect": false,
-        "scoreWeight": 3
-      },
-      {
         "label": "D",
-        "optionText": "Membiarkan mereka mengalami kesulitan sendiri sampai dinas memberikan sanksi",
+        "optionText": "Menjadi agen perubahan dengan membuat panduan video atau infografis ringkas dan membuka pendampingan singkat saat jam istirahat",
         "isCorrect": false,
-        "scoreWeight": 4
+        "scoreWeight": 5
       },
       {
         "label": "E",
-        "optionText": "Menjadi agen perubahan (*change agent*) dengan membuatkan panduan video/infografis ringkas yang mudah dipahami, serta membuka klinik pendampingan kilat saat jam istirahat untuk membantu rekan kerja menguasai aplikasi",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Membiarkan mereka menghadapi kesulitan sendiri sampai dinas menjatuhkan sanksi, karena menganggap itu tanggung jawab masing-masing pegawai",
+        "isCorrect": false,
+        "scoreWeight": 4
       }
     ]
   },
@@ -3883,12 +3884,12 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Ruang arsip dokumen dinas Anda sering kali lembap dan terancam banjir saat musim hujan. Pimpinan menugaskan Anda merancang digitalisasi ribuan berkas dokumen penting ke sistem komputasi awan (*cloud storage*). Hal paling krusial yang wajib Anda perhatikan dalam perancangan tersebut adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Digitalisasi dokumen negara wajib mematuhi standar kerahasiaan data, regulasi pusat data nasional, dan manajemen risiko cadangan data (Opsi E: 5).",
+    "explanation": "Digitalisasi dokumen negara wajib mematuhi standar kerahasiaan data, regulasi pusat data nasional, dan manajemen risiko cadangan data. Opsi E (5): memenuhi aspek regulasi, enkripsi, hak akses, dan cadangan data. Opsi C (4): niat mendigitalkan ada, tetapi tanpa perlindungan data dan cadangan. Opsi D (3): membuka dokumen negara kepada publik. Opsi B (2): membuang dokumen fisik sehingga rawan bocor dan hilang. Opsi A (1): mengabaikan keamanan dan kedaulatan data negara.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Memilih penyedia cloud luar negeri gratisan tanpa memperhatikan jaminan keamanan",
+        "optionText": "Memilih penyedia cloud luar negeri gratis tanpa memperhatikan jaminan keamanan",
         "isCorrect": false,
         "scoreWeight": 1
       },
@@ -3900,20 +3901,20 @@ export const paket02Questions: SeedQuestion[] = [
       },
       {
         "label": "C",
+        "optionText": "Melakukan digitalisasi hanya saat ada waktu senggang, tanpa menyusun prosedur pengamanan dan cadangan data, karena menganggap digitalisasi bukan prioritas kantor",
+        "isCorrect": false,
+        "scoreWeight": 4
+      },
+      {
+        "label": "D",
         "optionText": "Mengunggah seluruh dokumen ke akun media sosial dinas agar mudah dicari",
         "isCorrect": false,
         "scoreWeight": 3
       },
       {
-        "label": "D",
-        "optionText": "Melakukan digitalisasi hanya jika ada waktu senggang di kantor",
-        "isCorrect": false,
-        "scoreWeight": 4
-      },
-      {
         "label": "E",
-        "optionText": "Memastikan kepatuhan terhadap regulasi kedaulatan data nasional, enkripsi data saat transmisi dan penyimpanan, pembatasan hak akses berjenjang (*role-based access*), serta pembuatan cadangan berkala (*backup plan*)",
-        "isCorrect": true,
+        "optionText": "Memastikan kepatuhan pada regulasi data nasional, enkripsi, pembatasan hak akses berjenjang, dan cadangan data berkala",
+        "isCorrect": false,
         "scoreWeight": 5
       }
     ]
@@ -3925,38 +3926,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Kanal pengaduan masyarakat berbasis situs web dinas Anda dinilai sepi peminat karena formulirnya terlalu panjang dan mengharuskan warga memasukkan data yang rumit. Di sisi lain, aduan warga di media sosial informal tidak tercatat secara sistematis. Inovasi apa yang Anda usulkan?",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Penerapan TIK yang efektif berfokus pada kemudahan aksesibilitas warga (*user experience & accessibility*). Omnichannel messaging mempermudah interaksi warga secara instan dan akuntabel (Opsi E: 5).",
+    "explanation": "Penerapan TIK yang efektif berfokus pada kemudahan aksesibilitas warga (*user experience & accessibility*). Omnichannel messaging mempermudah interaksi warga secara instan dan akuntabel. Opsi D (5): memudahkan warga mengadu dan menjamin tindak lanjut yang terlacak. Opsi B (4): memperhatikan citra, tetapi tidak memperbaiki penanganan aduan. Opsi A (3): menyulitkan warga dengan syarat birokratis. Opsi C (2): tidak memperbaiki akses layanan yang sebenarnya tidak efektif. Opsi E (1): menutup partisipasi masyarakat.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Menutup seluruh saluran aduan masyarakat agar dinas terlihat tidak memiliki masalah",
-        "isCorrect": false,
-        "scoreWeight": 1
-      },
-      {
-        "label": "B",
-        "optionText": "Membiarkan situs web apa adanya karena sudah memenuhi syarat pengadaan barang",
-        "isCorrect": false,
-        "scoreWeight": 2
-      },
-      {
-        "label": "C",
         "optionText": "Mengharuskan warga datang langsung membawa surat bermeterai jika ingin mengadu",
         "isCorrect": false,
         "scoreWeight": 3
       },
       {
-        "label": "D",
-        "optionText": "Menyewa influencer media sosial untuk membuat video pencitraan kinerja dinas",
+        "label": "B",
+        "optionText": "Menyewa influencer media sosial untuk membuat video kinerja dinas, tanpa memperbaiki mekanisme penanganan aduan yang selama ini dikeluhkan warga",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
-        "label": "E",
-        "optionText": "Mengintegrasikan layanan aduan dengan aplikasi pesan instan populer (*WhatsApp bot/omnichannel*) yang simpel, ramah pengguna, dilengkapi nomor tiket otomatis, dan terhubung langsung ke dashboard tindak lanjut petugas",
-        "isCorrect": true,
+        "label": "C",
+        "optionText": "Membiarkan situs web apa adanya karena sudah memenuhi syarat pengadaan barang",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
+        "label": "D",
+        "optionText": "Mengintegrasikan layanan aduan dengan aplikasi pesan instan populer, lengkap dengan nomor tiket otomatis dan dasbor tindak lanjut",
+        "isCorrect": false,
         "scoreWeight": 5
+      },
+      {
+        "label": "E",
+        "optionText": "Menutup seluruh saluran aduan masyarakat agar dinas terlihat tidak bermasalah",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
@@ -3967,38 +3968,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Jaringan internet di kantor Anda mengalami penurunan kecepatan drastis pada jam kerja layanan publik. Setelah diperiksa tim teknis, penyebab utamanya adalah beberapa staf yang menggunakan bandwidth kantor untuk streaming video beresolusi tinggi dan mengunduh berkas permainan pribadi. Sikap Anda adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Fasilitas TIK negara diadakan demi menunjang kelancaran tugas pemerintahan. Memahami etika pemanfaatan aset dan mendukung tata kelola jaringan yang tertib menjamin hak publik atas layanan lancar (Opsi E: 5).",
+    "explanation": "Fasilitas TIK negara diadakan demi menunjang kelancaran tugas pemerintahan. Memahami etika pemanfaatan aset dan mendukung tata kelola jaringan yang tertib menjamin hak publik atas layanan lancar. Opsi B (5): menegur dengan santun dan mendukung tata kelola jaringan yang tertib. Opsi C (4): mengkritik penyalahgunaan, tetapi lewat sindiran publik yang tidak efektif. Opsi E (3): tindakan berlebihan yang melumpuhkan layanan. Opsi A (2): melampiaskan kemarahan di depan pengguna layanan. Opsi D (1): ikut menyalahgunakan fasilitas negara.",
     "reference": null,
     "options": [
       {
         "label": "A",
+        "optionText": "Marah-marah kepada tim teknis di depan para pengguna layanan",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
+        "label": "B",
+        "optionText": "Mengingatkan rekan agar internet kantor dipakai untuk keperluan kedinasan, serta mendukung pembatasan akses situs non-dinas",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "C",
+        "optionText": "Menyindir rekan kerja yang bersangkutan melalui status di media sosial pribadi tanpa menyebutkan nama, tetapi tanpa menegurnya langsung",
+        "isCorrect": false,
+        "scoreWeight": 4
+      },
+      {
+        "label": "D",
         "optionText": "Ikut menonton video streaming mumpung koneksi internet masih bisa dibuka",
         "isCorrect": false,
         "scoreWeight": 1
       },
       {
-        "label": "B",
-        "optionText": "Mengeluh dengan marah-marah kepada tim teknis di depan para pengguna layanan",
-        "isCorrect": false,
-        "scoreWeight": 2
-      },
-      {
-        "label": "C",
+        "label": "E",
         "optionText": "Memutuskan jaringan internet ke seluruh kantor secara permanen",
         "isCorrect": false,
         "scoreWeight": 3
-      },
-      {
-        "label": "D",
-        "optionText": "Menyindir rekan kerja yang bersangkutan di media sosial pribadi",
-        "isCorrect": false,
-        "scoreWeight": 4
-      },
-      {
-        "label": "E",
-        "optionText": "Mengedukasi diri dan mengingatkan rekan kerja untuk memprioritaskan pemanfaatan fasilitas internet kantor bagi kepentingan kedinasan dan operasional layanan publik, serta mendukung penerapan kebijakan pembatasan akses (*firewall filtering*) untuk situs non-dinas",
-        "isCorrect": true,
-        "scoreWeight": 5
       }
     ]
   },
@@ -4009,38 +4010,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Setiap akhir bulan, Anda dan tim menghabiskan waktu tiga hari penuh hanya untuk menyalin data ribuan transaksi dari formulir spreadsheet satu per satu ke dalam sistem basis data induk secara manual. Anda memiliki sedikit keahlian dalam pemrograman otomasi dasar. Apa yang Anda lakukan?",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Inovasi digital di tempat kerja bertujuan meningkatkan efisiensi dan akurasi proses bisnis (*efficiency innovation*). Mengembangkan otomasi menghemat waktu berharga organisasi (Opsi E: 5).",
+    "explanation": "Inovasi digital di tempat kerja bertujuan meningkatkan efisiensi dan akurasi proses bisnis (*efficiency innovation*). Mengembangkan otomasi menghemat waktu berharga organisasi. Opsi B (5): meningkatkan efisiensi dan akurasi lewat otomasi yang teruji dan dibagikan kepada tim. Opsi D (4): menyelesaikan tugas tepat waktu, tetapi mengorbankan akurasi data. Opsi A (3): hanya mengeluh tanpa menawarkan solusi. Opsi E (2): menjadikan imbalan syarat pekerjaan dan mengutamakan kepentingan pribadi. Opsi C (1): mempertahankan proses tidak efisien demi keuntungan pribadi.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Menikmati proses manual tersebut agar bisa mendapatkan uang lembur bulanan",
-        "isCorrect": false,
-        "scoreWeight": 1
-      },
-      {
-        "label": "B",
-        "optionText": "Meminta honor lembur dinaikkan dua kali lipat sebelum mulai mengerjakan",
-        "isCorrect": false,
-        "scoreWeight": 2
-      },
-      {
-        "label": "C",
         "optionText": "Mengeluh kepada pimpinan bahwa pekerjaan tersebut membosankan",
         "isCorrect": false,
         "scoreWeight": 3
       },
       {
+        "label": "B",
+        "optionText": "Berinisiatif membuat skrip otomasi sederhana untuk mengimpor dan memvalidasi data transaksi, mengujinya, lalu membagikannya kepada tim",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "C",
+        "optionText": "Menikmati proses manual tersebut agar bisa mendapatkan uang lembur bulanan",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
         "label": "D",
-        "optionText": "Mengerjakan separuh data saja dan mengarang sisa datanya agar cepat selesai",
+        "optionText": "Mengerjakan seluruh data secara manual secepat mungkin tanpa memeriksa ulang angka, demi menyelesaikan pekerjaan tepat waktu dan menghindari lembur",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
         "label": "E",
-        "optionText": "Berinisiatif merancang skrip automasi sederhana untuk mengimpor dan memvalidasi data transaksi secara otomatis dalam hitungan menit, mengujinya secara cermat, dan membagikan solusinya kepada tim agar waktu kerja dapat dialihkan ke analisis kinerja yang lebih bernilai tambah",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Meminta honor lembur dinaikkan dua kali lipat sebelum mulai mengerjakan",
+        "isCorrect": false,
+        "scoreWeight": 2
       }
     ]
   },
@@ -4051,37 +4052,37 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Di saat Anda sedang fokus menyelesaikan draf paparan strategis untuk rapat pimpinan kementerian yang dijadwalkan besok pagi pukul 08.00, tiba-tiba atasan langsung Anda meminta Anda merevisi ringkasan data inventaris aset kantor yang dibutuhkan mendadak untuk pemeriksaan inspektorat siang ini. Sikap Anda adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Profesionalisme menuntut kelincahan manajerial (*agile workload management*), komunikasi asertif kepada pimpinan, dan ketahanan mental menghadapi dinamika batas waktu darurat (Opsi E: 5).",
+    "explanation": "Profesionalisme menuntut kelincahan manajerial (*agile workload management*), komunikasi asertif kepada pimpinan, dan ketahanan mental menghadapi dinamika batas waktu darurat. Opsi E (5): mengomunikasikan prioritas dan menuntaskan keduanya dengan teliti. Opsi C (4): menyelesaikan keduanya, tetapi mengorbankan ketelitian data aset. Opsi B (3): menyelesaikan satu tugas, tetapi mengabaikan revisi mendesak. Opsi A (2): meninggalkan kedua tugas yang menjadi tanggung jawab. Opsi D (1): menolak tugas dan bersikap kasar kepada atasan.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Menolak tugas revisi aset dan memarahi atasan karena mengganggu konsentrasi Anda",
-        "isCorrect": false,
-        "scoreWeight": 1
-      },
-      {
-        "label": "B",
-        "optionText": "Mengabaikan kedua tugas tersebut dan memilih pulang ke rumah karena merasa tertekan",
+        "optionText": "Mengabaikan kedua tugas tersebut dan pulang karena merasa tertekan",
         "isCorrect": false,
         "scoreWeight": 2
       },
       {
-        "label": "C",
+        "label": "B",
         "optionText": "Menyelesaikan paparan strategis saja dan membiarkan revisi data aset terbengkalai",
         "isCorrect": false,
         "scoreWeight": 3
       },
       {
-        "label": "D",
-        "optionText": "Mengerjakan revisi data aset secara tergesa-gesa tanpa melakukan pengecekan kebenaran data",
+        "label": "C",
+        "optionText": "Mengerjakan revisi data aset secara tergesa-gesa tanpa memeriksa kebenaran data, lalu melanjutkan paparan strategis",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
+        "label": "D",
+        "optionText": "Menolak tugas revisi aset dan memarahi atasan karena mengganggu konsentrasi Anda",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
         "label": "E",
-        "optionText": "Mengomunikasikan skala prioritas secara taktis kepada atasan, menuntaskan revisi mendesak data aset terlebih dahulu dengan teliti sebelum siang hari, kemudian kembali memfokuskan energi penuh untuk menyelesaikan paparan strategis hingga tuntas malam ini",
-        "isCorrect": true,
+        "optionText": "Menyampaikan skala prioritas kepada atasan, menuntaskan revisi data aset dengan teliti sebelum siang, lalu memusatkan perhatian pada paparan strategis hingga selesai malam ini",
+        "isCorrect": false,
         "scoreWeight": 5
       }
     ]
@@ -4093,38 +4094,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Akibat salah memasukkan rumus pada spreadsheet alokasi insentif tenaga kesehatan, Anda menyebabkan kelebihan transfer dana operasional kepada puluhan pegawai puskesmas. Rekan kerja menyarankan agar Anda merahasiakan hal tersebut dan menyalahkan kesalahan pada sistem perbankan. Sikap Anda adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Integritas profesionalisme diuji saat terjadi kesalahan kerja (*ownership & accountability*). Mengakui kesalahan secara berani disertai rencana perbaikan nyata mencerminkan kedewasaan karakter aparatur (Opsi E: 5).",
+    "explanation": "Integritas profesionalisme diuji saat terjadi kesalahan kerja (*ownership & accountability*). Mengakui kesalahan secara berani disertai rencana perbaikan nyata mencerminkan kedewasaan karakter aparatur. Opsi A (5): mengakui secara sukarela dan langsung menyiapkan perbaikan. Opsi B (4): akhirnya mengakui dan memperbaiki, tetapi hanya setelah terdesak. Opsi D (3): membiarkan kesalahan tanpa tanggung jawab. Opsi C (2): menghilangkan barang bukti dan berpura-pura tidak tahu. Opsi E (1): melimpahkan kesalahan kepada pihak lain.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Mengikuti saran rekan untuk menyalahkan pihak bank demi menjaga nama baik Anda",
+        "optionText": "Mengakui kesalahan input secara jujur kepada pimpinan, meminta maaf, dan berkoordinasi dengan keuangan dan puskesmas untuk penyesuaian",
         "isCorrect": false,
-        "scoreWeight": 1
+        "scoreWeight": 5
       },
       {
         "label": "B",
-        "optionText": "Menghapus jejak file spreadsheet dan berpura-pura tidak mengetahui apa pun",
-        "isCorrect": false,
-        "scoreWeight": 2
-      },
-      {
-        "label": "C",
-        "optionText": "Mengabaikan masalah tersebut dengan harapan bendahara tidak akan menyadarinya",
-        "isCorrect": false,
-        "scoreWeight": 3
-      },
-      {
-        "label": "D",
-        "optionText": "Mengakui kesalahan hanya jika telah dipanggil dan diancam oleh pimpinan",
+        "optionText": "Mengakui kesalahan hanya setelah dipanggil dan didesak pimpinan, lalu bersedia memperbaikinya, sambil menyebut kesalahan itu akibat beban kerja yang berlebihan",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
+        "label": "C",
+        "optionText": "Menghapus jejak berkas spreadsheet dan berpura-pura tidak mengetahui apa pun",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
+        "label": "D",
+        "optionText": "Mengabaikan masalah tersebut dengan harapan bendahara tidak menyadarinya",
+        "isCorrect": false,
+        "scoreWeight": 3
+      },
+      {
         "label": "E",
-        "optionText": "Berjiwa besar mengakui kesalahan input data secara jujur kepada pimpinan, menyampaikan permohonan maaf, memaparkan data audit rekonsiliasi yang benar, dan segera berkoordinasi dengan bagian keuangan serta puskesmas untuk mekanisme penyesuaian administratif",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Mengikuti saran rekan untuk menyalahkan pihak bank demi menjaga nama baik Anda",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
@@ -4135,14 +4136,14 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Pagi ini Anda mengalami masalah keluarga yang cukup berat dan menguras emosi. Namun, di kantor Anda sudah dijadwalkan menjadi pemateri utama dalam pelatihan orientasi bagi puluhan calon pegawai negeri sipil baru. Bagaimana Anda bersikap?",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Pemisahan tegas antara ranah emosi privat dan kewajiban publik adalah ciri utama kepribadian profesional (*emotional resilience*) (Opsi E: 5).",
+    "explanation": "Pemisahan tegas antara ranah emosi privat dan kewajiban publik adalah ciri utama kepribadian profesional (*emotional resilience*). Opsi A (5): memisahkan urusan pribadi dari tugas dan tetap profesional. Opsi D (4): menyadari perlunya menenangkan diri, tetapi menelantarkan peserta. Opsi C (3): mencampuradukkan urusan pribadi dengan tugas profesional. Opsi B (2): melampiaskan emosi pribadi kepada peserta. Opsi E (1): membatalkan tugas mendadak tanpa tanggung jawab kepada peserta.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Membatalkan pelatihan secara sepihak lima menit sebelum acara dimulai",
+        "optionText": "Mengelola emosi secara matang, meletakkan persoalan pribadi di luar ruang pelatihan, membawakan materi dengan antusias, lalu menyelesaikan urusan keluarga setelah jam dinas",
         "isCorrect": false,
-        "scoreWeight": 1
+        "scoreWeight": 5
       },
       {
         "label": "B",
@@ -4158,15 +4159,15 @@ export const paket02Questions: SeedQuestion[] = [
       },
       {
         "label": "D",
-        "optionText": "Meminta peserta belajar mandiri di ruangan sementara Anda melamun di kantin",
+        "optionText": "Meminta peserta belajar mandiri di ruangan sementara Anda menenangkan diri di kantin",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
         "label": "E",
-        "optionText": "Mengelola emosi secara matang (*compartmentalization*), meletakkan persoalan pribadi di luar ruang pelatihan, membawakan materi dengan penuh antusiasme dan profesionalisme demi peserta, lalu menyelesaikan urusan keluarga setelah jam dinas selesai",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Membatalkan pelatihan secara sepihak lima menit sebelum acara dimulai",
+        "isCorrect": false,
+        "scoreWeight": 1
       }
     ]
   },
@@ -4177,38 +4178,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Instansi Anda menerapkan regulasi tata kelola baru yang menggunakan indikator kinerja berbasis manajemen risiko (*ISO 31000*), suatu konsep yang belum pernah Anda pelajari sebelumnya di bangku kuliah. Apa tindakan proaktif Anda?",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Profesionalisme menuntut komitmen belajar mandiri (*lifelong learning*). Mengembangkan kompetensi pribadi tanpa bergantung pada pelatihan formal membuktikan dedikasi tinggi ASN (Opsi E: 5).",
+    "explanation": "Profesionalisme menuntut komitmen belajar mandiri (*lifelong learning*). Mengembangkan kompetensi pribadi tanpa bergantung pada pelatihan formal membuktikan dedikasi tinggi ASN. Opsi C (5): belajar mandiri dan menerapkan hasil belajar dalam pekerjaan. Opsi A (4): mengerjakan tugas, tetapi tanpa pemahaman sehingga mutunya rendah. Opsi D (3): melimpahkan tanggung jawab kepada rekan. Opsi E (2): bergantung pada fasilitas pelatihan dan tidak berinisiatif. Opsi B (1): menolak tugas dan tidak mau belajar.",
     "reference": null,
     "options": [
       {
         "label": "A",
+        "optionText": "Mengerjakan analisis risiko sesuai format yang ada secara seadanya tanpa mendalami konsep risikonya terlebih dahulu, karena menganggap yang penting dokumennya selesai",
+        "isCorrect": false,
+        "scoreWeight": 4
+      },
+      {
+        "label": "B",
         "optionText": "Menolak menerapkan regulasi tersebut karena merasa bukan bidang kompetensi Anda",
         "isCorrect": false,
         "scoreWeight": 1
       },
       {
-        "label": "B",
-        "optionText": "Menunggu sampai instansi membiayai pelatihan mahal ke luar negeri",
+        "label": "C",
+        "optionText": "Mempelajari ISO 31000 secara mandiri lewat literatur dan modul daring serta berdiskusi dengan praktisi, lalu menerapkannya pada analisis risiko unit",
         "isCorrect": false,
-        "scoreWeight": 2
+        "scoreWeight": 5
       },
       {
-        "label": "C",
+        "label": "D",
         "optionText": "Meminta rekan kerja lain mengerjakan bagian Anda setiap kali penyusunan dokumen",
         "isCorrect": false,
         "scoreWeight": 3
       },
       {
-        "label": "D",
-        "optionText": "Mengerjakan tugas seadanya tanpa memahami konsep risiko",
-        "isCorrect": false,
-        "scoreWeight": 4
-      },
-      {
         "label": "E",
-        "optionText": "Berinisiatif mempelajari standar ISO 31000 secara mandiri melalui literatur, modul daring, dan diskusi dengan praktisi senior, serta menerapkannya dalam penyusunan analisis risiko unit kerja",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Menunggu sampai instansi membiayai pelatihan mahal ke luar negeri",
+        "isCorrect": false,
+        "scoreWeight": 2
       }
     ]
   },
@@ -4219,7 +4220,7 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Meja kerja rekan Anda yang berdampingan dengan loket umum sering kali berantakan dengan tumpukan dokumen rahasia identitas pegawai yang dibiarkan terbuka saat ia meninggalkan meja untuk makan siang. Tindakan Anda adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Penerapan *Clean Desk Policy* adalah bagian dari integritas pengamanan dokumen negara. Mengamankan berkas dan mengingatkan rekan kerja menjaga kerahasiaan institusi (Opsi E: 5).",
+    "explanation": "Penerapan *Clean Desk Policy* adalah bagian dari integritas pengamanan dokumen negara. Mengamankan berkas dan mengingatkan rekan kerja menjaga kerahasiaan institusi. Opsi B (5): mengamankan dokumen dan mengingatkan rekan agar tidak ada kebocoran. Opsi C (4): bermaksud merapikan, tetapi membuang dokumen tanpa pemberitahuan berisiko menghilangkan arsip. Opsi D (3): menyebarkan isi dokumen kepada publik. Opsi E (2): tidak peduli terhadap keamanan dokumen negara. Opsi A (1): menyalahgunakan akses terhadap dokumen rahasia.",
     "reference": null,
     "options": [
       {
@@ -4230,27 +4231,27 @@ export const paket02Questions: SeedQuestion[] = [
       },
       {
         "label": "B",
-        "optionText": "Membiarkan saja karena merasa itu bukan tanggung jawab meja kerja Anda",
+        "optionText": "Mengamankan dokumen dari pandangan publik, merapikannya, dan mengingatkan rekan secara santun tentang kebijakan meja bersih",
         "isCorrect": false,
-        "scoreWeight": 2
+        "scoreWeight": 5
       },
       {
         "label": "C",
-        "optionText": "Mengambil foto berkas yang tercecer dan membagikannya ke media sosial",
-        "isCorrect": false,
-        "scoreWeight": 3
-      },
-      {
-        "label": "D",
-        "optionText": "Membuang berkas-berkas tersebut ke tempat sampah agar mejanya bersih",
+        "optionText": "Membuang berkas tersebut ke tempat sampah agar meja terlihat bersih, tanpa memberi tahu pemiliknya, karena menganggap berkas tercecer sudah tidak dipakai",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
+        "label": "D",
+        "optionText": "Memotret berkas yang tercecer dan membagikannya ke media sosial",
+        "isCorrect": false,
+        "scoreWeight": 3
+      },
+      {
         "label": "E",
-        "optionText": "Mengamankan sementara dokumen tersebut dari pandangan publik, merapikannya, dan mengingatkan rekan kerja secara santun mengenai kebijakan meja bersih (*Clean Desk Policy*) demi mencegah kebocoran informasi",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Membiarkan saja karena merasa itu bukan tanggung jawab meja kerja Anda",
+        "isCorrect": false,
+        "scoreWeight": 2
       }
     ]
   },
@@ -4261,38 +4262,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Dalam penilaian kinerja akhir tahun (*SKP*), Anda memperoleh predikat 'Cukup' karena beberapa target indikator proyek tidak tercapai akibat kendala keterlambatan lelang dari bagian pengadaan. Sikap profesional Anda dalam sesi umpan balik adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Merespons evaluasi kinerja secara konstruktif dan menyusun rencana perbaikan terukur menunjukkan kematangan profesional seorang aparatur sipil (Opsi E: 5).",
+    "explanation": "Merespons evaluasi kinerja secara konstruktif dan menyusun rencana perbaikan terukur menunjukkan kematangan profesional seorang aparatur sipil. Opsi A (5): menerima masukan, menyampaikan kendala secara santun, dan menyusun rencana perbaikan. Opsi E (4): tidak melawan, tetapi tidak belajar dari evaluasi. Opsi C (3): bereaksi emosional dan menuduh tanpa bukti. Opsi D (2): melanggar disiplin dengan mogok kerja. Opsi B (1): memeras atasan dengan ancaman, pelanggaran etika yang paling berat.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Mengamuk di ruangan atasan dan menuduh atasan memiliki dendam pribadi",
+        "optionText": "Mendengarkan masukan atasan dengan lapang dada, menyampaikan kendala lelang secara faktual, dan menyusun rencana perbaikan yang terukur",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "B",
+        "optionText": "Mengancam akan menyebarkan rahasia kantor jika nilai Anda tidak diubah menjadi 'Sangat Baik'",
         "isCorrect": false,
         "scoreWeight": 1
       },
       {
-        "label": "B",
-        "optionText": "Mogok kerja selama satu bulan sebagai bentuk protes atas ketidakadilan nilai",
-        "isCorrect": false,
-        "scoreWeight": 2
-      },
-      {
         "label": "C",
-        "optionText": "Mengancam akan menyebarkan rahasia kantor jika nilai Anda tidak diubah menjadi 'Sangat Baik'",
+        "optionText": "Mengamuk di ruangan atasan dan menuduh atasan memiliki dendam pribadi",
         "isCorrect": false,
         "scoreWeight": 3
       },
       {
         "label": "D",
-        "optionText": "Pasrah tanpa melakukan evaluasi apa pun terhadap kinerja pribadi",
+        "optionText": "Mogok kerja selama satu bulan sebagai bentuk protes atas ketidakadilan nilai",
         "isCorrect": false,
-        "scoreWeight": 4
+        "scoreWeight": 2
       },
       {
         "label": "E",
-        "optionText": "Mendengarkan masukan atasan dengan lapang dada, menyampaikan kendala lelang secara faktual dan santun, serta menyusun rencana aksi perbaikan terukur (*action plan*) untuk mendongkrak capaian kinerja di periode berikutnya",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Menerima nilai tersebut dengan pasrah tanpa mengevaluasi kinerja pribadi maupun menanyakan dasar penilaiannya kepada atasan atau tim penilai",
+        "isCorrect": false,
+        "scoreWeight": 4
       }
     ]
   },
@@ -4303,37 +4304,37 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Rapat koordinasi mingguan di bagian Anda sering kali berlangsung berjam-jam hingga larut malam tanpa menghasilkan keputusan konkret karena banyak peserta rapat yang mendiskusikan topik di luar agenda rapat. Sebagai notulis rapat, usulan yang Anda sampaikan adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Budaya kerja profesional berorientasi pada efisiensi waktu dan hasil konkret (*result-oriented*). Menata tata tertib rapat meningkatkan produktivitas tim (Opsi E: 5).",
+    "explanation": "Budaya kerja profesional berorientasi pada efisiensi waktu dan hasil konkret (*result-oriented*). Menata tata tertib rapat meningkatkan produktivitas tim. Opsi E (5): memperbaiki tata kelola rapat agar menghasilkan keputusan nyata. Opsi C (4): peduli kenyamanan peserta, tetapi tidak memperbaiki efisiensi rapat. Opsi A (3): tidak sopan dan mengganggu jalannya rapat. Opsi D (2): tidak menghargai rapat dan peserta lain. Opsi B (1): meniadakan rapat tanpa memperbaiki penyebab inefisiensi.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Mengusulkan agar rapat mingguan ditiadakan selamanya",
-        "isCorrect": false,
-        "scoreWeight": 1
-      },
-      {
-        "label": "B",
-        "optionText": "Tidur selama rapat berlangsung karena bosan",
-        "isCorrect": false,
-        "scoreWeight": 2
-      },
-      {
-        "label": "C",
         "optionText": "Meninggalkan ruang rapat secara tiba-tiba tanpa pamit",
         "isCorrect": false,
         "scoreWeight": 3
       },
       {
-        "label": "D",
-        "optionText": "Membiarkan rapat berlarut-larut asalkan disediakan camilan dan kopi gratis",
+        "label": "B",
+        "optionText": "Mengusulkan agar rapat mingguan ditiadakan selamanya karena dianggap membuang waktu kerja pegawai dan hasilnya tidak pernah ditindaklanjuti",
+        "isCorrect": false,
+        "scoreWeight": 1
+      },
+      {
+        "label": "C",
+        "optionText": "Membiarkan rapat berlarut-larut asalkan disediakan camilan dan kopi agar peserta tetap nyaman",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
+        "label": "D",
+        "optionText": "Tidur selama rapat berlangsung karena bosan",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
         "label": "E",
-        "optionText": "Mengusulkan penerapan tata tertib rapat berbasis agenda terstruktur, batasan alokasi waktu per topik, dan perumusan matriks tindak lanjut (*action items*) di akhir sesi agar setiap rapat menghasilkan keputusan nyata yang efisien",
-        "isCorrect": true,
+        "optionText": "Mengusulkan tata tertib rapat dengan agenda terstruktur, batas waktu per topik, dan matriks tindak lanjut di akhir sesi",
+        "isCorrect": false,
         "scoreWeight": 5
       }
     ]
@@ -4345,38 +4346,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Seorang pejabat tinggi di kementerian Anda menitipkan sebuah nama perusahaan milik kerabatnya agar dimenangkan dalam tender pengadaan seragam dinas tahunan yang sedang Anda evaluasi kelayakan administrasinya. Penawaran perusahaan tersebut memiliki harga tertinggi dan spesifikasi kain di bawah standar. Sikap Anda adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Integritas pengadaan barang dan jasa pemerintah berpijak pada prinsip transparansi, persaingan sehat, dan akuntabilitas. Menolak titipan nepotisme demi kualitas barang milik negara adalah kewajiban mutlak aparatur (Opsi E: 5).",
+    "explanation": "Integritas pengadaan barang dan jasa pemerintah berpijak pada prinsip transparansi, persaingan sehat, dan akuntabilitas. Menolak titipan nepotisme demi kualitas barang milik negara adalah kewajiban mutlak aparatur. Opsi D (5): menilai objektif, menolak titipan, dan mendokumentasikan proses secara transparan. Opsi C (4): tidak ikut melakukan kecurangan, tetapi menghindar dan tidak melaporkan tekanan. Opsi E (3): mengubah syarat untuk menguntungkan pihak tertentu. Opsi A (2): meminta imbalan pribadi dalam proses pengadaan. Opsi B (1): memenangkan peserta karena nepotisme tanpa evaluasi.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Memenangkan perusahaan kerabat pejabat tersebut tanpa memeriksa berkasnya",
-        "isCorrect": false,
-        "scoreWeight": 1
-      },
-      {
-        "label": "B",
         "optionText": "Meminta komisi uang muka pribadi kepada perusahaan tersebut sebelum memenangkannya",
         "isCorrect": false,
         "scoreWeight": 2
       },
       {
-        "label": "C",
-        "optionText": "Mundur dari kepanitiaan lelang secara diam-diam karena takut diintimidasi",
+        "label": "B",
+        "optionText": "Memenangkan perusahaan kerabat pejabat tersebut tanpa memeriksa berkasnya",
         "isCorrect": false,
-        "scoreWeight": 3
+        "scoreWeight": 1
       },
       {
-        "label": "D",
-        "optionText": "Mengubah spesifikasi kain agar perusahaan kerabat pejabat tersebut memenuhi syarat",
+        "label": "C",
+        "optionText": "Mundur dari kepanitiaan lelang secara diam-diam karena takut diintimidasi, tanpa melaporkan tekanan yang Anda terima kepada atasan maupun pihak berwenang",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
-        "label": "E",
-        "optionText": "Menilai seluruh berkas penawaran secara objektif dan akuntabel sesuai dokumen spesifikasi lelang yang sah, menggugurkan penawaran yang tidak memenuhi standar, dan mendokumentasikan proses evaluasi secara transparan",
-        "isCorrect": true,
+        "label": "D",
+        "optionText": "Menilai semua berkas penawaran secara objektif sesuai spesifikasi lelang, menggugurkan yang tidak memenuhi standar, dan mendokumentasikan prosesnya",
+        "isCorrect": false,
         "scoreWeight": 5
+      },
+      {
+        "label": "E",
+        "optionText": "Mengubah spesifikasi kain agar perusahaan kerabat pejabat tersebut memenuhi syarat",
+        "isCorrect": false,
+        "scoreWeight": 3
       }
     ]
   },
@@ -4387,7 +4388,7 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Seorang rekan kerja di kantor Anda belakangan ini sering membagikan narasi dan video di media sosial pribadinya yang secara terbuka menolak Pancasila sebagai ideologi negara dan mengajak pembaca untuk mengganti sistem kenegaraan Indonesia dengan sistem pemerintahan berbasis kekerasan. Ia juga mulai menolak hormat bendera saat upacara kenegaraan. Sikap Anda adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "ASN terikat sumpah setia kepada Pancasila, UUD 1945, dan NKRI. Membiarkan penyebaran paham radikal mencederai dasar negara. Pendekatan persuasif yang dibarengi pelaporan ke unit kepatuhan internal untuk pembinaan adalah alur tepat pencegahan radikalisme (Opsi E: 5).",
+    "explanation": "ASN terikat sumpah setia kepada Pancasila, UUD 1945, dan NKRI. Membiarkan penyebaran paham radikal mencederai dasar negara. Pendekatan persuasif yang dibarengi pelaporan ke unit kepatuhan internal untuk pembinaan adalah alur tepat pencegahan radikalisme. Opsi B (5): menggabungkan pendekatan persuasif dengan pelaporan untuk pembinaan kebangsaan. Opsi C (4): menyadari masalah, tetapi memilih diam sehingga tidak mencegah penyebaran. Opsi D (3): bereaksi dengan permusuhan dan pengucilan, bukan pembinaan. Opsi E (2): membiarkan paham radikal dengan alasan hak pribadi. Opsi A (1): ikut menyebarkan paham yang bertentangan dengan dasar negara.",
     "reference": null,
     "options": [
       {
@@ -4398,27 +4399,27 @@ export const paket02Questions: SeedQuestion[] = [
       },
       {
         "label": "B",
-        "optionText": "Membiarkannya karena menganggap pandangan ideologi adalah hak asasi pribadi yang bebas",
+        "optionText": "Mengajak rekan berdiskusi secara persuasif tentang sumpah setia ASN pada Pancasila dan NKRI, serta melaporkan indikasi paparan ekstremisme kepada atasan dan unit kepatuhan untuk pembinaan",
         "isCorrect": false,
-        "scoreWeight": 2
+        "scoreWeight": 5
       },
       {
         "label": "C",
-        "optionText": "Memusuhi dan mengajak seluruh pegawai kantor untuk memukul rekan tersebut",
-        "isCorrect": false,
-        "scoreWeight": 3
-      },
-      {
-        "label": "D",
-        "optionText": "Berpura-pura tidak melihat postingan tersebut agar tidak menimbulkan keributan internal",
+        "optionText": "Berpura-pura tidak melihat unggahan tersebut agar tidak menimbulkan keributan internal, meskipun Anda menyadari isinya bertentangan dengan Pancasila",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
+        "label": "D",
+        "optionText": "Memusuhi rekan tersebut dan mengajak pegawai lain mengucilkannya dari semua kegiatan kantor",
+        "isCorrect": false,
+        "scoreWeight": 3
+      },
+      {
         "label": "E",
-        "optionText": "Mengajak rekan tersebut berdiskusi secara persuasif tentang sumpah setia ASN pada Pancasila dan NKRI, serta melaporkan indikasi paparan paham ekstremisme tersebut kepada atasan berwenang dan unit kepatuhan internal untuk pembinaan kebangsaan",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Membiarkannya karena menganggap pandangan ideologi adalah hak pribadi yang bebas",
+        "isCorrect": false,
+        "scoreWeight": 2
       }
     ]
   },
@@ -4429,38 +4430,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Dalam grup percakapan internal kantor, seorang anggota membagikan tautan pesan berantai yang berisi fitnah keji terhadap ritual keagamaan salah satu komunitas minoritas dan menyerukan boikot terhadap rekan kerja yang memeluk agama tersebut. Suasana grup menjadi tegang dan canggung. Bagaimana respons Anda?",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Keberanian moral memutus rantai narasi kebencian (*counter-narrative*) di ruang komunikasi kerja adalah wujud pertahanan pilar kebhinekaan (Opsi E: 5).",
+    "explanation": "Keberanian moral memutus rantai narasi kebencian (*counter-narrative*) di ruang komunikasi kerja adalah wujud pertahanan pilar kebhinekaan. Opsi B (5): melawan disinformasi secara santun dan menjaga toleransi. Opsi E (4): tidak menyebarkan, tetapi bersikap acuh terhadap fitnah antarumat beragama. Opsi A (3): menghindari konflik, tetapi tidak menghentikan penyebaran hoaks. Opsi D (2): menyebarkan konten kebencian ke lingkaran lain. Opsi C (1): ikut memperkuat ujaran kebencian.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Menyukai (*like*) pesan tersebut dan menambahkan komentar ujaran kebencian baru",
+        "optionText": "Keluar dari grup tanpa memberikan tanggapan apa pun agar tidak terlibat perdebatan di dalamnya dan tidak dianggap memihak salah satu pihak",
+        "isCorrect": false,
+        "scoreWeight": 3
+      },
+      {
+        "label": "B",
+        "optionText": "Menanggapi dengan santun dan tegas bahwa pesan itu disinformasi, mengingatkan etika komunikasi ASN, dan meminta admin menghapusnya",
+        "isCorrect": false,
+        "scoreWeight": 5
+      },
+      {
+        "label": "C",
+        "optionText": "Menyukai pesan tersebut dan menambahkan komentar ujaran kebencian baru",
         "isCorrect": false,
         "scoreWeight": 1
       },
       {
-        "label": "B",
+        "label": "D",
         "optionText": "Menyimpan pesan tersebut dan menyebarkannya ke grup keluarga",
         "isCorrect": false,
         "scoreWeight": 2
       },
       {
-        "label": "C",
-        "optionText": "Keluar dari grup tanpa memberikan tanggapan apa pun",
-        "isCorrect": false,
-        "scoreWeight": 3
-      },
-      {
-        "label": "D",
-        "optionText": "Diam saja karena merasa bukan pemeluk agama yang sedang difitnah",
+        "label": "E",
+        "optionText": "Diam saja dan tidak ikut menyebarkan, karena merasa bukan pemeluk agama yang sedang difitnah",
         "isCorrect": false,
         "scoreWeight": 4
-      },
-      {
-        "label": "E",
-        "optionText": "Menanggapi secara santun namun tegas di grup bahwa pesan tersebut merupakan narasi disinformasi yang mencederai persatuan kebangsaan, mengingatkan etika berkomunikasi ASN yang menjunjung tinggi toleransi, dan meminta admin grup menghapus konten tersebut",
-        "isCorrect": true,
-        "scoreWeight": 5
       }
     ]
   },
@@ -4471,37 +4472,37 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Anda diundang menghadiri sebuah kajian keagamaan eksklusif di lingkungan perumahan. Dalam sesi ceramah, penceramah menyampaikan doktrin yang mengharamkan keikutsertaan dalam pemilu, mencap pemerintah Republik Indonesia sebagai pemerintahan thagut/kafir yang harus diruntuhkan, dan menggalang dana untuk organisasi terlarang. Sikap Anda adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Kewaspadaan dini (*early warning*) terhadap doktrin anti-konstitusional dan terorisme adalah kewajiban warga negara dan ASN. Menolak terlibat dan melaporkan ancaman keamanan nasional melindungi keselamatan segenap bangsa (Opsi E: 5).",
+    "explanation": "Kewaspadaan dini (*early warning*) terhadap doktrin anti-konstitusional dan terorisme adalah kewajiban warga negara dan ASN. Menolak terlibat dan melaporkan ancaman keamanan nasional melindungi keselamatan segenap bangsa. Opsi E (5): menolak tegas, menghindari keterlibatan, dan melapor kepada aparat. Opsi D (4): tidak ikut mendukung, tetapi meremehkan ancaman dan tidak melapor. Opsi B (3): meninggalkan jabatan untuk bergabung dengan kelompok ekstremis. Opsi A (2): merekrut ASN lain ke dalam gerakan terlarang. Opsi C (1): mendukung gerakan anti-konstitusional dengan dana dan waktu.",
     "reference": null,
     "options": [
       {
         "label": "A",
+        "optionText": "Mengajak rekan ASN lain bergabung dalam gerakan tersebut",
+        "isCorrect": false,
+        "scoreWeight": 2
+      },
+      {
+        "label": "B",
+        "optionText": "Mengundurkan diri sebagai ASN untuk bergabung dengan perjuangan kelompok tersebut",
+        "isCorrect": false,
+        "scoreWeight": 3
+      },
+      {
+        "label": "C",
         "optionText": "Mengikuti kajian tersebut secara rutin dan menyumbangkan seluruh gaji Anda",
         "isCorrect": false,
         "scoreWeight": 1
       },
       {
-        "label": "B",
-        "optionText": "Mengajak rekan-rekan ASN lain untuk bergabung dalam gerakan tersebut",
-        "isCorrect": false,
-        "scoreWeight": 2
-      },
-      {
-        "label": "C",
-        "optionText": "Mengundurkan diri sebagai ASN untuk bergabung dengan perjuangan ekstremis",
-        "isCorrect": false,
-        "scoreWeight": 3
-      },
-      {
         "label": "D",
-        "optionText": "Tetap duduk mendengarkan sampai selesai dan menganggap doktrin tersebut sekadar wacana ilmiah biasa",
+        "optionText": "Tetap mendengarkan sampai selesai dan menganggap doktrin tersebut sekadar wacana ilmiah, tanpa melaporkannya kepada pihak berwenang",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
         "label": "E",
-        "optionText": "Menolak doktrin tersebut secara tegas di dalam hati, segera meninggalkan tempat pertemuan, tidak memberikan sumbangan apa pun, dan melaporkan kegiatan terlarang yang mengancam kedaulatan negara tersebut kepada pihak berwajib/aparat keamanan",
-        "isCorrect": true,
+        "optionText": "Menolak doktrin tersebut dengan tegas, meninggalkan tempat pertemuan, tidak menyumbang apa pun, dan melaporkan kegiatan yang mengancam kedaulatan negara itu kepada aparat berwenang",
+        "isCorrect": false,
         "scoreWeight": 5
       }
     ]
@@ -4513,38 +4514,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Sebagai pengurus organisasi kerohanian di instansi Anda, Anda menyusun program kerja tahunan. Muncul usulan dari beberapa anggota untuk mengundang penceramah luar yang rekam jejak digitalnya kerap menyampaikan ujaran intoleransi dan mengkafir-kafirkan mazhab lain di ruang publik. Sikap Anda adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Lingkungan kantor pemerintah wajib steril dari dakwah intoleran dan radikalisme. Memilih pemateri yang mengedepankan moderasi beragama menjamin suasana kerja yang damai dan harmonis (Opsi E: 5).",
+    "explanation": "Lingkungan kantor pemerintah wajib steril dari dakwah intoleran dan radikalisme. Memilih pemateri yang mengedepankan moderasi beragama menjamin suasana kerja yang damai dan harmonis. Opsi C (5): menyeleksi penceramah sesuai nilai kebangsaan dan moderasi beragama. Opsi A (4): tidak menyetujui usulan, tetapi menunda tanpa sikap yang jelas. Opsi D (3): menghapus hak beribadah dan kerohanian pegawai. Opsi E (2): melepaskan kendali pemilihan penceramah. Opsi B (1): menerima penceramah tanpa menyaring materi, termasuk yang intoleran.",
     "reference": null,
     "options": [
       {
         "label": "A",
+        "optionText": "Menunda keputusan tentang usulan tersebut sampai ada arahan pimpinan, tanpa menyampaikan kriteria penceramah",
+        "isCorrect": false,
+        "scoreWeight": 4
+      },
+      {
+        "label": "B",
         "optionText": "Menyetujui usulan tersebut agar kegiatan kerohanian terlihat berani dan viral",
         "isCorrect": false,
         "scoreWeight": 1
       },
       {
-        "label": "B",
-        "optionText": "Menyerahkan urusan penceramah sepenuhnya kepada pihak luar kantor",
+        "label": "C",
+        "optionText": "Menolak dengan bijak, menjelaskan bahwa penceramah di instansi pemerintah wajib mengusung moderasi beragama dan cinta tanah air, lalu memilih penceramah berwawasan kebangsaan",
         "isCorrect": false,
-        "scoreWeight": 2
+        "scoreWeight": 5
       },
       {
-        "label": "C",
-        "optionText": "Membatalkan seluruh kegiatan kerohanian di kantor selamanya",
+        "label": "D",
+        "optionText": "Membatalkan seluruh kegiatan kerohanian di kantor untuk selamanya",
         "isCorrect": false,
         "scoreWeight": 3
       },
       {
-        "label": "D",
-        "optionText": "Mendiamkan usulan tersebut tanpa mengambil keputusan",
-        "isCorrect": false,
-        "scoreWeight": 4
-      },
-      {
         "label": "E",
-        "optionText": "Menolak secara bijak usulan tersebut, menjelaskan kriteria penceramah di lingkungan instansi pemerintah yang wajib mengusung nilai moderasi beragama, cinta tanah air, dan menyejukkan persatuan umat, serta memilih penceramah yang berwawasan kebangsaan luas",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Menyerahkan urusan penceramah sepenuhnya kepada pihak luar kantor",
+        "isCorrect": false,
+        "scoreWeight": 2
       }
     ]
   },
@@ -4555,38 +4556,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Di wilayah binaan dinas pendidikan tempat Anda bertugas, ditemukan kelompok anak muda yang mulai terpengaruh propaganda kelompok radikal daring melalui game online. Pimpinan menugaskan Anda membuat rancangan program pencegahan dini. Program yang paling efektif adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Pencegahan radikalisme pada generasi muda membutuhkan pendekatan humanis, ruang ekspresi positif, dan literasi digital (*soft approach deradicalization*) (Opsi E: 5).",
+    "explanation": "Pencegahan radikalisme pada generasi muda membutuhkan pendekatan humanis, ruang ekspresi positif, dan literasi digital (*soft approach deradicalization*). Opsi C (5): memberi ruang ekspresi positif dan literasi sebagai pendekatan humanis. Opsi E (4): tidak melakukan kekerasan, tetapi tidak mencegah radikalisasi. Opsi A (3): menghukum seluruh warga dan memutus akses layanan dasar. Opsi D (2): menghukum keluarga yang tidak bersalah dengan pengusiran. Opsi B (1): melakukan kekerasan fisik terhadap anak.",
     "reference": null,
     "options": [
       {
         "label": "A",
+        "optionText": "Memutuskan aliran listrik dan internet di seluruh desa agar anak muda tidak lagi terpapar propaganda",
+        "isCorrect": false,
+        "scoreWeight": 3
+      },
+      {
+        "label": "B",
         "optionText": "Menghukum fisik seluruh anak muda tersebut di lapangan terbuka",
         "isCorrect": false,
         "scoreWeight": 1
       },
       {
-        "label": "B",
-        "optionText": "Memutuskan aliran listrik dan internet di seluruh desa",
-        "isCorrect": false,
-        "scoreWeight": 2
-      },
-      {
         "label": "C",
-        "optionText": "Membiarkan mereka karena menganggap anak muda akan insaf dengan sendirinya",
+        "optionText": "Merancang kegiatan kepemudaan berbasis olahraga, seni budaya lokal, literasi digital kritis, dan dialog kebangsaan dengan menghadirkan tokoh inspiratif untuk menumbuhkan rasa bangga pada tanah air",
         "isCorrect": false,
-        "scoreWeight": 3
+        "scoreWeight": 5
       },
       {
         "label": "D",
         "optionText": "Mengusir keluarga anak-anak tersebut dari desa binaan",
         "isCorrect": false,
-        "scoreWeight": 4
+        "scoreWeight": 2
       },
       {
         "label": "E",
-        "optionText": "Merancang kegiatan kreatif kepemudaan berbasis olahraga, seni budaya lokal, pelatihan literasi digital kritis, dan dialog kebangsaan interaktif dengan menghadirkan tokoh inspiratif guna menumbuhkan rasa bangga pada tanah air",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Membiarkan mereka dan menunggu anak muda tersebut insaf dengan sendirinya seiring bertambahnya usia",
+        "isCorrect": false,
+        "scoreWeight": 4
       }
     ]
   },
@@ -4597,38 +4598,38 @@ export const paket02Questions: SeedQuestion[] = [
     "questionText": "Dalam sebuah penugasan bakti sosial di wilayah perbatasan yang rawan konflik komunal, Anda bersama tim harus menyalurkan bantuan logistik darurat kepada seluruh warga tanpa memandang identitas suku atau agama. Seorang tokoh lokal meminta agar bantuan hanya dibagikan kepada warga yang seagama dengannya. Sikap tegas dan bijak Anda adalah...",
     "imageUrl": null,
     "imageAlt": null,
-    "explanation": "Negara hadir untuk segenap bangsa Indonesia tanpa diskriminasi. Ketegasan menegakkan amanah kebangsaan dengan komunikasi santun dan pelibatan komunitas memperkokoh persatuan nasional di tapal batas (Opsi E: 5).",
+    "explanation": "Negara hadir untuk segenap bangsa Indonesia tanpa diskriminasi. Ketegasan menegakkan amanah kebangsaan dengan komunikasi santun dan pelibatan komunitas memperkokoh persatuan nasional di tapal batas. Opsi A (5): menegakkan amanah negara dengan komunikasi santun dan pelibatan warga. Opsi D (4): menghindari konflik dan meminta laporan, tetapi menyerahkan kendali penyaluran. Opsi B (3): membatalkan penyaluran sehingga warga yang membutuhkan dirugikan. Opsi E (2): menyerah pada tekanan sehingga bantuan tidak adil. Opsi C (1): menyalahgunakan senjata dan mengancam warga.",
     "reference": null,
     "options": [
       {
         "label": "A",
-        "optionText": "Menyetujui permintaan tokoh lokal tersebut demi keselamatan diri Anda",
+        "optionText": "Menjelaskan secara santun namun berwibawa bahwa bantuan adalah amanah negara berasaskan Pancasila bagi seluruh warga tanpa diskriminasi, serta melibatkan perwakilan seluruh elemen warga untuk mengawasi penyaluran yang adil dan merata",
         "isCorrect": false,
-        "scoreWeight": 1
+        "scoreWeight": 5
       },
       {
         "label": "B",
         "optionText": "Membawa kembali seluruh bantuan logistik ke ibu kota dan membatalkan penyaluran",
         "isCorrect": false,
-        "scoreWeight": 2
+        "scoreWeight": 3
       },
       {
         "label": "C",
         "optionText": "Memarahi tokoh lokal dengan senjata dan mengancam warga",
         "isCorrect": false,
-        "scoreWeight": 3
+        "scoreWeight": 1
       },
       {
         "label": "D",
-        "optionText": "Menyerahkan seluruh logistik kepada tokoh tersebut untuk dibagi sesuka hatinya",
+        "optionText": "Menyerahkan pembagian logistik kepada tokoh tersebut sepenuhnya, tetapi meminta laporan tertulis tentang penerimanya",
         "isCorrect": false,
         "scoreWeight": 4
       },
       {
         "label": "E",
-        "optionText": "Menjelaskan secara santun namun berwibawa bahwa bantuan ini adalah amanah negara Republik Indonesia yang berasaskan Pancasila untuk seluruh tumpah darah tanpa diskriminasi, serta melibatkan seluruh elemen perwakilan warga untuk mengawasi penyaluran yang adil dan merata",
-        "isCorrect": true,
-        "scoreWeight": 5
+        "optionText": "Menyetujui permintaan tokoh lokal untuk mengutamakan kelompoknya dalam pembagian bantuan demi keselamatan diri Anda",
+        "isCorrect": false,
+        "scoreWeight": 2
       }
     ]
   }

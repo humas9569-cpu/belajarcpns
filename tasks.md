@@ -145,6 +145,7 @@ Dokumen ini memuat roadmap implementasi terstruktur per irisan vertikal (*vertic
 - [x] **T-083**: Revisi konten Paket 01: TKP 45 soal kini berbobot 1–5 berbeda dengan posisi opsi bobot 5 merata (9 per huruf) dan tidak lagi selalu terpanjang (13/45); TWK 30 soal dengan kunci merata (6 per huruf) dan kunci terpanjang 10/30; pembahasan ditulis ulang sesuai huruf baru; 3 soal figural TIU diberi `imageAlt`. Audit Paket 01: 0 error, 0 warning.
 - [x] **T-084**: Hapus komentar SVG yang membocorkan kunci ("Jawaban Benar", "KUNCI BENAR", "ANOMALI") dari 83 berkas di `public/assets/soal/`.
 - [x] **T-085**: Terbitkan "Paket Latihan 01 (Revisi)" di produksi dari data seed hasil T-083 (110 soal, audit 0 error/0 warning, isi dicek ulang 100% cocok) dan arsipkan Paket Latihan 01 lama; riwayat 2 percobaan lama tetap utuh. Judul/deskripsi seed Paket 01 disamakan (tanpa klaim "resmi BKN").
+- [x] **T-086**: Revisi konten Paket 02: TKP tidak lagi selalu urut bobot A1–E5 (opsi bobot 5 kini 9 per huruf, terpanjang 12/45, 7 bobot yang keliru dibetulkan); TWK kunci 6 per huruf dan kunci terpanjang 7/30; `imageAlt` 2 soal figural; kolom dinormalkan (TKP `isCorrect` false, TWK/TIU `scoreWeight` 0). Audit Paket 02: 0 error, 0 warning. Diterbitkan sebagai "Paket Latihan 02 (HOTS, Revisi)"; paket lama diarsipkan.
 
 ---
 
