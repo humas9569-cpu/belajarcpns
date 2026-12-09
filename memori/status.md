@@ -27,11 +27,13 @@
 
 ---
 
-## 🛠️ Perubahan Sedang Dikerjakan (2026-12-02)
+## 🛠️ Gerbang Validasi Impor Paket (2026-12-02)
 
-* Gerbang validasi impor paket soal (Milestone 16, T-077 sampai T-080) sedang diimplementasikan: modul audit murni, `previewImportPackageAction`, gerbang publikasi, dan dialog impor dua tahap.
+* Gerbang validasi impor paket soal (Milestone 16) ter-commit di `b6bd7b6`: modul audit murni, `previewImportPackageAction`, gerbang publikasi, dan dialog impor dua tahap.
 * Komposisi paket 30/35/45 dipusatkan di `DEFAULT_PACKAGE_COMPOSITION` (`src/lib/exam-policy.ts`) dan kurator admin memakainya.
-* Status: belum selesai. Verifikasi (tsc, unit test, build, dan uji UI) belum dijalankan untuk seluruh perubahan.
+* Terverifikasi: `tsc --noEmit`, unit test (`package-import`, `validation`, `scoring`), `next build`, uji dialog impor oleh pengguna, dan uji end-to-end di DB lokal: impor 110 soal berurutan acak dengan nomor ganda tersimpan sebagai DRAFT dan terurut TWK→TIU→TKP; publish ditolak saat soal 66 diberi dua bobot 5, lalu berhasil setelah diperbaiki. T-077 s/d T-080 selesai.
+* Belum terverifikasi: lint (ESLint belum dikonfigurasi); perubahan ini belum di-deploy.
+* Catatan lingkungan lokal (Windows): jangan menjalankan `next start` bersamaan dengan `next dev`/`next build` di folder yang sama. `next start` memuat `query_engine-windows.dll.node` (disalin PrismaPlugin ke `.next/server/chunks`), DLL terkunci, dan `next dev`/`next build` macet di "Starting...". `next start` juga membaca `.env.production` (DB produksi).
 
 ---
 
