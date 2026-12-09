@@ -1,6 +1,7 @@
 "use client";
 
 import * as React from "react";
+import Link from "next/link";
 import {
   ResponsiveContainer,
   LineChart,
@@ -9,11 +10,8 @@ import {
   YAxis,
   CartesianGrid,
   Tooltip,
-  Legend,
   ReferenceLine,
 } from "recharts";
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
-import { TrendingUp } from "lucide-react";
 
 export interface ScoreTrendDataPoint {
   label: string; // e.g. "Sesi 1"
@@ -39,70 +37,75 @@ interface CustomTooltipProps {
   label?: string;
 }
 
+const RUMPUN = [
+  { key: "twk", kode: "TWK", ambang: 65, warna: "#c2452d", kotak: "bg-kertas-twk" },
+  { key: "tiu", kode: "TIU", ambang: 80, warna: "#235e9c", kotak: "bg-kertas-tiu" },
+  { key: "tkp", kode: "TKP", ambang: 166, warna: "#2f7d5b", kotak: "bg-kertas-tkp" },
+] as const;
+
+const CARD_CLASS =
+  "rounded-2xl border border-kertas-tinta/10 bg-white shadow-[0_1px_2px_rgba(0,0,0,0.04)]";
+
 function CustomScoreTooltip({ active, payload, label }: CustomTooltipProps) {
   if (!active || !payload || !payload.length) return null;
 
   const dataPoint = payload[0].payload;
-  const isPassed = dataPoint.twk >= 65 && dataPoint.tiu >= 80 && dataPoint.tkp >= 166;
 
   return (
-    <div className="rounded-xl border border-slate-700/80 bg-slate-900/95 p-3.5 shadow-xl backdrop-blur-md text-white text-xs space-y-2 min-w-[190px]">
-      <div className="flex items-center justify-between border-b border-slate-800 pb-2">
-        <span className="font-semibold text-slate-200">{label}</span>
-        <span
-          className={`px-2 py-0.5 rounded-full font-bold text-2xs uppercase tracking-wider ${
-            isPassed ? "bg-emerald-500/20 text-emerald-300 border border-emerald-500/30" : "bg-rose-500/20 text-rose-300 border border-rose-500/30"
-          }`}
-        >
-          {isPassed ? "Lulus PG" : "Belum Lulus"}
+    <div className="min-w-[200px] space-y-2 rounded-lg border border-kertas-tinta/10 bg-white p-3 text-xs text-kertas-tinta shadow-[0_1px_2px_rgba(0,0,0,0.04)]">
+      <p className="border-b border-kertas-tinta/10 pb-2 font-medium">{label}</p>
+
+      <ul className="space-y-1.5">
+        {RUMPUN.map((r) => {
+          const nilai = dataPoint[r.key];
+          const lolos = nilai >= r.ambang;
+          return (
+            <li key={r.key} className="flex items-center justify-between gap-4">
+              <span className="flex items-center gap-2 text-kertas-tinta-2">
+                <span aria-hidden="true" className={`size-2 rounded-[2px] ${r.kotak}`} />
+                {r.kode}
+              </span>
+              <span className="flex items-baseline gap-2">
+                <span className="font-mono font-medium tabular-nums">{nilai}</span>
+                <span className={lolos ? "text-[#1f5a40]" : "text-[#9b2c18]"}>
+                  {lolos ? "di atas ambang" : "di bawah ambang"}
+                </span>
+              </span>
+            </li>
+          );
+        })}
+      </ul>
+
+      <p className="flex items-center justify-between border-t border-kertas-tinta/10 pt-2">
+        <span className="text-kertas-redup">Total</span>
+        <span className="font-mono font-medium tabular-nums">
+          {dataPoint.total} dari 550
         </span>
+      </p>
+    </div>
+  );
+}
+
+function ChartHeader({ withLegend }: { withLegend: boolean }) {
+  return (
+    <div className="flex flex-col gap-3 lg:flex-row lg:items-start lg:justify-between">
+      <div>
+        <h2 className="text-lg font-medium text-kertas-tinta">Tren skor per rumpun</h2>
+        <p className="mt-1 text-sm text-kertas-redup">
+          Garis putus-putus menandai ambang batas paket: TWK 65, TIU 80, TKP 166
+        </p>
       </div>
-
-      <div className="space-y-1.5 pt-0.5">
-        <div className="flex items-center justify-between text-slate-300">
-          <span className="flex items-center gap-1.5">
-            <span className="h-2 w-2 rounded-full bg-indigo-400" />
-            <span>TWK</span>
-          </span>
-          <span className="font-mono font-semibold text-white">
-            {dataPoint.twk}{" "}
-            <span className="text-2xs text-slate-400 font-normal">
-              ({dataPoint.twk >= 65 ? "✓" : "✗"})
-            </span>
-          </span>
-        </div>
-
-        <div className="flex items-center justify-between text-slate-300">
-          <span className="flex items-center gap-1.5">
-            <span className="h-2 w-2 rounded-full bg-teal-400" />
-            <span>TIU</span>
-          </span>
-          <span className="font-mono font-semibold text-white">
-            {dataPoint.tiu}{" "}
-            <span className="text-2xs text-slate-400 font-normal">
-              ({dataPoint.tiu >= 80 ? "✓" : "✗"})
-            </span>
-          </span>
-        </div>
-
-        <div className="flex items-center justify-between text-slate-300">
-          <span className="flex items-center gap-1.5">
-            <span className="h-2 w-2 rounded-full bg-purple-400" />
-            <span>TKP</span>
-          </span>
-          <span className="font-mono font-semibold text-white">
-            {dataPoint.tkp}{" "}
-            <span className="text-2xs text-slate-400 font-normal">
-              ({dataPoint.tkp >= 166 ? "✓" : "✗"})
-            </span>
-          </span>
-        </div>
-      </div>
-
-      <div className="flex items-center justify-between border-t border-slate-800 pt-2 font-semibold">
-        <span className="text-slate-400">Total Skor</span>
-        <span className="font-mono text-sm text-teal-300">{dataPoint.total} / 550</span>
-      </div>
+      {withLegend && (
+        <ul className="flex flex-wrap items-center gap-x-5 gap-y-1.5 text-xs text-kertas-tinta-2">
+          {RUMPUN.map((r) => (
+            <li key={r.key} className="flex items-center gap-2">
+              <span aria-hidden="true" className={`size-2 rounded-[2px] ${r.kotak}`} />
+              <span>{r.kode}</span>
+              <span className="font-mono tabular-nums text-kertas-redup">ambang {r.ambang}</span>
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
   );
 }
@@ -116,144 +119,84 @@ export function ScoreTrendChart({ data }: ScoreTrendChartProps) {
 
   if (!isMounted) {
     return (
-      <Card className="border border-slate-200/90 rounded-2xl shadow-subtle bg-white">
-        <CardHeader className="pb-2">
-          <CardTitle className="text-base font-bold text-slate-900">Tren Capaian Skor SKD</CardTitle>
-          <CardDescription className="text-xs text-slate-500">Memuat visualisasi grafik performa...</CardDescription>
-        </CardHeader>
-        <CardContent className="h-72 flex items-center justify-center text-slate-400 text-sm">
-          Memuat diagram...
-        </CardContent>
-      </Card>
+      <section className={`${CARD_CLASS} p-5 sm:p-6`} aria-busy="true">
+        <ChartHeader withLegend={false} />
+        <div className="mt-6 flex h-80 items-center justify-center rounded-lg bg-kertas-sorot text-sm text-kertas-redup">
+          Memuat grafik
+        </div>
+      </section>
     );
   }
 
   if (!data || data.length === 0) {
     return (
-      <Card className="border border-slate-200/90 rounded-2xl shadow-subtle bg-white">
-        <CardHeader className="pb-2">
-          <CardTitle className="text-base font-bold text-slate-900">Tren Capaian Skor SKD</CardTitle>
-          <CardDescription className="text-xs text-slate-500">
-            Perkembangan nilai per kategori (TWK, TIU, TKP) terhadap garis passing grade
-          </CardDescription>
-        </CardHeader>
-        <CardContent className="h-72 flex flex-col items-center justify-center text-center p-6 space-y-2">
-          <div className="h-12 w-12 rounded-2xl bg-teal-50 text-teal-600 flex items-center justify-center border border-teal-100 shadow-subtle">
-            <TrendingUp className="h-6 w-6" />
-          </div>
-          <p className="text-sm font-semibold text-slate-800">Belum Ada Riwayat Ujian</p>
-          <p className="text-xs text-slate-500 max-w-sm">
-            Selesaikan setidaknya satu paket simulasi ujian SKD untuk melihat grafik perkembangan kompetensi Anda.
+      <section className={`${CARD_CLASS} p-5 sm:p-6`}>
+        <ChartHeader withLegend={false} />
+        <div className="mt-6 flex h-80 flex-col items-center justify-center gap-2 text-center">
+          <p className="text-sm font-medium text-kertas-tinta">Belum ada ujian yang selesai</p>
+          <p className="max-w-sm text-sm text-kertas-redup">
+            Selesaikan satu paket untuk melihat tren skor per rumpun.
           </p>
-        </CardContent>
-      </Card>
+          <Link
+            href="/dashboard/ujian"
+            className="mt-1 rounded-sm text-sm text-kertas-tinta underline underline-offset-4 transition-colors duration-150 hover:text-kertas-tinta-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-kertas-tiu"
+          >
+            Pilih paket ujian
+          </Link>
+        </div>
+      </section>
     );
   }
 
+  const tickStyle = { fontSize: 11, fontFamily: "var(--font-mono, ui-monospace, monospace)", fill: "#7b7266" };
+
   return (
-    <Card className="border border-slate-200/90 rounded-2xl shadow-subtle hover:shadow-card transition-shadow duration-250 bg-white">
-      <CardHeader className="flex flex-row items-center justify-between pb-4">
-        <div>
-          <CardTitle className="text-base font-bold text-slate-900">
-            Tren Capaian Skor SKD
-          </CardTitle>
-          <CardDescription className="text-xs text-slate-500">
-            Perkembangan nilai per kategori (TWK, TIU, TKP) terhadap batas passing grade resmi
-          </CardDescription>
-        </div>
-        <div className="hidden sm:flex items-center gap-2 text-2xs text-slate-500">
-          <span className="flex items-center gap-1">
-            <span className="h-2 w-2 rounded-full bg-indigo-500" /> TWK (PG 65)
-          </span>
-          <span className="flex items-center gap-1">
-            <span className="h-2 w-2 rounded-full bg-teal-600" /> TIU (PG 80)
-          </span>
-          <span className="flex items-center gap-1">
-            <span className="h-2 w-2 rounded-full bg-purple-500" /> TKP (PG 166)
-          </span>
-        </div>
-      </CardHeader>
-      <CardContent>
-        <div className="h-72 w-full">
-          <ResponsiveContainer width="100%" height="100%">
-            <LineChart
-              data={data}
-              margin={{ top: 12, right: 18, left: -10, bottom: 0 }}
-            >
-              <CartesianGrid strokeDasharray="3 3" stroke="#F1F5F9" vertical={false} />
-              <XAxis
-                dataKey="label"
-                stroke="#64748B"
-                fontSize={12}
-                tickLine={false}
-                axisLine={{ stroke: "#E2E8F0" }}
-              />
-              <YAxis
-                stroke="#64748B"
-                fontSize={12}
-                tickLine={false}
-                axisLine={{ stroke: "#E2E8F0" }}
-                domain={[0, 225]}
-              />
-              <Tooltip content={<CustomScoreTooltip />} />
-              <Legend
-                verticalAlign="top"
-                height={32}
-                iconType="circle"
-                wrapperStyle={{ fontSize: "12px", paddingTop: "-8px" }}
-              />
+    <section className={`${CARD_CLASS} p-5 sm:p-6`}>
+      <ChartHeader withLegend />
+      <div className="mt-6 h-80 w-full">
+        <ResponsiveContainer width="100%" height="100%">
+          <LineChart data={data} margin={{ top: 12, right: 18, left: -10, bottom: 0 }}>
+            <CartesianGrid stroke="#ece9e3" vertical={false} />
+            <XAxis
+              dataKey="label"
+              tick={tickStyle}
+              tickLine={false}
+              axisLine={{ stroke: "#ece9e3" }}
+            />
+            <YAxis
+              tick={tickStyle}
+              tickLine={false}
+              axisLine={false}
+              domain={[0, 225]}
+            />
+            <Tooltip content={<CustomScoreTooltip />} cursor={{ stroke: "#e3dac8" }} />
 
-              {/* Garis Referensi Passing Grade */}
+            {/* Garis ambang batas paket per rumpun */}
+            {RUMPUN.map((r) => (
               <ReferenceLine
-                y={65}
-                stroke="#6366F1"
+                key={`ambang-${r.key}`}
+                y={r.ambang}
+                stroke={r.warna}
                 strokeDasharray="4 4"
-                strokeOpacity={0.6}
+                strokeOpacity={0.5}
               />
-              <ReferenceLine
-                y={80}
-                stroke="#0D9488"
-                strokeDasharray="4 4"
-                strokeOpacity={0.6}
-              />
-              <ReferenceLine
-                y={166}
-                stroke="#A855F7"
-                strokeDasharray="4 4"
-                strokeOpacity={0.6}
-              />
+            ))}
 
+            {RUMPUN.map((r) => (
               <Line
+                key={r.key}
                 type="monotone"
-                dataKey="twk"
-                name="TWK"
-                stroke="#6366F1"
-                strokeWidth={2.5}
-                dot={{ r: 4, strokeWidth: 1.5, stroke: "#FFFFFF", fill: "#6366F1" }}
-                activeDot={{ r: 6, stroke: "#6366F1", strokeWidth: 2 }}
+                dataKey={r.key}
+                name={r.kode}
+                stroke={r.warna}
+                strokeWidth={2}
+                dot={{ r: 3, strokeWidth: 0, fill: r.warna }}
+                activeDot={{ r: 5, stroke: "#ffffff", strokeWidth: 1.5, fill: r.warna }}
               />
-              <Line
-                type="monotone"
-                dataKey="tiu"
-                name="TIU"
-                stroke="#0D9488"
-                strokeWidth={2.5}
-                dot={{ r: 4, strokeWidth: 1.5, stroke: "#FFFFFF", fill: "#0D9488" }}
-                activeDot={{ r: 6, stroke: "#0D9488", strokeWidth: 2 }}
-              />
-              <Line
-                type="monotone"
-                dataKey="tkp"
-                name="TKP"
-                stroke="#A855F7"
-                strokeWidth={2.5}
-                dot={{ r: 4, strokeWidth: 1.5, stroke: "#FFFFFF", fill: "#A855F7" }}
-                activeDot={{ r: 6, stroke: "#A855F7", strokeWidth: 2 }}
-              />
-            </LineChart>
-          </ResponsiveContainer>
-        </div>
-      </CardContent>
-    </Card>
+            ))}
+          </LineChart>
+        </ResponsiveContainer>
+      </div>
+    </section>
   );
 }

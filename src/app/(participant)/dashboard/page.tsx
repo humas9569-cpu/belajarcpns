@@ -6,8 +6,7 @@ import { StatCards } from "@/components/dashboard/stat-cards";
 import { ScoreTrendChart, ScoreTrendDataPoint } from "@/components/dashboard/score-trend-chart";
 import { RecentAttempts, RecentAttemptItem } from "@/components/dashboard/recent-attempts";
 import { DashboardEmptyState } from "@/components/dashboard/empty-state";
-import { Button } from "@/components/ui/button";
-import { Play } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 export default async function DashboardPage() {
   const user = await getCurrentUser();
@@ -72,24 +71,23 @@ export default async function DashboardPage() {
   return (
     <div className="space-y-8">
       {/* Header Dashboard & CTA Ujian Baru */}
-      <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-2 border-b border-slate-200">
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <h1 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-            Ringkasan Performa Latihan
+          <h1 className="text-2xl font-medium tracking-tight text-kertas-tinta sm:text-3xl">
+            Ringkasan latihan
           </h1>
-          <p className="text-sm text-slate-500 mt-1">
-            Pantau perkembangan nilai SKD Anda berdasarkan data simulasi riil
+          <p className="mt-1 text-sm text-kertas-redup">
+            Tren skor per rumpun dibanding ambang batas paket
           </p>
         </div>
 
-        <div>
-          <Link href="/dashboard/ujian">
-            <Button className="bg-slate-900 text-white font-semibold shadow-xs">
-              <Play className="mr-2 h-4 w-4 fill-white" />
-              Mulai Ujian Baru
-            </Button>
-          </Link>
-        </div>
+        <Link
+          href="/dashboard/ujian"
+          className="inline-flex h-10 items-center justify-center gap-2 self-start rounded-[10px] bg-kertas-tinta px-4 text-sm font-medium text-kertas-gelap-teks transition-colors duration-150 hover:bg-kertas-tinta-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-kertas-tiu"
+        >
+          Mulai ujian
+          <ArrowRight className="h-4 w-4" strokeWidth={1.5} />
+        </Link>
       </div>
 
       {/* 1. Kartu Statistik Utama */}
