@@ -2,7 +2,6 @@
     <rect width="90" height="90" fill="#0f172a" rx="6"/>
     <rect x="5" y="5" width="80" height="80" fill="#1e293b" stroke="#475569" stroke-width="1.5" rx="4"/>
     
-  <!-- 4 lingkaran sebaris -->
   <circle cx="18" cy="45" r="6" fill="#38bdf8"/>
   <circle cx="36" cy="45" r="6" fill="#38bdf8"/>
   <circle cx="54" cy="45" r="6" fill="#38bdf8"/>

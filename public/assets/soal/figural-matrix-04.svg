@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="100%" height="100%">
   <rect width="240" height="240" fill="#0f172a" rx="10"/>
-  <!-- Baris 1: Bulat -> Segitiga -> Kotak (Semua Bergaris 1) -->
   <g transform="translate(15, 15)">
     <rect width="60" height="60" fill="#1e293b" stroke="#64748b" stroke-width="1.5" rx="4"/>
     <circle cx="30" cy="30" r="18" fill="none" stroke="#38bdf8" stroke-width="2"/>
@@ -14,7 +13,6 @@
     <rect x="16" y="16" width="28" height="28" fill="none" stroke="#38bdf8" stroke-width="2"/>
   </g>
 
-  <!-- Baris 2: Kotak -> Bulat -> Segitiga (Semua Arsiran Penuh) -->
   <g transform="translate(15, 90)">
     <rect width="60" height="60" fill="#1e293b" stroke="#64748b" stroke-width="1.5" rx="4"/>
     <rect x="16" y="16" width="28" height="28" fill="#38bdf8"/>
@@ -28,7 +26,6 @@
     <polygon points="30,15 48,45 12,45" fill="#38bdf8"/>
   </g>
 
-  <!-- Baris 3: Segitiga Silang -> Kotak Silang -> ? (Bulat Silang) -->
   <g transform="translate(15, 165)">
     <rect width="60" height="60" fill="#1e293b" stroke="#64748b" stroke-width="1.5" rx="4"/>
     <polygon points="30,15 48,45 12,45" fill="none" stroke="#fbbf24" stroke-width="2"/>

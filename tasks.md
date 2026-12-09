@@ -142,6 +142,8 @@ Dokumen ini memuat roadmap implementasi terstruktur per irisan vertikal (*vertic
 - [x] **T-080**: Dialog impor dua tahap pada `src/components/admin/package-manager.tsx` (periksa berkas, ringkasan kesalahan dan peringatan, tombol simpan aktif hanya setelah pemeriksaan tanpa kesalahan) beserta sinkronisasi dokumen `docs/api-spec.md`.
 - [x] **T-081**: Ekspor isi Paket 02 dari basis data produksi ke `prisma/data/paket-02-questions.ts` (sumber data yang sebelumnya hilang), seed ikut membuat Paket 02 identik dengan produksi, dan uji regresi audit Paket 02.
 - [x] **T-082**: Pengaman `prisma/seed.ts`: seed menolak berjalan ke basis data non-lokal kecuali `SEED_ALLOW_REMOTE_DB=ya-hapus-semua-data`; `.vercelignore` mengecualikan cache alat lokal dan screenshot root.
+- [x] **T-083**: Revisi konten Paket 01: TKP 45 soal kini berbobot 1–5 berbeda dengan posisi opsi bobot 5 merata (9 per huruf) dan tidak lagi selalu terpanjang (13/45); TWK 30 soal dengan kunci merata (6 per huruf) dan kunci terpanjang 10/30; pembahasan ditulis ulang sesuai huruf baru; 3 soal figural TIU diberi `imageAlt`. Audit Paket 01: 0 error, 0 warning.
+- [x] **T-084**: Hapus komentar SVG yang membocorkan kunci ("Jawaban Benar", "KUNCI BENAR", "ANOMALI") dari 83 berkas di `public/assets/soal/`.
 
 ---
 

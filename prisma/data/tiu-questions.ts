@@ -1141,7 +1141,7 @@ export const tiuQuestions: SeedQuestion[] = [
     "difficulty": "SULIT",
     "questionText": "Empat dari lima gambar berikut mengikuti aturan yang sama. Gambar manakah yang tidak mengikuti aturan tersebut?",
     "imageUrl": null,
-    "imageAlt": null,
+    "imageAlt": "Lima bangun datar dengan sejumlah titik di dalamnya",
     "explanation": "Pada opsi A sampai D, banyak titik di dalam bangun sama dengan banyak sisinya: segitiga berisi 3 titik, persegi 4 titik, segi lima 5 titik, dan segi enam 6 titik. Opsi E adalah segi delapan yang hanya berisi 4 titik, sehingga tidak mengikuti aturan. Jawaban: E.",
     "reference": "Silabus Resmi TIU BKN — Figural – Analogi Gambar (Pemotongan Garis Simetri).",
     "options": [
@@ -1267,7 +1267,7 @@ export const tiuQuestions: SeedQuestion[] = [
     "difficulty": "SEDANG",
     "questionText": "Empat dari lima gambar berikut mengikuti aturan yang sama. Gambar manakah yang tidak mengikuti aturan tersebut?",
     "imageUrl": null,
-    "imageAlt": null,
+    "imageAlt": "Lima bangun datar berwarna dengan titik-titik di dalamnya",
     "explanation": "Pada opsi A, B, C, dan E, banyak titik di dalam bangun sama dengan banyak sisi bangun: persegi berisi 4 titik, segi lima 5 titik, segi enam 6 titik, dan segi lima terbalik 5 titik. Opsi D adalah segitiga (3 sisi) yang berisi 4 titik. Jawaban: D. Warna garis tepi tidak menentukan jawaban karena setiap gambar memakai warna berbeda.",
     "reference": "Silabus Resmi TIU BKN — Figural – Ketidaksamaan (Hubungan Jumlah Garis Luar dan Titik Dalam).",
     "options": [
@@ -1393,7 +1393,7 @@ export const tiuQuestions: SeedQuestion[] = [
     "difficulty": "SEDANG",
     "questionText": "Empat dari lima gambar berikut adalah bentuk yang sama yang hanya diputar. Gambar manakah yang merupakan hasil pencerminan sehingga tidak dapat diperoleh hanya dengan memutar gambar lainnya?",
     "imageUrl": null,
-    "imageAlt": null,
+    "imageAlt": "Lima bentuk huruf L dengan titik di salah satu ujung",
     "explanation": "Setiap gambar berupa huruf L dengan titik di ujung salah satu lengannya. Telusuri garis dari ujung tanpa titik, lewati sudut, menuju ujung bertitik. Pada opsi A, B, D, dan E, penelusuran itu selalu berbelok ke kiri, sehingga keempatnya adalah bentuk yang sama dalam posisi putar berbeda. Pada opsi C, penelusuran berbelok ke kanan, sehingga C adalah hasil pencerminan. Jawaban: C.",
     "reference": "Silabus Resmi TIU BKN — Figural – Serial Gambar (Pengurangan Garis Bertahap).",
     "options": [

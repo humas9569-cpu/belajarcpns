@@ -2,7 +2,6 @@
     <rect width="90" height="90" fill="#0f172a" rx="6"/>
     <rect x="5" y="5" width="80" height="80" fill="#1e293b" stroke="#475569" stroke-width="1.5" rx="4"/>
     
-  <!-- Rotasi 270° -->
   <path d="M 25 60 L 65 60 L 65 25" fill="none" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="65" cy="25" r="5" fill="#fbbf24"/>
 

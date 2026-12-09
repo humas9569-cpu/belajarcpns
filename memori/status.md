@@ -46,6 +46,14 @@
 
 ---
 
+## ✍️ Revisi Konten Paket 01 (2026-12-09)
+
+* Data seed Paket 01 direvisi (T-083): audit Paket 01 kini 0 error dan 0 warning. Peta perpindahan huruf opsi (lama→baru) tersimpan di scratchpad sesi untuk keperluan sinkron produksi; belum disinkronkan ke produksi.
+* Risiko sinkron produksi: Paket 01 produksi punya riwayat percobaan; jawaban tersimpan sebagai ID baris opsi. Menimpa teks per huruf akan membuat riwayat menunjuk opsi yang salah, dan ~30 soal TKP punya opsi yang maknanya ditulis ulang.
+* Komentar SVG yang membocorkan kunci dihapus (T-084). PERINGATAN: `scripts/generate-figural-svgs.ts` masih menulis gambar versi lama (bingkai penanda kunci + komentar KUNCI BENAR); jangan dijalankan ulang.
+
+---
+
 ## 📊 Indikator Kesehatan Sistem (System Health)
 
 * **TypeScript Compilation**: `Strict Mode` 100% Lulus (0 Tipe `any`, 0 Error)
