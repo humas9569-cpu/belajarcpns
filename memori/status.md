@@ -49,6 +49,7 @@
 ## ✍️ Revisi Konten Paket 01 (2026-12-09)
 
 * Data seed Paket 01 direvisi (T-083): audit Paket 01 kini 0 error dan 0 warning.
+* Paket 02 (T-086): direvisi dan diterbitkan sebagai "Paket Latihan 02 (HOTS, Revisi)"; paket lama diarsipkan dengan 8 riwayat percobaan utuh. Paket aktif di produksi: Paket 01 (Revisi) dan Paket 02 (HOTS, Revisi); keduanya audit 0 error/0 warning.
 * Produksi (T-085): revisi diterbitkan sebagai paket baru "Paket Latihan 01 (Revisi)"; paket lama berstatus ARCHIVED agar riwayat percobaan (jawaban tersimpan sebagai ID baris opsi) tetap menunjuk soal yang benar-benar dikerjakan. Kesepakatan: revisi konten paket yang sudah punya riwayat diterbitkan sebagai paket baru, bukan diubah di tempat.
 * Komentar SVG yang membocorkan kunci dihapus (T-084). Skrip lama `scripts/generate-figural-svgs.ts` (menulis gambar versi lama dengan bingkai penanda kunci dan komentar KUNCI BENAR) dihapus; berkas SVG di `public/assets/soal/` kini satu-satunya sumber gambar soal.
 
