@@ -50,7 +50,7 @@
 
 * Data seed Paket 01 direvisi (T-083): audit Paket 01 kini 0 error dan 0 warning.
 * Produksi (T-085): revisi diterbitkan sebagai paket baru "Paket Latihan 01 (Revisi)"; paket lama berstatus ARCHIVED agar riwayat percobaan (jawaban tersimpan sebagai ID baris opsi) tetap menunjuk soal yang benar-benar dikerjakan. Kesepakatan: revisi konten paket yang sudah punya riwayat diterbitkan sebagai paket baru, bukan diubah di tempat.
-* Komentar SVG yang membocorkan kunci dihapus (T-084). PERINGATAN: `scripts/generate-figural-svgs.ts` masih menulis gambar versi lama (bingkai penanda kunci + komentar KUNCI BENAR); jangan dijalankan ulang.
+* Komentar SVG yang membocorkan kunci dihapus (T-084). Skrip lama `scripts/generate-figural-svgs.ts` (menulis gambar versi lama dengan bingkai penanda kunci dan komentar KUNCI BENAR) dihapus; berkas SVG di `public/assets/soal/` kini satu-satunya sumber gambar soal.
 
 ---
 
