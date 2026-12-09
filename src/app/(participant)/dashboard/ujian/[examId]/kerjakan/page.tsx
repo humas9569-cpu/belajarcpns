@@ -3,7 +3,7 @@ import { getCurrentUser } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
 import { ExamRoom } from "@/components/exam/exam-room";
 import { createExamAttemptInternal, finalizeExamAttemptInternal } from "@/lib/actions/exam";
-import { QuestionCategory } from "@/types";
+import { EXAM_QUESTION_SELECT, toExamQuestionPayload } from "@/lib/exam/zero-leak";
 
 export const dynamic = "force-dynamic";
 
@@ -28,27 +28,8 @@ export default async function KerjakanUjianPage(props: {
       packageQuestions: {
         include: {
           question: {
-            select: {
-              id: true,
-              category: true,
-              topic: true,
-              difficulty: true,
-              questionText: true,
-              imageUrl: true,
-              imageAlt: true,
-              // ZERO-LEAK: Tidak menyertakan explanation & reference
-              options: {
-                select: {
-                  id: true,
-                  label: true,
-                  optionText: true,
-                  // ZERO-LEAK: Tidak menyertakan isCorrect & scoreWeight
-                },
-                orderBy: {
-                  label: "asc",
-                },
-              },
-            },
+            // ZERO-LEAK: select dibatasi oleh modul bersama
+            select: EXAM_QUESTION_SELECT,
           },
         },
         orderBy: {
@@ -108,17 +89,9 @@ export default async function KerjakanUjianPage(props: {
   }
 
   // 4. Petakan butir soal (dengan Zero-Leak Guarantee)
-  const questions = examPackage.packageQuestions.map((pq) => ({
-    id: pq.question.id,
-    orderIndex: pq.orderIndex,
-    category: pq.question.category as QuestionCategory,
-    topic: pq.question.topic,
-    difficulty: pq.question.difficulty,
-    questionText: pq.question.questionText,
-    imageUrl: pq.question.imageUrl,
-    imageAlt: pq.question.imageAlt,
-    options: pq.question.options,
-  }));
+  const questions = examPackage.packageQuestions.map((pq) =>
+    toExamQuestionPayload(pq.question, pq.orderIndex)
+  );
 
   // 5. Petakan jawaban yang tersimpan
   const initialAnswers: Record<

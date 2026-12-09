@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { getCurrentUser } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
+import { EXAM_QUESTION_SELECT, toExamQuestionPayload } from "@/lib/exam/zero-leak";
 
 export async function GET(
   request: Request,
@@ -24,27 +25,8 @@ export async function GET(
             packageQuestions: {
               include: {
                 question: {
-                  select: {
-                    id: true,
-                    category: true,
-                    topic: true,
-                    difficulty: true,
-                    questionText: true,
-                    imageUrl: true,
-                    imageAlt: true,
-                    // PENTING (Zero-Leak Answer Policy): DILARANG memuat explanation & reference
-                    options: {
-                      select: {
-                        id: true,
-                        label: true,
-                        optionText: true,
-                        // PENTING (Zero-Leak Answer Policy): DILARANG memuat isCorrect & scoreWeight
-                      },
-                      orderBy: {
-                        label: "asc",
-                      },
-                    },
-                  },
+                  // Zero-Leak Answer Policy: select dibatasi oleh modul bersama
+                  select: EXAM_QUESTION_SELECT,
                 },
               },
               orderBy: {
@@ -93,15 +75,7 @@ export async function GET(
       };
 
       return {
-        id: q.id,
-        orderIndex: pq.orderIndex,
-        category: q.category,
-        topic: q.topic,
-        difficulty: q.difficulty,
-        questionText: q.questionText,
-        imageUrl: q.imageUrl,
-        imageAlt: q.imageAlt,
-        options: q.options,
+        ...toExamQuestionPayload(q, pq.orderIndex),
         currentAnswer: currentAns,
       };
     });

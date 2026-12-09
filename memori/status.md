@@ -63,6 +63,13 @@
 
 ---
 
+## 🔒 Zero-Leak Diperkuat (2026-12-09)
+
+* Proyeksi soal ujian aktif kini satu sumber: `src/lib/exam/zero-leak.ts` (`EXAM_QUESTION_SELECT`, `toExamQuestionPayload`). Rute API soal dan halaman kerjakan wajib memakainya; jangan menulis `select` soal sendiri di jalur peserta.
+* `tests/integration/zero-leak.test.ts` mengimpor modul asli (sebelumnya hanya menguji salinan logika) dan memeriksa teks kedua call site; tidak butuh DB, jadi CI tidak perlu PostgreSQL untuk test saat ini.
+
+---
+
 ## 📊 Indikator Kesehatan Sistem (System Health)
 
 * **TypeScript Compilation**: `Strict Mode` 100% Lulus (0 Tipe `any`, 0 Error)
