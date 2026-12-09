@@ -48,8 +48,8 @@
 
 ## ✍️ Revisi Konten Paket 01 (2026-12-09)
 
-* Data seed Paket 01 direvisi (T-083): audit Paket 01 kini 0 error dan 0 warning. Peta perpindahan huruf opsi (lama→baru) tersimpan di scratchpad sesi untuk keperluan sinkron produksi; belum disinkronkan ke produksi.
-* Risiko sinkron produksi: Paket 01 produksi punya riwayat percobaan; jawaban tersimpan sebagai ID baris opsi. Menimpa teks per huruf akan membuat riwayat menunjuk opsi yang salah, dan ~30 soal TKP punya opsi yang maknanya ditulis ulang.
+* Data seed Paket 01 direvisi (T-083): audit Paket 01 kini 0 error dan 0 warning.
+* Produksi (T-085): revisi diterbitkan sebagai paket baru "Paket Latihan 01 (Revisi)"; paket lama berstatus ARCHIVED agar riwayat percobaan (jawaban tersimpan sebagai ID baris opsi) tetap menunjuk soal yang benar-benar dikerjakan. Kesepakatan: revisi konten paket yang sudah punya riwayat diterbitkan sebagai paket baru, bukan diubah di tempat.
 * Komentar SVG yang membocorkan kunci dihapus (T-084). PERINGATAN: `scripts/generate-figural-svgs.ts` masih menulis gambar versi lama (bingkai penanda kunci + komentar KUNCI BENAR); jangan dijalankan ulang.
 
 ---

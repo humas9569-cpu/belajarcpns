@@ -144,6 +144,7 @@ Dokumen ini memuat roadmap implementasi terstruktur per irisan vertikal (*vertic
 - [x] **T-082**: Pengaman `prisma/seed.ts`: seed menolak berjalan ke basis data non-lokal kecuali `SEED_ALLOW_REMOTE_DB=ya-hapus-semua-data`; `.vercelignore` mengecualikan cache alat lokal dan screenshot root.
 - [x] **T-083**: Revisi konten Paket 01: TKP 45 soal kini berbobot 1–5 berbeda dengan posisi opsi bobot 5 merata (9 per huruf) dan tidak lagi selalu terpanjang (13/45); TWK 30 soal dengan kunci merata (6 per huruf) dan kunci terpanjang 10/30; pembahasan ditulis ulang sesuai huruf baru; 3 soal figural TIU diberi `imageAlt`. Audit Paket 01: 0 error, 0 warning.
 - [x] **T-084**: Hapus komentar SVG yang membocorkan kunci ("Jawaban Benar", "KUNCI BENAR", "ANOMALI") dari 83 berkas di `public/assets/soal/`.
+- [x] **T-085**: Terbitkan "Paket Latihan 01 (Revisi)" di produksi dari data seed hasil T-083 (110 soal, audit 0 error/0 warning, isi dicek ulang 100% cocok) dan arsipkan Paket Latihan 01 lama; riwayat 2 percobaan lama tetap utuh. Judul/deskripsi seed Paket 01 disamakan (tanpa klaim "resmi BKN").
 
 ---
 

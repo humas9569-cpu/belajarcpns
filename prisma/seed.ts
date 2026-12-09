@@ -110,8 +110,10 @@ async function main() {
   // 3. Buat Paket Ujian Standar BKN 2026 (110 Butir, 100 Menit)
   const examPackage = await prisma.examPackage.create({
     data: {
-      title: "Simulasi CAT SKD CPNS 2026 — Paket Latihan 01",
-      description: "Paket simulasi komprehensif resmi BKN dengan komposisi lengkap 30 TWK, 35 TIU, dan 45 TKP durasi 100 menit berbobot nilai riil.",
+      title: "Simulasi CAT SKD CPNS 2026 — Paket Latihan 01 (Revisi)",
+      description:
+        "Paket simulasi SKD dengan komposisi 30 TWK, 35 TIU, dan 45 TKP, durasi 100 menit. " +
+        "Revisi Desember 2026: sebaran kunci jawaban, bobot TKP 1–5, dan pembahasan diperbaiki.",
       durationMinutes: 100,
       twkPassingGrade: 65,
       tiuPassingGrade: 80,
