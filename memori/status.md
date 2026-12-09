@@ -37,6 +37,15 @@
 
 ---
 
+## 🗄️ Sumber Data Paket 02 & Pengaman Seed (2026-12-09)
+
+* Paket 02 kini punya berkas sumber `prisma/data/paket-02-questions.ts` (ekspor baca-saja dari produksi). Seed lokal menghasilkan Paket 02 identik dengan produksi (dibandingkan per soal dan opsi).
+* Catatan data: di Paket 02, opsi TKP bernilai 5 tersimpan dengan `isCorrect: true` dan opsi TWK/TIU punya `scoreWeight` bukan nol; berbeda dari konvensi Paket 01, tetapi tidak memengaruhi skor (TWK/TIU dinilai dari `isCorrect`, TKP dari `scoreWeight`).
+* `prisma/seed.ts` menolak `DATABASE_URL` non-lokal kecuali `SEED_ALLOW_REMOTE_DB=ya-hapus-semua-data`.
+* PostgreSQL lokal (scoop) hanya untuk pengembangan; jangan menyalurkan output `pg_ctl start` ke pipa (proses server mewarisi pipa dan perintah menggantung).
+
+---
+
 ## 📊 Indikator Kesehatan Sistem (System Health)
 
 * **TypeScript Compilation**: `Strict Mode` 100% Lulus (0 Tipe `any`, 0 Error)

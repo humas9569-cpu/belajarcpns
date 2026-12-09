@@ -3,10 +3,69 @@ import bcrypt from "bcryptjs";
 import { twkQuestions } from "./data/twk-questions";
 import { tiuQuestions } from "./data/tiu-questions";
 import { tkpQuestions } from "./data/tkp-questions";
+import { paket02Meta, paket02Questions } from "./data/paket-02-questions";
+import type { SeedQuestion } from "./data/twk-questions";
 
 const prisma = new PrismaClient();
 
+const LOCAL_DB_HOSTS = new Set(["localhost", "127.0.0.1", "::1", "[::1]"]);
+const REMOTE_OVERRIDE_VALUE = "ya-hapus-semua-data";
+
+// Seed ini menghapus SELURUH data (pengguna, riwayat ujian, paket) sebelum mengisi ulang.
+// Karena itu ia hanya boleh berjalan ke basis data lokal; menjalankannya ke Neon produksi
+// akan menghapus akun dan hasil ujian peserta tanpa bisa dikembalikan.
+function assertSafeSeedTarget(): void {
+  const raw = process.env.DATABASE_URL;
+  if (!raw) {
+    throw new Error("DATABASE_URL belum diatur; seed dibatalkan.");
+  }
+  let host: string;
+  try {
+    host = new URL(raw).hostname;
+  } catch {
+    throw new Error("DATABASE_URL tidak dapat dibaca sebagai URL; seed dibatalkan.");
+  }
+  const isLocal = LOCAL_DB_HOSTS.has(host) || host.endsWith(".localhost");
+  if (isLocal) return;
+  if (process.env.SEED_ALLOW_REMOTE_DB === REMOTE_OVERRIDE_VALUE) {
+    console.warn(`⚠️  Seed diizinkan ke basis data non-lokal (${host}) lewat SEED_ALLOW_REMOTE_DB.`);
+    return;
+  }
+  throw new Error(
+    `Seed ditolak: DATABASE_URL mengarah ke host non-lokal (${host}). ` +
+      `Seed menghapus seluruh data. Jika memang disengaja, set SEED_ALLOW_REMOTE_DB=${REMOTE_OVERRIDE_VALUE}.`
+  );
+}
+
+// Menyimpan isCorrect/scoreWeight persis seperti berkas data (tanpa normalisasi per kategori),
+// karena berkas Paket 02 adalah ekspor dari produksi dan harus menghasilkan data yang sama.
+async function createSeedQuestion(qData: SeedQuestion): Promise<string> {
+  const isTkp = qData.category === "TKP";
+  const q = await prisma.question.create({
+    data: {
+      category: QuestionCategory[qData.category],
+      topic: qData.topic,
+      difficulty: qData.difficulty,
+      questionText: qData.questionText,
+      imageUrl: qData.imageUrl || null,
+      imageAlt: qData.imageAlt || null,
+      explanation: qData.explanation,
+      reference: qData.reference,
+      options: {
+        create: qData.options.map((opt) => ({
+          label: opt.label,
+          optionText: opt.optionText,
+          isCorrect: Boolean(opt.isCorrect),
+          scoreWeight: opt.scoreWeight ?? (isTkp ? 1 : 0),
+        })),
+      },
+    },
+  });
+  return q.id;
+}
+
 async function main() {
+  assertSafeSeedTarget();
   console.log("🌱 Menyiapkan basis data relasional simulasi CAT SKD CPNS 2026...");
 
   // 1. Bersihkan data lama
@@ -152,6 +211,23 @@ async function main() {
   await prisma.packageQuestion.createMany({
     data: createdQuestionIds.map((qId, index) => ({
       packageId: examPackage.id,
+      questionId: qId,
+      orderIndex: index + 1,
+    })),
+  });
+
+  // 7b. Paket Latihan 02 (HOTS), dari berkas hasil ekspor basis data produksi
+  console.log(`📝 Menyimpan ${paket02Questions.length} butir soal Paket Latihan 02...`);
+  const paket02 = await prisma.examPackage.create({
+    data: { ...paket02Meta, status: PackageStatus.PUBLISHED },
+  });
+  const paket02QuestionIds: string[] = [];
+  for (const qData of paket02Questions) {
+    paket02QuestionIds.push(await createSeedQuestion(qData));
+  }
+  await prisma.packageQuestion.createMany({
+    data: paket02QuestionIds.map((qId, index) => ({
+      packageId: paket02.id,
       questionId: qId,
       orderIndex: index + 1,
     })),

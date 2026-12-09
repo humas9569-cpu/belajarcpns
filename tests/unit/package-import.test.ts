@@ -14,6 +14,7 @@ import { DEFAULT_PACKAGE_COMPOSITION, type PackageComposition } from "../../src/
 import { twkQuestions } from "../../prisma/data/twk-questions";
 import { tiuQuestions } from "../../prisma/data/tiu-questions";
 import { tkpQuestions } from "../../prisma/data/tkp-questions";
+import { paket02Questions } from "../../prisma/data/paket-02-questions";
 
 console.log("=== UNIT TEST: PACKAGE IMPORT GATE ===");
 
@@ -256,6 +257,17 @@ console.log("OK skema impor dan urutan");
     `OK regresi Paket 01: ${report.total} soal, 0 error, ${report.warnings.length} warning`,
     JSON.stringify(Object.fromEntries(tally)),
   );
+}
+
+// 7. Regresi Paket 02 (berkas hasil ekspor produksi)
+{
+  const parsed = paket02Questions.map((q) => importQuestionSchema.safeParse(q));
+  const failures = parsed.flatMap((p, i) => (p.success ? [] : [`soal ${i + 1}: ${p.error.issues.map((x) => x.message).join("; ")}`]));
+  assert(failures.length === 0, `Skema menolak data Paket 02:\n${failures.join("\n")}`);
+  const questions = parsed.flatMap((p) => (p.success ? [p.data] : []));
+  const report = auditPackage(questions, DEFAULT_PACKAGE_COMPOSITION);
+  assert(report.errors.length === 0, `Paket 02 memiliki error:\n${report.errors.map((e) => e.message).join("\n")}`);
+  console.log(`OK regresi Paket 02: ${report.total} soal, 0 error, ${report.warnings.length} warning`);
 }
 
 console.log("✅ ALL PACKAGE IMPORT TESTS PASSED!");

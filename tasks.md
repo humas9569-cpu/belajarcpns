@@ -140,6 +140,8 @@ Dokumen ini memuat roadmap implementasi terstruktur per irisan vertikal (*vertic
 - [x] **T-078**: Server action `previewImportPackageAction` (pemeriksaan tanpa tulis, termasuk peringatan duplikat terhadap bank soal) dan penguatan `importExamPackageAction(raw: unknown)` agar memvalidasi ulang di server, mengurutkan TWK→TIU→TKP, dan menyimpan `imageAlt`.
 - [x] **T-079**: Gerbang publikasi pada `togglePackageStatusAction` yang menolak status `PUBLISHED` bila audit paket menemukan ERROR.
 - [x] **T-080**: Dialog impor dua tahap pada `src/components/admin/package-manager.tsx` (periksa berkas, ringkasan kesalahan dan peringatan, tombol simpan aktif hanya setelah pemeriksaan tanpa kesalahan) beserta sinkronisasi dokumen `docs/api-spec.md`.
+- [x] **T-081**: Ekspor isi Paket 02 dari basis data produksi ke `prisma/data/paket-02-questions.ts` (sumber data yang sebelumnya hilang), seed ikut membuat Paket 02 identik dengan produksi, dan uji regresi audit Paket 02.
+- [x] **T-082**: Pengaman `prisma/seed.ts`: seed menolak berjalan ke basis data non-lokal kecuali `SEED_ALLOW_REMOTE_DB=ya-hapus-semua-data`; `.vercelignore` mengecualikan cache alat lokal dan screenshot root.
 
 ---
 

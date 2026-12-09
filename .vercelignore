@@ -46,3 +46,15 @@ Thumbs.db
 # ==========================================
 temp-app/
 scratch/
+
+# ==========================================
+# Local Tooling Caches & Agent Config
+# ==========================================
+.codegraph/
+.codegraph-server.lock*
+.claude/
+memori/
+tsconfig.tsbuildinfo
+
+# Screenshot dokumentasi di root (aset aplikasi ada di public/, tidak terpengaruh)
+/*.png

@@ -6,7 +6,7 @@ export interface SeedQuestion {
   imageUrl?: string | null;
   imageAlt?: string | null;
   explanation: string;
-  reference: string;
+  reference: string | null;
   options: {
     label: string;
     optionText: string;
